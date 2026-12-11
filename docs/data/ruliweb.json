@@ -2,8 +2,8 @@
  "key": "ruliweb",
  "name": "루리웹",
  "source": "https://bbs.ruliweb.com/best/all/now",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /best/all/now (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7a3b2b2ea690>",
  "updated": "2026-12-11T17:23:11Z",
  "items": [
   {
@@ -286,7 +286,7 @@
    "first_seen": 1797009790
   }
  ],
- "checked": "2026-12-11T17:23:11Z",
+ "checked": "2026-12-11T18:52:57Z",
  "seen": {
   "https://bbs.ruliweb.com/best/board/300143/read/77697659": 1796974428,
   "https://bbs.ruliweb.com/best/board/300143/read/77699194": 1796974428,

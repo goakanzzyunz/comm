@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-11T17:23:16Z",
+ "updated": "2026-12-11T18:53:02Z",
  "items": [
   {
    "title": "새벽 2시에 견적을 내러온 미친넘들.",
    "url": "https://www.clien.net/service/board/park/19306374",
    "murl": null,
-   "comments": 14,
+   "comments": 15,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1796990593
@@ -52,22 +52,22 @@
    "first_seen": 1796997915
   },
   {
+   "title": "조희대가 쓰레기인 이유",
+   "url": "https://www.clien.net/service/board/park/19306530",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1797009796
+  },
+  {
    "title": "사법부 향한 MBC 작정 멘트",
    "url": "https://www.clien.net/service/board/park/19306517",
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797004460
-  },
-  {
-   "title": "조희대가 쓰레기인 이유",
-   "url": "https://www.clien.net/service/board/park/19306530",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
    "rank": 7,
-   "first_seen": 1797009796
+   "first_seen": 1797004460
   },
   {
    "title": "한준호는 책임감도 제로입니다.",
@@ -79,22 +79,31 @@
    "first_seen": 1796978130
   },
   {
+   "title": "대법원장 탄핵이 시국선언 나올 수준인가 싶네요",
+   "url": "https://www.clien.net/service/board/park/19306505",
+   "murl": null,
+   "comments": 38,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797004460
+  },
+  {
    "title": "지금은 2030 남자들 싸잡아 욕하면 캡쳐글이라고 하지만요",
    "url": "https://www.clien.net/service/board/park/19306383",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1796990593
   },
   {
-   "title": "전용기 쉴드 어이가 없네요",
-   "url": "https://www.clien.net/service/board/park/19306232",
+   "title": "여기서 2030 어쩌구 하시는데",
+   "url": "https://www.clien.net/service/board/park/19306521",
    "murl": null,
-   "comments": 37,
+   "comments": 151,
    "cat": "모공",
-   "rank": 10,
-   "first_seen": 1796974435
+   "rank": 11,
+   "first_seen": 1797004460
   },
   {
    "title": "ai로 만든 가짜 개인정보 6억개 고의유출",
@@ -102,25 +111,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797004460
-  },
-  {
-   "title": "여기서 2030 어쩌구 하시는데",
-   "url": "https://www.clien.net/service/board/park/19306521",
-   "murl": null,
-   "comments": 130,
-   "cat": "모공",
    "rank": 12,
-   "first_seen": 1797004460
-  },
-  {
-   "title": "대법원장 탄핵이 시국선언 나올 수준인가 싶네요",
-   "url": "https://www.clien.net/service/board/park/19306505",
-   "murl": null,
-   "comments": 37,
-   "cat": "모공",
-   "rank": 13,
    "first_seen": 1797004460
   },
   {
@@ -129,8 +120,17 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797004460
+  },
+  {
+   "title": "계엄 땐 가만히 있던 애들이 이때다 싶어서 시국선언문 올리네요.",
+   "url": "https://www.clien.net/service/board/park/19306346",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1796984432
   },
   {
    "title": "무리한 요구를 하는 환자 한명을 쳐내니 진이 빠지네요",
@@ -160,22 +160,13 @@
    "first_seen": 1796978130
   },
   {
-   "title": "한준호를 보면서.",
-   "url": "https://www.clien.net/service/board/park/19306221",
+   "title": "20대 민주당원으로서 요즘 참담함을 느낍니다.",
+   "url": "https://www.clien.net/service/board/park/19306542",
    "murl": null,
-   "comments": 4,
+   "comments": 27,
    "cat": "모공",
    "rank": 18,
-   "first_seen": 1796974435
-  },
-  {
-   "title": "단언컨대 민주당에 대한 청년층 부정적 이미지는",
-   "url": "https://www.clien.net/service/board/park/19306199",
-   "murl": null,
-   "comments": 56,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1796974435
+   "first_seen": 1797015181
   },
   {
    "title": "3년동안 탄핵만 32번",
@@ -183,17 +174,8 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1796990593
-  },
-  {
-   "title": "계엄 땐 가만히 있던 애들이 이때다 싶어서 시국선언문 올리네요.",
-   "url": "https://www.clien.net/service/board/park/19306346",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1796984432
   },
   {
    "title": "배우보다 더 배우 '연기천재 한준호'",
@@ -201,8 +183,17 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1796984432
+  },
+  {
+   "title": "이재명은 뭐 진작에 끝났고 이제는 민주당이 끝났네요 ㅎ",
+   "url": "https://www.clien.net/service/board/park/19306527",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797015181
   },
   {
    "title": "이재명 대통령 얼마나 부들부들댔을까요?",
@@ -210,17 +201,17 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1796997915
   },
   {
-   "title": "저는 현재 102030 긍정적으로 봅니다.",
-   "url": "https://www.clien.net/service/board/park/19306249",
+   "title": "모공 눈팅하면서 계엄때도 대학들 시국선언 했다는 글이랑 사진만 수십번은 본거 같은",
+   "url": "https://www.clien.net/service/board/park/19306546",
    "murl": null,
-   "comments": 55,
+   "comments": 2,
    "cat": "모공",
-   "rank": 24,
-   "first_seen": 1796997915
+   "rank": 23,
+   "first_seen": 1797015181
   },
   {
    "title": "이번정권 역사에 남을 명장면이네요",
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797009796
   },
   {
@@ -237,7 +228,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1797004460
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797004460
   },
   {
@@ -255,29 +246,38 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797009796
   },
   {
-   "title": "조희대 탄핵... 동물농장이 생각납니다.",
-   "url": "https://www.clien.net/service/board/park/19306236",
+   "title": "네타냐후 실각했네요.",
+   "url": "https://www.clien.net/service/board/park/19306303",
    "murl": null,
-   "comments": 29,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797015181
+  },
+  {
+   "title": "국힘, 이제 큰일 났네요.",
+   "url": "https://www.clien.net/service/board/park/19306282",
+   "murl": null,
+   "comments": 27,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1797009796
+   "first_seen": 1797015181
   },
   {
-   "title": "아빠를 긴장하게 만든 중3 아들.jpg",
-   "url": "https://www.clien.net/service/board/park/19306230",
+   "title": "광우병 시위 나갔던분들",
+   "url": "https://www.clien.net/service/board/park/19306396",
    "murl": null,
-   "comments": 23,
+   "comments": 67,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797009796
+   "first_seen": 1797015181
   }
  ],
- "checked": "2026-12-11T17:23:16Z",
+ "checked": "2026-12-11T18:53:02Z",
  "seen": {
   "https://www.clien.net/service/board/park/19305934": 1796974435,
   "https://www.clien.net/service/board/park/19306188": 1796974435,
@@ -335,6 +335,12 @@
   "https://www.clien.net/service/board/park/19306515": 1797009796,
   "https://www.clien.net/service/board/park/19306400": 1797009796,
   "https://www.clien.net/service/board/park/19306236": 1797009796,
-  "https://www.clien.net/service/board/park/19306230": 1797009796
+  "https://www.clien.net/service/board/park/19306230": 1797009796,
+  "https://www.clien.net/service/board/park/19306542": 1797015181,
+  "https://www.clien.net/service/board/park/19306527": 1797015181,
+  "https://www.clien.net/service/board/park/19306546": 1797015181,
+  "https://www.clien.net/service/board/park/19306303": 1797015181,
+  "https://www.clien.net/service/board/park/19306282": 1797015181,
+  "https://www.clien.net/service/board/park/19306396": 1797015181
  }
 }
