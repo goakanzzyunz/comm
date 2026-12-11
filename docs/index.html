@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="인기글">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>인기글 모음</title>
+<style>
+  :root {
+    --bg: #ffffff; --bg2: #f4f5f7; --fg: #16181d; --fg2: #6b7280; --fg3: #9ca3af;
+    --line: #eceef1; --accent: #ff5a36; --read: #a3a8b1;
+    --safe-t: env(safe-area-inset-top); --safe-b: env(safe-area-inset-bottom);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111214; --bg2: #1c1e22; --fg: #eceef1; --fg2: #9aa0aa; --fg3: #6b717c;
+            --line: #23262b; --read: #5d626b; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); }
+  body { font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", "Noto Sans KR", sans-serif;
+         padding-bottom: calc(24px + var(--safe-b)); }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+
+  header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent);
+           backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px);
+           padding-top: var(--safe-t); border-bottom: 1px solid var(--line); }
+  .top { display: flex; align-items: center; gap: 6px; padding: 10px 14px 6px; max-width: 760px; margin: 0 auto; }
+  .top h1 { font-size: 20px; font-weight: 800; margin: 0; letter-spacing: -0.02em; flex: 1; }
+  .top h1 span { color: var(--accent); }
+  .icon-btn { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; color: var(--fg2); }
+  .icon-btn:active { background: var(--bg2); }
+  .icon-btn svg { width: 21px; height: 21px; }
+  .spin svg { animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .search { max-width: 760px; margin: 0 auto; padding: 0 14px 8px; display: none; }
+  .search.on { display: block; }
+  .search input { width: 100%; font: inherit; font-size: 16px; padding: 9px 12px; border-radius: 10px;
+                  border: 0; background: var(--bg2); color: var(--fg); outline: none; }
+
+  .tabs { display: flex; gap: 6px; overflow-x: auto; padding: 2px 14px 10px; scrollbar-width: none;
+          max-width: 760px; margin: 0 auto; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { flex: none; padding: 6px 12px; border-radius: 999px; background: var(--bg2); color: var(--fg2);
+         font-size: 14px; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 5px; }
+  .tab.on { background: var(--fg); color: var(--bg); }
+  .tab .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
+  .tab .warn { color: #e5a00d; font-size: 12px; }
+
+  main { max-width: 760px; margin: 0 auto; }
+  .status { padding: 8px 16px; font-size: 12.5px; color: var(--fg3); display: flex; justify-content: space-between; gap: 8px; }
+  .status b { color: #e5a00d; font-weight: 600; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li a { display: block; padding: 12px 16px 13px; text-decoration: none; color: inherit; border-bottom: 1px solid var(--line); }
+  li a:active { background: var(--bg2); }
+  .title { font-size: 16px; font-weight: 500; letter-spacing: -0.01em; word-break: keep-all; overflow-wrap: anywhere; }
+  .meta { margin-top: 4px; font-size: 12.5px; color: var(--fg3); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .src { font-weight: 700; color: var(--c); }
+  .cmt { color: var(--accent); font-weight: 600; }
+  .new { font-size: 10.5px; font-weight: 800; color: #fff; background: var(--accent); padding: 1px 5px; border-radius: 4px; }
+  li.read .title { color: var(--read); }
+  li.read .cmt { color: var(--read); }
+  .empty { padding: 60px 20px; text-align: center; color: var(--fg3); font-size: 14px; }
+  .more { display: block; width: calc(100% - 32px); margin: 16px; padding: 12px; border-radius: 12px; background: var(--bg2);
+          color: var(--fg2); font-weight: 600; font-size: 14px; }
+
+  /* 설정 시트 */
+  .sheet-bg { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 20; display: none; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; background: var(--bg); border-radius: 18px 18px 0 0;
+           padding: 8px 18px calc(18px + var(--safe-b)); max-width: 760px; margin: 0 auto; transform: translateY(105%);
+           transition: transform .22s ease; max-height: 85vh; overflow: auto; }
+  .sheet.on { transform: none; } .sheet-bg.on { display: block; }
+  .grab { width: 38px; height: 5px; border-radius: 3px; background: var(--line); margin: 4px auto 12px; }
+  .sheet h2 { font-size: 17px; margin: 4px 0 10px; }
+  .sheet h3 { font-size: 13px; color: var(--fg3); margin: 18px 0 6px; font-weight: 600; }
+  .row { display: flex; align-items: center; justify-content: space-between; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .row small { color: var(--fg3); font-size: 12px; margin-left: 6px; }
+  .row input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--accent); }
+  .row button { color: var(--accent); font-weight: 600; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>인기글<span>.</span></h1>
+    <button class="icon-btn" id="btnSearch" aria-label="검색">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="icon-btn" id="btnRefresh" aria-label="새로고침">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
+    </button>
+    <button class="icon-btn" id="btnSettings" aria-label="설정">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="var(--bg)"/><circle cx="15" cy="12" r="2" fill="var(--bg)"/><circle cx="8" cy="18" r="2" fill="var(--bg)"/></svg>
+    </button>
+  </div>
+  <div class="search" id="searchBox"><input id="q" type="search" placeholder="제목 검색" autocomplete="off"></div>
+  <nav class="tabs" id="tabs"></nav>
+</header>
+
+<main>
+  <div class="status" id="status"></div>
+  <ul id="list"></ul>
+  <button class="more" id="more" hidden>더 보기</button>
+</main>
+
+<div class="sheet-bg" id="sheetBg"></div>
+<div class="sheet" id="sheet">
+  <div class="grab"></div>
+  <h2>설정</h2>
+  <h3>보여줄 커뮤니티</h3>
+  <div id="srcToggles"></div>
+  <h3>보기</h3>
+  <label class="row">읽은 글 숨기기 <input type="checkbox" id="optHideRead"></label>
+  <label class="row">새 창으로 열기 <input type="checkbox" id="optNewTab"></label>
+  <div class="row">읽은 기록 <button id="clearRead">지우기</button></div>
+  <h3>수집 상태</h3>
+  <div id="srcStatus"></div>
+</div>
+
+<script>
+// 사이트 목록: collector/sources.py 의 키와 같아야 한다
+const SOURCES = [
+  { key: "theqoo",  name: "더쿠",     color: "#2f80ed" },
+  { key: "fmkorea", name: "에펨",     color: "#3b5bdb" },
+  { key: "dcbest",  name: "디시",     color: "#4263eb" },
+  { key: "instiz",  name: "인스티즈", color: "#12b886" },
+  { key: "pann",    name: "네이트판", color: "#f03e3e" },
+  { key: "ruliweb", name: "루리웹",   color: "#1c7ed6" },
+  { key: "clien",   name: "클리앙",   color: "#5c7cfa" },
+  { key: "ppomppu", name: "뽐뿌",     color: "#e8590c" },
+  { key: "bobae",   name: "보배",     color: "#e64980" },
+];
+const PAGE = 60;
+const STALE_MIN = 90;      // 이 시간 넘게 갱신 안 되면 경고 표시
+const isMobile = matchMedia("(max-width: 820px), (pointer: coarse)").matches;
+
+// ---- 저장소 (이 기기·브라우저에만 저장, 실패해도 동작) ----
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+let readMap = store.get("read", {});           // url -> 읽은 시각
+let hidden = new Set(store.get("hidden", []));  // 숨긴 사이트
+let opts = Object.assign({ hideRead: false, newTab: false }, store.get("opts", {}));
+let tab = store.get("tab", "all");
+let query = "";
+let shown = PAGE;
+let data = {};       // key -> json
+let lastLoad = 0;
+
+// 오래된 읽음 기록 정리 (5일)
+(() => { const cut = Date.now() - 5 * 864e5; for (const u in readMap) if (readMap[u] < cut) delete readMap[u]; store.set("read", readMap); })();
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const srcOf = (k) => SOURCES.find((s) => s.key === k);
+
+function ago(sec) {
+  const d = Math.max(0, Date.now() / 1000 - sec);
+  if (d < 60) return "방금";
+  if (d < 3600) return Math.floor(d / 60) + "분 전";
+  if (d < 86400) return Math.floor(d / 3600) + "시간 전";
+  return Math.floor(d / 86400) + "일 전";
+}
+function minsSince(iso) { return iso ? (Date.now() - Date.parse(iso)) / 60000 : Infinity; }
+
+async function load() {
+  const btn = $("btnRefresh"); btn.classList.add("spin");
+  const bust = "?t=" + Math.floor(Date.now() / 60000);
+  await Promise.all(SOURCES.map(async (s) => {
+    try {
+      const r = await fetch(`data/${s.key}.json${bust}`, { cache: "no-store" });
+      if (r.ok) data[s.key] = await r.json();
+    } catch {}
+  }));
+  lastLoad = Date.now();
+  btn.classList.remove("spin");
+  render();
+}
+
+function items() {
+  const visible = SOURCES.filter((s) => !hidden.has(s.key));
+  const keys = tab === "all" ? visible.map((s) => s.key) : [tab];
+  let out = [];
+  for (const k of keys) for (const it of (data[k]?.items || [])) out.push({ ...it, key: k });
+  // 전체: 20분(수집 주기) 단위로 묶어 최신 진입순, 같은 묶음 안에서는 순위순 → 사이트가 골고루 섞임
+  const slot = (i) => Math.floor(i.first_seen / 1200);
+  if (tab === "all") out.sort((a, b) => (slot(b) - slot(a)) || (a.rank - b.rank) || (b.first_seen - a.first_seen));
+  else out.sort((a, b) => a.rank - b.rank);
+  if (query) { const q = query.toLowerCase(); out = out.filter((i) => i.title.toLowerCase().includes(q) || (i.cat || "").toLowerCase().includes(q)); }
+  if (opts.hideRead) out = out.filter((i) => !readMap[i.url]);
+  return out;
+}
+
+function renderTabs() {
+  const list = [{ key: "all", name: "전체" }, ...SOURCES.filter((s) => !hidden.has(s.key))];
+  if (tab !== "all" && hidden.has(tab)) tab = "all";
+  $("tabs").innerHTML = list.map((s) => {
+    const d = data[s.key];
+    const warn = s.key !== "all" && d && minsSince(d.updated) > STALE_MIN ? '<span class="warn">●</span>' : "";
+    const dot = s.color ? `<span class="dot" style="--c:${s.color}"></span>` : "";
+    return `<button class="tab ${tab === s.key ? "on" : ""}" data-k="${s.key}">${dot}${esc(s.name)}${warn}</button>`;
+  }).join("");
+}
+
+function render() {
+  renderTabs();
+  const all = items();
+  const list = all.slice(0, shown);
+  const now = Date.now() / 1000;
+  $("list").innerHTML = list.length ? list.map((i) => {
+    const s = srcOf(i.key);
+    const href = (isMobile && i.murl) || i.url;
+    const isNew = now - i.first_seen < 1800 && !readMap[i.url];
+    return `<li class="${readMap[i.url] ? "read" : ""}"><a href="${esc(href)}" data-u="${esc(i.url)}" rel="noopener noreferrer"${opts.newTab ? ' target="_blank"' : ""}>
+      <div class="title">${esc(i.title)}</div>
+      <div class="meta">${tab === "all" ? `<span class="src" style="--c:${s.color}">${esc(s.name)}</span>` : `<span>${i.rank}위</span>`}
+        ${i.cat ? `<span>${esc(i.cat)}</span>` : ""}
+        ${i.comments != null ? `<span class="cmt">💬 ${i.comments}</span>` : ""}
+        <span>${ago(i.first_seen)}</span>${isNew ? '<span class="new">N</span>' : ""}</div></a></li>`;
+  }).join("") : `<div class="empty">${Object.keys(data).length ? "표시할 글이 없어요" : "불러오는 중…"}</div>`;
+  $("more").hidden = all.length <= shown;
+
+  // 상태줄
+  const d = tab === "all" ? null : data[tab];
+  let left = `${all.length}개`;
+  let right = "";
+  if (d) {
+    right = d.updated ? `${ago(Date.parse(d.updated) / 1000)} 갱신` : "";
+    if (minsSince(d.updated) > STALE_MIN) right = `<b>${right || "수집 안 됨"} · 오래됨</b>`;
+  } else {
+    const times = SOURCES.filter((s) => !hidden.has(s.key)).map((s) => data[s.key]?.updated).filter(Boolean).map(Date.parse);
+    if (times.length) right = `${ago(Math.max(...times) / 1000)} 갱신`;
+  }
+  $("status").innerHTML = `<span>${left}</span><span>${right}</span>`;
+}
+
+function renderSheet() {
+  $("srcToggles").innerHTML = SOURCES.map((s) =>
+    `<label class="row"><span><span class="src" style="--c:${s.color}">●</span> ${esc(s.name)}</span><input type="checkbox" data-src="${s.key}" ${hidden.has(s.key) ? "" : "checked"}></label>`).join("");
+  $("srcStatus").innerHTML = SOURCES.map((s) => {
+    const d = data[s.key];
+    let st = "데이터 없음";
+    if (d) st = (d.ok ? "정상" : "실패") + (d.updated ? ` · ${ago(Date.parse(d.updated) / 1000)} 갱신` : "");
+    if (d && minsSince(d.updated) > STALE_MIN) st += " ⚠️";
+    return `<div class="row">${esc(s.name)}<small>${esc(st)}</small></div>`;
+  }).join("");
+  $("optHideRead").checked = opts.hideRead;
+  $("optNewTab").checked = opts.newTab;
+}
+
+// ---- 이벤트 ----
+$("tabs").addEventListener("click", (e) => {
+  const b = e.target.closest(".tab"); if (!b) return;
+  tab = b.dataset.k; store.set("tab", tab); shown = PAGE; render(); scrollTo({ top: 0 });
+  b.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+});
+$("list").addEventListener("click", (e) => {
+  const a = e.target.closest("a[data-u]"); if (!a) return;
+  readMap[a.dataset.u] = Date.now(); store.set("read", readMap);
+  a.parentElement.classList.add("read");
+});
+$("more").onclick = () => { shown += PAGE; render(); };
+$("btnRefresh").onclick = () => load();
+$("btnSearch").onclick = () => {
+  const box = $("searchBox"); box.classList.toggle("on");
+  if (box.classList.contains("on")) $("q").focus(); else { $("q").value = ""; query = ""; render(); }
+};
+$("q").addEventListener("input", (e) => { query = e.target.value.trim(); shown = PAGE; render(); });
+
+const openSheet = (on) => { $("sheet").classList.toggle("on", on); $("sheetBg").classList.toggle("on", on); if (on) renderSheet(); };
+$("btnSettings").onclick = () => openSheet(true);
+$("sheetBg").onclick = () => openSheet(false);
+$("srcToggles").addEventListener("change", (e) => {
+  const k = e.target.dataset.src; if (!k) return;
+  e.target.checked ? hidden.delete(k) : hidden.add(k); store.set("hidden", [...hidden]); render();
+});
+$("optHideRead").onchange = (e) => { opts.hideRead = e.target.checked; store.set("opts", opts); render(); };
+$("optNewTab").onchange = (e) => { opts.newTab = e.target.checked; store.set("opts", opts); render(); };
+$("clearRead").onclick = () => { readMap = {}; store.set("read", readMap); render(); };
+
+// 다른 앱 갔다가 돌아오면 5분 지났을 때 자동 새로고침
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && Date.now() - lastLoad > 5 * 60000) load();
+});
+// 맨 위에서 아래로 당기면 새로고침
+(() => {
+  let y0 = null;
+  addEventListener("touchstart", (e) => { y0 = scrollY <= 0 ? e.touches[0].clientY : null; }, { passive: true });
+  addEventListener("touchend", (e) => {
+    if (y0 != null && e.changedTouches[0].clientY - y0 > 90 && scrollY <= 0) load();
+    y0 = null;
+  }, { passive: true });
+})();
+
+load();
+</script>
+</body>
+</html>
