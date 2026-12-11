@@ -4,15 +4,33 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-11T14:05:16Z",
+ "updated": "2026-12-11T15:54:21Z",
  "items": [
   {
    "title": "새벽 2시에 견적을 내러온 미친넘들.",
    "url": "https://www.clien.net/service/board/park/19306374",
    "murl": null,
-   "comments": 13,
+   "comments": 14,
    "cat": "모공",
    "rank": 1,
+   "first_seen": 1796990593
+  },
+  {
+   "title": "클리앙이 정치성향이 바뀐게 아닙니다.",
+   "url": "https://www.clien.net/service/board/park/19306483",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1796997915
+  },
+  {
+   "title": "6차 항암 만에 큰 성과! 수술합니다^^",
+   "url": "https://www.clien.net/service/board/park/19306417",
+   "murl": null,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 3,
    "first_seen": 1796990593
   },
   {
@@ -21,7 +39,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 2,
+   "rank": 4,
    "first_seen": 1796974435
   },
   {
@@ -30,7 +48,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 3,
+   "rank": 5,
    "first_seen": 1796974435
   },
   {
@@ -39,26 +57,17 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 4,
-   "first_seen": 1796974435
-  },
-  {
-   "title": "6차 항암 만에 큰 성과! 수술합니다^^",
-   "url": "https://www.clien.net/service/board/park/19306417",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1796990593
-  },
-  {
-   "title": "조희대의 이재명 선거법위반 파기환송은 단순히 생각해보면 됩니다",
-   "url": "https://www.clien.net/service/board/park/19306136",
-   "murl": null,
-   "comments": 44,
-   "cat": "모공",
    "rank": 6,
    "first_seen": 1796974435
+  },
+  {
+   "title": "2030을 탓하는 가장 악독한 세대가 되어가는 느낌이 드네요",
+   "url": "https://www.clien.net/service/board/park/19306459",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1796997915
   },
   {
    "title": "한준호는 책임감도 제로입니다.",
@@ -66,17 +75,8 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 7,
-   "first_seen": 1796978130
-  },
-  {
-   "title": "2030을 탓하는 가장 악독한 세대가 되어가는 느낌이 드네요",
-   "url": "https://www.clien.net/service/board/park/19306459",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
    "rank": 8,
-   "first_seen": 1796997915
+   "first_seen": 1796978130
   },
   {
    "title": "지금은 2030 남자들 싸잡아 욕하면 캡쳐글이라고 하지만요",
@@ -88,31 +88,31 @@
    "first_seen": 1796990593
   },
   {
-   "title": "지금 민주당은 일을 너무 못 해요",
-   "url": "https://www.clien.net/service/board/park/19306117",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1796974435
-  },
-  {
    "title": "전용기 쉴드 어이가 없네요",
    "url": "https://www.clien.net/service/board/park/19306232",
    "murl": null,
    "comments": 37,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1796974435
   },
   {
-   "title": "이재명이 좋건 싫건 조희대는 탄핵 해야 하는거 아닌가요?",
-   "url": "https://www.clien.net/service/board/park/19306104",
+   "title": "한준호는 일반 회사에서도 이러면 큰일나요",
+   "url": "https://www.clien.net/service/board/park/19306485",
    "murl": null,
-   "comments": 42,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797004460
+  },
+  {
+   "title": "ai로 만든 가짜 개인정보 6억개 고의유출",
+   "url": "https://www.clien.net/service/board/park/19306475",
+   "murl": null,
+   "comments": 6,
    "cat": "모공",
    "rank": 12,
-   "first_seen": 1796974435
+   "first_seen": 1797004460
   },
   {
    "title": "무리한 요구를 하는 환자 한명을 쳐내니 진이 빠지네요",
@@ -169,12 +169,21 @@
    "first_seen": 1796974435
   },
   {
+   "title": "사법부 향한 MBC 작정 멘트",
+   "url": "https://www.clien.net/service/board/park/19306517",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1797004460
+  },
+  {
    "title": "3년동안 탄핵만 32번",
    "url": "https://www.clien.net/service/board/park/19306360",
    "murl": null,
-   "comments": 35,
+   "comments": 38,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1796990593
   },
   {
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1796984432
   },
   {
@@ -191,15 +200,6 @@
    "url": "https://www.clien.net/service/board/park/19306179",
    "murl": null,
    "comments": 50,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1796974435
-  },
-  {
-   "title": "조희대가 이니시를 열었죠",
-   "url": "https://www.clien.net/service/board/park/19306109",
-   "murl": null,
-   "comments": 33,
    "cat": "모공",
    "rank": 22,
    "first_seen": 1796974435
@@ -214,13 +214,13 @@
    "first_seen": 1796984432
   },
   {
-   "title": "[여조] 한준호 부적합 54%·적합 17%",
-   "url": "https://www.clien.net/service/board/park/19306094",
+   "title": "대법원장 탄핵이 시국선언 나올 수준인가 싶네요",
+   "url": "https://www.clien.net/service/board/park/19306505",
    "murl": null,
-   "comments": 33,
+   "comments": 31,
    "cat": "모공",
    "rank": 24,
-   "first_seen": 1796974435
+   "first_seen": 1797004460
   },
   {
    "title": "이재명 대통령 얼마나 부들부들댔을까요?",
@@ -250,34 +250,34 @@
    "first_seen": 1796974435
   },
   {
-   "title": "그 흔한 위장전입, 논문표절도 없는 한준호",
-   "url": "https://www.clien.net/service/board/park/19306142",
+   "title": "여기서 2030 어쩌구 하시는데",
+   "url": "https://www.clien.net/service/board/park/19306521",
    "murl": null,
-   "comments": 64,
+   "comments": 37,
    "cat": "모공",
    "rank": 28,
-   "first_seen": 1796974435
+   "first_seen": 1797004460
   },
   {
-   "title": "엄호 나선 與 “한준호의 삶, 청년 세대에 희망될 수 있어”",
-   "url": "https://www.clien.net/service/board/park/19306112",
+   "title": "한준호 행안부 장관이 된다면?",
+   "url": "https://www.clien.net/service/board/park/19306447",
    "murl": null,
-   "comments": 48,
+   "comments": 16,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1796974435
+   "first_seen": 1797004460
   },
   {
-   "title": "클리앙이 정치성향이 바뀐게 아닙니다.",
-   "url": "https://www.clien.net/service/board/park/19306483",
+   "title": "이재명 대통령 인사등용이나 하는일 보면",
+   "url": "https://www.clien.net/service/board/park/19306446",
    "murl": null,
-   "comments": 4,
+   "comments": 13,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1796997915
+   "first_seen": 1797004460
   }
  ],
- "checked": "2026-12-11T14:05:16Z",
+ "checked": "2026-12-11T15:54:21Z",
  "seen": {
   "https://www.clien.net/service/board/park/19305934": 1796974435,
   "https://www.clien.net/service/board/park/19306188": 1796974435,
@@ -323,6 +323,13 @@
   "https://www.clien.net/service/board/park/19306459": 1796997915,
   "https://www.clien.net/service/board/park/19306316": 1796997915,
   "https://www.clien.net/service/board/park/19306249": 1796997915,
-  "https://www.clien.net/service/board/park/19306483": 1796997915
+  "https://www.clien.net/service/board/park/19306483": 1796997915,
+  "https://www.clien.net/service/board/park/19306485": 1797004460,
+  "https://www.clien.net/service/board/park/19306475": 1797004460,
+  "https://www.clien.net/service/board/park/19306517": 1797004460,
+  "https://www.clien.net/service/board/park/19306505": 1797004460,
+  "https://www.clien.net/service/board/park/19306521": 1797004460,
+  "https://www.clien.net/service/board/park/19306447": 1797004460,
+  "https://www.clien.net/service/board/park/19306446": 1797004460
  }
 }
