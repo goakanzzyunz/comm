@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-12T16:00:10Z",
+ "updated": "2026-12-12T17:11:15Z",
  "items": [
   {
    "title": "조희데요시 탄핵 관련 전국대학생연대 성명서 좋네요",
@@ -19,7 +19,7 @@
    "title": "민주당이 이렇게까지 위기인건 첨 봅니다",
    "url": "https://www.clien.net/service/board/park/19306947",
    "murl": null,
-   "comments": 25,
+   "comments": 26,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1797086522
@@ -28,7 +28,7 @@
    "title": "조희대는 그러니까 빨리 탄핵했어야죠",
    "url": "https://www.clien.net/service/board/park/19306930",
    "murl": null,
-   "comments": 19,
+   "comments": 21,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1797081003
@@ -43,22 +43,22 @@
    "first_seen": 1797072010
   },
   {
+   "title": "어느 고대 학생의 명문 대자보",
+   "url": "https://www.clien.net/service/board/park/19306998",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797091209
+  },
+  {
    "title": "세상 참 코미디같긴 하네요",
    "url": "https://www.clien.net/service/board/park/19306778",
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 5,
-   "first_seen": 1797054978
-  },
-  {
-   "title": "어느 고대 학생의 명문 대자보",
-   "url": "https://www.clien.net/service/board/park/19306998",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
    "rank": 6,
-   "first_seen": 1797091209
+   "first_seen": 1797054978
   },
   {
    "title": "그놈이 그놈인데 국힘 찍는다...",
@@ -73,10 +73,19 @@
    "title": "대학생들의 조희대 탄핵찬성 입장의 글",
    "url": "https://www.clien.net/service/board/park/19306880",
    "murl": null,
-   "comments": 6,
+   "comments": 7,
    "cat": "모공",
    "rank": 8,
    "first_seen": 1797072010
+  },
+  {
+   "title": "이재명이 x 리트윗을 통해 할말하는거",
+   "url": "https://www.clien.net/service/board/park/19306984",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797086522
   },
   {
    "title": "저 전국대학생연대라는 곳 보니까 많이 가관이네요",
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1797072010
   },
   {
@@ -93,7 +102,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1797076133
   },
   {
@@ -102,17 +111,17 @@
    "murl": null,
    "comments": 50,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1797066298
   },
   {
-   "title": "이재명이 x 리트윗을 통해 할말하는거",
-   "url": "https://www.clien.net/service/board/park/19306984",
+   "title": "한준호 건이 논란이 된다니 참 어이없고 슬픈 일입니다",
+   "url": "https://www.clien.net/service/board/park/19306986",
    "murl": null,
-   "comments": 11,
+   "comments": 22,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797086522
+   "rank": 13,
+   "first_seen": 1797091209
   },
   {
    "title": "‘삼권분립’,‘성명문’ 키워드를 집중적으로 쓰라고 지령 떨어진것 같네요",
@@ -120,7 +129,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1797081003
   },
   {
@@ -129,7 +138,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1797076133
   },
   {
@@ -138,17 +147,8 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797066298
-  },
-  {
-   "title": "애초에 지금 탄핵 반대가 60%인데",
-   "url": "https://www.clien.net/service/board/park/19306746",
-   "murl": null,
-   "comments": 54,
-   "cat": "모공",
    "rank": 16,
-   "first_seen": 1797054978
+   "first_seen": 1797066298
   },
   {
    "title": "한준호후보를 실드치는 지인과 이야기를 나눠봤습니다.",
@@ -160,21 +160,12 @@
    "first_seen": 1797054978
   },
   {
-   "title": "한준호 건이 논란이 된다니 참 어이없고 슬픈 일입니다",
-   "url": "https://www.clien.net/service/board/park/19306986",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1797091209
-  },
-  {
    "title": "김용민 의원이 용기 있게 얘기했네요",
    "url": "https://www.clien.net/service/board/park/19306912",
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797081003
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797066298
   },
   {
@@ -192,34 +183,25 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797060534
-  },
-  {
-   "title": "강유정 스쿨존 위반 이게 가능한건가싶네요",
-   "url": "https://www.clien.net/service/board/park/19306736",
-   "murl": null,
-   "comments": 40,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797054978
   },
   {
    "title": "범죄자 아웃! 전과자는 모두 직을 박탈해야...",
    "url": "https://www.clien.net/service/board/park/19306993",
    "murl": null,
-   "comments": 16,
+   "comments": 18,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1797091209
   },
   {
    "title": "민주당도 참 사람없네요ㅋㅋㅋ",
    "url": "https://www.clien.net/service/board/park/19306902",
    "murl": null,
-   "comments": 13,
+   "comments": 14,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1797081003
   },
   {
@@ -228,7 +210,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1797060534
   },
   {
@@ -237,7 +219,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1797086522
   },
   {
@@ -246,7 +228,7 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 27,
+   "rank": 25,
    "first_seen": 1797060534
   },
   {
@@ -255,29 +237,47 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1797060534
   },
   {
-   "title": "공수처",
-   "url": "https://www.clien.net/service/board/park/19306747",
+   "title": "김용민 정청래 징계는 역시 이선생의 지령인건가요…",
+   "url": "https://www.clien.net/service/board/park/19306931",
    "murl": null,
-   "comments": 10,
+   "comments": 19,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797054978
+   "rank": 27,
+   "first_seen": 1797095474
   },
   {
-   "title": "조희대 탄핵후 조국당 스탠스 보세요",
-   "url": "https://www.clien.net/service/board/park/19306742",
+   "title": "탄핵 사유 중 민주당이 내로남불 하는 것",
+   "url": "https://www.clien.net/service/board/park/19306842",
+   "murl": null,
+   "comments": 44,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797066298
+  },
+  {
+   "title": "4050이 민주화에 관심이 있다구요??",
+   "url": "https://www.clien.net/service/board/park/19306804",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797081003
+  },
+  {
+   "title": "조희대가 탄핵되든 안되든, 그게 중요할까요?",
+   "url": "https://www.clien.net/service/board/park/19307018",
    "murl": null,
    "comments": 19,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797054978
+   "first_seen": 1797095474
   }
  ],
- "checked": "2026-12-12T16:00:10Z",
+ "checked": "2026-12-12T17:11:15Z",
  "seen": {
   "https://www.clien.net/service/board/park/19305934": 1796974435,
   "https://www.clien.net/service/board/park/19306188": 1796974435,
@@ -415,6 +415,8 @@
   "https://www.clien.net/service/board/park/19306950": 1797086522,
   "https://www.clien.net/service/board/park/19306998": 1797091209,
   "https://www.clien.net/service/board/park/19306986": 1797091209,
-  "https://www.clien.net/service/board/park/19306993": 1797091209
+  "https://www.clien.net/service/board/park/19306993": 1797091209,
+  "https://www.clien.net/service/board/park/19306931": 1797095474,
+  "https://www.clien.net/service/board/park/19307018": 1797095474
  }
 }
