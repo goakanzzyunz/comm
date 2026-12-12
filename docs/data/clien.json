@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-12T14:42:03Z",
+ "updated": "2026-12-12T16:00:10Z",
  "items": [
   {
    "title": "조희데요시 탄핵 관련 전국대학생연대 성명서 좋네요",
@@ -19,7 +19,7 @@
    "title": "민주당이 이렇게까지 위기인건 첨 봅니다",
    "url": "https://www.clien.net/service/board/park/19306947",
    "murl": null,
-   "comments": 24,
+   "comments": 25,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1797086522
@@ -52,12 +52,21 @@
    "first_seen": 1797054978
   },
   {
+   "title": "어느 고대 학생의 명문 대자보",
+   "url": "https://www.clien.net/service/board/park/19306998",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1797091209
+  },
+  {
    "title": "그놈이 그놈인데 국힘 찍는다...",
    "url": "https://www.clien.net/service/board/park/19306892",
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797072010
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1797072010
   },
   {
@@ -75,7 +84,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1797072010
   },
   {
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1797076133
   },
   {
@@ -93,8 +102,26 @@
    "murl": null,
    "comments": 50,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1797066298
+  },
+  {
+   "title": "이재명이 x 리트윗을 통해 할말하는거",
+   "url": "https://www.clien.net/service/board/park/19306984",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797086522
+  },
+  {
+   "title": "‘삼권분립’,‘성명문’ 키워드를 집중적으로 쓰라고 지령 떨어진것 같네요",
+   "url": "https://www.clien.net/service/board/park/19306924",
+   "murl": null,
+   "comments": 33,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797081003
   },
   {
    "title": "최민희 다음은 정청래, 김용민?",
@@ -102,7 +129,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 11,
+   "rank": 14,
    "first_seen": 1797076133
   },
   {
@@ -111,7 +138,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 12,
+   "rank": 15,
    "first_seen": 1797066298
   },
   {
@@ -120,17 +147,8 @@
    "murl": null,
    "comments": 54,
    "cat": "모공",
-   "rank": 13,
+   "rank": 16,
    "first_seen": 1797054978
-  },
-  {
-   "title": "‘삼권분립’,‘성명문’ 키워드를 집중적으로 쓰라고 지령 떨어진것 같네요",
-   "url": "https://www.clien.net/service/board/park/19306924",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797081003
   },
   {
    "title": "한준호후보를 실드치는 지인과 이야기를 나눠봤습니다.",
@@ -138,8 +156,17 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 15,
+   "rank": 17,
    "first_seen": 1797054978
+  },
+  {
+   "title": "한준호 건이 논란이 된다니 참 어이없고 슬픈 일입니다",
+   "url": "https://www.clien.net/service/board/park/19306986",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797091209
   },
   {
    "title": "김용민 의원이 용기 있게 얘기했네요",
@@ -147,7 +174,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 16,
+   "rank": 19,
    "first_seen": 1797081003
   },
   {
@@ -156,7 +183,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 17,
+   "rank": 20,
    "first_seen": 1797066298
   },
   {
@@ -165,7 +192,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 18,
+   "rank": 21,
    "first_seen": 1797060534
   },
   {
@@ -174,17 +201,17 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 19,
+   "rank": 22,
    "first_seen": 1797054978
   },
   {
-   "title": "제가 어릴 때 대학생들의 시위를 보며 4~50대 이상의 분들이 그랬습니다",
-   "url": "https://www.clien.net/service/board/park/19306724",
+   "title": "범죄자 아웃! 전과자는 모두 직을 박탈해야...",
+   "url": "https://www.clien.net/service/board/park/19306993",
    "murl": null,
-   "comments": 5,
+   "comments": 16,
    "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797054978
+   "rank": 23,
+   "first_seen": 1797091209
   },
   {
    "title": "민주당도 참 사람없네요ㅋㅋㅋ",
@@ -192,7 +219,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 21,
+   "rank": 24,
    "first_seen": 1797081003
   },
   {
@@ -201,25 +228,16 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 22,
+   "rank": 25,
    "first_seen": 1797060534
-  },
-  {
-   "title": "이재명이 x 리트윗을 통해 할말하는거",
-   "url": "https://www.clien.net/service/board/park/19306984",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797086522
   },
   {
    "title": "2026년 명언 모음",
    "url": "https://www.clien.net/service/board/park/19306950",
    "murl": null,
-   "comments": 11,
+   "comments": 13,
    "cat": "모공",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1797086522
   },
   {
@@ -228,16 +246,25 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 25,
+   "rank": 27,
+   "first_seen": 1797060534
+  },
+  {
+   "title": "한동훈 딸의 신기한 능력이네요",
+   "url": "https://www.clien.net/service/board/park/19306779",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 28,
    "first_seen": 1797060534
   },
   {
    "title": "공수처",
    "url": "https://www.clien.net/service/board/park/19306747",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "모공",
-   "rank": 26,
+   "rank": 29,
    "first_seen": 1797054978
   },
   {
@@ -246,38 +273,11 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797054978
-  },
-  {
-   "title": "다 떠나서 조희대 탄핵은 시기가 최악입니다.",
-   "url": "https://www.clien.net/service/board/park/19306735",
-   "murl": null,
-   "comments": 38,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797054978
-  },
-  {
-   "title": "20대가 뭘 알아?! 일침할거면",
-   "url": "https://www.clien.net/service/board/park/19306731",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797054978
-  },
-  {
-   "title": "탄핵 반대 성명 발표하는 대학생들 수준이 가관이네요",
-   "url": "https://www.clien.net/service/board/park/19306716",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797048715
+   "first_seen": 1797054978
   }
  ],
- "checked": "2026-12-12T14:42:03Z",
+ "checked": "2026-12-12T16:00:10Z",
  "seen": {
   "https://www.clien.net/service/board/park/19305934": 1796974435,
   "https://www.clien.net/service/board/park/19306188": 1796974435,
@@ -412,6 +412,9 @@
   "https://www.clien.net/service/board/park/19306804": 1797081003,
   "https://www.clien.net/service/board/park/19306947": 1797086522,
   "https://www.clien.net/service/board/park/19306984": 1797086522,
-  "https://www.clien.net/service/board/park/19306950": 1797086522
+  "https://www.clien.net/service/board/park/19306950": 1797086522,
+  "https://www.clien.net/service/board/park/19306998": 1797091209,
+  "https://www.clien.net/service/board/park/19306986": 1797091209,
+  "https://www.clien.net/service/board/park/19306993": 1797091209
  }
 }
