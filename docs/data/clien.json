@@ -4,24 +4,15 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-12T05:56:19Z",
+ "updated": "2026-12-12T07:28:55Z",
  "items": [
-  {
-   "title": "한준호 강유정은 큰일 했습니다.",
-   "url": "https://www.clien.net/service/board/park/19306565",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1797020820
-  },
   {
    "title": "3권 분립 운운하는 사람들 제정신입니까?",
    "url": "https://www.clien.net/service/board/park/19306606",
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1797034915
   },
   {
@@ -30,7 +21,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797042568
   },
   {
@@ -39,26 +30,26 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797025563
-  },
-  {
-   "title": "남편에게 맞았어요...라는 전화가 일상인 전주의 사회복지사입니다.",
-   "url": "https://www.clien.net/service/board/park/19306566",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1797020820
   },
   {
    "title": "아무리봐도 한준호는 거짓말과 사실을 구분하지 못하는게 맞습니다.",
    "url": "https://www.clien.net/service/board/park/19306605",
    "murl": null,
-   "comments": 25,
+   "comments": 27,
    "cat": "모공",
-   "rank": 6,
+   "rank": 4,
    "first_seen": 1797034915
+  },
+  {
+   "title": "세상 참 코미디같긴 하네요",
+   "url": "https://www.clien.net/service/board/park/19306778",
+   "murl": null,
+   "comments": 33,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797054978
   },
   {
    "title": "아직도 한준호 골수이식 구라를 쉴드치는군요",
@@ -66,17 +57,44 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797034915
   },
   {
-   "title": "이제 민주당 뽑으면",
-   "url": "https://www.clien.net/service/board/park/19306557",
+   "title": "애초에 지금 탄핵 반대가 60%인데",
+   "url": "https://www.clien.net/service/board/park/19306746",
    "murl": null,
-   "comments": 30,
+   "comments": 52,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1797054978
+  },
+  {
+   "title": "한준호후보를 실드치는 지인과 이야기를 나눠봤습니다.",
+   "url": "https://www.clien.net/service/board/park/19306789",
+   "murl": null,
+   "comments": 20,
    "cat": "모공",
    "rank": 8,
-   "first_seen": 1797020820
+   "first_seen": 1797054978
+  },
+  {
+   "title": "강유정 스쿨존 위반 이게 가능한건가싶네요",
+   "url": "https://www.clien.net/service/board/park/19306736",
+   "murl": null,
+   "comments": 38,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797054978
+  },
+  {
+   "title": "제가 어릴 때 대학생들의 시위를 보며 4~50대 이상의 분들이 그랬습니다",
+   "url": "https://www.clien.net/service/board/park/19306724",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1797054978
   },
   {
    "title": "2030은 친이재명 덕분에 민주당 올일이 없겠네요.",
@@ -84,7 +102,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 9,
+   "rank": 11,
    "first_seen": 1797030284
   },
   {
@@ -93,32 +111,14 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 10,
+   "rank": 12,
    "first_seen": 1797030284
   },
   {
-   "title": "세상 참 코미디같긴 하네요",
-   "url": "https://www.clien.net/service/board/park/19306778",
+   "title": "공수처",
+   "url": "https://www.clien.net/service/board/park/19306747",
    "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797054978
-  },
-  {
-   "title": "애초에 지금 탄핵 반대가 60%인데",
-   "url": "https://www.clien.net/service/board/park/19306746",
-   "murl": null,
-   "comments": 52,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797054978
-  },
-  {
-   "title": "강유정 스쿨존 위반 이게 가능한건가싶네요",
-   "url": "https://www.clien.net/service/board/park/19306736",
-   "murl": null,
-   "comments": 34,
+   "comments": 8,
    "cat": "모공",
    "rank": 13,
    "first_seen": 1797054978
@@ -127,7 +127,7 @@
    "title": "다 떠나서 조희대 탄핵은 시기가 최악입니다.",
    "url": "https://www.clien.net/service/board/park/19306735",
    "murl": null,
-   "comments": 32,
+   "comments": 35,
    "cat": "모공",
    "rank": 14,
    "first_seen": 1797054978
@@ -142,21 +142,12 @@
    "first_seen": 1797054978
   },
   {
-   "title": "제가 어릴 때 대학생들의 시위를 보며 4~50대 이상의 분들이 그랬습니다",
-   "url": "https://www.clien.net/service/board/park/19306724",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1797054978
-  },
-  {
    "title": "탄핵 반대 성명 발표하는 대학생들 수준이 가관이네요",
    "url": "https://www.clien.net/service/board/park/19306716",
    "murl": null,
-   "comments": 12,
+   "comments": 16,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797048715
   },
   {
@@ -165,53 +156,62 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797042568
   },
   {
-   "title": "공수처",
-   "url": "https://www.clien.net/service/board/park/19306747",
+   "title": "고려대 전 총학생회장의 삼권분립 인식수준",
+   "url": "https://www.clien.net/service/board/park/19306811",
    "murl": null,
-   "comments": 7,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797060534
+  },
+  {
+   "title": "이정부는 코스피 반토막으로 끝난겁니다",
+   "url": "https://www.clien.net/service/board/park/19306809",
+   "murl": null,
+   "comments": 34,
    "cat": "모공",
    "rank": 19,
-   "first_seen": 1797054978
+   "first_seen": 1797060534
   },
   {
    "title": "한준호 보배 베스트 글입니다.",
    "url": "https://www.clien.net/service/board/park/19306701",
    "murl": null,
-   "comments": 30,
+   "comments": 31,
    "cat": "모공",
    "rank": 20,
    "first_seen": 1797048715
   },
   {
-   "title": "한준호 임명될겁니다",
-   "url": "https://www.clien.net/service/board/park/19306684",
+   "title": "김민석은 조희대 탄핵으로 ㅋㅋ 본인 사퇴는 무마하려고 하네요",
+   "url": "https://www.clien.net/service/board/park/19306799",
    "murl": null,
-   "comments": 25,
+   "comments": 3,
    "cat": "모공",
    "rank": 21,
-   "first_seen": 1797048715
+   "first_seen": 1797060534
   },
   {
-   "title": "법원을 믿기 힘든 이유",
-   "url": "https://www.clien.net/service/board/park/19306632",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797042568
-  },
-  {
-   "title": "한준호후보를 실드치는 지인과 이야기를 나눠봤습니다.",
-   "url": "https://www.clien.net/service/board/park/19306789",
+   "title": "이런것은 잘하는일이라고 생각합니다.",
+   "url": "https://www.clien.net/service/board/park/19306788",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797054978
+  },
+  {
+   "title": "한동훈 딸의 신기한 능력이네요",
+   "url": "https://www.clien.net/service/board/park/19306779",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797060534
   },
   {
    "title": "조희대 탄핵후 조국당 스탠스 보세요",
@@ -223,61 +223,61 @@
    "first_seen": 1797054978
   },
   {
-   "title": "만약 625 겪으신분들이",
-   "url": "https://www.clien.net/service/board/park/19306733",
+   "title": "조희대 탄핵이 그렇게 중요한가요?",
+   "url": "https://www.clien.net/service/board/park/19306727",
    "murl": null,
-   "comments": 6,
+   "comments": 25,
    "cat": "모공",
    "rank": 25,
-   "first_seen": 1797054978
+   "first_seen": 1797060534
   },
   {
-   "title": "한준호 임명을 누구보다 반길 사람들?",
-   "url": "https://www.clien.net/service/board/park/19306698",
+   "title": "한준호 임명될겁니다",
+   "url": "https://www.clien.net/service/board/park/19306684",
    "murl": null,
-   "comments": 4,
+   "comments": 25,
    "cat": "모공",
    "rank": 26,
    "first_seen": 1797048715
   },
   {
-   "title": "민주당 의원들에게 후원하지 맙시다",
-   "url": "https://www.clien.net/service/board/park/19306687",
+   "title": "법원을 믿기 힘든 이유",
+   "url": "https://www.clien.net/service/board/park/19306632",
    "murl": null,
-   "comments": 5,
+   "comments": 33,
    "cat": "모공",
    "rank": 27,
-   "first_seen": 1797048715
+   "first_seen": 1797042568
   },
   {
-   "title": "역대 대법원장 탄핵,해임된 나라",
-   "url": "https://www.clien.net/service/board/park/19306559",
+   "title": "4050이 민주화 주역이라는분들 재밌군요",
+   "url": "https://www.clien.net/service/board/park/19306777",
    "murl": null,
-   "comments": 17,
+   "comments": 21,
    "cat": "모공",
    "rank": 28,
-   "first_seen": 1797034915
-  },
-  {
-   "title": "이런것은 잘하는일이라고 생각합니다.",
-   "url": "https://www.clien.net/service/board/park/19306788",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797054978
+   "first_seen": 1797060534
   },
   {
    "title": "조희대 탄핵이 문제가 아니라고 생각하면요",
    "url": "https://www.clien.net/service/board/park/19306764",
    "murl": null,
-   "comments": 12,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797054978
+  },
+  {
+   "title": "만약 625 겪으신분들이",
+   "url": "https://www.clien.net/service/board/park/19306733",
+   "murl": null,
+   "comments": 6,
    "cat": "모공",
    "rank": 30,
    "first_seen": 1797054978
   }
  ],
- "checked": "2026-12-12T05:56:19Z",
+ "checked": "2026-12-12T07:28:55Z",
  "seen": {
   "https://www.clien.net/service/board/park/19305934": 1796974435,
   "https://www.clien.net/service/board/park/19306188": 1796974435,
@@ -387,6 +387,12 @@
   "https://www.clien.net/service/board/park/19306742": 1797054978,
   "https://www.clien.net/service/board/park/19306733": 1797054978,
   "https://www.clien.net/service/board/park/19306788": 1797054978,
-  "https://www.clien.net/service/board/park/19306764": 1797054978
+  "https://www.clien.net/service/board/park/19306764": 1797054978,
+  "https://www.clien.net/service/board/park/19306811": 1797060534,
+  "https://www.clien.net/service/board/park/19306809": 1797060534,
+  "https://www.clien.net/service/board/park/19306799": 1797060534,
+  "https://www.clien.net/service/board/park/19306779": 1797060534,
+  "https://www.clien.net/service/board/park/19306727": 1797060534,
+  "https://www.clien.net/service/board/park/19306777": 1797060534
  }
 }
