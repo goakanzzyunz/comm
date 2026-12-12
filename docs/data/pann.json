@@ -4,13 +4,13 @@
  "source": "https://pann.nate.com/talk/ranking",
  "ok": true,
  "error": null,
- "updated": "2026-12-12T09:05:06Z",
+ "updated": "2026-12-12T10:40:18Z",
  "items": [
   {
    "title": "남친이 쪼잔한건가요 저한테 맘없는건가요",
    "url": "https://pann.nate.com/talk/375765733",
    "murl": "https://m.pann.nate.com/talk/375765733",
-   "comments": 75,
+   "comments": 83,
    "cat": null,
    "rank": 1,
    "first_seen": 1797020826
@@ -19,7 +19,7 @@
    "title": "남자들은 진도빼면 진짜소문내??",
    "url": "https://pann.nate.com/talk/375765854",
    "murl": "https://m.pann.nate.com/talk/375765854",
-   "comments": 61,
+   "comments": 64,
    "cat": null,
    "rank": 2,
    "first_seen": 1797015188
@@ -34,30 +34,39 @@
    "first_seen": 1796997922
   },
   {
-   "title": "내가 당신을 좋아하게 된 계기",
-   "url": "https://pann.nate.com/talk/375765727",
-   "murl": "https://m.pann.nate.com/talk/375765727",
-   "comments": 24,
+   "title": "2026년 남자 범죄 결산",
+   "url": "https://pann.nate.com/talk/375766295",
+   "murl": "https://m.pann.nate.com/talk/375766295",
+   "comments": 35,
    "cat": null,
    "rank": 4,
-   "first_seen": 1796997922
+   "first_seen": 1797054984
   },
   {
    "title": "재력가 여성",
    "url": "https://pann.nate.com/talk/375766001",
    "murl": "https://m.pann.nate.com/talk/375766001",
-   "comments": 36,
+   "comments": 41,
    "cat": null,
    "rank": 5,
    "first_seen": 1797034921
   },
   {
+   "title": "내가 당신을 좋아하게 된 계기",
+   "url": "https://pann.nate.com/talk/375765727",
+   "murl": "https://m.pann.nate.com/talk/375765727",
+   "comments": 24,
+   "cat": null,
+   "rank": 6,
+   "first_seen": 1796997922
+  },
+  {
    "title": "원래 대학생 되면 용돈 안받는건가요?",
    "url": "https://pann.nate.com/talk/375765789",
    "murl": "https://m.pann.nate.com/talk/375765789",
-   "comments": 35,
+   "comments": 36,
    "cat": null,
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797030291
   },
   {
@@ -66,41 +75,32 @@
    "murl": "https://m.pann.nate.com/talk/375765898",
    "comments": 11,
    "cat": null,
-   "rank": 7,
-   "first_seen": 1797004467
-  },
-  {
-   "title": "2026년 남자 범죄 결산",
-   "url": "https://pann.nate.com/talk/375766295",
-   "murl": "https://m.pann.nate.com/talk/375766295",
-   "comments": 21,
-   "cat": null,
    "rank": 8,
-   "first_seen": 1797054984
-  },
-  {
-   "title": "리스문제로 이혼얘기했더니 시부모에게 돌아온 이야기",
-   "url": "https://pann.nate.com/talk/375766659",
-   "murl": "https://m.pann.nate.com/talk/375766659",
-   "comments": 29,
-   "cat": null,
-   "rank": 9,
-   "first_seen": 1797042575
+   "first_seen": 1797004467
   },
   {
    "title": "여자라서 제일 불리한거 이거임",
    "url": "https://pann.nate.com/talk/375766187",
    "murl": "https://m.pann.nate.com/talk/375766187",
-   "comments": 24,
+   "comments": 28,
+   "cat": null,
+   "rank": 9,
+   "first_seen": 1797048721
+  },
+  {
+   "title": "리스문제로 이혼얘기했더니 시부모에게 돌아온 이야기",
+   "url": "https://pann.nate.com/talk/375766659",
+   "murl": "https://m.pann.nate.com/talk/375766659",
+   "comments": 31,
    "cat": null,
    "rank": 10,
-   "first_seen": 1797048721
+   "first_seen": 1797042575
   },
   {
    "title": "혼자서 상상, 망상하지마",
    "url": "https://pann.nate.com/talk/375765723",
    "murl": "https://m.pann.nate.com/talk/375765723",
-   "comments": 9,
+   "comments": 10,
    "cat": null,
    "rank": 11,
    "first_seen": 1797004467
@@ -115,22 +115,31 @@
    "first_seen": 1797042575
   },
   {
-   "title": "우린",
-   "url": "https://pann.nate.com/talk/375765871",
-   "murl": "https://m.pann.nate.com/talk/375765871",
-   "comments": 3,
-   "cat": null,
-   "rank": 13,
-   "first_seen": 1797009802
-  },
-  {
    "title": "보고싶다",
    "url": "https://pann.nate.com/talk/375765845",
    "murl": "https://m.pann.nate.com/talk/375765845",
    "comments": 5,
    "cat": null,
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797004467
+  },
+  {
+   "title": "우린",
+   "url": "https://pann.nate.com/talk/375765871",
+   "murl": "https://m.pann.nate.com/talk/375765871",
+   "comments": 3,
+   "cat": null,
+   "rank": 14,
+   "first_seen": 1797009802
+  },
+  {
+   "title": "남친이랑 여행갔다온거 걸렸어",
+   "url": "https://pann.nate.com/talk/375766280",
+   "murl": "https://m.pann.nate.com/talk/375766280",
+   "comments": 20,
+   "cat": null,
+   "rank": 15,
+   "first_seen": 1797034921
   },
   {
    "title": "솔직히 장원영이 뜨고 독주하니까",
@@ -138,17 +147,8 @@
    "murl": "https://m.pann.nate.com/talk/375766078",
    "comments": 11,
    "cat": null,
-   "rank": 15,
-   "first_seen": 1797048721
-  },
-  {
-   "title": "남친이랑 여행갔다온거 걸렸어",
-   "url": "https://pann.nate.com/talk/375766280",
-   "murl": "https://m.pann.nate.com/talk/375766280",
-   "comments": 18,
-   "cat": null,
    "rank": 16,
-   "first_seen": 1797034921
+   "first_seen": 1797048721
   },
   {
    "title": "이제는...",
@@ -187,22 +187,22 @@
    "first_seen": 1797042575
   },
   {
-   "title": "도박빛 갚아준 시댁에 생활비 지원하는 남편",
-   "url": "https://pann.nate.com/talk/375765508",
-   "murl": "https://m.pann.nate.com/talk/375765508",
-   "comments": 13,
+   "title": "어느",
+   "url": "https://pann.nate.com/talk/375765976",
+   "murl": "https://m.pann.nate.com/talk/375765976",
+   "comments": 4,
    "cat": null,
    "rank": 21,
-   "first_seen": 1797004467
+   "first_seen": 1797020826
   },
   {
-   "title": "카리나 26살",
-   "url": "https://pann.nate.com/talk/375765544",
-   "murl": "https://m.pann.nate.com/talk/375765544",
-   "comments": 10,
+   "title": "어떤 사람이 있다",
+   "url": "https://pann.nate.com/talk/375765962",
+   "murl": "https://m.pann.nate.com/talk/375765962",
+   "comments": 1,
    "cat": null,
    "rank": 22,
-   "first_seen": 1797009802
+   "first_seen": 1797030291
   },
   {
    "title": "제가 잘못을 한건가요?",
@@ -214,12 +214,21 @@
    "first_seen": 1797042575
   },
   {
+   "title": "나 방금 진짜 더러운짓 했다...",
+   "url": "https://pann.nate.com/talk/375766171",
+   "murl": "https://m.pann.nate.com/talk/375766171",
+   "comments": 8,
+   "cat": null,
+   "rank": 24,
+   "first_seen": 1797054984
+  },
+  {
    "title": "스테미너 부족한 남친",
    "url": "https://pann.nate.com/talk/375765770",
    "murl": "https://m.pann.nate.com/talk/375765770",
    "comments": 6,
    "cat": null,
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797042575
   },
   {
@@ -228,26 +237,8 @@
    "murl": "https://m.pann.nate.com/talk/375765759",
    "comments": 7,
    "cat": null,
-   "rank": 25,
-   "first_seen": 1797030291
-  },
-  {
-   "title": "나 방금 진짜 더러운짓 했다...",
-   "url": "https://pann.nate.com/talk/375766171",
-   "murl": "https://m.pann.nate.com/talk/375766171",
-   "comments": 8,
-   "cat": null,
    "rank": 26,
-   "first_seen": 1797054984
-  },
-  {
-   "title": "오마이걸 아린 (최예원) = 레이디스코드 주니 (김주미)",
-   "url": "https://pann.nate.com/talk/375766013",
-   "murl": "https://m.pann.nate.com/talk/375766013",
-   "comments": 1,
-   "cat": null,
-   "rank": 27,
-   "first_seen": 1797034921
+   "first_seen": 1797030291
   },
   {
    "title": "리즈 머리",
@@ -255,26 +246,17 @@
    "murl": "https://m.pann.nate.com/talk/375766333",
    "comments": 4,
    "cat": null,
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797048721
   },
   {
-   "title": "어느",
-   "url": "https://pann.nate.com/talk/375765976",
-   "murl": "https://m.pann.nate.com/talk/375765976",
-   "comments": 4,
-   "cat": null,
-   "rank": 29,
-   "first_seen": 1797020826
-  },
-  {
-   "title": "어떤 사람이 있다",
-   "url": "https://pann.nate.com/talk/375765962",
-   "murl": "https://m.pann.nate.com/talk/375765962",
+   "title": "오마이걸 아린 (최예원) = 레이디스코드 주니 (김주미)",
+   "url": "https://pann.nate.com/talk/375766013",
+   "murl": "https://m.pann.nate.com/talk/375766013",
    "comments": 1,
    "cat": null,
-   "rank": 30,
-   "first_seen": 1797030291
+   "rank": 28,
+   "first_seen": 1797034921
   },
   {
    "title": "너와 나",
@@ -282,8 +264,26 @@
    "murl": "https://m.pann.nate.com/talk/375765926",
    "comments": 3,
    "cat": null,
-   "rank": 31,
+   "rank": 29,
    "first_seen": 1797015188
+  },
+  {
+   "title": "남친 전여친이랑 보는거 괴로워",
+   "url": "https://pann.nate.com/talk/375766170",
+   "murl": "https://m.pann.nate.com/talk/375766170",
+   "comments": 5,
+   "cat": null,
+   "rank": 30,
+   "first_seen": 1797054984
+  },
+  {
+   "title": "원래 부모들은 자식이 해외여행 가면 싫어함?",
+   "url": "https://pann.nate.com/talk/375766424",
+   "murl": "https://m.pann.nate.com/talk/375766424",
+   "comments": 9,
+   "cat": null,
+   "rank": 31,
+   "first_seen": 1797054984
   },
   {
    "title": "내 짝녀 닮은 아기 낳으면 너무 이쁘겠다",
@@ -295,22 +295,22 @@
    "first_seen": 1797042575
   },
   {
-   "title": "남친 전여친이랑 보는거 괴로워",
-   "url": "https://pann.nate.com/talk/375766170",
-   "murl": "https://m.pann.nate.com/talk/375766170",
-   "comments": 4,
+   "title": "동생이 뽕브라하는게 어이없어",
+   "url": "https://pann.nate.com/talk/375765783",
+   "murl": "https://m.pann.nate.com/talk/375765783",
+   "comments": 5,
    "cat": null,
    "rank": 33,
-   "first_seen": 1797054984
+   "first_seen": 1797060541
   },
   {
-   "title": "원래 부모들은 자식이 해외여행 가면 싫어함?",
-   "url": "https://pann.nate.com/talk/375766424",
-   "murl": "https://m.pann.nate.com/talk/375766424",
-   "comments": 9,
+   "title": "장카설은 바이럴이 맞앗네. 현실에선 한표도 없노.",
+   "url": "https://pann.nate.com/talk/375766568",
+   "murl": "https://m.pann.nate.com/talk/375766568",
+   "comments": 8,
    "cat": null,
    "rank": 34,
-   "first_seen": 1797054984
+   "first_seen": 1797066305
   },
   {
    "title": "신기해",
@@ -322,30 +322,12 @@
    "first_seen": 1797054984
   },
   {
-   "title": "좋아하는 맘이 커지는데",
-   "url": "https://pann.nate.com/talk/375765530",
-   "murl": "https://m.pann.nate.com/talk/375765530",
-   "comments": 4,
-   "cat": null,
-   "rank": 36,
-   "first_seen": 1797025570
-  },
-  {
-   "title": "동생이 뽕브라하는게 어이없어",
-   "url": "https://pann.nate.com/talk/375765783",
-   "murl": "https://m.pann.nate.com/talk/375765783",
-   "comments": 5,
-   "cat": null,
-   "rank": 37,
-   "first_seen": 1797060541
-  },
-  {
    "title": "그 곳에 그 사람 좋아하는 사람 많은 듯",
    "url": "https://pann.nate.com/talk/375766037",
    "murl": "https://m.pann.nate.com/talk/375766037",
    "comments": 4,
    "cat": null,
-   "rank": 38,
+   "rank": 36,
    "first_seen": 1797054984
   },
   {
@@ -354,8 +336,26 @@
    "murl": "https://m.pann.nate.com/talk/375765865",
    "comments": 3,
    "cat": null,
-   "rank": 39,
+   "rank": 37,
    "first_seen": 1797060541
+  },
+  {
+   "title": "254일 째. 천벌에 시차는 있어도 오차는 없다.",
+   "url": "https://pann.nate.com/talk/375766365",
+   "murl": "https://m.pann.nate.com/talk/375766365",
+   "comments": 1,
+   "cat": null,
+   "rank": 38,
+   "first_seen": 1797066305
+  },
+  {
+   "title": "엄마가 속옷빨래를 안해줘",
+   "url": "https://pann.nate.com/talk/375765753",
+   "murl": "https://m.pann.nate.com/talk/375765753",
+   "comments": 3,
+   "cat": null,
+   "rank": 39,
+   "first_seen": 1797066305
   },
   {
    "title": "행복해라",
@@ -367,22 +367,22 @@
    "first_seen": 1797054984
   },
   {
-   "title": "사랑하면",
-   "url": "https://pann.nate.com/talk/375766327",
-   "murl": "https://m.pann.nate.com/talk/375766327",
-   "comments": 2,
-   "cat": null,
-   "rank": 41,
-   "first_seen": 1797060541
-  },
-  {
    "title": "헤어나올 수 없는 사람인 건가?",
    "url": "https://pann.nate.com/talk/375765705",
    "murl": "https://m.pann.nate.com/talk/375765705",
    "comments": 3,
    "cat": null,
-   "rank": 42,
+   "rank": 41,
    "first_seen": 1797066305
+  },
+  {
+   "title": "사랑하면",
+   "url": "https://pann.nate.com/talk/375766327",
+   "murl": "https://m.pann.nate.com/talk/375766327",
+   "comments": 2,
+   "cat": null,
+   "rank": 42,
+   "first_seen": 1797060541
   },
   {
    "title": "삼켜버린 말",
@@ -394,58 +394,22 @@
    "first_seen": 1797060541
   },
   {
-   "title": "아시나요",
-   "url": "https://pann.nate.com/talk/375765861",
-   "murl": "https://m.pann.nate.com/talk/375765861",
-   "comments": 5,
-   "cat": null,
-   "rank": 44,
-   "first_seen": 1797060541
-  },
-  {
-   "title": "254일 째. 천벌에 시차는 있어도 오차는 없다.",
-   "url": "https://pann.nate.com/talk/375766365",
-   "murl": "https://m.pann.nate.com/talk/375766365",
-   "comments": 1,
-   "cat": null,
-   "rank": 45,
-   "first_seen": 1797066305
-  },
-  {
    "title": "어느순간부터 너였더라",
    "url": "https://pann.nate.com/talk/375765957",
    "murl": "https://m.pann.nate.com/talk/375765957",
    "comments": 3,
    "cat": null,
-   "rank": 46,
+   "rank": 44,
    "first_seen": 1797060541
   },
   {
-   "title": "장카설은 바이럴이 맞앗네. 현실에선 한표도 없노.",
-   "url": "https://pann.nate.com/talk/375766568",
-   "murl": "https://m.pann.nate.com/talk/375766568",
+   "title": "아시나요",
+   "url": "https://pann.nate.com/talk/375765861",
+   "murl": "https://m.pann.nate.com/talk/375765861",
    "comments": 5,
    "cat": null,
-   "rank": 47,
-   "first_seen": 1797066305
-  },
-  {
-   "title": "젊고 예쁠 때",
-   "url": "https://pann.nate.com/talk/375765601",
-   "murl": "https://m.pann.nate.com/talk/375765601",
-   "comments": 3,
-   "cat": null,
-   "rank": 48,
-   "first_seen": 1797066305
-  },
-  {
-   "title": "엄마가 속옷빨래를 안해줘",
-   "url": "https://pann.nate.com/talk/375765753",
-   "murl": "https://m.pann.nate.com/talk/375765753",
-   "comments": 3,
-   "cat": null,
-   "rank": 49,
-   "first_seen": 1797066305
+   "rank": 45,
+   "first_seen": 1797060541
   },
   {
    "title": "이제 돌아가자",
@@ -453,11 +417,47 @@
    "murl": "https://m.pann.nate.com/talk/375766774",
    "comments": 9,
    "cat": null,
-   "rank": 50,
+   "rank": 46,
    "first_seen": 1797066305
+  },
+  {
+   "title": "그 말이 맞는듯..",
+   "url": "https://pann.nate.com/talk/375767227",
+   "murl": "https://m.pann.nate.com/talk/375767227",
+   "comments": 10,
+   "cat": null,
+   "rank": 47,
+   "first_seen": 1797072017
+  },
+  {
+   "title": "후덕해졌던데",
+   "url": "https://pann.nate.com/talk/375766239",
+   "murl": "https://m.pann.nate.com/talk/375766239",
+   "comments": 2,
+   "cat": null,
+   "rank": 48,
+   "first_seen": 1797072017
+  },
+  {
+   "title": "송지효 예능에 대한 오해: '노잼'이나 '날먹'이 아니...",
+   "url": "https://pann.nate.com/talk/375765685",
+   "murl": "https://m.pann.nate.com/talk/375765685",
+   "comments": 2,
+   "cat": null,
+   "rank": 49,
+   "first_seen": 1797072017
+  },
+  {
+   "title": "어떻게 해야할까",
+   "url": "https://pann.nate.com/talk/375765843",
+   "murl": "https://m.pann.nate.com/talk/375765843",
+   "comments": 3,
+   "cat": null,
+   "rank": 50,
+   "first_seen": 1797072017
   }
  ],
- "checked": "2026-12-12T09:05:06Z",
+ "checked": "2026-12-12T10:40:18Z",
  "seen": {
   "https://pann.nate.com/talk/375764386": 1796974442,
   "https://pann.nate.com/talk/375764133": 1796974442,
@@ -636,6 +636,10 @@
   "https://pann.nate.com/talk/375766568": 1797066305,
   "https://pann.nate.com/talk/375765601": 1797066305,
   "https://pann.nate.com/talk/375765753": 1797066305,
-  "https://pann.nate.com/talk/375766774": 1797066305
+  "https://pann.nate.com/talk/375766774": 1797066305,
+  "https://pann.nate.com/talk/375767227": 1797072017,
+  "https://pann.nate.com/talk/375766239": 1797072017,
+  "https://pann.nate.com/talk/375765685": 1797072017,
+  "https://pann.nate.com/talk/375765843": 1797072017
  }
 }
