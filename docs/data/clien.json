@@ -4,31 +4,31 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-13T20:59:30Z",
+ "updated": "2026-12-13T22:08:58Z",
  "items": [
-  {
-   "title": "거짓말 하는 대통령...",
-   "url": "https://www.clien.net/service/board/park/19307358",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1797163367
-  },
   {
    "title": "처자식들 잘 챙기세요.. 이사갈 생각하니 아득합니다..",
    "url": "https://www.clien.net/service/board/park/19307530",
    "murl": null,
-   "comments": 53,
+   "comments": 56,
+   "cat": "모공",
+   "rank": 1,
+   "first_seen": 1797183607
+  },
+  {
+   "title": "거짓말 하는 대통령...",
+   "url": "https://www.clien.net/service/board/park/19307358",
+   "murl": null,
+   "comments": 27,
    "cat": "모공",
    "rank": 2,
-   "first_seen": 1797183607
+   "first_seen": 1797163367
   },
   {
    "title": "요즘은 내 인생 전부가 부정당하는 느낌이네요.",
    "url": "https://www.clien.net/service/board/park/19307511",
    "murl": null,
-   "comments": 36,
+   "comments": 40,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1797179309
@@ -37,7 +37,7 @@
    "title": "토허제 전세난에 결국 저도 희생양이 되네요",
    "url": "https://www.clien.net/service/board/park/19307437",
    "murl": null,
-   "comments": 71,
+   "comments": 72,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797169925
@@ -52,22 +52,13 @@
    "first_seen": 1797158922
   },
   {
-   "title": "한준호 임명 촉구 10인 제정신인가요?",
-   "url": "https://www.clien.net/service/board/park/19307319",
+   "title": "근데 이대남들이 등 돌린건 민주당이 원한거 아닌가요?",
+   "url": "https://www.clien.net/service/board/park/19307502",
    "murl": null,
-   "comments": 17,
+   "comments": 22,
    "cat": "모공",
    "rank": 6,
-   "first_seen": 1797158922
-  },
-  {
-   "title": "한준호 임명... 그냥 마음대로 하라고 하세요..",
-   "url": "https://www.clien.net/service/board/park/19307345",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797163367
+   "first_seen": 1797179309
   },
   {
    "title": "한준호 지지자 반응입니다ㅋㅋㅋ",
@@ -75,14 +66,23 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797174134
   },
   {
-   "title": "근데 이대남들이 등 돌린건 민주당이 원한거 아닌가요?",
-   "url": "https://www.clien.net/service/board/park/19307502",
+   "title": "한준호 임명... 그냥 마음대로 하라고 하세요..",
+   "url": "https://www.clien.net/service/board/park/19307345",
    "murl": null,
-   "comments": 22,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797163367
+  },
+  {
+   "title": "음란물 규제라는 것도 진짜 웃겨 죽겠습니다.",
+   "url": "https://www.clien.net/service/board/park/19307460",
+   "murl": null,
+   "comments": 25,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1797179309
@@ -91,10 +91,19 @@
    "title": "내일 한준호 청문보고서 채택...",
    "url": "https://www.clien.net/service/board/park/19307459",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
    "cat": "모공",
    "rank": 10,
    "first_seen": 1797174134
+  },
+  {
+   "title": "역사는 이재명 대통령을 민주진영을 궤멸시킨 보수 영웅으로 기억할 것입니다",
+   "url": "https://www.clien.net/service/board/park/19307555",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797199737
   },
   {
    "title": "혹시....보수 커뮤니티 다 망했나요?",
@@ -102,25 +111,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797179309
-  },
-  {
-   "title": "앞으로 국짐만 찍어야겠네요",
-   "url": "https://www.clien.net/service/board/park/19307305",
-   "murl": null,
-   "comments": 55,
-   "cat": "모공",
    "rank": 12,
-   "first_seen": 1797158922
-  },
-  {
-   "title": "음란물 규제라는 것도 진짜 웃겨 죽겠습니다.",
-   "url": "https://www.clien.net/service/board/park/19307460",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 13,
    "first_seen": 1797179309
   },
   {
@@ -129,17 +120,17 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797183607
   },
   {
-   "title": "극우의 최후의 보루가 사법부입니다.",
-   "url": "https://www.clien.net/service/board/park/19307485",
+   "title": "지금 클리앙내부 주류가 바뀐거죠",
+   "url": "https://www.clien.net/service/board/park/19307540",
    "murl": null,
-   "comments": 14,
+   "comments": 47,
    "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797179309
+   "rank": 14,
+   "first_seen": 1797199737
   },
   {
    "title": "솔직하게 한국남자들 불쌍합니다",
@@ -147,8 +138,26 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797179309
+  },
+  {
+   "title": "극우의 최후의 보루가 사법부입니다.",
+   "url": "https://www.clien.net/service/board/park/19307485",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
    "rank": 16,
    "first_seen": 1797179309
+  },
+  {
+   "title": "내수 소비가 얼어붙고 자영업자들 망하는게 당연한 결과죠",
+   "url": "https://www.clien.net/service/board/park/19307457",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797187242
   },
   {
    "title": "구글 '램 가격이 너무 올랐는데 어쩌지?'.jpg",
@@ -156,26 +165,26 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1797174134
   },
   {
    "title": "민주당은 망한거 같은데요",
    "url": "https://www.clien.net/service/board/park/19307384",
    "murl": null,
-   "comments": 15,
+   "comments": 16,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1797174134
   },
   {
-   "title": "내수 소비가 얼어붙고 자영업자들 망하는게 당연한 결과죠",
-   "url": "https://www.clien.net/service/board/park/19307457",
+   "title": "서민들 미치게 만드는 이재명 정부 부동산 정책",
+   "url": "https://www.clien.net/service/board/park/19307523",
    "murl": null,
-   "comments": 14,
+   "comments": 13,
    "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797187242
+   "rank": 20,
+   "first_seen": 1797195570
   },
   {
    "title": "통계를 봐도 현재 역대급이라는 자영업.jpg",
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797183607
   },
   {
@@ -192,52 +201,7 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797192038
-  },
-  {
-   "title": "자격이 없으니 탄핵한 것이다",
-   "url": "https://www.clien.net/service/board/park/19307454",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
    "rank": 22,
-   "first_seen": 1797187242
-  },
-  {
-   "title": "법륜스님의 청년세대 극우적 행태에 대한 해석",
-   "url": "https://www.clien.net/service/board/park/19307449",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797187242
-  },
-  {
-   "title": "으아아아... 피디수첩 ap 부정행위편 충격이네요.....",
-   "url": "https://www.clien.net/service/board/park/19307349",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797187242
-  },
-  {
-   "title": "뭐랄까. 세상일이 좀 희극같아요.",
-   "url": "https://www.clien.net/service/board/park/19307329",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797187242
-  },
-  {
-   "title": "현대차 테슬라 대항마 떴네요",
-   "url": "https://www.clien.net/service/board/park/19307529",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 26,
    "first_seen": 1797192038
   },
   {
@@ -246,17 +210,8 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 27,
+   "rank": 23,
    "first_seen": 1797192038
-  },
-  {
-   "title": "서민들 미치게 만드는 이재명 정부 부동산 정책",
-   "url": "https://www.clien.net/service/board/park/19307523",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797195570
   },
   {
    "title": "한낱 남녀갈등으로 2030여성 표 잠깐 끌어온게 패착이죠",
@@ -264,20 +219,65 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 29,
+   "rank": 24,
    "first_seen": 1797195570
   },
   {
    "title": "사법 개혁을 한다고요? 개가 웃을 일입니다",
    "url": "https://www.clien.net/service/board/park/19307493",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797195570
+  },
+  {
+   "title": "지금 상황을 진짜 쉽게 생각하시는 분들 많은데",
+   "url": "https://www.clien.net/service/board/park/19307472",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797199737
+  },
+  {
+   "title": "자격이 없으니 탄핵한 것이다",
+   "url": "https://www.clien.net/service/board/park/19307454",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797187242
+  },
+  {
+   "title": "법륜스님의 청년세대 극우적 행태에 대한 해석",
+   "url": "https://www.clien.net/service/board/park/19307449",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797187242
+  },
+  {
+   "title": "으아아아... 피디수첩 ap 부정행위편 충격이네요.....",
+   "url": "https://www.clien.net/service/board/park/19307349",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797187242
+  },
+  {
+   "title": "민주당은 10대 20대에게 뭘 강요합니까?",
+   "url": "https://www.clien.net/service/board/park/19307544",
+   "murl": null,
+   "comments": 22,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797195570
+   "first_seen": 1797199737
   }
  ],
- "checked": "2026-12-13T20:59:30Z",
+ "checked": "2026-12-13T22:08:58Z",
  "seen": {
   "https://www.clien.net/service/board/park/19305934": 1796974435,
   "https://www.clien.net/service/board/park/19306188": 1796974435,
@@ -526,6 +526,10 @@
   "https://www.clien.net/service/board/park/19307525": 1797192038,
   "https://www.clien.net/service/board/park/19307523": 1797195570,
   "https://www.clien.net/service/board/park/19307518": 1797195570,
-  "https://www.clien.net/service/board/park/19307493": 1797195570
+  "https://www.clien.net/service/board/park/19307493": 1797195570,
+  "https://www.clien.net/service/board/park/19307555": 1797199737,
+  "https://www.clien.net/service/board/park/19307540": 1797199737,
+  "https://www.clien.net/service/board/park/19307472": 1797199737,
+  "https://www.clien.net/service/board/park/19307544": 1797199737
  }
 }
