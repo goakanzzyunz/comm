@@ -2,8 +2,8 @@
  "key": "ruliweb",
  "name": "루리웹",
  "source": "https://bbs.ruliweb.com/best/all/now",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "502 Server Error: Bad Gateway for url: https://bbs.ruliweb.com/best/all/now",
  "updated": "2026-12-13T09:14:03Z",
  "items": [
   {
@@ -286,7 +286,7 @@
    "first_seen": 1797153241
   }
  ],
- "checked": "2026-12-13T09:14:03Z",
+ "checked": "2026-12-13T10:48:37Z",
  "seen": {
   "https://bbs.ruliweb.com/best/board/300143/read/77697659": 1796974428,
   "https://bbs.ruliweb.com/best/board/300143/read/77699194": 1796974428,
