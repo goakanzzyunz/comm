@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-14T18:59:21Z",
+ "updated": "2026-12-14T20:24:17Z",
  "items": [
   {
    "title": "할말은 해야겠네요.",
    "url": "https://www.clien.net/service/board/park/19308226",
    "murl": null,
-   "comments": 69,
+   "comments": 70,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797263610
@@ -61,30 +61,12 @@
    "first_seen": 1797249203
   },
   {
-   "title": "본인 공소취소해봤자 임기끝나면 특별법만들어서 감옥보낼텐데",
-   "url": "https://www.clien.net/service/board/park/19308043",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797249203
-  },
-  {
-   "title": "이재명 탄핵사유 충분합니다.",
-   "url": "https://www.clien.net/service/board/park/19307999",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797241926
-  },
-  {
    "title": "한준호장관 임명이유래요",
    "url": "https://www.clien.net/service/board/park/19308141",
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 9,
+   "rank": 7,
    "first_seen": 1797256287
   },
   {
@@ -93,17 +75,8 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1797249203
-  },
-  {
-   "title": "오늘로써 이재명은 진보대통령이 아닙니다",
-   "url": "https://www.clien.net/service/board/park/19308016",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797241926
   },
   {
    "title": "유비로 천하통일하려다 공손찬이 되버렸다. - 2화",
@@ -111,7 +84,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 12,
+   "rank": 9,
    "first_seen": 1797263610
   },
   {
@@ -120,7 +93,7 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 13,
+   "rank": 10,
    "first_seen": 1797256287
   },
   {
@@ -129,7 +102,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1797249203
   },
   {
@@ -138,17 +111,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 15,
+   "rank": 12,
    "first_seen": 1797256287
-  },
-  {
-   "title": "김어준 이분 노동을 안해본 세대 운운은 왜...",
-   "url": "https://www.clien.net/service/board/park/19308066",
-   "murl": null,
-   "comments": 54,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1797269682
   },
   {
    "title": "이재명은 원인이 아니라 결과입니다.",
@@ -156,7 +120,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 17,
+   "rank": 13,
    "first_seen": 1797269682
   },
   {
@@ -165,7 +129,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 18,
+   "rank": 14,
    "first_seen": 1797269682
   },
   {
@@ -174,44 +138,8 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 19,
+   "rank": 15,
    "first_seen": 1797269682
-  },
-  {
-   "title": "정권초기 공취모때부터 좀 이상했었습니다",
-   "url": "https://www.clien.net/service/board/park/19308019",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797269682
-  },
-  {
-   "title": "솔직히 이재명 일 잘하고 있기는 하네요",
-   "url": "https://www.clien.net/service/board/park/19308000",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797274761
-  },
-  {
-   "title": "조국도 장관에 국회의원하는 판에... 한준호는 뭐",
-   "url": "https://www.clien.net/service/board/park/19308056",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797274761
-  },
-  {
-   "title": "이재명이나 윤석열이나네요",
-   "url": "https://www.clien.net/service/board/park/19308026",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797274761
   },
   {
    "title": "오늘 무슨 날인가요? 가입일 며칠 안된 사람들이",
@@ -219,17 +147,26 @@
    "murl": null,
    "comments": 45,
    "cat": "모공",
-   "rank": 24,
+   "rank": 16,
    "first_seen": 1797274761
   },
   {
    "title": "유비로 천하통일하려다 공손찬이 되버렸다. - 3화",
    "url": "https://www.clien.net/service/board/park/19308253",
    "murl": null,
-   "comments": 12,
+   "comments": 14,
    "cat": "모공",
-   "rank": 25,
+   "rank": 17,
    "first_seen": 1797274761
+  },
+  {
+   "title": "저는 이재명을 타산지석으로 삼으렵니다.",
+   "url": "https://www.clien.net/service/board/park/19308231",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797279856
   },
   {
    "title": "김어준은 노동을 해본적이 있나요?",
@@ -237,8 +174,17 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 26,
+   "rank": 19,
    "first_seen": 1797274761
+  },
+  {
+   "title": "부동산만 잡아도 큰일하는 겁니다.",
+   "url": "https://www.clien.net/service/board/park/19308181",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797279856
   },
   {
    "title": "김어준의 생각을 이해했습니다.",
@@ -246,7 +192,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 27,
+   "rank": 21,
    "first_seen": 1797274761
   },
   {
@@ -255,11 +201,74 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 28,
+   "rank": 22,
    "first_seen": 1797274761
+  },
+  {
+   "title": "김어준 발언은 온 커뮤니티에 다 퍼졌네요",
+   "url": "https://www.clien.net/service/board/park/19308077",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797279856
+  },
+  {
+   "title": "솔직히 한준호가 제대로 칼춤추길 바랍니다",
+   "url": "https://www.clien.net/service/board/park/19308267",
+   "murl": null,
+   "comments": 34,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797279856
+  },
+  {
+   "title": "이제 민주당은 여당 할 일 없을 수도 있겠네요",
+   "url": "https://www.clien.net/service/board/park/19308257",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797279856
+  },
+  {
+   "title": "이순채씨 영상에 다들 기분이 좋아지는 건",
+   "url": "https://www.clien.net/service/board/park/19308220",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797279856
+  },
+  {
+   "title": "기성세대는 꼰대임을 받아들여야 합니다.",
+   "url": "https://www.clien.net/service/board/park/19308136",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797279856
+  },
+  {
+   "title": "김어준 김순채 언급 전문을 보면 말실수했다는 오해는 안 생깁니다",
+   "url": "https://www.clien.net/service/board/park/19308094",
+   "murl": null,
+   "comments": 38,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797279856
+  },
+  {
+   "title": "밑에 윤석열보다 못하다는 글은 클량의 중요한 분기점으로 보입니다",
+   "url": "https://www.clien.net/service/board/park/19308250",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797279856
   }
  ],
- "checked": "2026-12-14T18:59:21Z",
+ "checked": "2026-12-14T20:24:17Z",
  "seen": {
   "https://www.clien.net/service/board/park/19306565": 1797020820,
   "https://www.clien.net/service/board/park/19306420": 1797020820,
@@ -527,6 +536,15 @@
   "https://www.clien.net/service/board/park/19308253": 1797274761,
   "https://www.clien.net/service/board/park/19308213": 1797274761,
   "https://www.clien.net/service/board/park/19308105": 1797274761,
-  "https://www.clien.net/service/board/park/19308085": 1797274761
+  "https://www.clien.net/service/board/park/19308085": 1797274761,
+  "https://www.clien.net/service/board/park/19308231": 1797279856,
+  "https://www.clien.net/service/board/park/19308181": 1797279856,
+  "https://www.clien.net/service/board/park/19308077": 1797279856,
+  "https://www.clien.net/service/board/park/19308267": 1797279856,
+  "https://www.clien.net/service/board/park/19308257": 1797279856,
+  "https://www.clien.net/service/board/park/19308220": 1797279856,
+  "https://www.clien.net/service/board/park/19308136": 1797279856,
+  "https://www.clien.net/service/board/park/19308094": 1797279856,
+  "https://www.clien.net/service/board/park/19308250": 1797279856
  }
 }
