@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-14T15:53:31Z",
+ "updated": "2026-12-14T17:34:43Z",
  "items": [
   {
    "title": "한준호 장관 임명 강행, 정말 역겹네요.",
@@ -16,12 +16,21 @@
    "first_seen": 1797231858
   },
   {
+   "title": "할말은 해야겠네요.",
+   "url": "https://www.clien.net/service/board/park/19308226",
+   "murl": null,
+   "comments": 68,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1797263610
+  },
+  {
    "title": "한준호 광속 임명 강행",
    "url": "https://www.clien.net/service/board/park/19308116",
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 2,
+   "rank": 3,
    "first_seen": 1797241926
   },
   {
@@ -30,25 +39,7 @@
    "murl": null,
    "comments": 56,
    "cat": "모공",
-   "rank": 3,
-   "first_seen": 1797231858
-  },
-  {
-   "title": "할말은 해야겠네요.",
-   "url": "https://www.clien.net/service/board/park/19308226",
-   "murl": null,
-   "comments": 61,
-   "cat": "모공",
    "rank": 4,
-   "first_seen": 1797263610
-  },
-  {
-   "title": "순방 중에는 임명하지 마시지 했는데...",
-   "url": "https://www.clien.net/service/board/park/19307894",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 5,
    "first_seen": 1797231858
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797256287
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797231858
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797231858
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797231858
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797241926
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797241926
   },
   {
@@ -111,34 +102,16 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797241926
-  },
-  {
-   "title": "탄핵 찬성 시국선언하는 서울대생들",
-   "url": "https://www.clien.net/service/board/park/19307853",
-   "murl": null,
-   "comments": 43,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797231858
-  },
-  {
-   "title": "이재명 탄핵사유 충분합니다.",
-   "url": "https://www.clien.net/service/board/park/19307999",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1797241926
   },
   {
    "title": "한준호 임명찬성률 24.5% 이동관 임명찬성률 24.9%입니다",
    "url": "https://www.clien.net/service/board/park/19308221",
    "murl": null,
-   "comments": 26,
+   "comments": 30,
    "cat": "모공",
-   "rank": 15,
+   "rank": 12,
    "first_seen": 1797263610
   },
   {
@@ -147,7 +120,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 16,
+   "rank": 13,
    "first_seen": 1797249203
   },
   {
@@ -155,6 +128,33 @@
    "url": "https://www.clien.net/service/board/park/19308043",
    "murl": null,
    "comments": 20,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1797249203
+  },
+  {
+   "title": "이재명 탄핵사유 충분합니다.",
+   "url": "https://www.clien.net/service/board/park/19307999",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797241926
+  },
+  {
+   "title": "한준호장관 임명이유래요",
+   "url": "https://www.clien.net/service/board/park/19308141",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797256287
+  },
+  {
+   "title": "윤석열 정권보다 더 심각한거 같은데",
+   "url": "https://www.clien.net/service/board/park/19308123",
+   "murl": null,
+   "comments": 26,
    "cat": "모공",
    "rank": 17,
    "first_seen": 1797249203
@@ -169,66 +169,12 @@
    "first_seen": 1797241926
   },
   {
-   "title": "어...한준호 임명 했네요..??",
-   "url": "https://www.clien.net/service/board/park/19307901",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797231858
-  },
-  {
-   "title": "[속보] 李, 한준호 행안부 장관 후보자 임명",
-   "url": "https://www.clien.net/service/board/park/19307883",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797231858
-  },
-  {
-   "title": "한준호장관 임명이유래요",
-   "url": "https://www.clien.net/service/board/park/19308141",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797256287
-  },
-  {
-   "title": "이쯤 되니까 이재명 응원 하고 싶어 집니다!!!",
-   "url": "https://www.clien.net/service/board/park/19308127",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797249203
-  },
-  {
-   "title": "윤석열 정권보다 더 심각한거 같은데",
-   "url": "https://www.clien.net/service/board/park/19308123",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797249203
-  },
-  {
-   "title": "탄핵을 잘 했다는 근거 딱 세 가지",
-   "url": "https://www.clien.net/service/board/park/19307821",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797223778
-  },
-  {
    "title": "유비로 천하통일하려다 공손찬이 되버렸다. - 2화",
    "url": "https://www.clien.net/service/board/park/19308218",
    "murl": null,
-   "comments": 14,
+   "comments": 16,
    "cat": "모공",
-   "rank": 25,
+   "rank": 19,
    "first_seen": 1797263610
   },
   {
@@ -237,33 +183,84 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 26,
+   "rank": 20,
    "first_seen": 1797256287
   },
   {
-   "title": "클리앙도 이제 끝나가는 것 같네요",
-   "url": "https://www.clien.net/service/board/park/19307867",
+   "title": "이쯤 되니까 이재명 응원 하고 싶어 집니다!!!",
+   "url": "https://www.clien.net/service/board/park/19308127",
    "murl": null,
-   "comments": 29,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797249203
+  },
+  {
+   "title": "그냥 처음부터 감옥가기 싫다고 그러지",
+   "url": "https://www.clien.net/service/board/park/19308076",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797256287
+  },
+  {
+   "title": "김어준 이분 노동을 안해본 세대 운운은 왜...",
+   "url": "https://www.clien.net/service/board/park/19308066",
+   "murl": null,
+   "comments": 54,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797269682
+  },
+  {
+   "title": "이재명은 원인이 아니라 결과입니다.",
+   "url": "https://www.clien.net/service/board/park/19308205",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797269682
+  },
+  {
+   "title": "결국 한준호 장관 임명이 강행되었네요. 이제 우리가 잃어버린 명분은 어떡합니까?",
+   "url": "https://www.clien.net/service/board/park/19308196",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797269682
+  },
+  {
+   "title": "게시판 분위기 어질어질하네요.",
+   "url": "https://www.clien.net/service/board/park/19308073",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797269682
+  },
+  {
+   "title": "김어준은 왜 또..",
+   "url": "https://www.clien.net/service/board/park/19307920",
+   "murl": null,
+   "comments": 22,
    "cat": "모공",
    "rank": 27,
-   "first_seen": 1797231858
+   "first_seen": 1797269682
+  },
+  {
+   "title": "정권초기 공취모때부터 좀 이상했었습니다",
+   "url": "https://www.clien.net/service/board/park/19308019",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797269682
   }
  ],
- "checked": "2026-12-14T15:53:31Z",
+ "checked": "2026-12-14T17:34:43Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19306485": 1797004460,
-  "https://www.clien.net/service/board/park/19306475": 1797004460,
-  "https://www.clien.net/service/board/park/19306517": 1797004460,
-  "https://www.clien.net/service/board/park/19306505": 1797004460,
-  "https://www.clien.net/service/board/park/19306521": 1797004460,
-  "https://www.clien.net/service/board/park/19306447": 1797004460,
-  "https://www.clien.net/service/board/park/19306446": 1797004460,
-  "https://www.clien.net/service/board/park/19306530": 1797009796,
-  "https://www.clien.net/service/board/park/19306515": 1797009796,
-  "https://www.clien.net/service/board/park/19306400": 1797009796,
-  "https://www.clien.net/service/board/park/19306236": 1797009796,
-  "https://www.clien.net/service/board/park/19306230": 1797009796,
   "https://www.clien.net/service/board/park/19306542": 1797015181,
   "https://www.clien.net/service/board/park/19306527": 1797015181,
   "https://www.clien.net/service/board/park/19306546": 1797015181,
@@ -522,6 +519,12 @@
   "https://www.clien.net/service/board/park/19308076": 1797256287,
   "https://www.clien.net/service/board/park/19308226": 1797263610,
   "https://www.clien.net/service/board/park/19308221": 1797263610,
-  "https://www.clien.net/service/board/park/19308218": 1797263610
+  "https://www.clien.net/service/board/park/19308218": 1797263610,
+  "https://www.clien.net/service/board/park/19308066": 1797269682,
+  "https://www.clien.net/service/board/park/19308205": 1797269682,
+  "https://www.clien.net/service/board/park/19308196": 1797269682,
+  "https://www.clien.net/service/board/park/19308073": 1797269682,
+  "https://www.clien.net/service/board/park/19307920": 1797269682,
+  "https://www.clien.net/service/board/park/19308019": 1797269682
  }
 }
