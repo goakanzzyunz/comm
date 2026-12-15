@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-15T20:17:09Z",
+ "updated": "2026-12-15T21:35:53Z",
  "items": [
   {
    "title": "요즘 뉴재명들을 보면서 느낀점",
@@ -34,30 +34,21 @@
    "first_seen": 1797330215
   },
   {
-   "title": "?? 고려대 탄핵 환영 시국선언하는 분이 왜 서울대에도 있죠?",
-   "url": "https://www.clien.net/service/board/park/19308697",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797330215
-  },
-  {
    "title": "김어준 단상",
    "url": "https://www.clien.net/service/board/park/19308835",
    "murl": null,
-   "comments": 79,
+   "comments": 82,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797343781
   },
   {
    "title": "[6화] 유비로 천하통일하려다 공손찬이 되버렸다.",
    "url": "https://www.clien.net/service/board/park/19308882",
    "murl": null,
-   "comments": 15,
+   "comments": 16,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797350207
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797343781
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797336450
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797350207
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797336450
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797343781
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 43,
    "cat": "굴당",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797343781
   },
   {
@@ -119,6 +110,15 @@
    "url": "https://www.clien.net/service/board/park/19308852",
    "murl": null,
    "comments": 5,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797355579
+  },
+  {
+   "title": "삼국지 웹툰 기다리시는 분 없겠죠?",
+   "url": "https://www.clien.net/service/board/park/19308734",
+   "murl": null,
+   "comments": 21,
    "cat": "모공",
    "rank": 13,
    "first_seen": 1797355579
@@ -133,13 +133,13 @@
    "first_seen": 1797336450
   },
   {
-   "title": "국가주도 AI 허접해도(?)계속 해야하는 이유 ㄷㄷㄷ.txt",
-   "url": "https://www.clien.net/service/board/park/19308723",
+   "title": "민주당 지지자들은...",
+   "url": "https://www.clien.net/service/board/park/19308888",
    "murl": null,
-   "comments": 20,
+   "comments": 12,
    "cat": "모공",
    "rank": 15,
-   "first_seen": 1797350207
+   "first_seen": 1797360786
   },
   {
    "title": "조희대는 탄핵이 당연하다고 생각이 드네요",
@@ -169,31 +169,31 @@
    "first_seen": 1797350207
   },
   {
-   "title": "삼국지 웹툰 기다리시는 분 없겠죠?",
-   "url": "https://www.clien.net/service/board/park/19308734",
+   "title": "이적이… 거울치료가 필요하네요",
+   "url": "https://www.clien.net/service/board/park/19308854",
    "murl": null,
-   "comments": 21,
+   "comments": 4,
    "cat": "모공",
    "rank": 19,
-   "first_seen": 1797355579
+   "first_seen": 1797360786
   },
   {
-   "title": "대통령 또 시작했네요...",
-   "url": "https://www.clien.net/service/board/park/19308694",
+   "title": "드디어 대통령지지율 30% 무너졌네요",
+   "url": "https://www.clien.net/service/board/park/19308917",
    "murl": null,
-   "comments": 43,
+   "comments": 8,
    "cat": "모공",
    "rank": 20,
-   "first_seen": 1797355579
+   "first_seen": 1797370552
   },
   {
-   "title": "민주당 지지자들은...",
-   "url": "https://www.clien.net/service/board/park/19308888",
+   "title": "테슬라 fsd 사태를 보니 옴니아 시절 생각나네요",
+   "url": "https://www.clien.net/service/board/park/19308911",
    "murl": null,
-   "comments": 11,
+   "comments": 6,
    "cat": "모공",
    "rank": 21,
-   "first_seen": 1797360786
+   "first_seen": 1797370552
   },
   {
    "title": "김어준은 한준호임명도 지지해야한다는건가요?",
@@ -205,13 +205,13 @@
    "first_seen": 1797355579
   },
   {
-   "title": "모두의ai 이거 깡통이네요....ㄷㄷㄷ",
-   "url": "https://www.clien.net/service/board/park/19308701",
+   "title": "조원 씨엔아이. 이재명 대통령 지지율 30% 붕괴",
+   "url": "https://www.clien.net/service/board/park/19308916",
    "murl": null,
-   "comments": 16,
+   "comments": null,
    "cat": "모공",
    "rank": 23,
-   "first_seen": 1797355579
+   "first_seen": 1797370552
   },
   {
    "title": "모두의 AI를 둘러싼 말들을 보면서: 소버린 AI에 투자를 해야 할까?",
@@ -223,21 +223,12 @@
    "first_seen": 1797365829
   },
   {
-   "title": "이적이… 거울치료가 필요하네요",
-   "url": "https://www.clien.net/service/board/park/19308854",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797360786
-  },
-  {
    "title": "AI 가 거품이 꺼질수 있나 싶네요",
    "url": "https://www.clien.net/service/board/park/19308807",
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1797360786
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797360786
   },
   {
@@ -255,16 +246,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797365829
-  },
-  {
-   "title": "그 놈의 떠발이 떠발이!!",
-   "url": "https://www.clien.net/service/board/park/19308691",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 29,
+   "rank": 27,
    "first_seen": 1797365829
   },
   {
@@ -273,17 +255,30 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1797365829
+  },
+  {
+   "title": "캠핑카에서 사는 미국인들",
+   "url": "https://www.clien.net/service/board/park/19308843",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797370552
+  },
+  {
+   "title": "OpenAI 회사 하나에서만 35조원 정도를 연간 씁니다.",
+   "url": "https://www.clien.net/service/board/park/19308839",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797370552
   }
  ],
- "checked": "2026-12-15T20:17:09Z",
+ "checked": "2026-12-15T21:35:53Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19306929": 1797109121,
-  "https://www.clien.net/service/board/park/19306926": 1797109121,
-  "https://www.clien.net/service/board/park/19306909": 1797109121,
-  "https://www.clien.net/service/board/park/19307006": 1797109121,
-  "https://www.clien.net/service/board/park/19306887": 1797109121,
   "https://www.clien.net/service/board/park/19306904": 1797113637,
   "https://www.clien.net/service/board/park/19307034": 1797113637,
   "https://www.clien.net/service/board/park/19307033": 1797113637,
@@ -561,6 +556,11 @@
   "https://www.clien.net/service/board/park/19308890": 1797365829,
   "https://www.clien.net/service/board/park/19308772": 1797365829,
   "https://www.clien.net/service/board/park/19308691": 1797365829,
-  "https://www.clien.net/service/board/park/19308848": 1797365829
+  "https://www.clien.net/service/board/park/19308848": 1797365829,
+  "https://www.clien.net/service/board/park/19308917": 1797370552,
+  "https://www.clien.net/service/board/park/19308911": 1797370552,
+  "https://www.clien.net/service/board/park/19308916": 1797370552,
+  "https://www.clien.net/service/board/park/19308843": 1797370552,
+  "https://www.clien.net/service/board/park/19308839": 1797370552
  }
 }
