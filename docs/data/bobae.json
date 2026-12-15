@@ -2,293 +2,283 @@
  "key": "bobae",
  "name": "보배드림",
  "source": "https://www.bobaedream.co.kr/list?code=best",
- "ok": false,
- "error": "HTTPSConnectionPool(host='www.bobaedream.co.kr', port=443): Max retries exceeded with url: /list?code=best (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bobaedream.co.kr', port=443) at 0x7",
- "updated": "2026-12-15T06:04:36Z",
+ "ok": true,
+ "error": null,
+ "updated": "2026-12-15T10:23:33Z",
  "items": [
   {
-   "title": "민주당 리틀 박지원 근황..",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055324",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055324",
-   "comments": 3,
-   "cat": "유머게시판",
-   "rank": 1,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "형이 운동 알려준데서 따라갔는데",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055323",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055323",
-   "comments": 7,
-   "cat": "신유머/이..",
-   "rank": 2,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "대출 없는 자가를 가진 남친에게 공동명의 해달라게는게 잘못이야?",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055319",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055319",
-   "comments": 22,
-   "cat": "신유머/이..",
-   "rank": 3,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "한국 여행 갔다가 충격 받은 유럽 가족",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055320",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055320",
-   "comments": 3,
-   "cat": "신유머/이..",
-   "rank": 4,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "연예계 민낯이 뽀록났던 순간들",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055321",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055321",
-   "comments": 5,
-   "cat": "신유머/이..",
-   "rank": 5,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "아침부터 회사에서 싸움난 이유",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055314",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055314",
-   "comments": 12,
-   "cat": "신유머/이..",
-   "rank": 6,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "보배드림에서 철판이 제일 두꺼운 인간",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055313",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055313",
-   "comments": 17,
-   "cat": "신유머/이..",
-   "rank": 7,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "워렌버핏 유산 공개 내역",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055316",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055316",
-   "comments": 7,
-   "cat": "신유머/이..",
-   "rank": 8,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "한문철이 극대노한 무단횡단 사고.",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055311",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055311",
+   "title": "백종원 모욕죄 무더기 고소에 대한 김재환 PD의 국민청원에 동참해주세요.",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055393",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055393",
    "comments": 16,
    "cat": "신유머/이..",
-   "rank": 9,
-   "first_seen": 1797314674
+   "rank": 1,
+   "first_seen": 1797330211
   },
   {
-   "title": "속옷 사다준다고 들이대는 아는 오빠.JPG",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055322",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055322",
-   "comments": 22,
-   "cat": "신유머/이..",
-   "rank": 10,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "시국선언 서명 이렇게 하는거냐",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055315",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055315",
-   "comments": 11,
-   "cat": "유머게시판",
-   "rank": 11,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "한국 돈까스 가게에 간 어느 일본인",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055310",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055310",
-   "comments": 22,
-   "cat": "신유머/이..",
-   "rank": 12,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "신유게 현 상황에 어울리는 짤",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055295",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055295",
-   "comments": 12,
-   "cat": "신유머/이..",
-   "rank": 13,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "배구 수비 훈련?",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055308",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055308",
-   "comments": 20,
-   "cat": "신유머/이..",
-   "rank": 14,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "베충이들만 없으면 불필요한 글이 올라올 이유가 없음",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055293",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055293",
-   "comments": 8,
-   "cat": "신유머/이..",
-   "rank": 15,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "제발 안전운전좀 합시다",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055302",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055302",
-   "comments": 11,
-   "cat": "교통사고/..",
-   "rank": 16,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "정차후 교차로 통과할때 옆차선 법인택시 깜박이도 없이 조수석 앞부분 추돌사고",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055301",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055301",
-   "comments": 18,
-   "cat": "교통사고/..",
-   "rank": 17,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "흉악범, 특히 성범죄자가 반드시 만나야 하는 판사",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055305",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055305",
-   "comments": 10,
-   "cat": "유머게시판",
-   "rank": 18,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "전세계적으로 홍역 유행 중인데 한국만 안전한 이유",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055283",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055283",
-   "comments": 11,
-   "cat": "신유머/이..",
-   "rank": 19,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "대한민국 시민들이 (판사)몰카범 잡았는데 포상기록이 없는 이유..",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055309",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055309",
+   "title": "매일 운동해도 소용없다는 증거",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055395",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055395",
    "comments": 14,
    "cat": "신유머/이..",
-   "rank": 20,
-   "first_seen": 1797314674
+   "rank": 2,
+   "first_seen": 1797330211
   },
   {
-   "title": "손절",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055288",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055288",
+   "title": "벌레 사육사 인성",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055394",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055394",
+   "comments": 6,
+   "cat": "유머게시판",
+   "rank": 3,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "당이름이 없다??",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055390",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055390",
+   "comments": 12,
+   "cat": "유머게시판",
+   "rank": 4,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "인천대학교 시국선언 근황 ㄷㄷ",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055385",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055385",
    "comments": 50,
-   "cat": "자유게시판",
-   "rank": 21,
-   "first_seen": 1797308022
+   "cat": "정치게시판",
+   "rank": 5,
+   "first_seen": 1797330211
   },
   {
-   "title": "도배글 관련 공지 팩트는 이겁니다",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055307",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055307",
-   "comments": 10,
-   "cat": "신유머/이..",
-   "rank": 22,
-   "first_seen": 1797314674
-  },
-  {
-   "title": "인생은합법님~~ 말씀 잘 하셨네요~~~",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055282",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055282",
-   "comments": 15,
-   "cat": "신유머/이..",
-   "rank": 23,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "가버렸네] 직진중 교통사고 났습니다. 상대는 비보호 좌회전 입니다.",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055300",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055300",
-   "comments": 32,
-   "cat": "교통사고/..",
-   "rank": 24,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "현재까지도 진행중인 공포의 쿠팡 배달기사",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055278",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055278",
+   "title": "요즘 누가 두손으로 요리하나요 ?",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055389",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055389",
    "comments": 23,
    "cat": "신유머/이..",
-   "rank": 25,
-   "first_seen": 1797308022
+   "rank": 6,
+   "first_seen": 1797330211
   },
   {
-   "title": "최태원 제정신아니네요",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055274",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055274",
-   "comments": 61,
+   "title": "청담동 아파트서 배달기사 분신 시도…노조",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055396",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055396",
+   "comments": 16,
+   "cat": "신유머/이..",
+   "rank": 7,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "예술가가 정신 치료를 받기 전 vs 후",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055388",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055388",
+   "comments": 10,
+   "cat": "신유머/이..",
+   "rank": 8,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "악성민원으로 유명했던 학부모와 아이 근황",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055360",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055360",
+   "comments": 21,
+   "cat": "신유머/이..",
+   "rank": 9,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "속보)진술회유 박상용 면직 처분",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055392",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055392",
+   "comments": 9,
+   "cat": "유머게시판",
+   "rank": 10,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "초등학생도 시국선언했답니다",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055350",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055350",
+   "comments": 29,
+   "cat": "신유머/이..",
+   "rank": 11,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "형님들 고민 입니다",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055372",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055372",
+   "comments": 71,
+   "cat": "국산차게..",
+   "rank": 12,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "체납 유튜버 집에서 10억 명품 압류한 국세청",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055387",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055387",
+   "comments": 15,
+   "cat": "신유머/이..",
+   "rank": 13,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "과실비율 어떻게 보시나요?",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055380",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055380",
+   "comments": 23,
+   "cat": "교통사고/..",
+   "rank": 14,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "전직판사의 양심고백",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055337",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055337",
+   "comments": 34,
+   "cat": "정치게시판",
+   "rank": 15,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "사건반장 유튜브에 올라온 축구선수 플래시 영상",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055339",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055339",
+   "comments": 25,
+   "cat": "신유머/이..",
+   "rank": 16,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "현재 베트남에서 유명하다는 한국인",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055343",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055343",
+   "comments": 12,
+   "cat": "신유머/이..",
+   "rank": 17,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "후지산 폭발을 기원하는 이유",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055335",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055335",
+   "comments": 48,
+   "cat": "신유머/이..",
+   "rank": 18,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "영등포서 시내버스 8중 추돌 사고",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055376",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055376",
+   "comments": 13,
+   "cat": "국산차게..",
+   "rank": 19,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "아내 사별 후 1년 만에 소개팅 반응",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055338",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055338",
+   "comments": 44,
+   "cat": "신유머/이..",
+   "rank": 20,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "<교통사고>언주로 경복아파트 사거리에서 강남세브란스 방면에서 큰사고...사진 유",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055384",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055384",
+   "comments": 5,
+   "cat": "교통사고/..",
+   "rank": 21,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "노인분들이 시력이 좋은 이유",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055379",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055379",
+   "comments": 12,
+   "cat": "국산차게..",
+   "rank": 22,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "1000%수익률 보여드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055354",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055354",
+   "comments": 45,
+   "cat": "자유게시판",
+   "rank": 23,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "식당이 지녀할 몸가짐",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055330",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055330",
+   "comments": 16,
+   "cat": "신유머/이..",
+   "rank": 24,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "재미삼아 만들어본 독립운동가화폐",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055333",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055333",
+   "comments": 45,
+   "cat": "신유머/이..",
+   "rank": 25,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "남자친구가 찍어준 망한 여자친구 사진 전국 대회",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055340",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055340",
+   "comments": 13,
    "cat": "신유머/이..",
    "rank": 26,
-   "first_seen": 1797301250
+   "first_seen": 1797330211
   },
   {
-   "title": "참된 주차",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055303",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055303",
-   "comments": 6,
-   "cat": "교통사고/..",
-   "rank": 27,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "안천대 학우들의 시국집회",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055275",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055275",
-   "comments": 41,
-   "cat": "유머게시판",
-   "rank": 28,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "역겨운 극좌새키들",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055304",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055304",
-   "comments": 13,
-   "cat": "유머게시판",
-   "rank": 29,
-   "first_seen": 1797308022
-  },
-  {
-   "title": "서울 최상급지 50억 반포 아파트간 싸움남",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055271",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055271",
-   "comments": 49,
+   "title": "오사카에 있는 별4.5점 짜리 식당",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055341",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055341",
+   "comments": 15,
    "cat": "신유머/이..",
+   "rank": 27,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "이혜영 빚 40억 대위변제 발언에 대한 이상민 입장문",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055331",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055331",
+   "comments": 41,
+   "cat": "신유머/이..",
+   "rank": 28,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "1타강사가 말하는 학벌 내세우는 사람 특징",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055352",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055352",
+   "comments": 12,
+   "cat": "신유머/이..",
+   "rank": 29,
+   "first_seen": 1797330211
+  },
+  {
+   "title": "형이 또 돈 되는 정보 하나 준다",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055353",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055353",
+   "comments": 53,
+   "cat": "자유게시판",
    "rank": 30,
-   "first_seen": 1797301250
+   "first_seen": 1797330211
   }
  ],
- "checked": "2026-12-15T08:26:11Z",
+ "checked": "2026-12-15T10:23:33Z",
  "seen": {
-  "https://www.bobaedream.co.kr/view?code=best&No=1054618": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054616": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054615": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054614": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054635": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054617": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054634": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054628": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054633": 1797066295,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054631": 1797066295,
   "https://www.bobaedream.co.kr/view?code=best&No=1054639": 1797072006,
   "https://www.bobaedream.co.kr/view?code=best&No=1054643": 1797076130,
   "https://www.bobaedream.co.kr/view?code=best&No=1054642": 1797076130,
@@ -716,6 +706,36 @@
   "https://www.bobaedream.co.kr/view?code=best&No=1055310": 1797314674,
   "https://www.bobaedream.co.kr/view?code=best&No=1055308": 1797314674,
   "https://www.bobaedream.co.kr/view?code=best&No=1055309": 1797314674,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055307": 1797314674
+  "https://www.bobaedream.co.kr/view?code=best&No=1055307": 1797314674,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055393": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055395": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055394": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055390": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055385": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055389": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055396": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055388": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055360": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055392": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055350": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055372": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055387": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055380": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055337": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055339": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055343": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055335": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055376": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055338": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055384": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055379": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055354": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055330": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055333": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055340": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055341": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055331": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055352": 1797330211,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055353": 1797330211
  }
 }
