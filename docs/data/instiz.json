@@ -4,13 +4,13 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-15T18:53:12Z",
+ "updated": "2026-12-15T20:17:13Z",
  "items": [
   {
    "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG",
    "url": "https://www.instiz.net/pt/7936273",
    "murl": null,
-   "comments": 196,
+   "comments": 203,
    "cat": null,
    "rank": 1,
    "first_seen": 1797314682
@@ -19,7 +19,7 @@
    "title": "김치찌개 고기 이런 스타일이면 안먹는 사람들 은근 많은듯",
    "url": "https://www.instiz.net/pt/7936311",
    "murl": null,
-   "comments": 181,
+   "comments": 184,
    "cat": null,
    "rank": 2,
    "first_seen": 1797330220
@@ -28,109 +28,91 @@
    "title": "한국에 외국인 갈수록 많아지는 거 너무 싫은데 어캄...",
    "url": "https://www.instiz.net/pt/7936271",
    "murl": null,
-   "comments": 185,
+   "comments": 186,
    "cat": null,
    "rank": 3,
    "first_seen": 1797323177
   },
   {
-   "title": "서울 반포아파트 둘이 싸움남",
-   "url": "https://www.instiz.net/pt/7936243",
-   "murl": null,
-   "comments": 158,
-   "cat": null,
-   "rank": 4,
-   "first_seen": 1797308032
-  },
-  {
    "title": "도대체 '막내' '여직원'한테 뭘바라는거야?",
    "url": "https://www.instiz.net/pt/7936301",
    "murl": null,
-   "comments": 167,
+   "comments": 172,
    "cat": null,
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797323177
   },
   {
    "title": "💥현재 𝙅𝙊𝙉𝙉𝘼 어렵다는 한국인국적 테스트..JPG",
    "url": "https://www.instiz.net/pt/7936327",
    "murl": null,
-   "comments": 101,
+   "comments": 102,
    "cat": null,
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797330220
   },
   {
    "title": "가난 부부와 부자 부부 체형 차이",
    "url": "https://www.instiz.net/pt/7936350",
    "murl": null,
-   "comments": 95,
+   "comments": 97,
    "cat": null,
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797336455
   },
   {
    "title": "중년분이 딸과 통화중 한정선 못 사간다고 화내시길래",
    "url": "https://www.instiz.net/pt/7936257",
    "murl": null,
-   "comments": 124,
+   "comments": 125,
    "cat": null,
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797314682
   },
   {
    "title": "확신의 과즙상 계보 에뛰드 역대 모델",
    "url": "https://www.instiz.net/pt/7936272",
    "murl": null,
-   "comments": 89,
+   "comments": 91,
    "cat": null,
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797330220
-  },
-  {
-   "title": "중국인 지하철사건 가해자 가족 기자사진",
-   "url": "https://www.instiz.net/pt/7936287",
-   "murl": null,
-   "comments": 84,
-   "cat": null,
-   "rank": 10,
-   "first_seen": 1797323177
   },
   {
    "title": "💥현재 디자인 바꾸고 여론안좋은 청정원 파스타소스..JPG",
    "url": "https://www.instiz.net/pt/7936438",
    "murl": null,
-   "comments": 75,
+   "comments": 77,
    "cat": null,
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1797343786
+  },
+  {
+   "title": "중국인 지하철사건 가해자 가족 기자사진",
+   "url": "https://www.instiz.net/pt/7936287",
+   "murl": null,
+   "comments": 85,
+   "cat": null,
+   "rank": 10,
+   "first_seen": 1797323177
   },
   {
    "title": "[속보] 부산 돌려차기 피해자도 조희대 탄핵에 시국선언 발표",
    "url": "https://www.instiz.net/pt/7936274",
    "murl": null,
-   "comments": 110,
+   "comments": 112,
    "cat": null,
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797314682
   },
   {
    "title": "귤 섭취 권장량 1400배 초과.jpg",
    "url": "https://www.instiz.net/pt/7936282",
    "murl": null,
-   "comments": 116,
+   "comments": 117,
    "cat": null,
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797330220
-  },
-  {
-   "title": "실시간 삼성전자 주식 상황..",
-   "url": "https://www.instiz.net/pt/7936247",
-   "murl": null,
-   "comments": 59,
-   "cat": null,
-   "rank": 14,
-   "first_seen": 1797308032
   },
   {
    "title": "청담동 아파트 앞 배달 기사 분신 시도…오토바이 출입 제한에 항의 추정",
@@ -138,11 +120,29 @@
    "murl": null,
    "comments": 51,
    "cat": null,
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797330220
   },
   {
-   "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111502",
+   "title": "티모시샬라메 한국 의상 표절 논란 ㄷㄷㄷ",
+   "url": "https://www.instiz.net/pt/7936365",
+   "murl": null,
+   "comments": 36,
+   "cat": null,
+   "rank": 14,
+   "first_seen": 1797365833
+  },
+  {
+   "title": "아.... 왤케 이 나라 살기가 뭐같지.....",
+   "url": "https://www.instiz.net/pt/7936326",
+   "murl": null,
+   "comments": 39,
+   "cat": null,
+   "rank": 15,
+   "first_seen": 1797365833
+  },
+  {
+   "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111503",
    "url": "https://www.instiz.net/pt/7935346",
    "murl": null,
    "comments": 357,
@@ -151,7 +151,7 @@
    "first_seen": 1797355584
   },
   {
-   "title": "다비치 현장반응 안좋았다는 쭉빵 12.13 12:49 l 조회 136227",
+   "title": "다비치 현장반응 안좋았다는 쭉빵 12.13 12:49 l 조회 136229",
    "url": "https://www.instiz.net/pt/7935540",
    "murl": null,
    "comments": 368,
@@ -187,25 +187,25 @@
    "first_seen": 1797249207
   },
   {
+   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119558",
+   "url": "https://www.instiz.net/pt/7935898",
+   "murl": null,
+   "comments": 254,
+   "cat": null,
+   "rank": 21,
+   "first_seen": 1797216906
+  },
+  {
    "title": "세종학교 흉기 살인마 김건학 12.10 12:43 l 조회 96798",
    "url": "https://www.instiz.net/pt/7934488",
    "murl": null,
    "comments": 259,
    "cat": null,
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797249207
   },
   {
-   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119557",
-   "url": "https://www.instiz.net/pt/7935898",
-   "murl": null,
-   "comments": 254,
-   "cat": null,
-   "rank": 22,
-   "first_seen": 1797216906
-  },
-  {
-   "title": "이승기 \"돈 많다고 행복하지 않아” 12.13 19:01 l 조회 101364",
+   "title": "이승기 \"돈 많다고 행복하지 않아” 12.13 19:01 l 조회 101365",
    "url": "https://www.instiz.net/pt/7935646",
    "murl": null,
    "comments": 229,
@@ -223,16 +223,16 @@
    "first_seen": 1797314682
   },
   {
-   "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG 12.15 13:34 l 조회 97094 l 좋아요 2",
+   "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG 12.15 13:34 l 조회 99890 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936273",
    "murl": null,
-   "comments": 196,
+   "comments": 203,
    "cat": null,
    "rank": 25,
    "first_seen": 1797314682
   },
   {
-   "title": "코디, 몸매 나잇살 논란속에 직접 인스타 올린 김태희 12.13 18:49 l 조회 127631 l 좋아요 3",
+   "title": "코디, 몸매 나잇살 논란속에 직접 인스타 올린 김태희 12.13 18:49 l 조회 127633 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7935638",
    "murl": null,
    "comments": 206,
@@ -241,16 +241,16 @@
    "first_seen": 1797158927
   },
   {
-   "title": "김치찌개 고기 이런 스타일이면 안먹는 사람들 은근 많은듯 12.15 16:41 l 조회 75406 l 좋아요 1",
+   "title": "김치찌개 고기 이런 스타일이면 안먹는 사람들 은근 많은듯 12.15 16:41 l 조회 78701 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936311",
    "murl": null,
-   "comments": 181,
+   "comments": 185,
    "cat": null,
    "rank": 27,
    "first_seen": 1797330220
   },
   {
-   "title": "김수민 아나운서 인스타 스토리 (고아성 발언) 12.13 11:01 l 조회 112776 l 좋아요 2",
+   "title": "김수민 아나운서 인스타 스토리 (고아성 발언) 12.13 11:01 l 조회 112777 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7935523",
    "murl": null,
    "comments": 197,
@@ -259,7 +259,7 @@
    "first_seen": 1797129860
   },
   {
-   "title": "a20 어린애들 옷 너무노출 심하길래 옷바꿔봤어 어때? 12.13 09:00 l 조회 125796 l 좋아요 3",
+   "title": "a20 어린애들 옷 너무노출 심하길래 옷바꿔봤어 어때? 12.13 09:00 l 조회 125798 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7935500",
    "murl": null,
    "comments": 199,
@@ -268,25 +268,25 @@
    "first_seen": 1797129860
   },
   {
-   "title": "[속보] 13살 딸 간음한 아빠 \"동의하에 했다” 주장했지만… \"친딸이 동의한 성관계 주장 처음 봐” 판사도 경악 12.09 16:35 l 조회 90415",
-   "url": "https://www.instiz.net/pt/7934201",
-   "murl": null,
-   "comments": 170,
-   "cat": null,
-   "rank": 30,
-   "first_seen": 1797249207
-  },
-  {
    "title": "오늘자 듀오링고 공식계정 뉴진스 언급 12.10 05:52 l 조회 109097 l 좋아요 23",
    "url": "https://www.instiz.net/pt/7934430",
    "murl": null,
    "comments": 287,
    "cat": null,
-   "rank": 31,
+   "rank": 30,
    "first_seen": 1797274765
   },
   {
-   "title": "이거 우리집 가난해서 헤어지자는 거 맞지?.jpg 12.13 10:21 l 조회 116127",
+   "title": "[속보] 13살 딸 간음한 아빠 \"동의하에 했다” 주장했지만… \"친딸이 동의한 성관계 주장 처음 봐” 판사도 경악 12.09 16:35 l 조회 90415",
+   "url": "https://www.instiz.net/pt/7934201",
+   "murl": null,
+   "comments": 170,
+   "cat": null,
+   "rank": 31,
+   "first_seen": 1797249207
+  },
+  {
+   "title": "이거 우리집 가난해서 헤어지자는 거 맞지?.jpg 12.13 10:21 l 조회 116129",
    "url": "https://www.instiz.net/pt/7935509",
    "murl": null,
    "comments": 208,
@@ -313,16 +313,16 @@
    "first_seen": 1797360791
   },
   {
-   "title": "SNS에 해명,사과 글 올린 김수민 12.13 20:53 l 조회 120212 l 좋아요 2",
-   "url": "https://www.instiz.net/pt/7935682",
+   "title": "아기들 두상 교정 헬멧 전후 12.09 14:59 l 조회 109606 l 좋아요 3",
+   "url": "https://www.instiz.net/pt/7934184",
    "murl": null,
-   "comments": 203,
+   "comments": 221,
    "cat": null,
    "rank": 35,
-   "first_seen": 1797169930
+   "first_seen": 1797365833
   }
  ],
- "checked": "2026-12-15T18:53:12Z",
+ "checked": "2026-12-15T20:17:13Z",
  "seen": {
   "https://www.instiz.net/pt/7935425": 1797109126,
   "https://www.instiz.net/pt/7935283": 1797109126,
@@ -423,6 +423,9 @@
   "https://www.instiz.net/pt/7936350": 1797336455,
   "https://www.instiz.net/pt/7936438": 1797343786,
   "https://www.instiz.net/pt/7935346": 1797355584,
-  "https://www.instiz.net/pt/7934210": 1797360791
+  "https://www.instiz.net/pt/7934210": 1797360791,
+  "https://www.instiz.net/pt/7936365": 1797365833,
+  "https://www.instiz.net/pt/7936326": 1797365833,
+  "https://www.instiz.net/pt/7934184": 1797365833
  }
 }
