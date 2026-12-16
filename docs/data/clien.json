@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T13:53:19Z",
+ "updated": "2026-12-16T14:48:05Z",
  "items": [
   {
    "title": "클리앙 분위기가 많이 달라진게 아니라...",
    "url": "https://www.clien.net/service/board/park/19309389",
    "murl": null,
-   "comments": 27,
+   "comments": 30,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797421315
@@ -25,31 +25,31 @@
    "first_seen": 1797398499
   },
   {
-   "title": "시국선언 동일인물이 많긴 하네요..",
-   "url": "https://www.clien.net/service/board/park/19309381",
-   "murl": null,
-   "comments": 29,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1797421315
-  },
-  {
    "title": "문재인때 정권교체 된 이유는 이재명이죠;;",
    "url": "https://www.clien.net/service/board/park/19309412",
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797425304
   },
   {
-   "title": "이재명 대통령을 지지하는 이유를 밝힙니다.",
-   "url": "https://www.clien.net/service/board/park/19309261",
+   "title": "시국선언 동일인물이 많긴 하네요..",
+   "url": "https://www.clien.net/service/board/park/19309381",
    "murl": null,
-   "comments": 47,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1797421315
+  },
+  {
+   "title": "23년도의 이재명 대통령님",
+   "url": "https://www.clien.net/service/board/park/19309468",
+   "murl": null,
+   "comments": 12,
    "cat": "모공",
    "rank": 5,
-   "first_seen": 1797406923
+   "first_seen": 1797432484
   },
   {
    "title": "유시민의 예측은 계속 맞아 떨어지는것 같습니다.",
@@ -64,10 +64,19 @@
    "title": "유시민이 걱정하던게 이런 상황이죠",
    "url": "https://www.clien.net/service/board/park/19309420",
    "murl": null,
-   "comments": 40,
+   "comments": 41,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1797425304
+  },
+  {
+   "title": "이재명 대통령을 지지하는 이유를 밝힙니다.",
+   "url": "https://www.clien.net/service/board/park/19309261",
+   "murl": null,
+   "comments": 46,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797406923
   },
   {
    "title": "이재명대통령 지지율 깍아먹는 뉴이재명분들..",
@@ -75,7 +84,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1797394967
   },
   {
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1797429198
   },
   {
@@ -93,7 +102,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1797394967
   },
   {
@@ -102,7 +111,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1797391318
   },
   {
@@ -111,7 +120,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1797414520
   },
   {
@@ -120,8 +129,17 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1797414520
+  },
+  {
+   "title": "저는 이재명이 슬슬 무섭습니다",
+   "url": "https://www.clien.net/service/board/park/19309473",
+   "murl": null,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797432484
   },
   {
    "title": "이번 정권이 유난히 더 욕나오는 이유를 가만히 생각해보니까요",
@@ -129,16 +147,16 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 14,
+   "rank": 16,
    "first_seen": 1797425304
   },
   {
    "title": "젊은 남자들에게 성평등론이 공감받지 못합니다",
    "url": "https://www.clien.net/service/board/park/19309327",
    "murl": null,
-   "comments": 46,
+   "comments": 47,
    "cat": "모공",
-   "rank": 15,
+   "rank": 17,
    "first_seen": 1797414520
   },
   {
@@ -147,7 +165,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 16,
+   "rank": 18,
    "first_seen": 1797411179
   },
   {
@@ -156,7 +174,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1797402046
   },
   {
@@ -165,7 +183,7 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 18,
+   "rank": 20,
    "first_seen": 1797402046
   },
   {
@@ -174,17 +192,17 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 19,
+   "rank": 21,
    "first_seen": 1797391318
   },
   {
-   "title": "공소취소가 뭐라고, 모든 정책의 1순위가 되어야 하는지..",
-   "url": "https://www.clien.net/service/board/park/19309072",
+   "title": "근데 계엄 없었으면 아직도 윤석열이네요.",
+   "url": "https://www.clien.net/service/board/park/19309368",
    "murl": null,
-   "comments": 14,
+   "comments": 31,
    "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797391318
+   "rank": 22,
+   "first_seen": 1797421315
   },
   {
    "title": "이삭토스트, 2340명 알바생 모두에게 쏜다... 총 4680만원 올리브영 상품권 전달",
@@ -192,7 +210,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 21,
+   "rank": 23,
    "first_seen": 1797425304
   },
   {
@@ -201,25 +219,43 @@
    "murl": null,
    "comments": 45,
    "cat": "모공",
-   "rank": 22,
+   "rank": 24,
    "first_seen": 1797417996
   },
   {
    "title": "방금 부동산관련 재밌는 비유글을 봤네요",
    "url": "https://www.clien.net/service/board/park/19309286",
    "murl": null,
-   "comments": 19,
+   "comments": 16,
    "cat": "모공",
-   "rank": 23,
+   "rank": 25,
    "first_seen": 1797411179
+  },
+  {
+   "title": "반명이라는 말 이제 되게 웃기지않습니까?",
+   "url": "https://www.clien.net/service/board/park/19309475",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797432484
+  },
+  {
+   "title": "이낙연,윤석열,이재명ᆢ 결국, 유시민 작가님이 옳았네요!",
+   "url": "https://www.clien.net/service/board/park/19309452",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797432484
   },
   {
    "title": "“인종 비하 논란에도 장관 임명” .. 인도 싱가포르 언론..",
    "url": "https://www.clien.net/service/board/park/19309443",
    "murl": null,
-   "comments": 11,
+   "comments": 13,
    "cat": "모공",
-   "rank": 24,
+   "rank": 28,
    "first_seen": 1797429198
   },
   {
@@ -228,56 +264,20 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 25,
+   "rank": 29,
    "first_seen": 1797429198
   },
   {
    "title": "금융기관들 왜 지방이전하는지 솔직히 의문입니다",
    "url": "https://www.clien.net/service/board/park/19309393",
    "murl": null,
-   "comments": 31,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797429198
-  },
-  {
-   "title": "이재명 정부에서는 전관예우 필요없습니다",
-   "url": "https://www.clien.net/service/board/park/19309374",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797425304
-  },
-  {
-   "title": "근데 계엄 없었으면 아직도 윤석열이네요.",
-   "url": "https://www.clien.net/service/board/park/19309368",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797421315
-  },
-  {
-   "title": "극우의 반댓말은 극좌가 아니고요 민주주의 입니다.",
-   "url": "https://www.clien.net/service/board/park/19309211",
-   "murl": null,
-   "comments": 79,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797402046
-  },
-  {
-   "title": "국힘은 절대 안된다는 분들께... 국힘 정부 기간동안 정말 죽을맛이였나요?",
-   "url": "https://www.clien.net/service/board/park/19309180",
-   "murl": null,
-   "comments": 98,
+   "comments": 33,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797398499
+   "first_seen": 1797429198
   }
  ],
- "checked": "2026-12-16T13:53:19Z",
+ "checked": "2026-12-16T14:48:05Z",
  "seen": {
   "https://www.clien.net/service/board/park/19307432": 1797174134,
   "https://www.clien.net/service/board/park/19307459": 1797174134,
@@ -560,6 +560,10 @@
   "https://www.clien.net/service/board/park/19309429": 1797429198,
   "https://www.clien.net/service/board/park/19309443": 1797429198,
   "https://www.clien.net/service/board/park/19309417": 1797429198,
-  "https://www.clien.net/service/board/park/19309393": 1797429198
+  "https://www.clien.net/service/board/park/19309393": 1797429198,
+  "https://www.clien.net/service/board/park/19309468": 1797432484,
+  "https://www.clien.net/service/board/park/19309473": 1797432484,
+  "https://www.clien.net/service/board/park/19309475": 1797432484,
+  "https://www.clien.net/service/board/park/19309452": 1797432484
  }
 }
