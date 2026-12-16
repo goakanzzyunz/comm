@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T07:42:04Z",
+ "updated": "2026-12-16T08:53:00Z",
  "items": [
   {
    "title": "이재명 대통령 되기 전까지 밭 많이 가셨죠?",
@@ -52,12 +52,21 @@
    "first_seen": 1797379921
   },
   {
+   "title": "이재명 대통령을 지지하는 이유를 밝힙니다.",
+   "url": "https://www.clien.net/service/board/park/19309261",
+   "murl": null,
+   "comments": 42,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1797406923
+  },
+  {
    "title": "한준호 행안부 장관 임명 과정은 이재명 대통령이 국정을 개인 사유화 했다고 볼수도",
    "url": "https://www.clien.net/service/board/park/19309122",
    "murl": null,
-   "comments": 12,
+   "comments": 13,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797394967
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1797394967
   },
   {
@@ -75,7 +84,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1797391318
   },
   {
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1797384816
   },
   {
@@ -93,7 +102,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1797379921
   },
   {
@@ -102,7 +111,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1797387894
   },
   {
@@ -111,23 +120,14 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797375243
-  },
-  {
-   "title": "이재명 대통령을 지지하는 이유를 밝힙니다.",
-   "url": "https://www.clien.net/service/board/park/19309261",
-   "murl": null,
-   "comments": 36,
-   "cat": "모공",
    "rank": 13,
-   "first_seen": 1797406923
+   "first_seen": 1797375243
   },
   {
    "title": "공공임대 공급으로 주거 안정 이야기가 계속 나오는군요..",
    "url": "https://www.clien.net/service/board/park/19309242",
    "murl": null,
-   "comments": 37,
+   "comments": 39,
    "cat": "모공",
    "rank": 14,
    "first_seen": 1797402046
@@ -196,12 +196,30 @@
    "first_seen": 1797379921
   },
   {
+   "title": "방금 부동산관련 재밌는 비유글을 봤네요",
+   "url": "https://www.clien.net/service/board/park/19309286",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797411179
+  },
+  {
+   "title": "노무현은 끝까지 지지했지만 이재명을 지지하지 않는 이유",
+   "url": "https://www.clien.net/service/board/park/19309282",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797411179
+  },
+  {
    "title": "2030은 이재명보다 문재인, 김어준, 유시민 등을 더 싫어하는데 착각하시는듯",
    "url": "https://www.clien.net/service/board/park/19309108",
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 22,
+   "rank": 24,
    "first_seen": 1797391318
   },
   {
@@ -210,7 +228,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 23,
+   "rank": 25,
    "first_seen": 1797391318
   },
   {
@@ -219,16 +237,16 @@
    "murl": null,
    "comments": 79,
    "cat": "모공",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1797402046
   },
   {
    "title": "국힘은 절대 안된다는 분들께... 국힘 정부 기간동안 정말 죽을맛이였나요?",
    "url": "https://www.clien.net/service/board/park/19309180",
    "murl": null,
-   "comments": 97,
+   "comments": 98,
    "cat": "모공",
-   "rank": 25,
+   "rank": 27,
    "first_seen": 1797398499
   },
   {
@@ -237,7 +255,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1797391318
   },
   {
@@ -246,7 +264,7 @@
    "murl": null,
    "comments": 1,
    "cat": "굴당",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1797398499
   },
   {
@@ -255,29 +273,11 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797384816
-  },
-  {
-   "title": "조원 씨엔아이. 이재명 대통령 지지율 30% 붕괴",
-   "url": "https://www.clien.net/service/board/park/19308916",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797370552
-  },
-  {
-   "title": "정치라는게 결국 먹고 사는 문제인데",
-   "url": "https://www.clien.net/service/board/park/19309214",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797406923
+   "first_seen": 1797384816
   }
  ],
- "checked": "2026-12-16T07:42:04Z",
+ "checked": "2026-12-16T08:53:00Z",
  "seen": {
   "https://www.clien.net/service/board/park/19307259": 1797153249,
   "https://www.clien.net/service/board/park/19307245": 1797153249,
@@ -554,6 +554,8 @@
   "https://www.clien.net/service/board/park/19309242": 1797402046,
   "https://www.clien.net/service/board/park/19309211": 1797402046,
   "https://www.clien.net/service/board/park/19309261": 1797406923,
-  "https://www.clien.net/service/board/park/19309214": 1797406923
+  "https://www.clien.net/service/board/park/19309214": 1797406923,
+  "https://www.clien.net/service/board/park/19309286": 1797411179,
+  "https://www.clien.net/service/board/park/19309282": 1797411179
  }
 }
