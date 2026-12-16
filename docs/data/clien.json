@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T20:58:59Z",
+ "updated": "2026-12-16T21:39:54Z",
  "items": [
   {
    "title": "클리앙 분위기가 많이 달라진게 아니라...",
@@ -25,12 +25,21 @@
    "first_seen": 1797432484
   },
   {
+   "title": "유시민의 예측은 계속 맞아 떨어지는것 같습니다.",
+   "url": "https://www.clien.net/service/board/park/19309433",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1797429198
+  },
+  {
    "title": "문재인때 정권교체 된 이유는 이재명이죠;;",
    "url": "https://www.clien.net/service/board/park/19309412",
    "murl": null,
-   "comments": 22,
+   "comments": 23,
    "cat": "모공",
-   "rank": 3,
+   "rank": 4,
    "first_seen": 1797425304
   },
   {
@@ -39,17 +48,8 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797421315
-  },
-  {
-   "title": "유시민의 예측은 계속 맞아 떨어지는것 같습니다.",
-   "url": "https://www.clien.net/service/board/park/19309433",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
    "rank": 5,
-   "first_seen": 1797429198
+   "first_seen": 1797421315
   },
   {
    "title": "유시민이 걱정하던게 이런 상황이죠",
@@ -73,7 +73,7 @@
    "title": "저는 이재명이 슬슬 무섭습니다",
    "url": "https://www.clien.net/service/board/park/19309473",
    "murl": null,
-   "comments": 34,
+   "comments": 35,
    "cat": "모공",
    "rank": 8,
    "first_seen": 1797432484
@@ -88,22 +88,22 @@
    "first_seen": 1797429198
   },
   {
-   "title": "이번 정권이 유난히 더 욕나오는 이유를 가만히 생각해보니까요",
-   "url": "https://www.clien.net/service/board/park/19309372",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797425304
-  },
-  {
    "title": "반명이라는 말 이제 되게 웃기지않습니까?",
    "url": "https://www.clien.net/service/board/park/19309475",
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797432484
+  },
+  {
+   "title": "이번 정권이 유난히 더 욕나오는 이유를 가만히 생각해보니까요",
+   "url": "https://www.clien.net/service/board/park/19309372",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797425304
   },
   {
    "title": "근데 계엄 없었으면 아직도 윤석열이네요.",
@@ -151,21 +151,12 @@
    "first_seen": 1797425304
   },
   {
-   "title": "DCAS 02 관련, 사과드립니다.",
-   "url": "https://www.clien.net/service/board/cm_car/19309350",
-   "murl": null,
-   "comments": 3,
-   "cat": "굴당",
-   "rank": 17,
-   "first_seen": 1797435494
-  },
-  {
    "title": "김민석 빨리 사퇴하세요",
    "url": "https://www.clien.net/service/board/park/19309489",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797446353
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797429198
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797437813
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797440629
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797443576
   },
   {
@@ -210,44 +201,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797449053
-  },
-  {
-   "title": "이데일리]윤석열보다 낮은 지지율, 李대통령 구조적 다수 '실패'",
-   "url": "https://www.clien.net/service/board/park/19309495",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797454738
-  },
-  {
-   "title": "대학생 조희대 탄핵시위. 도플갱어 논란",
-   "url": "https://www.clien.net/service/board/park/19309404",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797452006
-  },
-  {
-   "title": "노무현대통령 지지율",
-   "url": "https://www.clien.net/service/board/park/19309344",
-   "murl": null,
-   "comments": 39,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797452006
-  },
-  {
-   "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
-   "url": "https://www.clien.net/service/board/park/19309522",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797454738
   },
   {
    "title": "이동형 작가 근황...",
@@ -255,7 +210,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 28,
+   "rank": 23,
    "first_seen": 1797454738
   },
   {
@@ -264,7 +219,34 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 29,
+   "rank": 24,
+   "first_seen": 1797454738
+  },
+  {
+   "title": "이데일리]윤석열보다 낮은 지지율, 李대통령 구조적 다수 '실패'",
+   "url": "https://www.clien.net/service/board/park/19309495",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797454738
+  },
+  {
+   "title": "대학생 조희대 탄핵시위. 도플갱어 논란",
+   "url": "https://www.clien.net/service/board/park/19309404",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797452006
+  },
+  {
+   "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
+   "url": "https://www.clien.net/service/board/park/19309522",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 27,
    "first_seen": 1797454738
   },
   {
@@ -273,15 +255,30 @@
    "murl": null,
    "comments": 52,
    "cat": "모공",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1797454738
+  },
+  {
+   "title": "아시아나 합병의 결말은 당연히..",
+   "url": "https://www.clien.net/service/board/park/19309440",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797457193
+  },
+  {
+   "title": "[8화] 유비로 천하통일하려다 공손찬이 되버렸다.",
+   "url": "https://www.clien.net/service/board/park/19309535",
+   "murl": null,
+   "comments": null,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797457193
   }
  ],
- "checked": "2026-12-16T20:58:59Z",
+ "checked": "2026-12-16T21:39:54Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19307523": 1797195570,
-  "https://www.clien.net/service/board/park/19307518": 1797195570,
-  "https://www.clien.net/service/board/park/19307493": 1797195570,
   "https://www.clien.net/service/board/park/19307555": 1797199737,
   "https://www.clien.net/service/board/park/19307540": 1797199737,
   "https://www.clien.net/service/board/park/19307472": 1797199737,
@@ -557,6 +554,8 @@
   "https://www.clien.net/service/board/park/19309522": 1797454738,
   "https://www.clien.net/service/board/park/19309502": 1797454738,
   "https://www.clien.net/service/board/park/19309496": 1797454738,
-  "https://www.clien.net/service/board/park/19309480": 1797454738
+  "https://www.clien.net/service/board/park/19309480": 1797454738,
+  "https://www.clien.net/service/board/park/19309440": 1797457193,
+  "https://www.clien.net/service/board/park/19309535": 1797457193
  }
 }
