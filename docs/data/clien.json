@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T16:16:54Z",
+ "updated": "2026-12-16T17:03:50Z",
  "items": [
   {
    "title": "클리앙 분위기가 많이 달라진게 아니라...",
@@ -16,22 +16,22 @@
    "first_seen": 1797421315
   },
   {
-   "title": "모두의ai는 쌩돈 날린거에요",
-   "url": "https://www.clien.net/service/board/park/19309186",
-   "murl": null,
-   "comments": 51,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797398499
-  },
-  {
    "title": "23년도의 이재명 대통령님",
    "url": "https://www.clien.net/service/board/park/19309468",
    "murl": null,
-   "comments": 12,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1797432484
+  },
+  {
+   "title": "문재인때 정권교체 된 이유는 이재명이죠;;",
+   "url": "https://www.clien.net/service/board/park/19309412",
+   "murl": null,
+   "comments": 20,
    "cat": "모공",
    "rank": 3,
-   "first_seen": 1797432484
+   "first_seen": 1797425304
   },
   {
    "title": "시국선언 동일인물이 많긴 하네요..",
@@ -43,30 +43,21 @@
    "first_seen": 1797421315
   },
   {
-   "title": "문재인때 정권교체 된 이유는 이재명이죠;;",
-   "url": "https://www.clien.net/service/board/park/19309412",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1797425304
-  },
-  {
    "title": "유시민의 예측은 계속 맞아 떨어지는것 같습니다.",
    "url": "https://www.clien.net/service/board/park/19309433",
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797429198
   },
   {
    "title": "유시민이 걱정하던게 이런 상황이죠",
    "url": "https://www.clien.net/service/board/park/19309420",
    "murl": null,
-   "comments": 41,
+   "comments": 42,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797425304
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797406923
   },
   {
@@ -84,17 +75,26 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797432484
   },
   {
    "title": "뉴재명들과 한준호의 작품 '지지율 20%대' 진입ᆢ레임덕 들어간 것 같네요!",
    "url": "https://www.clien.net/service/board/park/19309429",
    "murl": null,
-   "comments": 14,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797429198
+  },
+  {
+   "title": "김민석 전당대회 당선목적 허위사실 유포 건 윤리심판 안 하나요",
+   "url": "https://www.clien.net/service/board/park/19309505",
+   "murl": null,
+   "comments": 6,
    "cat": "모공",
    "rank": 10,
-   "first_seen": 1797429198
+   "first_seen": 1797435494
   },
   {
    "title": "올해 모두의 공원 정치 글 월별 추이 분석 (1~11월)",
@@ -133,21 +133,12 @@
    "first_seen": 1797414520
   },
   {
-   "title": "김민석 전당대회 당선목적 허위사실 유포 건 윤리심판 안 하나요",
-   "url": "https://www.clien.net/service/board/park/19309505",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797435494
-  },
-  {
    "title": "노무현은 끝까지 지지했지만 이재명을 지지하지 않는 이유",
    "url": "https://www.clien.net/service/board/park/19309282",
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797411179
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797402046
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797402046
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797432484
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797421315
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797429198
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797425304
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 3,
    "cat": "굴당",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797435494
   },
   {
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1797425304
   },
   {
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 45,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797417996
   },
   {
@@ -237,7 +228,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1797411179
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797432484
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797429198
   },
   {
@@ -264,27 +255,30 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797429198
   },
   {
    "title": "탄핵 찬성 선언하는 용감한 청년들도 있네요",
    "url": "https://www.clien.net/service/board/park/19309388",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797437813
+  },
+  {
+   "title": "20대 시위꾼은 대체 뭐하는 사람일까요",
+   "url": "https://www.clien.net/service/board/park/19309379",
+   "murl": null,
+   "comments": 15,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797437813
+   "first_seen": 1797440629
   }
  ],
- "checked": "2026-12-16T16:16:54Z",
+ "checked": "2026-12-16T17:03:50Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19307502": 1797179309,
-  "https://www.clien.net/service/board/park/19307511": 1797179309,
-  "https://www.clien.net/service/board/park/19307471": 1797179309,
-  "https://www.clien.net/service/board/park/19307451": 1797179309,
-  "https://www.clien.net/service/board/park/19307485": 1797179309,
-  "https://www.clien.net/service/board/park/19307460": 1797179309,
   "https://www.clien.net/service/board/park/19307530": 1797183607,
   "https://www.clien.net/service/board/park/19307371": 1797183607,
   "https://www.clien.net/service/board/park/19307365": 1797183607,
@@ -563,6 +557,7 @@
   "https://www.clien.net/service/board/park/19309452": 1797432484,
   "https://www.clien.net/service/board/park/19309505": 1797435494,
   "https://www.clien.net/service/board/cm_car/19309350": 1797435494,
-  "https://www.clien.net/service/board/park/19309388": 1797437813
+  "https://www.clien.net/service/board/park/19309388": 1797437813,
+  "https://www.clien.net/service/board/park/19309379": 1797440629
  }
 }
