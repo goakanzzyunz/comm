@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T11:41:55Z",
+ "updated": "2026-12-16T12:48:25Z",
  "items": [
   {
    "title": "모두의ai는 쌩돈 날린거에요",
@@ -16,22 +16,31 @@
    "first_seen": 1797398499
   },
   {
-   "title": "이재명 대통령 되기 전까지 밭 많이 가셨죠?",
-   "url": "https://www.clien.net/service/board/park/19308963",
-   "murl": null,
-   "comments": 36,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797379921
-  },
-  {
    "title": "클리앙 분위기가 많이 달라진게 아니라...",
    "url": "https://www.clien.net/service/board/park/19309389",
    "murl": null,
-   "comments": 18,
+   "comments": 23,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1797421315
+  },
+  {
+   "title": "시국선언 동일인물이 많긴 하네요..",
+   "url": "https://www.clien.net/service/board/park/19309381",
+   "murl": null,
+   "comments": 27,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1797421315
+  },
+  {
+   "title": "이재명 대통령을 지지하는 이유를 밝힙니다.",
+   "url": "https://www.clien.net/service/board/park/19309261",
+   "murl": null,
+   "comments": 47,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1797406923
   },
   {
    "title": "이재명대통령 지지율 깍아먹는 뉴이재명분들..",
@@ -39,17 +48,8 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797394967
-  },
-  {
-   "title": "이재명 대통령을 지지하는 이유를 밝힙니다.",
-   "url": "https://www.clien.net/service/board/park/19309261",
-   "murl": null,
-   "comments": 44,
-   "cat": "모공",
    "rank": 5,
-   "first_seen": 1797406923
+   "first_seen": 1797394967
   },
   {
    "title": "한준호 행안부 장관 임명 과정은 이재명 대통령이 국정을 개인 사유화 했다고 볼수도",
@@ -70,22 +70,13 @@
    "first_seen": 1797391318
   },
   {
-   "title": "시국선언 동일인물이 많긴 하네요..",
-   "url": "https://www.clien.net/service/board/park/19309381",
+   "title": "문재인때 정권교체 된 이유는 이재명이죠;;",
+   "url": "https://www.clien.net/service/board/park/19309412",
    "murl": null,
-   "comments": 24,
+   "comments": 17,
    "cat": "모공",
    "rank": 8,
-   "first_seen": 1797421315
-  },
-  {
-   "title": "대통령 지지율 20%대 진입ᆢ레임덕으로 가는 것 같네요!",
-   "url": "https://www.clien.net/service/board/park/19308987",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1797384816
+   "first_seen": 1797425304
   },
   {
    "title": "올해 모두의 공원 정치 글 월별 추이 분석 (1~11월)",
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797414520
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797414520
   },
   {
@@ -111,16 +102,16 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797387894
   },
   {
    "title": "젊은 남자들에게 성평등론이 공감받지 못합니다",
    "url": "https://www.clien.net/service/board/park/19309327",
    "murl": null,
-   "comments": 41,
+   "comments": 46,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797414520
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797411179
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797402046
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797402046
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797387894
   },
   {
@@ -165,8 +156,26 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797384816
+  },
+  {
+   "title": "유시민이 걱정하던게 이런 상황이죠",
+   "url": "https://www.clien.net/service/board/park/19309420",
+   "murl": null,
+   "comments": 37,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797425304
+  },
+  {
+   "title": "이번 정권이 유난히 더 욕나오는 이유를 가만히 생각해보니까요",
+   "url": "https://www.clien.net/service/board/park/19309372",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1797425304
   },
   {
    "title": "공소취소가 뭐라고, 모든 정책의 1순위가 되어야 하는지..",
@@ -174,7 +183,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797391318
   },
   {
@@ -183,23 +192,14 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797391318
-  },
-  {
-   "title": "이재명 대통령은 아무 타격이 없어요",
-   "url": "https://www.clien.net/service/board/park/19309006",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
    "rank": 21,
-   "first_seen": 1797384816
+   "first_seen": 1797391318
   },
   {
    "title": "방금 부동산관련 재밌는 비유글을 봤네요",
    "url": "https://www.clien.net/service/board/park/19309286",
    "murl": null,
-   "comments": 18,
+   "comments": 19,
    "cat": "모공",
    "rank": 22,
    "first_seen": 1797411179
@@ -214,13 +214,31 @@
    "first_seen": 1797391318
   },
   {
+   "title": "이재명 정부에서는 전관예우 필요없습니다",
+   "url": "https://www.clien.net/service/board/park/19309374",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797425304
+  },
+  {
    "title": "근데 계엄 없었으면 아직도 윤석열이네요.",
    "url": "https://www.clien.net/service/board/park/19309368",
    "murl": null,
-   "comments": 22,
+   "comments": 28,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797421315
+  },
+  {
+   "title": "이삭토스트, 2340명 알바생 모두에게 쏜다... 총 4680만원 올리브영 상품권 전달",
+   "url": "https://www.clien.net/service/board/park/19309331",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797425304
   },
   {
    "title": "정권 바뀌면 행복하실것 같습니까?",
@@ -228,7 +246,7 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 25,
+   "rank": 27,
    "first_seen": 1797417996
   },
   {
@@ -237,7 +255,7 @@
    "murl": null,
    "comments": 79,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1797402046
   },
   {
@@ -246,7 +264,7 @@
    "murl": null,
    "comments": 98,
    "cat": "모공",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1797398499
   },
   {
@@ -255,32 +273,12 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797391318
-  },
-  {
-   "title": "OECD 38개국중 FSD 도입이 가장 늦는 국가는?",
-   "url": "https://www.clien.net/service/board/cm_car/19309089",
-   "murl": null,
-   "comments": 1,
-   "cat": "굴당",
-   "rank": 29,
-   "first_seen": 1797398499
-  },
-  {
-   "title": "석사 졸업 디펜스 마쳤습니다",
-   "url": "https://www.clien.net/service/board/park/19309016",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797384816
+   "first_seen": 1797391318
   }
  ],
- "checked": "2026-12-16T11:41:55Z",
+ "checked": "2026-12-16T12:48:25Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19307358": 1797163367,
-  "https://www.clien.net/service/board/park/19307345": 1797163367,
   "https://www.clien.net/service/board/park/19307437": 1797169925,
   "https://www.clien.net/service/board/park/19307432": 1797174134,
   "https://www.clien.net/service/board/park/19307459": 1797174134,
@@ -553,6 +551,11 @@
   "https://www.clien.net/service/board/park/19309300": 1797417996,
   "https://www.clien.net/service/board/park/19309389": 1797421315,
   "https://www.clien.net/service/board/park/19309381": 1797421315,
-  "https://www.clien.net/service/board/park/19309368": 1797421315
+  "https://www.clien.net/service/board/park/19309368": 1797421315,
+  "https://www.clien.net/service/board/park/19309412": 1797425304,
+  "https://www.clien.net/service/board/park/19309420": 1797425304,
+  "https://www.clien.net/service/board/park/19309372": 1797425304,
+  "https://www.clien.net/service/board/park/19309374": 1797425304,
+  "https://www.clien.net/service/board/park/19309331": 1797425304
  }
 }
