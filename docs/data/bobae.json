@@ -4,13 +4,13 @@
  "source": "https://www.bobaedream.co.kr/list?code=best",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T17:52:54Z",
+ "updated": "2026-12-16T18:39:11Z",
  "items": [
   {
    "title": "???: 이재명 트럼프 못만날것!!",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055761",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055761",
-   "comments": null,
+   "comments": 1,
    "cat": "정치게시판",
    "rank": 1,
    "first_seen": 1797443572
@@ -19,7 +19,7 @@
    "title": "다시보는 깨대시 신천지 커밍아웃",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055766",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055766",
-   "comments": null,
+   "comments": 1,
    "cat": "정치게시판",
    "rank": 2,
    "first_seen": 1797443572
@@ -28,7 +28,7 @@
    "title": "정청래....",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055765",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055765",
-   "comments": null,
+   "comments": 1,
    "cat": "정치게시판",
    "rank": 3,
    "first_seen": 1797443572
@@ -37,7 +37,7 @@
    "title": "소문이가 직접 밝힌 소문이 친구들 명단",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055751",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055751",
-   "comments": 4,
+   "comments": 5,
    "cat": "유머게시판",
    "rank": 4,
    "first_seen": 1797443572
@@ -91,7 +91,7 @@
    "title": "이 새끼 미쳤나",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055760",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055760",
-   "comments": null,
+   "comments": 1,
    "cat": "정치게시판",
    "rank": 10,
    "first_seen": 1797443572
@@ -115,12 +115,21 @@
    "first_seen": 1797443572
   },
   {
+   "title": "■ 선 넘지 말라고! 작심발언한 이동형",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055767",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055767",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 13,
+   "first_seen": 1797446350
+  },
+  {
    "title": "한미 정상회담이 안될거야",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055739",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055739",
    "comments": 4,
    "cat": "유머게시판",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1797432481
   },
   {
@@ -129,35 +138,35 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055762",
    "comments": 1,
    "cat": "정치게시판",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1797443572
   },
   {
    "title": "오늘 김완기자 말은 이거야",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055756",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055756",
-   "comments": null,
+   "comments": 1,
    "cat": "정치게시판",
-   "rank": 15,
-   "first_seen": 1797443572
-  },
-  {
-   "title": "이젠 정보력도 없는 김어준",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055734",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055734",
-   "comments": 9,
-   "cat": "유머게시판",
    "rank": 16,
-   "first_seen": 1797432481
+   "first_seen": 1797443572
   },
   {
    "title": "행안부장관 자연스레 교체된 이유 이것도 있네",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055757",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055757",
-   "comments": 1,
+   "comments": 2,
    "cat": "정치게시판",
    "rank": 17,
    "first_seen": 1797443572
+  },
+  {
+   "title": "조상호: 영부인 명품 가짜 뉴스? 응~ 다 법적 조치할 거야(쇼츠)",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055770",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055770",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 18,
+   "first_seen": 1797446350
   },
   {
    "title": "이재명 비판하면 불편한 시선으로 보는 사람들에게",
@@ -165,17 +174,26 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055735",
    "comments": 12,
    "cat": "유머게시판",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1797432481
   },
   {
    "title": "반명 병신새끼들은 진짜 사리분별이 안되나?",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055732",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055732",
-   "comments": 5,
+   "comments": 6,
    "cat": "유머게시판",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797432481
+  },
+  {
+   "title": "유명 개그맨의 과거 불륜 사실을 폭로합니다",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055769",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055769",
+   "comments": 25,
+   "cat": "신유머/이..",
+   "rank": 21,
+   "first_seen": 1797446350
   },
   {
    "title": "유게 상주 븅신들 보세요^^",
@@ -183,16 +201,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055727",
    "comments": 14,
    "cat": "유머게시판",
-   "rank": 20,
-   "first_seen": 1797429194
-  },
-  {
-   "title": "한결같네 털래반 앞잡이",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055730",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055730",
-   "comments": 9,
-   "cat": "유머게시판",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797429194
   },
   {
@@ -201,7 +210,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055723",
    "comments": null,
    "cat": "유머게시판",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797425300
   },
   {
@@ -210,7 +219,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055724",
    "comments": 2,
    "cat": "유머게시판",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797425300
   },
   {
@@ -219,7 +228,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055736",
    "comments": 2,
    "cat": "유머게시판",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797432481
   },
   {
@@ -228,7 +237,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055725",
    "comments": 6,
    "cat": "유머게시판",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1797429194
   },
   {
@@ -237,16 +246,16 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055722",
    "comments": 5,
    "cat": "유머게시판",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1797425300
   },
   {
    "title": "정청래 이 미친새끼 와..",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055749",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055749",
-   "comments": 1,
+   "comments": 3,
    "cat": "유머게시판",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797443572
   },
   {
@@ -255,7 +264,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055729",
    "comments": 9,
    "cat": "유머게시판",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1797429194
   },
   {
@@ -264,20 +273,11 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055744",
    "comments": 8,
    "cat": "신유머/이..",
-   "rank": 29,
-   "first_seen": 1797437809
-  },
-  {
-   "title": "여우타기 지금 글쓰는거 보면 AI분석이 정확한거 같음",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055711",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055711",
-   "comments": 3,
-   "cat": "유머게시판",
    "rank": 30,
-   "first_seen": 1797421311
+   "first_seen": 1797437809
   }
  ],
- "checked": "2026-12-16T17:52:54Z",
+ "checked": "2026-12-16T18:39:11Z",
  "seen": {
   "https://www.bobaedream.co.kr/view?code=best&No=1054873": 1797187239,
   "https://www.bobaedream.co.kr/view?code=best&No=1054879": 1797199734,
@@ -800,6 +800,9 @@
   "https://www.bobaedream.co.kr/view?code=best&No=1055762": 1797443572,
   "https://www.bobaedream.co.kr/view?code=best&No=1055756": 1797443572,
   "https://www.bobaedream.co.kr/view?code=best&No=1055757": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055749": 1797443572
+  "https://www.bobaedream.co.kr/view?code=best&No=1055749": 1797443572,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055767": 1797446350,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055770": 1797446350,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055769": 1797446350
  }
 }
