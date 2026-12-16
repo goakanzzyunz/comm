@@ -4,42 +4,60 @@
  "source": "https://www.bobaedream.co.kr/list?code=best",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T14:48:02Z",
+ "updated": "2026-12-16T15:38:13Z",
  "items": [
+  {
+   "title": "민주당아",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055741",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055741",
+   "comments": 4,
+   "cat": "유머게시판",
+   "rank": 1,
+   "first_seen": 1797435491
+  },
+  {
+   "title": "이재명 구조적 다수 만듦",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055740",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055740",
+   "comments": 3,
+   "cat": "유머게시판",
+   "rank": 2,
+   "first_seen": 1797435491
+  },
   {
    "title": "한미 정상회담이 안될거야",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055739",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055739",
-   "comments": null,
+   "comments": 1,
    "cat": "유머게시판",
-   "rank": 1,
+   "rank": 3,
    "first_seen": 1797432481
   },
   {
    "title": "현재 심각하다는 이재명 지지율 상황",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055737",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055737",
-   "comments": 23,
+   "comments": 29,
    "cat": "유머게시판",
-   "rank": 2,
+   "rank": 4,
    "first_seen": 1797432481
   },
   {
    "title": "이젠 정보력도 없는 김어준",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055734",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055734",
-   "comments": 3,
+   "comments": 6,
    "cat": "유머게시판",
-   "rank": 3,
+   "rank": 5,
    "first_seen": 1797432481
   },
   {
    "title": "이재명 비판하면 불편한 시선으로 보는 사람들에게",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055735",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055735",
-   "comments": 7,
+   "comments": 9,
    "cat": "유머게시판",
-   "rank": 4,
+   "rank": 6,
    "first_seen": 1797432481
   },
   {
@@ -48,16 +66,16 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055732",
    "comments": 5,
    "cat": "유머게시판",
-   "rank": 5,
+   "rank": 7,
    "first_seen": 1797432481
   },
   {
    "title": "문조털래유 발작하는거 ㅋㅋㅋㅋ",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055733",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055733",
-   "comments": 4,
+   "comments": 5,
    "cat": "유머게시판",
-   "rank": 6,
+   "rank": 8,
    "first_seen": 1797432481
   },
   {
@@ -66,16 +84,16 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055727",
    "comments": 13,
    "cat": "유머게시판",
-   "rank": 7,
+   "rank": 9,
    "first_seen": 1797429194
   },
   {
    "title": "한결같네 털래반 앞잡이",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055730",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055730",
-   "comments": 8,
+   "comments": 9,
    "cat": "유머게시판",
-   "rank": 8,
+   "rank": 10,
    "first_seen": 1797429194
   },
   {
@@ -84,7 +102,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055723",
    "comments": null,
    "cat": "유머게시판",
-   "rank": 9,
+   "rank": 11,
    "first_seen": 1797425300
   },
   {
@@ -93,7 +111,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055724",
    "comments": 2,
    "cat": "유머게시판",
-   "rank": 10,
+   "rank": 12,
    "first_seen": 1797425300
   },
   {
@@ -102,7 +120,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055736",
    "comments": 2,
    "cat": "유머게시판",
-   "rank": 11,
+   "rank": 13,
    "first_seen": 1797432481
   },
   {
@@ -111,7 +129,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055725",
    "comments": 6,
    "cat": "유머게시판",
-   "rank": 12,
+   "rank": 14,
    "first_seen": 1797429194
   },
   {
@@ -120,7 +138,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055722",
    "comments": 5,
    "cat": "유머게시판",
-   "rank": 13,
+   "rank": 15,
    "first_seen": 1797425300
   },
   {
@@ -129,7 +147,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055729",
    "comments": 7,
    "cat": "유머게시판",
-   "rank": 14,
+   "rank": 16,
    "first_seen": 1797429194
   },
   {
@@ -138,7 +156,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055711",
    "comments": 3,
    "cat": "유머게시판",
-   "rank": 15,
+   "rank": 17,
    "first_seen": 1797421311
   },
   {
@@ -147,16 +165,16 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055726",
    "comments": 11,
    "cat": "유머게시판",
-   "rank": 16,
+   "rank": 18,
    "first_seen": 1797429194
   },
   {
    "title": "지지율 하락은 문조털래유 때문입니다",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055713",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055713",
-   "comments": 8,
+   "comments": 10,
    "cat": "유머게시판",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1797425300
   },
   {
@@ -165,16 +183,16 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055707",
    "comments": 21,
    "cat": "정치게시판",
-   "rank": 18,
+   "rank": 20,
    "first_seen": 1797421311
   },
   {
    "title": "일찍 일어나야 하는 이유",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055717",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055717",
-   "comments": 13,
+   "comments": 15,
    "cat": "신유머/이..",
-   "rank": 19,
+   "rank": 21,
    "first_seen": 1797425300
   },
   {
@@ -183,52 +201,52 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055720",
    "comments": 16,
    "cat": "신유머/이..",
-   "rank": 20,
+   "rank": 22,
    "first_seen": 1797425300
   },
   {
    "title": "다음 총선 민주당 180석 어쩌고 예상보다",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055688",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055688",
-   "comments": 48,
+   "comments": 51,
    "cat": "유머게시판",
-   "rank": 21,
+   "rank": 23,
    "first_seen": 1797417992
   },
   {
    "title": "이상민 추가 입장, 이혜영은 증거를 내놔라",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055706",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055706",
-   "comments": 28,
+   "comments": 29,
    "cat": "신유머/이..",
-   "rank": 22,
+   "rank": 24,
    "first_seen": 1797421311
   },
   {
    "title": "세계 각국 범죄자들이 감옥에서 먹는 실제 식단",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055721",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055721",
-   "comments": 12,
+   "comments": 13,
    "cat": "신유머/이..",
-   "rank": 23,
+   "rank": 25,
    "first_seen": 1797425300
   },
   {
    "title": "택배차량 출입 금지한 아파트의 최후",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055708",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055708",
-   "comments": 38,
+   "comments": 44,
    "cat": "신유머/이..",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1797421311
   },
   {
    "title": "투표권 생겼을때부터 민주당 지지자였는데",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1055650",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055650",
-   "comments": 36,
+   "comments": 37,
    "cat": "유머게시판",
-   "rank": 25,
+   "rank": 27,
    "first_seen": 1797417992
   },
   {
@@ -237,7 +255,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055719",
    "comments": 8,
    "cat": "신유머/이..",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1797425300
   },
   {
@@ -246,7 +264,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055716",
    "comments": 7,
    "cat": "신유머/이..",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1797425300
   },
   {
@@ -255,34 +273,12 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055696",
    "comments": 11,
    "cat": "유머게시판",
-   "rank": 28,
-   "first_seen": 1797417992
-  },
-  {
-   "title": "여권사진 잘찍어주는 가게",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055700",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055700",
-   "comments": 22,
-   "cat": "신유머/이..",
-   "rank": 29,
-   "first_seen": 1797417992
-  },
-  {
-   "title": "윤석열 이재명 두정권이 문재인 탓에 올인한 결과",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1055656",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1055656",
-   "comments": 9,
-   "cat": "유머게시판",
    "rank": 30,
    "first_seen": 1797417992
   }
  ],
- "checked": "2026-12-16T14:48:02Z",
+ "checked": "2026-12-16T15:38:13Z",
  "seen": {
-  "https://www.bobaedream.co.kr/view?code=best&No=1054845": 1797174131,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054846": 1797174131,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054843": 1797174131,
-  "https://www.bobaedream.co.kr/view?code=best&No=1054842": 1797174131,
   "https://www.bobaedream.co.kr/view?code=best&No=1054848": 1797179306,
   "https://www.bobaedream.co.kr/view?code=best&No=1054847": 1797179306,
   "https://www.bobaedream.co.kr/view?code=best&No=1054849": 1797179306,
@@ -808,6 +804,8 @@
   "https://www.bobaedream.co.kr/view?code=best&No=1055735": 1797432481,
   "https://www.bobaedream.co.kr/view?code=best&No=1055732": 1797432481,
   "https://www.bobaedream.co.kr/view?code=best&No=1055733": 1797432481,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055736": 1797432481
+  "https://www.bobaedream.co.kr/view?code=best&No=1055736": 1797432481,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055741": 1797435491,
+  "https://www.bobaedream.co.kr/view?code=best&No=1055740": 1797435491
  }
 }
