@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T22:55:44Z",
+ "updated": "2026-12-16T23:30:09Z",
  "items": [
   {
    "title": "김민석 전당대회 당선목적 허위사실 유포 건 윤리심판 안 하나요",
    "url": "https://www.clien.net/service/board/park/19309505",
    "murl": null,
-   "comments": 8,
+   "comments": 9,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797435494
@@ -91,7 +91,7 @@
    "title": "이런 대통령이 임기를 다 마치면 비극입니다.",
    "url": "https://www.clien.net/service/board/park/19309560",
    "murl": null,
-   "comments": 20,
+   "comments": 26,
    "cat": "모공",
    "rank": 10,
    "first_seen": 1797459542
@@ -106,12 +106,21 @@
    "first_seen": 1797459542
   },
   {
+   "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
+   "url": "https://www.clien.net/service/board/park/19309522",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797454738
+  },
+  {
    "title": "이낙연,윤석열,이재명ᆢ 결국, 유시민 작가님이 옳았네요!",
    "url": "https://www.clien.net/service/board/park/19309452",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1797432484
   },
   {
@@ -120,34 +129,16 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797429198
-  },
-  {
-   "title": "금융기관들 왜 지방이전하는지 솔직히 의문입니다",
-   "url": "https://www.clien.net/service/board/park/19309393",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
    "rank": 14,
    "first_seen": 1797429198
-  },
-  {
-   "title": "검찰개혁, 부동산개혁, 전작권환수 전부다 문재인 대통령은 손도 못댄거 이재명 대통령",
-   "url": "https://www.clien.net/service/board/park/19309522",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797454738
   },
   {
    "title": "2030을 위해서 4050이 뭘 해줘야 하는건가요?",
    "url": "https://www.clien.net/service/board/park/19309480",
    "murl": null,
-   "comments": 52,
+   "comments": 54,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797454738
   },
   {
@@ -156,8 +147,17 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797429198
+  },
+  {
+   "title": "[8화] 유비로 천하통일하려다 공손찬이 되버렸다.",
+   "url": "https://www.clien.net/service/board/park/19309535",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797457193
   },
   {
    "title": "이동형 작가 근황...",
@@ -196,28 +196,28 @@
    "first_seen": 1797449053
   },
   {
+   "title": "“변호사 3명 꺾고” AI로 소송 이겼다…대형 보험사 상대 1심 승소",
+   "url": "https://www.clien.net/service/board/park/19309566",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797461743
+  },
+  {
    "title": "[9화] 유비로 천하통일하려다 공손찬이 되버렸다.",
    "url": "https://www.clien.net/service/board/park/19309536",
    "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797459542
-  },
-  {
-   "title": "[8화] 유비로 천하통일하려다 공손찬이 되버렸다.",
-   "url": "https://www.clien.net/service/board/park/19309535",
-   "murl": null,
-   "comments": null,
+   "comments": 4,
    "cat": "모공",
    "rank": 23,
-   "first_seen": 1797457193
+   "first_seen": 1797459542
   },
   {
    "title": "아시아나 합병의 결말은 당연히..",
    "url": "https://www.clien.net/service/board/park/19309440",
    "murl": null,
-   "comments": 15,
+   "comments": 16,
    "cat": "모공",
    "rank": 24,
    "first_seen": 1797457193
@@ -241,48 +241,44 @@
    "first_seen": 1797461743
   },
   {
+   "title": "[7화] 유비로 천하통일하려다 공손찬이 되버렸다.",
+   "url": "https://www.clien.net/service/board/park/19309534",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797463808
+  },
+  {
+   "title": "자동차 앞 와이퍼 가는데 20분 걸렸습니다",
+   "url": "https://www.clien.net/service/board/park/19309574",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797463808
+  },
+  {
+   "title": "이재명 대통령의 쇼쇼쇼",
+   "url": "https://www.clien.net/service/board/park/19309564",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797463808
+  },
+  {
    "title": "대통령된 후 지지율 따위는 개나 줘버리는 심리는 뭘까요?",
    "url": "https://www.clien.net/service/board/park/19309553",
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797461743
-  },
-  {
-   "title": "뉴재명들은 이재명의 팬일까요 안티일까요?",
-   "url": "https://www.clien.net/service/board/park/19309413",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797461743
-  },
-  {
-   "title": "아시아나 마지막 비행기 방금 출발했네요...",
-   "url": "https://www.clien.net/service/board/park/19309401",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797461743
-  },
-  {
-   "title": "“변호사 3명 꺾고” AI로 소송 이겼다…대형 보험사 상대 1심 승소",
-   "url": "https://www.clien.net/service/board/park/19309566",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
    "rank": 30,
    "first_seen": 1797461743
   }
  ],
- "checked": "2026-12-16T22:55:44Z",
+ "checked": "2026-12-16T23:30:09Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19307564": 1797204251,
-  "https://www.clien.net/service/board/park/19307418": 1797204251,
-  "https://www.clien.net/service/board/park/19307560": 1797204251,
-  "https://www.clien.net/service/board/park/19307517": 1797204251,
   "https://www.clien.net/service/board/park/19307625": 1797208957,
   "https://www.clien.net/service/board/park/19307623": 1797208957,
   "https://www.clien.net/service/board/park/19307565": 1797208957,
@@ -560,6 +556,9 @@
   "https://www.clien.net/service/board/park/19309553": 1797461743,
   "https://www.clien.net/service/board/park/19309413": 1797461743,
   "https://www.clien.net/service/board/park/19309401": 1797461743,
-  "https://www.clien.net/service/board/park/19309566": 1797461743
+  "https://www.clien.net/service/board/park/19309566": 1797461743,
+  "https://www.clien.net/service/board/park/19309534": 1797463808,
+  "https://www.clien.net/service/board/park/19309574": 1797463808,
+  "https://www.clien.net/service/board/park/19309564": 1797463808
  }
 }
