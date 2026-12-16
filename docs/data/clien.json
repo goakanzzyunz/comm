@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-16T10:46:36Z",
+ "updated": "2026-12-16T11:41:55Z",
  "items": [
   {
    "title": "모두의ai는 쌩돈 날린거에요",
@@ -25,22 +25,13 @@
    "first_seen": 1797379921
   },
   {
-   "title": "지지율 20% 대 진입의 원인",
-   "url": "https://www.clien.net/service/board/park/19308959",
+   "title": "클리앙 분위기가 많이 달라진게 아니라...",
+   "url": "https://www.clien.net/service/board/park/19309389",
    "murl": null,
-   "comments": 39,
+   "comments": 18,
    "cat": "모공",
    "rank": 3,
-   "first_seen": 1797379921
-  },
-  {
-   "title": "우호층도 등 돌렸다…李대통령 ‘40대 방파제’ 무너져",
-   "url": "https://www.clien.net/service/board/park/19308958",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797379921
+   "first_seen": 1797421315
   },
   {
    "title": "이재명대통령 지지율 깍아먹는 뉴이재명분들..",
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797394967
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797406923
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797394967
   },
   {
@@ -75,8 +66,17 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797391318
+  },
+  {
+   "title": "시국선언 동일인물이 많긴 하네요..",
+   "url": "https://www.clien.net/service/board/park/19309381",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797421315
   },
   {
    "title": "대통령 지지율 20%대 진입ᆢ레임덕으로 가는 것 같네요!",
@@ -88,13 +88,22 @@
    "first_seen": 1797384816
   },
   {
-   "title": "이재명은 민주당내 비명들을 적으로 인식한다네요.",
-   "url": "https://www.clien.net/service/board/park/19308946",
+   "title": "올해 모두의 공원 정치 글 월별 추이 분석 (1~11월)",
+   "url": "https://www.clien.net/service/board/park/19309340",
    "murl": null,
-   "comments": 33,
+   "comments": 9,
    "cat": "모공",
    "rank": 10,
-   "first_seen": 1797379921
+   "first_seen": 1797414520
+  },
+  {
+   "title": "진짜 싸우는줄 알더라...",
+   "url": "https://www.clien.net/service/board/park/19309328",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797414520
   },
   {
    "title": "이쯤 되면 이선생 = 윤어게인 인정해야죠 ㅎㅎ",
@@ -102,34 +111,16 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797387894
-  },
-  {
-   "title": "올해 모두의 공원 정치 글 월별 추이 분석 (1~11월)",
-   "url": "https://www.clien.net/service/board/park/19309340",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
    "rank": 12,
-   "first_seen": 1797414520
-  },
-  {
-   "title": "진짜 싸우는줄 알더라...",
-   "url": "https://www.clien.net/service/board/park/19309328",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797414520
+   "first_seen": 1797387894
   },
   {
    "title": "젊은 남자들에게 성평등론이 공감받지 못합니다",
    "url": "https://www.clien.net/service/board/park/19309327",
    "murl": null,
-   "comments": 40,
+   "comments": 41,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797414520
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797411179
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797402046
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797402046
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797387894
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797384816
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797391318
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797391318
   },
   {
@@ -201,16 +192,16 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797384816
   },
   {
    "title": "방금 부동산관련 재밌는 비유글을 봤네요",
    "url": "https://www.clien.net/service/board/park/19309286",
    "murl": null,
-   "comments": 17,
+   "comments": 18,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797411179
   },
   {
@@ -219,8 +210,26 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1797391318
+  },
+  {
+   "title": "근데 계엄 없었으면 아직도 윤석열이네요.",
+   "url": "https://www.clien.net/service/board/park/19309368",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797421315
+  },
+  {
+   "title": "정권 바뀌면 행복하실것 같습니까?",
+   "url": "https://www.clien.net/service/board/park/19309300",
+   "murl": null,
+   "comments": 44,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797417996
   },
   {
    "title": "극우의 반댓말은 극좌가 아니고요 민주주의 입니다.",
@@ -228,7 +237,7 @@
    "murl": null,
    "comments": 79,
    "cat": "모공",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1797402046
   },
   {
@@ -237,7 +246,7 @@
    "murl": null,
    "comments": 98,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1797398499
   },
   {
@@ -246,7 +255,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797391318
   },
   {
@@ -255,7 +264,7 @@
    "murl": null,
    "comments": 1,
    "cat": "굴당",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1797398499
   },
   {
@@ -264,24 +273,12 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797384816
-  },
-  {
-   "title": "정권 바뀌면 행복하실것 같습니까?",
-   "url": "https://www.clien.net/service/board/park/19309300",
-   "murl": null,
-   "comments": 44,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797417996
+   "first_seen": 1797384816
   }
  ],
- "checked": "2026-12-16T10:46:36Z",
+ "checked": "2026-12-16T11:41:55Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19307319": 1797158922,
-  "https://www.clien.net/service/board/park/19307305": 1797158922,
-  "https://www.clien.net/service/board/park/19307335": 1797158922,
   "https://www.clien.net/service/board/park/19307358": 1797163367,
   "https://www.clien.net/service/board/park/19307345": 1797163367,
   "https://www.clien.net/service/board/park/19307437": 1797169925,
@@ -553,6 +550,9 @@
   "https://www.clien.net/service/board/park/19309340": 1797414520,
   "https://www.clien.net/service/board/park/19309328": 1797414520,
   "https://www.clien.net/service/board/park/19309327": 1797414520,
-  "https://www.clien.net/service/board/park/19309300": 1797417996
+  "https://www.clien.net/service/board/park/19309300": 1797417996,
+  "https://www.clien.net/service/board/park/19309389": 1797421315,
+  "https://www.clien.net/service/board/park/19309381": 1797421315,
+  "https://www.clien.net/service/board/park/19309368": 1797421315
  }
 }
