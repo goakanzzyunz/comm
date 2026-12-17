@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T10:40:44Z",
+ "updated": "2026-12-17T11:34:23Z",
  "items": [
   {
    "title": "김민석은 정말 한심하네요",
@@ -37,7 +37,7 @@
    "title": "이재명은 정말 한심하네요",
    "url": "https://www.clien.net/service/board/park/19309944",
    "murl": null,
-   "comments": 14,
+   "comments": 15,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797500665
@@ -70,12 +70,21 @@
    "first_seen": 1797481429
   },
   {
+   "title": "李대통령 지지율 27.3%…부정 평가 71.1%",
+   "url": "https://www.clien.net/service/board/park/19309941",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797500665
+  },
+  {
    "title": "거짓인생 살아도 '대통령' 되는 나라",
    "url": "https://www.clien.net/service/board/park/19309870",
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1797493362
   },
   {
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 85,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1797481429
   },
   {
@@ -93,17 +102,8 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797474122
-  },
-  {
-   "title": "李대통령 지지율 27.3%…부정 평가 71.1%",
-   "url": "https://www.clien.net/service/board/park/19309941",
-   "murl": null,
-   "comments": 34,
-   "cat": "모공",
    "rank": 11,
-   "first_seen": 1797500665
+   "first_seen": 1797474122
   },
   {
    "title": "민주당이 언제부터 반명 의견이 소중했다고",
@@ -151,12 +151,21 @@
    "first_seen": 1797493362
   },
   {
+   "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
+   "url": "https://www.clien.net/service/board/cm_iphonien/19309823",
+   "murl": null,
+   "comments": null,
+   "cat": "아이폰",
+   "rank": 17,
+   "first_seen": 1797493362
+  },
+  {
    "title": "새벽배송 노동자들은 만족하는데..",
    "url": "https://www.clien.net/service/board/park/19309702",
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1797477665
   },
   {
@@ -165,34 +174,7 @@
    "murl": null,
    "comments": 20,
    "cat": "굴당",
-   "rank": 18,
-   "first_seen": 1797474122
-  },
-  {
-   "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
-   "url": "https://www.clien.net/service/board/cm_iphonien/19309823",
-   "murl": null,
-   "comments": null,
-   "cat": "아이폰",
    "rank": 19,
-   "first_seen": 1797493362
-  },
-  {
-   "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
-   "url": "https://www.clien.net/service/board/park/19309812",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797488590
-  },
-  {
-   "title": "잡담) 선택적 분노 시즌이군요. 유승민",
-   "url": "https://www.clien.net/service/board/park/19309692",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 21,
    "first_seen": 1797474122
   },
   {
@@ -201,8 +183,26 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1797500665
+  },
+  {
+   "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
+   "url": "https://www.clien.net/service/board/park/19309812",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797488590
+  },
+  {
+   "title": "잡담) 선택적 분노 시즌이군요. 유승민",
+   "url": "https://www.clien.net/service/board/park/19309692",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797474122
   },
   {
    "title": "뉴재명들이 망친 민주당 그리고 나라",
@@ -232,12 +232,30 @@
    "first_seen": 1797485078
   },
   {
+   "title": "아반떼 발걸림 이야기가 나와서요…실제로 타봤습니다",
+   "url": "https://www.clien.net/service/board/cm_car/19309733",
+   "murl": null,
+   "comments": 10,
+   "cat": "굴당",
+   "rank": 26,
+   "first_seen": 1797481429
+  },
+  {
+   "title": "지지율로 보면 한준호가 아주 결정적이죠",
+   "url": "https://www.clien.net/service/board/park/19309984",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797507262
+  },
+  {
    "title": "가족이 집주인 근저당으로 집을 파셨네요",
    "url": "https://www.clien.net/service/board/park/19309815",
    "murl": null,
    "comments": 54,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1797493362
   },
   {
@@ -246,26 +264,8 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797485078
-  },
-  {
-   "title": "아반떼 발걸림 이야기가 나와서요…실제로 타봤습니다",
-   "url": "https://www.clien.net/service/board/cm_car/19309733",
-   "murl": null,
-   "comments": 10,
-   "cat": "굴당",
-   "rank": 28,
-   "first_seen": 1797481429
-  },
-  {
-   "title": "정치글을 자제하고 있는 이유",
-   "url": "https://www.clien.net/service/board/park/19309592",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1797466290
+   "first_seen": 1797485078
   },
   {
    "title": "XY센세(이재명)의 한계 원래 그런 질나쁜 사람인겁니다",
@@ -277,7 +277,7 @@
    "first_seen": 1797504044
   }
  ],
- "checked": "2026-12-17T10:40:44Z",
+ "checked": "2026-12-17T11:34:23Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308043": 1797249203,
   "https://www.clien.net/service/board/park/19308127": 1797249203,
@@ -554,6 +554,7 @@
   "https://www.clien.net/service/board/park/19309941": 1797500665,
   "https://www.clien.net/service/board/park/19309932": 1797500665,
   "https://www.clien.net/service/board/park/19309951": 1797500665,
-  "https://www.clien.net/service/board/park/19309968": 1797504044
+  "https://www.clien.net/service/board/park/19309968": 1797504044,
+  "https://www.clien.net/service/board/park/19309984": 1797507262
  }
 }
