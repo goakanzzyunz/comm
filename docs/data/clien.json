@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T17:05:54Z",
+ "updated": "2026-12-17T17:55:14Z",
  "items": [
   {
    "title": "김민석은 정말 한심하네요",
@@ -52,21 +52,12 @@
    "first_seen": 1797517662
   },
   {
-   "title": "자작앱을 올리는 자작공방과 초대장을 올리는 초대장모음 게시판을 신설하였습니다.",
-   "url": "https://www.clien.net/service/board/park/19309807",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797488590
-  },
-  {
    "title": "거짓인생 살아도 '대통령' 되는 나라",
    "url": "https://www.clien.net/service/board/park/19309870",
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797493362
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797500665
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797517662
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": null,
    "cat": "아이폰",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797493362
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797509707
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797500665
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797507262
   },
   {
@@ -129,35 +120,26 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797493362
   },
   {
    "title": "이순채씨 새로운 동영상도 올라왔네요",
    "url": "https://www.clien.net/service/board/park/19310094",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797520981
   },
   {
    "title": "이순채 정말 말도 안 되게 성실하게 살아왔네요",
    "url": "https://www.clien.net/service/board/park/19310068",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797517662
-  },
-  {
-   "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
-   "url": "https://www.clien.net/service/board/park/19309812",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1797488590
   },
   {
    "title": "감사원 “유승민 딸 유담, 정상 심사 땐 1차 탈락”",
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1797513765
   },
   {
@@ -174,7 +156,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1797517662
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1797520981
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1797504044
   },
   {
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1797500665
   },
   {
@@ -210,16 +192,16 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1797497282
   },
   {
    "title": "대통령이 어디까지 양보해야 만족할래요?",
    "url": "https://www.clien.net/service/board/park/19310101",
    "murl": null,
-   "comments": 52,
+   "comments": 53,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1797524357
   },
   {
@@ -228,17 +210,8 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1797520981
-  },
-  {
-   "title": "가족이 집주인 근저당으로 집을 파셨네요",
-   "url": "https://www.clien.net/service/board/park/19309815",
-   "murl": null,
-   "comments": 56,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797493362
   },
   {
    "title": "슬슬 성과 하나둘씩 나오고 있네요^^",
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1797524357
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1797524357
   },
   {
@@ -264,27 +237,48 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1797524357
   },
   {
-   "title": "한미정상회담 트럼프가 안 만나줄거라고 예측했던 의원들",
-   "url": "https://www.clien.net/service/board/park/19310093",
+   "title": "대법원장 탄핵 뿐인가요 검찰개혁 부동산정책",
+   "url": "https://www.clien.net/service/board/park/19310132",
    "murl": null,
-   "comments": 4,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797530114
+  },
+  {
+   "title": "20대 대학생입니다. 대학가는 탄핵 반대가 주류입니다",
+   "url": "https://www.clien.net/service/board/park/19310123",
+   "murl": null,
+   "comments": 67,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797530114
+  },
+  {
+   "title": "육아 한 아빠 vs 안한 아빠",
+   "url": "https://www.clien.net/service/board/park/19310097",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797530114
+  },
+  {
+   "title": "윤석렬 일당 복귀가 멀지 않았습니다.",
+   "url": "https://www.clien.net/service/board/park/19310064",
+   "murl": null,
+   "comments": 14,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797524357
+   "first_seen": 1797530114
   }
  ],
- "checked": "2026-12-17T17:05:54Z",
+ "checked": "2026-12-17T17:55:14Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19308066": 1797269682,
-  "https://www.clien.net/service/board/park/19308205": 1797269682,
-  "https://www.clien.net/service/board/park/19308196": 1797269682,
-  "https://www.clien.net/service/board/park/19308073": 1797269682,
-  "https://www.clien.net/service/board/park/19307920": 1797269682,
-  "https://www.clien.net/service/board/park/19308019": 1797269682,
   "https://www.clien.net/service/board/park/19308000": 1797274761,
   "https://www.clien.net/service/board/park/19308056": 1797274761,
   "https://www.clien.net/service/board/park/19308026": 1797274761,
@@ -559,6 +553,10 @@
   "https://www.clien.net/service/board/park/19310085": 1797524357,
   "https://www.clien.net/service/board/park/19309981": 1797524357,
   "https://www.clien.net/service/board/park/19309958": 1797524357,
-  "https://www.clien.net/service/board/park/19310093": 1797524357
+  "https://www.clien.net/service/board/park/19310093": 1797524357,
+  "https://www.clien.net/service/board/park/19310132": 1797530114,
+  "https://www.clien.net/service/board/park/19310123": 1797530114,
+  "https://www.clien.net/service/board/park/19310097": 1797530114,
+  "https://www.clien.net/service/board/park/19310064": 1797530114
  }
 }
