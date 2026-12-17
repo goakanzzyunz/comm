@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T11:34:23Z",
+ "updated": "2026-12-17T12:15:07Z",
  "items": [
   {
    "title": "김민석은 정말 한심하네요",
@@ -151,40 +151,22 @@
    "first_seen": 1797493362
   },
   {
+   "title": "정청래는 정말 한심하네요",
+   "url": "https://www.clien.net/service/board/park/19309932",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797500665
+  },
+  {
    "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
    "url": "https://www.clien.net/service/board/cm_iphonien/19309823",
    "murl": null,
    "comments": null,
    "cat": "아이폰",
-   "rank": 17,
-   "first_seen": 1797493362
-  },
-  {
-   "title": "새벽배송 노동자들은 만족하는데..",
-   "url": "https://www.clien.net/service/board/park/19309702",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
    "rank": 18,
-   "first_seen": 1797477665
-  },
-  {
-   "title": "아이오닉9 3개월 사용기",
-   "url": "https://www.clien.net/service/board/cm_car/19309685",
-   "murl": null,
-   "comments": 20,
-   "cat": "굴당",
-   "rank": 19,
-   "first_seen": 1797474122
-  },
-  {
-   "title": "정청래는 정말 한심하네요",
-   "url": "https://www.clien.net/service/board/park/19309932",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797500665
+   "first_seen": 1797493362
   },
   {
    "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
@@ -192,8 +174,26 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1797488590
+  },
+  {
+   "title": "새벽배송 노동자들은 만족하는데..",
+   "url": "https://www.clien.net/service/board/park/19309702",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797477665
+  },
+  {
+   "title": "아이오닉9 3개월 사용기",
+   "url": "https://www.clien.net/service/board/cm_car/19309685",
+   "murl": null,
+   "comments": 21,
+   "cat": "굴당",
+   "rank": 21,
+   "first_seen": 1797474122
   },
   {
    "title": "잡담) 선택적 분노 시즌이군요. 유승민",
@@ -205,12 +205,30 @@
    "first_seen": 1797474122
   },
   {
+   "title": "돌아온 서울의 봄, 김오랑 중령",
+   "url": "https://www.clien.net/service/board/park/19310013",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797509707
+  },
+  {
+   "title": "지지율로 보면 한준호가 아주 결정적이죠",
+   "url": "https://www.clien.net/service/board/park/19309984",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797507262
+  },
+  {
    "title": "뉴재명들이 망친 민주당 그리고 나라",
    "url": "https://www.clien.net/service/board/park/19309835",
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 23,
+   "rank": 25,
    "first_seen": 1797497282
   },
   {
@@ -219,7 +237,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1797500665
   },
   {
@@ -228,7 +246,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 25,
+   "rank": 27,
    "first_seen": 1797485078
   },
   {
@@ -237,35 +255,8 @@
    "murl": null,
    "comments": 10,
    "cat": "굴당",
-   "rank": 26,
-   "first_seen": 1797481429
-  },
-  {
-   "title": "지지율로 보면 한준호가 아주 결정적이죠",
-   "url": "https://www.clien.net/service/board/park/19309984",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797507262
-  },
-  {
-   "title": "가족이 집주인 근저당으로 집을 파셨네요",
-   "url": "https://www.clien.net/service/board/park/19309815",
-   "murl": null,
-   "comments": 54,
-   "cat": "모공",
    "rank": 28,
-   "first_seen": 1797493362
-  },
-  {
-   "title": "공장은 멈추고 카페 사장은 라면을 끓인다…반도체 호황은 먼 나라 얘기",
-   "url": "https://www.clien.net/service/board/park/19309762",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797485078
+   "first_seen": 1797481429
   },
   {
    "title": "XY센세(이재명)의 한계 원래 그런 질나쁜 사람인겁니다",
@@ -273,16 +264,21 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1797504044
+  },
+  {
+   "title": "가족이 집주인 근저당으로 집을 파셨네요",
+   "url": "https://www.clien.net/service/board/park/19309815",
+   "murl": null,
+   "comments": 54,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797493362
   }
  ],
- "checked": "2026-12-17T11:34:23Z",
+ "checked": "2026-12-17T12:15:07Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19308043": 1797249203,
-  "https://www.clien.net/service/board/park/19308127": 1797249203,
-  "https://www.clien.net/service/board/park/19308125": 1797249203,
-  "https://www.clien.net/service/board/park/19308123": 1797249203,
   "https://www.clien.net/service/board/park/19308167": 1797256287,
   "https://www.clien.net/service/board/park/19308147": 1797256287,
   "https://www.clien.net/service/board/park/19308141": 1797256287,
@@ -555,6 +551,7 @@
   "https://www.clien.net/service/board/park/19309932": 1797500665,
   "https://www.clien.net/service/board/park/19309951": 1797500665,
   "https://www.clien.net/service/board/park/19309968": 1797504044,
-  "https://www.clien.net/service/board/park/19309984": 1797507262
+  "https://www.clien.net/service/board/park/19309984": 1797507262,
+  "https://www.clien.net/service/board/park/19310013": 1797509707
  }
 }
