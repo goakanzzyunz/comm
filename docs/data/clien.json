@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T17:55:14Z",
+ "updated": "2026-12-17T18:39:18Z",
  "items": [
   {
    "title": "김민석은 정말 한심하네요",
@@ -73,19 +73,10 @@
    "title": "이재명 정부는 정말 오만함의 극치였습니다.",
    "url": "https://www.clien.net/service/board/park/19310053",
    "murl": null,
-   "comments": 13,
+   "comments": 14,
    "cat": "모공",
    "rank": 8,
    "first_seen": 1797517662
-  },
-  {
-   "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
-   "url": "https://www.clien.net/service/board/cm_iphonien/19309823",
-   "murl": null,
-   "comments": null,
-   "cat": "아이폰",
-   "rank": 9,
-   "first_seen": 1797493362
   },
   {
    "title": "돌아온 서울의 봄, 김오랑 중령",
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797509707
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797500665
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797507262
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797493362
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797520981
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797517662
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797513765
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797517662
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797520981
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797504044
   },
   {
@@ -183,25 +174,16 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797500665
-  },
-  {
-   "title": "뉴재명들이 망친 민주당 그리고 나라",
-   "url": "https://www.clien.net/service/board/park/19309835",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797497282
   },
   {
    "title": "대통령이 어디까지 양보해야 만족할래요?",
    "url": "https://www.clien.net/service/board/park/19310101",
    "murl": null,
-   "comments": 53,
+   "comments": 54,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1797524357
   },
   {
@@ -210,8 +192,17 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1797520981
+  },
+  {
+   "title": "대법원장 탄핵 뿐인가요 검찰개혁 부동산정책",
+   "url": "https://www.clien.net/service/board/park/19310132",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797530114
   },
   {
    "title": "슬슬 성과 하나둘씩 나오고 있네요^^",
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1797524357
   },
   {
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797524357
   },
   {
@@ -237,25 +228,16 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1797524357
-  },
-  {
-   "title": "대법원장 탄핵 뿐인가요 검찰개혁 부동산정책",
-   "url": "https://www.clien.net/service/board/park/19310132",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797530114
   },
   {
    "title": "20대 대학생입니다. 대학가는 탄핵 반대가 주류입니다",
    "url": "https://www.clien.net/service/board/park/19310123",
    "murl": null,
-   "comments": 67,
+   "comments": 69,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1797530114
   },
   {
@@ -264,7 +246,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 29,
+   "rank": 27,
    "first_seen": 1797530114
   },
   {
@@ -273,11 +255,29 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1797530114
+  },
+  {
+   "title": "정청래는 정치가 무엇인지 다시 공부하시길",
+   "url": "https://www.clien.net/service/board/park/19310040",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797532757
+  },
+  {
+   "title": "금리 만큼이나 부동산에 결정적인 한방은 무엇이냐면",
+   "url": "https://www.clien.net/service/board/park/19309980",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797532757
   }
  ],
- "checked": "2026-12-17T17:55:14Z",
+ "checked": "2026-12-17T18:39:18Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308000": 1797274761,
   "https://www.clien.net/service/board/park/19308056": 1797274761,
@@ -557,6 +557,8 @@
   "https://www.clien.net/service/board/park/19310132": 1797530114,
   "https://www.clien.net/service/board/park/19310123": 1797530114,
   "https://www.clien.net/service/board/park/19310097": 1797530114,
-  "https://www.clien.net/service/board/park/19310064": 1797530114
+  "https://www.clien.net/service/board/park/19310064": 1797530114,
+  "https://www.clien.net/service/board/park/19310040": 1797532757,
+  "https://www.clien.net/service/board/park/19309980": 1797532757
  }
 }
