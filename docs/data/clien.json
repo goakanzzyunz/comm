@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T12:15:07Z",
+ "updated": "2026-12-17T13:22:45Z",
  "items": [
   {
    "title": "김민석은 정말 한심하네요",
@@ -16,21 +16,12 @@
    "first_seen": 1797500665
   },
   {
-   "title": "요샌 한번에 여러 대학 다니는 학생들이 많은가 보네요",
-   "url": "https://www.clien.net/service/board/park/19309629",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797470754
-  },
-  {
    "title": "이재명과 민주당에게.",
    "url": "https://www.clien.net/service/board/park/19309900",
    "murl": null,
-   "comments": 20,
+   "comments": 21,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797497282
   },
   {
@@ -39,17 +30,8 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797500665
-  },
-  {
-   "title": "혐오에 관하여 ...",
-   "url": "https://www.clien.net/service/board/park/19309666",
-   "murl": null,
-   "comments": 44,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1797470754
   },
   {
    "title": "자작앱을 올리는 자작공방과 초대장을 올리는 초대장모음 게시판을 신설하였습니다.",
@@ -57,7 +39,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 6,
+   "rank": 4,
    "first_seen": 1797488590
   },
   {
@@ -66,7 +48,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 7,
+   "rank": 5,
    "first_seen": 1797481429
   },
   {
@@ -75,7 +57,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 8,
+   "rank": 6,
    "first_seen": 1797500665
   },
   {
@@ -84,7 +66,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 9,
+   "rank": 7,
    "first_seen": 1797493362
   },
   {
@@ -93,7 +75,7 @@
    "murl": null,
    "comments": 85,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1797481429
   },
   {
@@ -102,8 +84,26 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1797474122
+  },
+  {
+   "title": "과거의 이재명이 현재의 이재명에게 전합니다",
+   "url": "https://www.clien.net/service/board/park/19310044",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1797513765
+  },
+  {
+   "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
+   "url": "https://www.clien.net/service/board/cm_iphonien/19309823",
+   "murl": null,
+   "comments": null,
+   "cat": "아이폰",
+   "rank": 11,
+   "first_seen": 1797493362
   },
   {
    "title": "민주당이 언제부터 반명 의견이 소중했다고",
@@ -115,12 +115,21 @@
    "first_seen": 1797485078
   },
   {
+   "title": "정청래는 정말 한심하네요",
+   "url": "https://www.clien.net/service/board/park/19309932",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797500665
+  },
+  {
    "title": "김어준의 건투를 빈다",
    "url": "https://www.clien.net/service/board/park/19309757",
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1797481429
   },
   {
@@ -129,7 +138,7 @@
    "murl": null,
    "comments": 49,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1797481429
   },
   {
@@ -138,7 +147,7 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1797477665
   },
   {
@@ -147,26 +156,17 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 16,
-   "first_seen": 1797493362
-  },
-  {
-   "title": "정청래는 정말 한심하네요",
-   "url": "https://www.clien.net/service/board/park/19309932",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
    "rank": 17,
-   "first_seen": 1797500665
+   "first_seen": 1797493362
   },
   {
-   "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
-   "url": "https://www.clien.net/service/board/cm_iphonien/19309823",
+   "title": "돌아온 서울의 봄, 김오랑 중령",
+   "url": "https://www.clien.net/service/board/park/19310013",
    "murl": null,
-   "comments": null,
-   "cat": "아이폰",
+   "comments": 2,
+   "cat": "모공",
    "rank": 18,
-   "first_seen": 1797493362
+   "first_seen": 1797509707
   },
   {
    "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
@@ -196,31 +196,22 @@
    "first_seen": 1797474122
   },
   {
+   "title": "지지율로 보면 한준호가 아주 결정적이죠",
+   "url": "https://www.clien.net/service/board/park/19309984",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797507262
+  },
+  {
    "title": "잡담) 선택적 분노 시즌이군요. 유승민",
    "url": "https://www.clien.net/service/board/park/19309692",
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797474122
-  },
-  {
-   "title": "돌아온 서울의 봄, 김오랑 중령",
-   "url": "https://www.clien.net/service/board/park/19310013",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
    "rank": 23,
-   "first_seen": 1797509707
-  },
-  {
-   "title": "지지율로 보면 한준호가 아주 결정적이죠",
-   "url": "https://www.clien.net/service/board/park/19309984",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797507262
+   "first_seen": 1797474122
   },
   {
    "title": "뉴재명들이 망친 민주당 그리고 나라",
@@ -228,8 +219,17 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797497282
+  },
+  {
+   "title": "XY센세(이재명)의 한계 원래 그런 질나쁜 사람인겁니다",
+   "url": "https://www.clien.net/service/board/park/19309968",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797504044
   },
   {
    "title": "민주당은 여당이 적성에 잘 맞지 않나 봅니다.",
@@ -259,13 +259,13 @@
    "first_seen": 1797481429
   },
   {
-   "title": "XY센세(이재명)의 한계 원래 그런 질나쁜 사람인겁니다",
-   "url": "https://www.clien.net/service/board/park/19309968",
+   "title": "감사원 “유승민 딸 유담, 정상 심사 땐 1차 탈락”",
+   "url": "https://www.clien.net/service/board/park/19310032",
    "murl": null,
-   "comments": 3,
+   "comments": 5,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1797504044
+   "first_seen": 1797513765
   },
   {
    "title": "가족이 집주인 근저당으로 집을 파셨네요",
@@ -277,7 +277,7 @@
    "first_seen": 1797493362
   }
  ],
- "checked": "2026-12-17T12:15:07Z",
+ "checked": "2026-12-17T13:22:45Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308167": 1797256287,
   "https://www.clien.net/service/board/park/19308147": 1797256287,
@@ -552,6 +552,8 @@
   "https://www.clien.net/service/board/park/19309951": 1797500665,
   "https://www.clien.net/service/board/park/19309968": 1797504044,
   "https://www.clien.net/service/board/park/19309984": 1797507262,
-  "https://www.clien.net/service/board/park/19310013": 1797509707
+  "https://www.clien.net/service/board/park/19310013": 1797509707,
+  "https://www.clien.net/service/board/park/19310044": 1797513765,
+  "https://www.clien.net/service/board/park/19310032": 1797513765
  }
 }
