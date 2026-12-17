@@ -4,31 +4,31 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T02:22:07Z",
+ "updated": "2026-12-17T03:21:11Z",
  "items": [
-  {
-   "title": "고아성은 이정도로 파장 몰고온거 알까",
-   "url": "https://www.instiz.net/pt/7936810",
-   "murl": null,
-   "comments": 161,
-   "cat": null,
-   "rank": 1,
-   "first_seen": 1797429203
-  },
   {
    "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐",
    "url": "https://www.instiz.net/pt/7936784",
    "murl": null,
-   "comments": 150,
+   "comments": 165,
+   "cat": null,
+   "rank": 1,
+   "first_seen": 1797425309
+  },
+  {
+   "title": "고아성은 이정도로 파장 몰고온거 알까",
+   "url": "https://www.instiz.net/pt/7936810",
+   "murl": null,
+   "comments": 171,
    "cat": null,
    "rank": 2,
-   "first_seen": 1797425309
+   "first_seen": 1797429203
   },
   {
    "title": "목 밑으로만 씻는 아내",
    "url": "https://www.instiz.net/pt/7936761",
    "murl": null,
-   "comments": 113,
+   "comments": 129,
    "cat": null,
    "rank": 3,
    "first_seen": 1797421320
@@ -37,7 +37,7 @@
    "title": "월 300 받느니 취준생으로 남겠다는 말이 진짜 멋있는 것 같음",
    "url": "https://www.instiz.net/pt/7936898",
    "murl": null,
-   "comments": 81,
+   "comments": 93,
    "cat": null,
    "rank": 4,
    "first_seen": 1797461748
@@ -46,7 +46,7 @@
    "title": "요즘 학교에서 틀린 글씨를 안잡아준대",
    "url": "https://www.instiz.net/pt/7936777",
    "murl": null,
-   "comments": 86,
+   "comments": 95,
    "cat": null,
    "rank": 5,
    "first_seen": 1797425309
@@ -55,7 +55,7 @@
    "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
    "url": "https://www.instiz.net/pt/7936908",
    "murl": null,
-   "comments": 79,
+   "comments": 85,
    "cat": null,
    "rank": 6,
    "first_seen": 1797459547
@@ -64,79 +64,79 @@
    "title": "정부, 새벽 배송 본격 규제 나선다",
    "url": "https://www.instiz.net/pt/7936960",
    "murl": null,
-   "comments": 178,
+   "comments": 215,
    "cat": null,
    "rank": 7,
+   "first_seen": 1797470759
+  },
+  {
+   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱",
+   "url": "https://www.instiz.net/pt/7936980",
+   "murl": null,
+   "comments": 58,
+   "cat": null,
+   "rank": 8,
+   "first_seen": 1797477670
+  },
+  {
+   "title": "LA에서 85세 한국인 흑인에 맞아서 사망",
+   "url": "https://www.instiz.net/pt/7936941",
+   "murl": null,
+   "comments": 54,
+   "cat": null,
+   "rank": 9,
    "first_seen": 1797470759
   },
   {
    "title": "인스타 인플 돈 엄청 버나봄..직장인 월급 몇배를 게시글 하나에 번다는데",
    "url": "https://www.instiz.net/pt/7936828",
    "murl": null,
-   "comments": 70,
-   "cat": null,
-   "rank": 8,
-   "first_seen": 1797437818
-  },
-  {
-   "title": "배우 송혜교 21~25살 에뛰드 모델 시절",
-   "url": "https://www.instiz.net/pt/7936807",
-   "murl": null,
-   "comments": 66,
-   "cat": null,
-   "rank": 9,
-   "first_seen": 1797443580
-  },
-  {
-   "title": "LA에서 85세 한국인 흑인에 맞아서 사망",
-   "url": "https://www.instiz.net/pt/7936941",
-   "murl": null,
-   "comments": 46,
+   "comments": 71,
    "cat": null,
    "rank": 10,
-   "first_seen": 1797470759
+   "first_seen": 1797437818
   },
   {
    "title": "모두의 ai는 전국민 다마고치가 맞는듯.twt",
    "url": "https://www.instiz.net/pt/7936869",
    "murl": null,
-   "comments": 66,
+   "comments": 69,
    "cat": null,
    "rank": 11,
    "first_seen": 1797463813
   },
   {
-   "title": "이제 더 이상 못 본다는 공항",
-   "url": "https://www.instiz.net/pt/7936812",
+   "title": "배우 송혜교 21~25살 에뛰드 모델 시절",
+   "url": "https://www.instiz.net/pt/7936807",
    "murl": null,
-   "comments": 48,
+   "comments": 68,
    "cat": null,
    "rank": 12,
-   "first_seen": 1797452012
+   "first_seen": 1797443580
   },
   {
    "title": "제미나이 지피티 무료버전이 ai의 전부라고 생각하는 사람들 많은듯",
    "url": "https://www.instiz.net/pt/7936822",
    "murl": null,
-   "comments": 69,
+   "comments": 75,
    "cat": null,
    "rank": 13,
    "first_seen": 1797452012
   },
   {
-   "title": "이상민, 이혜영에 \"가정 못 지킨 건 미안…40억 빚 대납은 사실관계 명확해야\"",
-   "url": "https://www.instiz.net/pt/7936720",
+   "title": "이제 더 이상 못 본다는 공항",
+   "url": "https://www.instiz.net/pt/7936812",
    "murl": null,
-   "comments": 31,
+   "comments": 50,
    "cat": null,
    "rank": 14,
-   "first_seen": 1797418000
+   "first_seen": 1797452012
   },
   {
    "title": "교보문고에 설치된 트리",
    "url": "https://www.instiz.net/pt/7936938",
    "murl": null,
-   "comments": 53,
+   "comments": 59,
    "cat": null,
    "rank": 15,
    "first_seen": 1797474126
@@ -151,7 +151,7 @@
    "first_seen": 1797355584
   },
   {
-   "title": "이순채식 이름짓기 12.16 05:48 l 조회 96724 l 좋아요 2",
+   "title": "이순채식 이름짓기 12.16 05:48 l 조회 96799 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936592",
    "murl": null,
    "comments": 324,
@@ -160,7 +160,7 @@
    "first_seen": 1797379925
   },
   {
-   "title": "다비치 현장반응 안좋았다는 쭉빵 12.13 12:49 l 조회 136367",
+   "title": "다비치 현장반응 안좋았다는 쭉빵 12.13 12:49 l 조회 136368",
    "url": "https://www.instiz.net/pt/7935540",
    "murl": null,
    "comments": 367,
@@ -178,10 +178,10 @@
    "first_seen": 1797249207
   },
   {
-   "title": "자영업 + 내수시장 박살났다는 대한민국.jpg 12.10 22:11 l 조회 108318 l 좋아요 2",
+   "title": "자영업 + 내수시장 박살났다는 대한민국.jpg 12.10 22:11 l 조회 108320 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7934650",
    "murl": null,
-   "comments": 268,
+   "comments": 269,
    "cat": null,
    "rank": 20,
    "first_seen": 1797249207
@@ -196,7 +196,7 @@
    "first_seen": 1797330220
   },
   {
-   "title": "[속보] 조희대 대법원장 탄핵소추안 국회 통과 12.10 18:19 l 조회 93322 l 좋아요 16",
+   "title": "[속보] 조희대 대법원장 탄핵소추안 국회 통과 12.10 18:19 l 조회 93323 l 좋아요 16",
    "url": "https://www.instiz.net/pt/7934568",
    "murl": null,
    "comments": 559,
@@ -223,7 +223,7 @@
    "first_seen": 1797425309
   },
   {
-   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119802",
+   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119803",
    "url": "https://www.instiz.net/pt/7935898",
    "murl": null,
    "comments": 251,
@@ -232,7 +232,7 @@
    "first_seen": 1797216906
   },
   {
-   "title": "댓글 반응 반반 갈리는 이은지 웨딩드레스 영상 12.12 10:59 l 조회 117103 l 좋아요 5",
+   "title": "댓글 반응 반반 갈리는 이은지 웨딩드레스 영상 12.12 10:59 l 조회 117104 l 좋아요 5",
    "url": "https://www.instiz.net/pt/7935156",
    "murl": null,
    "comments": 220,
@@ -241,7 +241,7 @@
    "first_seen": 1797314682
   },
   {
-   "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG 12.15 13:34 l 조회 109334 l 좋아요 2",
+   "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG 12.15 13:34 l 조회 109337 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936273",
    "murl": null,
    "comments": 208,
@@ -250,7 +250,7 @@
    "first_seen": 1797314682
   },
   {
-   "title": "코디, 몸매 나잇살 논란속에 직접 인스타 올린 김태희 12.13 18:49 l 조회 127845 l 좋아요 3",
+   "title": "코디, 몸매 나잇살 논란속에 직접 인스타 올린 김태희 12.13 18:49 l 조회 127847 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7935638",
    "murl": null,
    "comments": 206,
@@ -259,7 +259,7 @@
    "first_seen": 1797425309
   },
   {
-   "title": "김수민 아나운서 인스타 스토리 (고아성 발언) 12.13 11:01 l 조회 112872 l 좋아요 2",
+   "title": "김수민 아나운서 인스타 스토리 (고아성 발언) 12.13 11:01 l 조회 112873 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7935523",
    "murl": null,
    "comments": 197,
@@ -295,7 +295,7 @@
    "first_seen": 1797323177
   },
   {
-   "title": "[속보] 대학가 시국선언 잇따라 발표… 고대·연대·한양대 학생들, '조희대 탄핵' 우려 12.11 11:17 l 조회 102355 l 좋아요 32",
+   "title": "[속보] 대학가 시국선언 잇따라 발표… 고대·연대·한양대 학생들, '조희대 탄핵' 우려 12.11 11:17 l 조회 102356 l 좋아요 32",
    "url": "https://www.instiz.net/pt/7934816",
    "murl": null,
    "comments": 380,
@@ -313,7 +313,7 @@
    "first_seen": 1797402051
   },
   {
-   "title": "SNS에 해명,사과 글 올린 김수민 12.13 20:53 l 조회 120311 l 좋아요 2",
+   "title": "SNS에 해명,사과 글 올린 김수민 12.13 20:53 l 조회 120312 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7935682",
    "murl": null,
    "comments": 202,
@@ -322,10 +322,8 @@
    "first_seen": 1797449057
   }
  ],
- "checked": "2026-12-17T02:22:07Z",
+ "checked": "2026-12-17T03:21:11Z",
  "seen": {
-  "https://www.instiz.net/pt/7935717": 1797216906,
-  "https://www.instiz.net/pt/7935898": 1797216906,
   "https://www.instiz.net/pt/7935907": 1797223782,
   "https://www.instiz.net/pt/7935852": 1797223782,
   "https://www.instiz.net/pt/7935908": 1797223782,
@@ -445,6 +443,7 @@
   "https://www.instiz.net/pt/7936869": 1797463813,
   "https://www.instiz.net/pt/7936960": 1797470759,
   "https://www.instiz.net/pt/7936941": 1797470759,
-  "https://www.instiz.net/pt/7936938": 1797474126
+  "https://www.instiz.net/pt/7936938": 1797474126,
+  "https://www.instiz.net/pt/7936980": 1797477670
  }
 }
