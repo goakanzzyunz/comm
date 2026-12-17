@@ -4,7 +4,7 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T22:15:17Z",
+ "updated": "2026-12-17T22:52:19Z",
  "items": [
   {
    "title": "이번 겨울 장마도 중국이 일부러 일으킨 인공강우라는 사람들",
@@ -19,7 +19,7 @@
    "title": "요즘돌들 음악성 좋은데 왜 돌판은 그사세 되어가는걸까",
    "url": "https://www.instiz.net/pt/7937010",
    "murl": null,
-   "comments": 111,
+   "comments": 114,
    "cat": null,
    "rank": 2,
    "first_seen": 1797493367
@@ -28,7 +28,7 @@
    "title": "이거 경험했으면 금수저임",
    "url": "https://www.instiz.net/pt/7937101",
    "murl": null,
-   "comments": 110,
+   "comments": 113,
    "cat": null,
    "rank": 3,
    "first_seen": 1797507266
@@ -37,7 +37,7 @@
    "title": "슬슬 불편한 여론 생긴다는 베스티 근황",
    "url": "https://www.instiz.net/pt/7937202",
    "murl": null,
-   "comments": 67,
+   "comments": 71,
    "cat": null,
    "rank": 4,
    "first_seen": 1797524362
@@ -46,7 +46,7 @@
    "title": "영포티 금지목록을 본 마흔살 반응.jpg",
    "url": "https://www.instiz.net/pt/7937011",
    "murl": null,
-   "comments": 59,
+   "comments": 60,
    "cat": null,
    "rank": 5,
    "first_seen": 1797493367
@@ -55,7 +55,7 @@
    "title": "벌써 한달전이 된 리트남 사망사건",
    "url": "https://www.instiz.net/pt/7937049",
    "murl": null,
-   "comments": 45,
+   "comments": 46,
    "cat": null,
    "rank": 6,
    "first_seen": 1797500670
@@ -64,7 +64,7 @@
    "title": "문어 도둑 맞아서 빡친 횟집 사장님",
    "url": "https://www.instiz.net/pt/7937135",
    "murl": null,
-   "comments": 56,
+   "comments": 58,
    "cat": null,
    "rank": 7,
    "first_seen": 1797532762
@@ -73,10 +73,19 @@
    "title": "대한항공이 아시아나보다 들어가기 힘들었어??",
    "url": "https://www.instiz.net/pt/7937057",
    "murl": null,
-   "comments": 40,
+   "comments": 42,
    "cat": null,
    "rank": 8,
    "first_seen": 1797500670
+  },
+  {
+   "title": "코로나 이후로 남돌 팬싸 문화 더 호빠처럼 된듯",
+   "url": "https://www.instiz.net/pt/7937203",
+   "murl": null,
+   "comments": 42,
+   "cat": null,
+   "rank": 9,
+   "first_seen": 1797538418
   },
   {
    "title": "AI로 착각하게 되는 최산 파스타 먹방",
@@ -84,50 +93,41 @@
    "murl": null,
    "comments": 37,
    "cat": null,
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1797530118
   },
   {
-   "title": "코로나 이후로 남돌 팬싸 문화 더 호빠처럼 된듯",
-   "url": "https://www.instiz.net/pt/7937203",
+   "title": "육아 해본 사람들은 공감한다는 육덕",
+   "url": "https://www.instiz.net/pt/7937216",
    "murl": null,
-   "comments": 40,
+   "comments": 52,
    "cat": null,
-   "rank": 10,
-   "first_seen": 1797538418
+   "rank": 11,
+   "first_seen": 1797545717
   },
   {
    "title": "남매들은 보면 경악할 연애남매 논란의 장면...jpg",
    "url": "https://www.instiz.net/pt/7937040",
    "murl": null,
-   "comments": 36,
+   "comments": 38,
    "cat": null,
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1797543538
+  },
+  {
+   "title": "웹툰 작가가 30대에게 공부를 멈추라고 한 이유",
+   "url": "https://www.instiz.net/pt/7937226",
+   "murl": null,
+   "comments": 109,
+   "cat": null,
+   "rank": 13,
+   "first_seen": 1797545717
   },
   {
    "title": "41억에 낙찰된 김포 아파트.jpg",
    "url": "https://www.instiz.net/pt/7937147",
    "murl": null,
    "comments": 29,
-   "cat": null,
-   "rank": 12,
-   "first_seen": 1797545717
-  },
-  {
-   "title": "육아 해본 사람들은 공감한다는 육덕",
-   "url": "https://www.instiz.net/pt/7937216",
-   "murl": null,
-   "comments": 42,
-   "cat": null,
-   "rank": 13,
-   "first_seen": 1797545717
-  },
-  {
-   "title": "웹툰 작가가 30대에게 공부를 멈추라고 한 이유",
-   "url": "https://www.instiz.net/pt/7937226",
-   "murl": null,
-   "comments": 99,
    "cat": null,
    "rank": 14,
    "first_seen": 1797545717
@@ -178,7 +178,7 @@
    "first_seen": 1797330220
   },
   {
-   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119836",
+   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119837",
    "url": "https://www.instiz.net/pt/7935898",
    "murl": null,
    "comments": 251,
@@ -187,7 +187,7 @@
    "first_seen": 1797481433
   },
   {
-   "title": "이승기 \"돈 많다고 행복하지 않아” 12.13 19:01 l 조회 101419",
+   "title": "이승기 \"돈 많다고 행복하지 않아” 12.13 19:01 l 조회 101420",
    "url": "https://www.instiz.net/pt/7935646",
    "murl": null,
    "comments": 230,
@@ -196,7 +196,7 @@
    "first_seen": 1797425309
   },
   {
-   "title": "댓글 반응 반반 갈리는 이은지 웨딩드레스 영상 12.12 10:59 l 조회 117118 l 좋아요 5",
+   "title": "댓글 반응 반반 갈리는 이은지 웨딩드레스 영상 12.12 10:59 l 조회 117120 l 좋아요 5",
    "url": "https://www.instiz.net/pt/7935156",
    "murl": null,
    "comments": 220,
@@ -205,7 +205,7 @@
    "first_seen": 1797314682
   },
   {
-   "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG 12.15 13:34 l 조회 109371 l 좋아요 2",
+   "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG 12.15 13:34 l 조회 109372 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936273",
    "murl": null,
    "comments": 208,
@@ -214,7 +214,7 @@
    "first_seen": 1797314682
   },
   {
-   "title": "코디, 몸매 나잇살 논란속에 직접 인스타 올린 김태희 12.13 18:49 l 조회 127913 l 좋아요 3",
+   "title": "코디, 몸매 나잇살 논란속에 직접 인스타 올린 김태희 12.13 18:49 l 조회 127915 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7935638",
    "murl": null,
    "comments": 206,
@@ -232,7 +232,7 @@
    "first_seen": 1797394972
   },
   {
-   "title": "a20 어린애들 옷 너무노출 심하길래 옷바꿔봤어 어때? 12.13 09:00 l 조회 125937 l 좋아요 3",
+   "title": "a20 어린애들 옷 너무노출 심하길래 옷바꿔봤어 어때? 12.13 09:00 l 조회 125938 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7935500",
    "murl": null,
    "comments": 200,
@@ -241,7 +241,7 @@
    "first_seen": 1797394972
   },
   {
-   "title": "한국에 외국인 갈수록 많아지는 거 너무 싫은데 어캄... 12.15 13:14 l 조회 88674 l 좋아요 1",
+   "title": "한국에 외국인 갈수록 많아지는 거 너무 싫은데 어캄... 12.15 13:14 l 조회 88675 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936271",
    "murl": null,
    "comments": 201,
@@ -250,7 +250,7 @@
    "first_seen": 1797323177
   },
   {
-   "title": "[속보] 대학가 시국선언 잇따라 발표… 고대·연대·한양대 학생들, '조희대 탄핵' 우려 12.11 11:17 l 조회 102367 l 좋아요 32",
+   "title": "[속보] 대학가 시국선언 잇따라 발표… 고대·연대·한양대 학생들, '조희대 탄핵' 우려 12.11 11:17 l 조회 102369 l 좋아요 32",
    "url": "https://www.instiz.net/pt/7934816",
    "murl": null,
    "comments": 380,
@@ -268,7 +268,7 @@
    "first_seen": 1797402051
   },
   {
-   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 117631",
+   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 117636",
    "url": "https://www.instiz.net/pt/7936810",
    "murl": null,
    "comments": 208,
@@ -286,7 +286,7 @@
    "first_seen": 1797449057
   },
   {
-   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 90554 l 좋아요 2",
+   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 90564 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936960",
    "murl": null,
    "comments": 337,
@@ -313,7 +313,7 @@
    "first_seen": 1797425309
   },
   {
-   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱 12.17 10:57 l 조회 86773",
+   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱 12.17 10:57 l 조회 86846",
    "url": "https://www.instiz.net/pt/7936980",
    "murl": null,
    "comments": 167,
@@ -322,7 +322,7 @@
    "first_seen": 1797477670
   }
  ],
- "checked": "2026-12-17T22:15:17Z",
+ "checked": "2026-12-17T22:52:19Z",
  "seen": {
   "https://www.instiz.net/pt/7936144": 1797290240,
   "https://www.instiz.net/pt/7936142": 1797294930,
