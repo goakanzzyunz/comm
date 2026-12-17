@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T16:19:18Z",
+ "updated": "2026-12-17T17:05:54Z",
  "items": [
   {
    "title": "김민석은 정말 한심하네요",
@@ -37,10 +37,19 @@
    "title": "과거의 이재명이 현재의 이재명에게 전합니다",
    "url": "https://www.clien.net/service/board/park/19310044",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797513765
+  },
+  {
+   "title": "[JTBC] '재판 독립' 공식 입장 낸 판사들 - 에 대한 앵커의 한마디",
+   "url": "https://www.clien.net/service/board/park/19310069",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797517662
   },
   {
    "title": "자작앱을 올리는 자작공방과 초대장을 올리는 초대장모음 게시판을 신설하였습니다.",
@@ -48,23 +57,14 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 5,
-   "first_seen": 1797488590
-  },
-  {
-   "title": "[JTBC] '재판 독립' 공식 입장 낸 판사들 - 에 대한 앵커의 한마디",
-   "url": "https://www.clien.net/service/board/park/19310069",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
    "rank": 6,
-   "first_seen": 1797517662
+   "first_seen": 1797488590
   },
   {
    "title": "거짓인생 살아도 '대통령' 되는 나라",
    "url": "https://www.clien.net/service/board/park/19309870",
    "murl": null,
-   "comments": 31,
+   "comments": 32,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1797493362
@@ -82,7 +82,7 @@
    "title": "이재명 정부는 정말 오만함의 극치였습니다.",
    "url": "https://www.clien.net/service/board/park/19310053",
    "murl": null,
-   "comments": 12,
+   "comments": 13,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1797517662
@@ -136,19 +136,10 @@
    "title": "이순채씨 새로운 동영상도 올라왔네요",
    "url": "https://www.clien.net/service/board/park/19310094",
    "murl": null,
-   "comments": 11,
+   "comments": 16,
    "cat": "모공",
    "rank": 15,
    "first_seen": 1797520981
-  },
-  {
-   "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
-   "url": "https://www.clien.net/service/board/park/19309812",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1797488590
   },
   {
    "title": "이순채 정말 말도 안 되게 성실하게 살아왔네요",
@@ -156,8 +147,17 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797517662
+  },
+  {
+   "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
+   "url": "https://www.clien.net/service/board/park/19309812",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797488590
   },
   {
    "title": "감사원 “유승민 딸 유담, 정상 심사 땐 1차 탈락”",
@@ -214,12 +214,21 @@
    "first_seen": 1797497282
   },
   {
+   "title": "대통령이 어디까지 양보해야 만족할래요?",
+   "url": "https://www.clien.net/service/board/park/19310101",
+   "murl": null,
+   "comments": 52,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797524357
+  },
+  {
    "title": "원래 민주당이면 탄핵을 다르게 했을겁니다",
    "url": "https://www.clien.net/service/board/park/19310004",
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797520981
   },
   {
@@ -228,23 +237,14 @@
    "murl": null,
    "comments": 56,
    "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797493362
-  },
-  {
-   "title": "대통령이 어디까지 양보해야 만족할래요?",
-   "url": "https://www.clien.net/service/board/park/19310101",
-   "murl": null,
-   "comments": 47,
-   "cat": "모공",
    "rank": 26,
-   "first_seen": 1797524357
+   "first_seen": 1797493362
   },
   {
    "title": "슬슬 성과 하나둘씩 나오고 있네요^^",
    "url": "https://www.clien.net/service/board/park/19310085",
    "murl": null,
-   "comments": 18,
+   "comments": 19,
    "cat": "모공",
    "rank": 27,
    "first_seen": 1797524357
@@ -262,7 +262,7 @@
    "title": "이제 국민들도 똑똑해져서 돈뿌리기 매표 안통합니다",
    "url": "https://www.clien.net/service/board/park/19309958",
    "murl": null,
-   "comments": 20,
+   "comments": 24,
    "cat": "모공",
    "rank": 29,
    "first_seen": 1797524357
@@ -277,7 +277,7 @@
    "first_seen": 1797524357
   }
  ],
- "checked": "2026-12-17T16:19:18Z",
+ "checked": "2026-12-17T17:05:54Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308066": 1797269682,
   "https://www.clien.net/service/board/park/19308205": 1797269682,
