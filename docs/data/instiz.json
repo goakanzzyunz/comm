@@ -4,24 +4,15 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T19:27:53Z",
+ "updated": "2026-12-17T20:13:38Z",
  "items": [
-  {
-   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱",
-   "url": "https://www.instiz.net/pt/7936980",
-   "murl": null,
-   "comments": 167,
-   "cat": null,
-   "rank": 1,
-   "first_seen": 1797477670
-  },
   {
    "title": "이번 겨울 장마도 중국이 일부러 일으킨 인공강우라는 사람들",
    "url": "https://www.instiz.net/pt/7937018",
    "murl": null,
    "comments": 146,
    "cat": null,
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1797493367
   },
   {
@@ -30,35 +21,44 @@
    "murl": null,
    "comments": 253,
    "cat": null,
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797488595
   },
   {
    "title": "요즘돌들 음악성 좋은데 왜 돌판은 그사세 되어가는걸까",
    "url": "https://www.instiz.net/pt/7937010",
    "murl": null,
-   "comments": 101,
+   "comments": 105,
    "cat": null,
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797493367
   },
   {
    "title": "이거 경험했으면 금수저임",
    "url": "https://www.instiz.net/pt/7937101",
    "murl": null,
-   "comments": 100,
+   "comments": 104,
    "cat": null,
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797507266
   },
   {
    "title": "PD 바뀌고(여→남) 반응 안좋은 곽범 여행 프로그램",
    "url": "https://www.instiz.net/pt/7936996",
    "murl": null,
+   "comments": 67,
+   "cat": null,
+   "rank": 5,
+   "first_seen": 1797485082
+  },
+  {
+   "title": "슬슬 불편한 여론 생긴다는 베스티 근황",
+   "url": "https://www.instiz.net/pt/7937202",
+   "murl": null,
    "comments": 66,
    "cat": null,
    "rank": 6,
-   "first_seen": 1797485082
+   "first_seen": 1797524362
   },
   {
    "title": "영포티 금지목록을 본 마흔살 반응.jpg",
@@ -70,21 +70,12 @@
    "first_seen": 1797493367
   },
   {
-   "title": "슬슬 불편한 여론 생긴다는 베스티 근황",
-   "url": "https://www.instiz.net/pt/7937202",
-   "murl": null,
-   "comments": 63,
-   "cat": null,
-   "rank": 8,
-   "first_seen": 1797524362
-  },
-  {
    "title": "벌써 한달전이 된 리트남 사망사건",
    "url": "https://www.instiz.net/pt/7937049",
    "murl": null,
    "comments": 45,
    "cat": null,
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797500670
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 51,
    "cat": null,
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797500670
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 123,
    "cat": null,
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797493367
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 41,
    "cat": null,
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797493367
   },
   {
@@ -120,16 +111,16 @@
    "murl": null,
    "comments": 39,
    "cat": null,
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797500670
   },
   {
    "title": "문어 도둑 맞아서 빡친 횟집 사장님",
    "url": "https://www.instiz.net/pt/7937135",
    "murl": null,
-   "comments": 46,
+   "comments": 47,
    "cat": null,
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797532762
   },
   {
@@ -138,8 +129,17 @@
    "murl": null,
    "comments": 35,
    "cat": null,
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797530118
+  },
+  {
+   "title": "코로나 이후로 남돌 팬싸 문화 더 호빠처럼 된듯",
+   "url": "https://www.instiz.net/pt/7937203",
+   "murl": null,
+   "comments": 35,
+   "cat": null,
+   "rank": 15,
+   "first_seen": 1797538418
   },
   {
    "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111583",
@@ -205,7 +205,7 @@
    "first_seen": 1797314682
   },
   {
-   "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG 12.15 13:34 l 조회 109368 l 좋아요 2",
+   "title": "💥현재 여론갈리는 이스타항공 새 유니폼..JPG 12.15 13:34 l 조회 109369 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936273",
    "murl": null,
    "comments": 208,
@@ -256,7 +256,7 @@
    "comments": 380,
    "cat": null,
    "rank": 28,
-   "first_seen": 1797274765
+   "first_seen": 1797538418
   },
   {
    "title": "이거 우리집 가난해서 헤어지자는 거 맞지?.jpg 12.13 10:21 l 조회 116385",
@@ -268,7 +268,7 @@
    "first_seen": 1797402051
   },
   {
-   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 117620",
+   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 117621",
    "url": "https://www.instiz.net/pt/7936810",
    "murl": null,
    "comments": 208,
@@ -286,7 +286,7 @@
    "first_seen": 1797449057
   },
   {
-   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 90462 l 좋아요 2",
+   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 90471 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936960",
    "murl": null,
    "comments": 337,
@@ -295,7 +295,7 @@
    "first_seen": 1797470759
   },
   {
-   "title": "이삭토스트, 전국 아르바이트 근무자 2340여 명에 상품권 전달 12.16 08:41 l 조회 99163 l 좋아요 5",
+   "title": "이삭토스트, 전국 아르바이트 근무자 2340여 명에 상품권 전달 12.16 08:41 l 조회 99164 l 좋아요 5",
    "url": "https://www.instiz.net/pt/7936611",
    "murl": null,
    "comments": 165,
@@ -304,7 +304,7 @@
    "first_seen": 1797384821
   },
   {
-   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 77732",
+   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 77733",
    "url": "https://www.instiz.net/pt/7936784",
    "murl": null,
    "comments": 190,
@@ -313,16 +313,16 @@
    "first_seen": 1797425309
   },
   {
-   "title": "도대체 '막내' '여직원'한테 뭘바라는거야? 12.15 15:56 l 조회 101952 l 좋아요 5",
-   "url": "https://www.instiz.net/pt/7936301",
+   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱 12.17 10:57 l 조회 86616",
+   "url": "https://www.instiz.net/pt/7936980",
    "murl": null,
-   "comments": 221,
+   "comments": 167,
    "cat": null,
    "rank": 35,
-   "first_seen": 1797323177
+   "first_seen": 1797477670
   }
  ],
- "checked": "2026-12-17T19:27:53Z",
+ "checked": "2026-12-17T20:13:38Z",
  "seen": {
   "https://www.instiz.net/pt/7936049": 1797279861,
   "https://www.instiz.net/pt/7936111": 1797284592,
@@ -432,6 +432,8 @@
   "https://www.instiz.net/pt/7934488": 1797513769,
   "https://www.instiz.net/pt/7937202": 1797524362,
   "https://www.instiz.net/pt/7937108": 1797530118,
-  "https://www.instiz.net/pt/7937135": 1797532762
+  "https://www.instiz.net/pt/7937135": 1797532762,
+  "https://www.instiz.net/pt/7937203": 1797538418,
+  "https://www.instiz.net/pt/7934816": 1797538418
  }
 }

@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T19:27:49Z",
+ "updated": "2026-12-17T20:13:35Z",
  "items": [
   {
    "title": "김민석은 정말 한심하네요",
@@ -16,21 +16,12 @@
    "first_seen": 1797500665
   },
   {
-   "title": "이재명과 민주당에게.",
-   "url": "https://www.clien.net/service/board/park/19309900",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797497282
-  },
-  {
    "title": "이재명은 정말 한심하네요",
    "url": "https://www.clien.net/service/board/park/19309944",
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797500665
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797513765
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797517662
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797517662
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797500665
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797509707
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797500665
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797507262
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797520981
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797517662
   },
   {
@@ -120,17 +111,26 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797513765
   },
   {
    "title": "대통령이 어디까지 양보해야 만족할래요?",
    "url": "https://www.clien.net/service/board/park/19310101",
    "murl": null,
-   "comments": 54,
+   "comments": 55,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797524357
+  },
+  {
+   "title": "민주당은 여당이 적성에 잘 맞지 않나 봅니다.",
+   "url": "https://www.clien.net/service/board/park/19309951",
+   "murl": null,
+   "comments": 8,
    "cat": "모공",
    "rank": 14,
-   "first_seen": 1797524357
+   "first_seen": 1797500665
   },
   {
    "title": "공명정대한 우리 언론이 풀파워로 쏟아낸 법원장 사의표명 기사..",
@@ -160,13 +160,13 @@
    "first_seen": 1797504044
   },
   {
-   "title": "민주당은 여당이 적성에 잘 맞지 않나 봅니다.",
-   "url": "https://www.clien.net/service/board/park/19309951",
+   "title": "대법원장 탄핵 뿐인가요 검찰개혁 부동산정책",
+   "url": "https://www.clien.net/service/board/park/19310132",
    "murl": null,
-   "comments": 8,
+   "comments": 9,
    "cat": "모공",
    "rank": 18,
-   "first_seen": 1797500665
+   "first_seen": 1797530114
   },
   {
    "title": "원래 민주당이면 탄핵을 다르게 했을겁니다",
@@ -178,21 +178,30 @@
    "first_seen": 1797520981
   },
   {
-   "title": "대법원장 탄핵 뿐인가요 검찰개혁 부동산정책",
-   "url": "https://www.clien.net/service/board/park/19310132",
+   "title": "뭔가 역사의 변곡점을 본 것 같은 기분이네요",
+   "url": "https://www.clien.net/service/board/park/19310146",
    "murl": null,
-   "comments": 9,
+   "comments": 11,
    "cat": "모공",
    "rank": 20,
+   "first_seen": 1797538414
+  },
+  {
+   "title": "20대 대학생입니다. 대학가는 탄핵 반대가 주류입니다",
+   "url": "https://www.clien.net/service/board/park/19310123",
+   "murl": null,
+   "comments": 73,
+   "cat": "모공",
+   "rank": 21,
    "first_seen": 1797530114
   },
   {
    "title": "슬슬 성과 하나둘씩 나오고 있네요^^",
    "url": "https://www.clien.net/service/board/park/19310085",
    "murl": null,
-   "comments": 19,
+   "comments": 20,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797524357
   },
   {
@@ -201,7 +210,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797524357
   },
   {
@@ -210,17 +219,8 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797524357
-  },
-  {
-   "title": "20대 대학생입니다. 대학가는 탄핵 반대가 주류입니다",
-   "url": "https://www.clien.net/service/board/park/19310123",
-   "murl": null,
-   "comments": 72,
-   "cat": "모공",
    "rank": 24,
-   "first_seen": 1797530114
+   "first_seen": 1797524357
   },
   {
    "title": "무조건 깍아 내리기보다 대학생들 분위기를 인정해야죠",
@@ -232,12 +232,30 @@
    "first_seen": 1797535669
   },
   {
+   "title": "사법부 수장의 탄핵은 왜 무게감이 다르다는 건지 모르겠습니다.",
+   "url": "https://www.clien.net/service/board/park/19310129",
+   "murl": null,
+   "comments": 23,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797538414
+  },
+  {
+   "title": "고대 학생총회는 뭔가 코미디네요",
+   "url": "https://www.clien.net/service/board/park/19310128",
+   "murl": null,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797538414
+  },
+  {
    "title": "육아 한 아빠 vs 안한 아빠",
    "url": "https://www.clien.net/service/board/park/19310097",
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1797530114
   },
   {
@@ -246,7 +264,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1797530114
   },
   {
@@ -255,29 +273,11 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797532757
-  },
-  {
-   "title": "금리 만큼이나 부동산에 결정적인 한방은 무엇이냐면",
-   "url": "https://www.clien.net/service/board/park/19309980",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797532757
-  },
-  {
-   "title": "1종대형 면허 합격했습니다!",
-   "url": "https://www.clien.net/service/board/cm_car/19309970",
-   "murl": null,
-   "comments": 10,
-   "cat": "굴당",
    "rank": 30,
-   "first_seen": 1797535669
+   "first_seen": 1797532757
   }
  ],
- "checked": "2026-12-17T19:27:49Z",
+ "checked": "2026-12-17T20:13:35Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308231": 1797279856,
   "https://www.clien.net/service/board/park/19308181": 1797279856,
@@ -553,6 +553,9 @@
   "https://www.clien.net/service/board/park/19310040": 1797532757,
   "https://www.clien.net/service/board/park/19309980": 1797532757,
   "https://www.clien.net/service/board/park/19310134": 1797535669,
-  "https://www.clien.net/service/board/cm_car/19309970": 1797535669
+  "https://www.clien.net/service/board/cm_car/19309970": 1797535669,
+  "https://www.clien.net/service/board/park/19310146": 1797538414,
+  "https://www.clien.net/service/board/park/19310129": 1797538414,
+  "https://www.clien.net/service/board/park/19310128": 1797538414
  }
 }
