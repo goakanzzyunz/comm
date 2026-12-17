@@ -4,13 +4,13 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T07:42:47Z",
+ "updated": "2026-12-17T08:48:07Z",
  "items": [
   {
    "title": "월 300 받느니 취준생으로 남겠다는 말이 진짜 멋있는 것 같음",
    "url": "https://www.instiz.net/pt/7936898",
    "murl": null,
-   "comments": 125,
+   "comments": 127,
    "cat": null,
    "rank": 1,
    "first_seen": 1797461748
@@ -19,7 +19,7 @@
    "title": "블라인드에서 아시아나 조롱하는 대한항공 직원들.jpg",
    "url": "https://www.instiz.net/pt/7936908",
    "murl": null,
-   "comments": 125,
+   "comments": 134,
    "cat": null,
    "rank": 2,
    "first_seen": 1797459547
@@ -28,7 +28,7 @@
    "title": "정부, 새벽 배송 본격 규제 나선다",
    "url": "https://www.instiz.net/pt/7936960",
    "murl": null,
-   "comments": 247,
+   "comments": 251,
    "cat": null,
    "rank": 3,
    "first_seen": 1797470759
@@ -37,7 +37,7 @@
    "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱",
    "url": "https://www.instiz.net/pt/7936980",
    "murl": null,
-   "comments": 97,
+   "comments": 101,
    "cat": null,
    "rank": 4,
    "first_seen": 1797477670
@@ -46,7 +46,7 @@
    "title": "LA에서 85세 한국인 흑인에 맞아서 사망",
    "url": "https://www.instiz.net/pt/7936941",
    "murl": null,
-   "comments": 79,
+   "comments": 85,
    "cat": null,
    "rank": 5,
    "first_seen": 1797470759
@@ -55,10 +55,37 @@
    "title": "모두의 ai는 전국민 다마고치가 맞는듯.twt",
    "url": "https://www.instiz.net/pt/7936869",
    "murl": null,
-   "comments": 91,
+   "comments": 92,
    "cat": null,
    "rank": 6,
    "first_seen": 1797463813
+  },
+  {
+   "title": "이번 겨울 장마도 중국이 일부러 일으킨 인공강우라는 사람들",
+   "url": "https://www.instiz.net/pt/7937018",
+   "murl": null,
+   "comments": 49,
+   "cat": null,
+   "rank": 7,
+   "first_seen": 1797493367
+  },
+  {
+   "title": "과민성 대장 완치하는 법 공유하는 달글",
+   "url": "https://www.instiz.net/pt/7937002",
+   "murl": null,
+   "comments": 84,
+   "cat": null,
+   "rank": 8,
+   "first_seen": 1797488595
+  },
+  {
+   "title": "요즘돌들 음악성 좋은데 왜 돌판은 그사세 되어가는걸까",
+   "url": "https://www.instiz.net/pt/7937010",
+   "murl": null,
+   "comments": 43,
+   "cat": null,
+   "rank": 9,
+   "first_seen": 1797493367
   },
   {
    "title": "교보문고에 설치된 트리",
@@ -66,59 +93,32 @@
    "murl": null,
    "comments": 79,
    "cat": null,
-   "rank": 7,
+   "rank": 10,
    "first_seen": 1797474126
-  },
-  {
-   "title": "이번 겨울 장마도 중국이 일부러 일으킨 인공강우라는 사람들",
-   "url": "https://www.instiz.net/pt/7937018",
-   "murl": null,
-   "comments": 37,
-   "cat": null,
-   "rank": 8,
-   "first_seen": 1797493367
-  },
-  {
-   "title": "과민성 대장 완치하는 법 공유하는 달글",
-   "url": "https://www.instiz.net/pt/7937002",
-   "murl": null,
-   "comments": 71,
-   "cat": null,
-   "rank": 9,
-   "first_seen": 1797488595
   },
   {
    "title": "PD 바뀌고(여→남) 반응 안좋은 곽범 여행 프로그램",
    "url": "https://www.instiz.net/pt/7936996",
    "murl": null,
-   "comments": 42,
+   "comments": 46,
    "cat": null,
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1797485082
   },
   {
    "title": "이사할 때 물건 분실 확실하게 방지하는 법",
    "url": "https://www.instiz.net/pt/7936891",
    "murl": null,
-   "comments": 106,
-   "cat": null,
-   "rank": 11,
-   "first_seen": 1797481433
-  },
-  {
-   "title": "요즘돌들 음악성 좋은데 왜 돌판은 그사세 되어가는걸까",
-   "url": "https://www.instiz.net/pt/7937010",
-   "murl": null,
-   "comments": 35,
+   "comments": 112,
    "cat": null,
    "rank": 12,
-   "first_seen": 1797493367
+   "first_seen": 1797481433
   },
   {
    "title": "영포티 금지목록을 본 마흔살 반응.jpg",
    "url": "https://www.instiz.net/pt/7937011",
    "murl": null,
-   "comments": 30,
+   "comments": 35,
    "cat": null,
    "rank": 13,
    "first_seen": 1797493367
@@ -127,7 +127,7 @@
    "title": "여승무원과 신체 접촉이 많다는 금호아시아나 회장과 미래에셋 뒤풀이",
    "url": "https://www.instiz.net/pt/7937003",
    "murl": null,
-   "comments": 29,
+   "comments": 32,
    "cat": null,
    "rank": 14,
    "first_seen": 1797493367
@@ -136,13 +136,13 @@
    "title": "정형돈이 서프라이즈 배우들 팬미팅을 기획한 이유",
    "url": "https://www.instiz.net/pt/7936990",
    "murl": null,
-   "comments": 57,
+   "comments": 60,
    "cat": null,
    "rank": 15,
    "first_seen": 1797493367
   },
   {
-   "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111565",
+   "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111568",
    "url": "https://www.instiz.net/pt/7935346",
    "murl": null,
    "comments": 356,
@@ -151,7 +151,7 @@
    "first_seen": 1797355584
   },
   {
-   "title": "이순채식 이름짓기 12.16 05:48 l 조회 96883 l 좋아요 2",
+   "title": "이순채식 이름짓기 12.16 05:48 l 조회 96891 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936592",
    "murl": null,
    "comments": 324,
@@ -160,7 +160,7 @@
    "first_seen": 1797379925
   },
   {
-   "title": "다비치 현장반응 안좋았다는 쭉빵 12.13 12:49 l 조회 136429",
+   "title": "다비치 현장반응 안좋았다는 쭉빵 12.13 12:49 l 조회 136432",
    "url": "https://www.instiz.net/pt/7935540",
    "murl": null,
    "comments": 367,
@@ -169,7 +169,7 @@
    "first_seen": 1797402051
   },
   {
-   "title": "면세점에서 설화수 선물세트를 두개 산 여시. 하나는 엄마꺼. 다른 하나는 이모랑 고모 둘중 한명에게 줘야한다면? 12.10 10:34 l 조회 103735",
+   "title": "면세점에서 설화수 선물세트를 두개 산 여시. 하나는 엄마꺼. 다른 하나는 이모랑 고모 둘중 한명에게 줘야한다면? 12.10 10:34 l 조회 103738",
    "url": "https://www.instiz.net/pt/7934466",
    "murl": null,
    "comments": 244,
@@ -178,7 +178,7 @@
    "first_seen": 1797249207
   },
   {
-   "title": "자영업 + 내수시장 박살났다는 대한민국.jpg 12.10 22:11 l 조회 108324 l 좋아요 2",
+   "title": "자영업 + 내수시장 박살났다는 대한민국.jpg 12.10 22:11 l 조회 108327 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7934650",
    "murl": null,
    "comments": 269,
@@ -187,7 +187,7 @@
    "first_seen": 1797249207
   },
   {
-   "title": "김치찌개 고기 이런 스타일이면 안먹는 사람들 은근 많은듯 12.15 16:41 l 조회 102882 l 좋아요 1",
+   "title": "김치찌개 고기 이런 스타일이면 안먹는 사람들 은근 많은듯 12.15 16:41 l 조회 102884 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936311",
    "murl": null,
    "comments": 223,
@@ -223,7 +223,7 @@
    "first_seen": 1797425309
   },
   {
-   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119814",
+   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119815",
    "url": "https://www.instiz.net/pt/7935898",
    "murl": null,
    "comments": 251,
@@ -232,7 +232,7 @@
    "first_seen": 1797481433
   },
   {
-   "title": "댓글 반응 반반 갈리는 이은지 웨딩드레스 영상 12.12 10:59 l 조회 117108 l 좋아요 5",
+   "title": "댓글 반응 반반 갈리는 이은지 웨딩드레스 영상 12.12 10:59 l 조회 117110 l 좋아요 5",
    "url": "https://www.instiz.net/pt/7935156",
    "murl": null,
    "comments": 220,
@@ -250,7 +250,7 @@
    "first_seen": 1797314682
   },
   {
-   "title": "코디, 몸매 나잇살 논란속에 직접 인스타 올린 김태희 12.13 18:49 l 조회 127857 l 좋아요 3",
+   "title": "코디, 몸매 나잇살 논란속에 직접 인스타 올린 김태희 12.13 18:49 l 조회 127858 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7935638",
    "murl": null,
    "comments": 206,
@@ -268,7 +268,7 @@
    "first_seen": 1797394972
   },
   {
-   "title": "a20 어린애들 옷 너무노출 심하길래 옷바꿔봤어 어때? 12.13 09:00 l 조회 125924 l 좋아요 3",
+   "title": "a20 어린애들 옷 너무노출 심하길래 옷바꿔봤어 어때? 12.13 09:00 l 조회 125926 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7935500",
    "murl": null,
    "comments": 200,
@@ -286,7 +286,7 @@
    "first_seen": 1797274765
   },
   {
-   "title": "한국에 외국인 갈수록 많아지는 거 너무 싫은데 어캄... 12.15 13:14 l 조회 88656 l 좋아요 1",
+   "title": "한국에 외국인 갈수록 많아지는 거 너무 싫은데 어캄... 12.15 13:14 l 조회 88657 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936271",
    "murl": null,
    "comments": 201,
@@ -304,7 +304,7 @@
    "first_seen": 1797274765
   },
   {
-   "title": "이거 우리집 가난해서 헤어지자는 거 맞지?.jpg 12.13 10:21 l 조회 116321",
+   "title": "이거 우리집 가난해서 헤어지자는 거 맞지?.jpg 12.13 10:21 l 조회 116325",
    "url": "https://www.instiz.net/pt/7935509",
    "murl": null,
    "comments": 208,
@@ -322,7 +322,7 @@
    "first_seen": 1797449057
   }
  ],
- "checked": "2026-12-17T07:42:47Z",
+ "checked": "2026-12-17T08:48:07Z",
  "seen": {
   "https://www.instiz.net/pt/7935946": 1797241931,
   "https://www.instiz.net/pt/7935974": 1797241931,
