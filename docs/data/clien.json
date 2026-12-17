@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T13:22:45Z",
+ "updated": "2026-12-17T14:27:43Z",
  "items": [
   {
    "title": "김민석은 정말 한심하네요",
@@ -19,7 +19,7 @@
    "title": "이재명과 민주당에게.",
    "url": "https://www.clien.net/service/board/park/19309900",
    "murl": null,
-   "comments": 21,
+   "comments": 22,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1797497282
@@ -34,12 +34,21 @@
    "first_seen": 1797500665
   },
   {
+   "title": "과거의 이재명이 현재의 이재명에게 전합니다",
+   "url": "https://www.clien.net/service/board/park/19310044",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1797513765
+  },
+  {
    "title": "자작앱을 올리는 자작공방과 초대장을 올리는 초대장모음 게시판을 신설하였습니다.",
    "url": "https://www.clien.net/service/board/park/19309807",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 4,
+   "rank": 5,
    "first_seen": 1797488590
   },
   {
@@ -48,7 +57,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1797481429
   },
   {
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797500665
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1797493362
   },
   {
@@ -75,26 +84,8 @@
    "murl": null,
    "comments": 85,
    "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797481429
-  },
-  {
-   "title": "와중에 국회의원 연봉 450만원 인상",
-   "url": "https://www.clien.net/service/board/park/19309688",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
    "rank": 9,
-   "first_seen": 1797474122
-  },
-  {
-   "title": "과거의 이재명이 현재의 이재명에게 전합니다",
-   "url": "https://www.clien.net/service/board/park/19310044",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797513765
+   "first_seen": 1797481429
   },
   {
    "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": null,
    "cat": "아이폰",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797493362
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797485078
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797500665
   },
   {
@@ -129,16 +120,16 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797481429
   },
   {
    "title": "정청래 '조희대 탄핵, 당내 통합 연결고리로 생각'",
    "url": "https://www.clien.net/service/board/park/19309731",
    "murl": null,
-   "comments": 49,
+   "comments": 51,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797481429
   },
   {
@@ -147,8 +138,35 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797477665
+  },
+  {
+   "title": "이재명 정부는 정말 오만함의 극치였습니다.",
+   "url": "https://www.clien.net/service/board/park/19310053",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797517662
+  },
+  {
+   "title": "돌아온 서울의 봄, 김오랑 중령",
+   "url": "https://www.clien.net/service/board/park/19310013",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797509707
+  },
+  {
+   "title": "지지율로 보면 한준호가 아주 결정적이죠",
+   "url": "https://www.clien.net/service/board/park/19309984",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797507262
   },
   {
    "title": "진짜 언론들이 편파보도가 심하네요",
@@ -156,17 +174,8 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1797493362
-  },
-  {
-   "title": "돌아온 서울의 봄, 김오랑 중령",
-   "url": "https://www.clien.net/service/board/park/19310013",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1797509707
   },
   {
    "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
@@ -174,7 +183,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797488590
   },
   {
@@ -183,44 +192,35 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797477665
   },
   {
-   "title": "아이오닉9 3개월 사용기",
-   "url": "https://www.clien.net/service/board/cm_car/19309685",
+   "title": "[JTBC] '재판 독립' 공식 입장 낸 판사들 - 에 대한 앵커의 한마디",
+   "url": "https://www.clien.net/service/board/park/19310069",
    "murl": null,
-   "comments": 21,
-   "cat": "굴당",
-   "rank": 21,
-   "first_seen": 1797474122
-  },
-  {
-   "title": "지지율로 보면 한준호가 아주 결정적이죠",
-   "url": "https://www.clien.net/service/board/park/19309984",
-   "murl": null,
-   "comments": 27,
+   "comments": 5,
    "cat": "모공",
    "rank": 22,
-   "first_seen": 1797507262
+   "first_seen": 1797517662
   },
   {
-   "title": "잡담) 선택적 분노 시즌이군요. 유승민",
-   "url": "https://www.clien.net/service/board/park/19309692",
+   "title": "감사원 “유승민 딸 유담, 정상 심사 땐 1차 탈락”",
+   "url": "https://www.clien.net/service/board/park/19310032",
    "murl": null,
-   "comments": 30,
+   "comments": 6,
    "cat": "모공",
    "rank": 23,
-   "first_seen": 1797474122
+   "first_seen": 1797513765
   },
   {
-   "title": "뉴재명들이 망친 민주당 그리고 나라",
-   "url": "https://www.clien.net/service/board/park/19309835",
+   "title": "아반떼 발걸림 이야기가 나와서요…실제로 타봤습니다",
+   "url": "https://www.clien.net/service/board/cm_car/19309733",
    "murl": null,
-   "comments": 15,
-   "cat": "모공",
+   "comments": 12,
+   "cat": "굴당",
    "rank": 24,
-   "first_seen": 1797497282
+   "first_seen": 1797481429
   },
   {
    "title": "XY센세(이재명)의 한계 원래 그런 질나쁜 사람인겁니다",
@@ -241,48 +241,44 @@
    "first_seen": 1797500665
   },
   {
+   "title": "뉴재명들이 망친 민주당 그리고 나라",
+   "url": "https://www.clien.net/service/board/park/19309835",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797497282
+  },
+  {
    "title": "빅상용 검사 징계사유",
    "url": "https://www.clien.net/service/board/park/19309756",
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797485078
   },
   {
-   "title": "아반떼 발걸림 이야기가 나와서요…실제로 타봤습니다",
-   "url": "https://www.clien.net/service/board/cm_car/19309733",
+   "title": "이순채 정말 말도 안 되게 성실하게 살아왔네요",
+   "url": "https://www.clien.net/service/board/park/19310068",
    "murl": null,
    "comments": 10,
-   "cat": "굴당",
-   "rank": 28,
-   "first_seen": 1797481429
-  },
-  {
-   "title": "감사원 “유승민 딸 유담, 정상 심사 땐 1차 탈락”",
-   "url": "https://www.clien.net/service/board/park/19310032",
-   "murl": null,
-   "comments": 5,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1797513765
+   "first_seen": 1797517662
   },
   {
-   "title": "가족이 집주인 근저당으로 집을 파셨네요",
-   "url": "https://www.clien.net/service/board/park/19309815",
+   "title": "공명정대한 우리 언론이 풀파워로 쏟아낸 법원장 사의표명 기사..",
+   "url": "https://www.clien.net/service/board/park/19310057",
    "murl": null,
-   "comments": 54,
+   "comments": 3,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797493362
+   "first_seen": 1797517662
   }
  ],
- "checked": "2026-12-17T13:22:45Z",
+ "checked": "2026-12-17T14:27:43Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19308167": 1797256287,
-  "https://www.clien.net/service/board/park/19308147": 1797256287,
-  "https://www.clien.net/service/board/park/19308141": 1797256287,
-  "https://www.clien.net/service/board/park/19308076": 1797256287,
   "https://www.clien.net/service/board/park/19308226": 1797263610,
   "https://www.clien.net/service/board/park/19308221": 1797263610,
   "https://www.clien.net/service/board/park/19308218": 1797263610,
@@ -554,6 +550,10 @@
   "https://www.clien.net/service/board/park/19309984": 1797507262,
   "https://www.clien.net/service/board/park/19310013": 1797509707,
   "https://www.clien.net/service/board/park/19310044": 1797513765,
-  "https://www.clien.net/service/board/park/19310032": 1797513765
+  "https://www.clien.net/service/board/park/19310032": 1797513765,
+  "https://www.clien.net/service/board/park/19310053": 1797517662,
+  "https://www.clien.net/service/board/park/19310069": 1797517662,
+  "https://www.clien.net/service/board/park/19310068": 1797517662,
+  "https://www.clien.net/service/board/park/19310057": 1797517662
  }
 }
