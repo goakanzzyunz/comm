@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T08:48:03Z",
+ "updated": "2026-12-17T09:44:26Z",
  "items": [
   {
    "title": "요샌 한번에 여러 대학 다니는 학생들이 많은가 보네요",
@@ -16,12 +16,30 @@
    "first_seen": 1797470754
   },
   {
+   "title": "이재명과 민주당에게.",
+   "url": "https://www.clien.net/service/board/park/19309900",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1797497282
+  },
+  {
+   "title": "김민석은 정말 한심하네요",
+   "url": "https://www.clien.net/service/board/park/19309933",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1797500665
+  },
+  {
    "title": "이런 대통령이 임기를 다 마치면 비극입니다.",
    "url": "https://www.clien.net/service/board/park/19309560",
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 2,
+   "rank": 4,
    "first_seen": 1797459542
   },
   {
@@ -30,17 +48,8 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 3,
+   "rank": 5,
    "first_seen": 1797470754
-  },
-  {
-   "title": "이재명과 민주당에게.",
-   "url": "https://www.clien.net/service/board/park/19309900",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797497282
   },
   {
    "title": "자작앱을 올리는 자작공방과 초대장을 올리는 초대장모음 게시판을 신설하였습니다.",
@@ -48,8 +57,17 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1797488590
+  },
+  {
+   "title": "이재명은 정말 한심하네요",
+   "url": "https://www.clien.net/service/board/park/19309944",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1797500665
   },
   {
    "title": "야간 통행 금지 부활합시다",
@@ -57,7 +75,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 6,
+   "rank": 8,
    "first_seen": 1797481429
   },
   {
@@ -66,53 +84,8 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797474122
-  },
-  {
-   "title": "한준호도 통과 시키는 민주당이 탄핵소추안 31번은 왜 한 거에요?",
-   "url": "https://www.clien.net/service/board/park/19309763",
-   "murl": null,
-   "comments": 85,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797481429
-  },
-  {
-   "title": "이재명 대통령이 일 잘하면 지지율 회복될 것이라는 헛된 꿈을 깨시기 바랍니다.",
-   "url": "https://www.clien.net/service/board/park/19309554",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
    "rank": 9,
-   "first_seen": 1797459542
-  },
-  {
-   "title": "김어준의 건투를 빈다",
-   "url": "https://www.clien.net/service/board/park/19309757",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797481429
-  },
-  {
-   "title": "민주당이 언제부터 반명 의견이 소중했다고",
-   "url": "https://www.clien.net/service/board/park/19309760",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797485078
-  },
-  {
-   "title": "24시 편의점, 해장국집, 유흥가 전부 문 닫아야죠",
-   "url": "https://www.clien.net/service/board/park/19309707",
-   "murl": null,
-   "comments": 32,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797477665
+   "first_seen": 1797474122
   },
   {
    "title": "거짓인생 살아도 '대통령' 되는 나라",
@@ -120,8 +93,44 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 13,
+   "rank": 10,
    "first_seen": 1797493362
+  },
+  {
+   "title": "한준호도 통과 시키는 민주당이 탄핵소추안 31번은 왜 한 거에요?",
+   "url": "https://www.clien.net/service/board/park/19309763",
+   "murl": null,
+   "comments": 85,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797481429
+  },
+  {
+   "title": "李대통령 지지율 27.3%…부정 평가 71.1%",
+   "url": "https://www.clien.net/service/board/park/19309941",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797500665
+  },
+  {
+   "title": "민주당이 언제부터 반명 의견이 소중했다고",
+   "url": "https://www.clien.net/service/board/park/19309760",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797485078
+  },
+  {
+   "title": "김어준의 건투를 빈다",
+   "url": "https://www.clien.net/service/board/park/19309757",
+   "murl": null,
+   "comments": 23,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1797481429
   },
   {
    "title": "정청래 '조희대 탄핵, 당내 통합 연결고리로 생각'",
@@ -129,8 +138,17 @@
    "murl": null,
    "comments": 49,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1797481429
+  },
+  {
+   "title": "24시 편의점, 해장국집, 유흥가 전부 문 닫아야죠",
+   "url": "https://www.clien.net/service/board/park/19309707",
+   "murl": null,
+   "comments": 32,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797477665
   },
   {
    "title": "새벽배송 노동자들은 만족하는데..",
@@ -138,17 +156,8 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 15,
+   "rank": 17,
    "first_seen": 1797477665
-  },
-  {
-   "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
-   "url": "https://www.clien.net/service/board/park/19309812",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1797488590
   },
   {
    "title": "아이오닉9 3개월 사용기",
@@ -156,16 +165,34 @@
    "murl": null,
    "comments": 19,
    "cat": "굴당",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1797474122
   },
   {
    "title": "진짜 언론들이 편파보도가 심하네요",
    "url": "https://www.clien.net/service/board/park/19309868",
    "murl": null,
-   "comments": 18,
+   "comments": 20,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
+   "first_seen": 1797493362
+  },
+  {
+   "title": "야간과 주말에 신고된 글의 '검토대기' 운영 안내",
+   "url": "https://www.clien.net/service/board/park/19309812",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797488590
+  },
+  {
+   "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
+   "url": "https://www.clien.net/service/board/cm_iphonien/19309823",
+   "murl": null,
+   "comments": null,
+   "cat": "아이폰",
+   "rank": 21,
    "first_seen": 1797493362
   },
   {
@@ -174,17 +201,17 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 19,
+   "rank": 22,
    "first_seen": 1797474122
   },
   {
-   "title": "자작앱 소개와 초대장 글은 새 게시판에 올려 주세요",
-   "url": "https://www.clien.net/service/board/cm_iphonien/19309823",
+   "title": "뉴재명들이 망친 민주당 그리고 나라",
+   "url": "https://www.clien.net/service/board/park/19309835",
    "murl": null,
-   "comments": null,
-   "cat": "아이폰",
-   "rank": 20,
-   "first_seen": 1797493362
+   "comments": 13,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797497282
   },
   {
    "title": "이재명 대통령의 쇼쇼쇼",
@@ -192,8 +219,17 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 21,
+   "rank": 24,
    "first_seen": 1797463808
+  },
+  {
+   "title": "정청래는 정말 한심하네요",
+   "url": "https://www.clien.net/service/board/park/19309932",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797500665
   },
   {
    "title": "빅상용 검사 징계사유",
@@ -201,7 +237,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 22,
+   "rank": 26,
    "first_seen": 1797485078
   },
   {
@@ -210,7 +246,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 23,
+   "rank": 27,
    "first_seen": 1797461743
   },
   {
@@ -219,17 +255,17 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 24,
+   "rank": 28,
    "first_seen": 1797466290
   },
   {
-   "title": "뉴재명들이 망친 민주당 그리고 나라",
-   "url": "https://www.clien.net/service/board/park/19309835",
+   "title": "민주당은 여당이 적성에 잘 맞지 않나 봅니다.",
+   "url": "https://www.clien.net/service/board/park/19309951",
    "murl": null,
-   "comments": 13,
+   "comments": 7,
    "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797497282
+   "rank": 29,
+   "first_seen": 1797500665
   },
   {
    "title": "공장은 멈추고 카페 사장은 라면을 끓인다…반도체 호황은 먼 나라 얘기",
@@ -237,47 +273,11 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797485078
-  },
-  {
-   "title": "정치글을 자제하고 있는 이유",
-   "url": "https://www.clien.net/service/board/park/19309592",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797466290
-  },
-  {
-   "title": "가족이 집주인 근저당으로 집을 파셨네요",
-   "url": "https://www.clien.net/service/board/park/19309815",
-   "murl": null,
-   "comments": 54,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797493362
-  },
-  {
-   "title": "차 한쪽 바퀴만 공기압이 서서히 빠지는 증상 후기",
-   "url": "https://www.clien.net/service/board/park/19309813",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797497282
-  },
-  {
-   "title": "아반떼 발걸림 이야기가 나와서요…실제로 타봤습니다",
-   "url": "https://www.clien.net/service/board/cm_car/19309733",
-   "murl": null,
-   "comments": 8,
-   "cat": "굴당",
    "rank": 30,
-   "first_seen": 1797481429
+   "first_seen": 1797485078
   }
  ],
- "checked": "2026-12-17T08:48:03Z",
+ "checked": "2026-12-17T09:44:26Z",
  "seen": {
   "https://www.clien.net/service/board/park/19307989": 1797241926,
   "https://www.clien.net/service/board/park/19307979": 1797241926,
@@ -554,6 +554,11 @@
   "https://www.clien.net/service/board/park/19309815": 1797493362,
   "https://www.clien.net/service/board/park/19309900": 1797497282,
   "https://www.clien.net/service/board/park/19309835": 1797497282,
-  "https://www.clien.net/service/board/park/19309813": 1797497282
+  "https://www.clien.net/service/board/park/19309813": 1797497282,
+  "https://www.clien.net/service/board/park/19309933": 1797500665,
+  "https://www.clien.net/service/board/park/19309944": 1797500665,
+  "https://www.clien.net/service/board/park/19309941": 1797500665,
+  "https://www.clien.net/service/board/park/19309932": 1797500665,
+  "https://www.clien.net/service/board/park/19309951": 1797500665
  }
 }
