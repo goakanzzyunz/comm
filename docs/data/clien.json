@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T21:38:54Z",
+ "updated": "2026-12-17T22:15:13Z",
  "items": [
   {
    "title": "과거의 이재명이 현재의 이재명에게 전합니다",
@@ -55,10 +55,19 @@
    "title": "이순채씨 새로운 동영상도 올라왔네요",
    "url": "https://www.clien.net/service/board/park/19310094",
    "murl": null,
-   "comments": 19,
+   "comments": 18,
    "cat": "모공",
    "rank": 6,
    "first_seen": 1797520981
+  },
+  {
+   "title": "뭔가 역사의 변곡점을 본 것 같은 기분이네요",
+   "url": "https://www.clien.net/service/board/park/19310146",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1797538414
   },
   {
    "title": "이순채 정말 말도 안 되게 성실하게 살아왔네요",
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1797517662
   },
   {
@@ -75,17 +84,8 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797513765
-  },
-  {
-   "title": "뭔가 역사의 변곡점을 본 것 같은 기분이네요",
-   "url": "https://www.clien.net/service/board/park/19310146",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
    "rank": 9,
-   "first_seen": 1797538414
+   "first_seen": 1797513765
   },
   {
    "title": "대통령이 어디까지 양보해야 만족할래요?",
@@ -100,7 +100,7 @@
    "title": "대법원장 탄핵 뿐인가요 검찰개혁 부동산정책",
    "url": "https://www.clien.net/service/board/park/19310132",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1797530114
@@ -124,21 +124,12 @@
    "first_seen": 1797520981
   },
   {
-   "title": "XY센세(이재명)의 한계 원래 그런 질나쁜 사람인겁니다",
-   "url": "https://www.clien.net/service/board/park/19309968",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797504044
-  },
-  {
    "title": "20대 대학생입니다. 대학가는 탄핵 반대가 주류입니다",
    "url": "https://www.clien.net/service/board/park/19310123",
    "murl": null,
    "comments": 73,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797530114
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797520981
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797535669
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797538414
   },
   {
@@ -174,16 +165,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797524357
-  },
-  {
-   "title": "'14살짜리 애를 임신시켰는데 무죄'.조희대 과거 판결..",
-   "url": "https://www.clien.net/service/board/park/19309981",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1797524357
   },
   {
@@ -192,8 +174,17 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1797530114
+  },
+  {
+   "title": "이재명 대통령은 지금 너무 잘 하고 있습니다",
+   "url": "https://www.clien.net/service/board/park/19310152",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797541110
   },
   {
    "title": "20대가 보는 민주당과 국힘당의 스탠스",
@@ -201,25 +192,25 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797543533
   },
   {
    "title": "고대 학생총회는 뭔가 코미디네요",
    "url": "https://www.clien.net/service/board/park/19310128",
    "murl": null,
-   "comments": 29,
+   "comments": 30,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797538414
   },
   {
    "title": "윤석렬 일당 복귀가 멀지 않았습니다.",
    "url": "https://www.clien.net/service/board/park/19310064",
    "murl": null,
-   "comments": 14,
+   "comments": 13,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1797530114
   },
   {
@@ -228,35 +219,8 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797532757
-  },
-  {
-   "title": "금리 만큼이나 부동산에 결정적인 한방은 무엇이냐면",
-   "url": "https://www.clien.net/service/board/park/19309980",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797532757
-  },
-  {
-   "title": "1종대형 면허 합격했습니다!",
-   "url": "https://www.clien.net/service/board/cm_car/19309970",
-   "murl": null,
-   "comments": 10,
-   "cat": "굴당",
-   "rank": 27,
-   "first_seen": 1797535669
-  },
-  {
-   "title": "이재명 대통령은 지금 너무 잘 하고 있습니다",
-   "url": "https://www.clien.net/service/board/park/19310152",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797541110
   },
   {
    "title": "아시아나 사진 챌린지.jpg",
@@ -264,7 +228,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 29,
+   "rank": 25,
    "first_seen": 1797543533
   },
   {
@@ -273,21 +237,48 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 30,
+   "rank": 26,
    "first_seen": 1797543533
+  },
+  {
+   "title": "[박제] 리센느 - omdoctor",
+   "url": "https://www.clien.net/service/board/park/19310020",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797545712
+  },
+  {
+   "title": "왜 대학생들은 유담교수는 조용하고 탄핵되지도 않은 조희대만 시국선언을 할까요..",
+   "url": "https://www.clien.net/service/board/park/19310168",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797545712
+  },
+  {
+   "title": "[속보/C-SPAN] 트럼프 거부권 무력화 최종확정. 상원에서도 98대 1표로 무력화.",
+   "url": "https://www.clien.net/service/board/park/19310151",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797545712
+  },
+  {
+   "title": "김어준은 사과해야할것 같은데 아직 입장 정리가 안됐나보죠?",
+   "url": "https://www.clien.net/service/board/park/19310103",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797545712
   }
  ],
- "checked": "2026-12-17T21:38:54Z",
+ "checked": "2026-12-17T22:15:13Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19308274": 1797284587,
-  "https://www.clien.net/service/board/park/19308121": 1797284587,
-  "https://www.clien.net/service/board/park/19308206": 1797284587,
-  "https://www.clien.net/service/board/park/19308159": 1797284587,
-  "https://www.clien.net/service/board/park/19308300": 1797284587,
-  "https://www.clien.net/service/board/park/19308275": 1797284587,
-  "https://www.clien.net/service/board/park/19308252": 1797284587,
-  "https://www.clien.net/service/board/park/19308241": 1797284587,
-  "https://www.clien.net/service/board/park/19308200": 1797284587,
   "https://www.clien.net/service/board/park/19308337": 1797290235,
   "https://www.clien.net/service/board/park/19308336": 1797290235,
   "https://www.clien.net/service/board/park/19308321": 1797290235,
@@ -551,6 +542,10 @@
   "https://www.clien.net/service/board/park/19310152": 1797541110,
   "https://www.clien.net/service/board/park/19310145": 1797543533,
   "https://www.clien.net/service/board/park/19310049": 1797543533,
-  "https://www.clien.net/service/board/park/19310028": 1797543533
+  "https://www.clien.net/service/board/park/19310028": 1797543533,
+  "https://www.clien.net/service/board/park/19310020": 1797545712,
+  "https://www.clien.net/service/board/park/19310168": 1797545712,
+  "https://www.clien.net/service/board/park/19310151": 1797545712,
+  "https://www.clien.net/service/board/park/19310103": 1797545712
  }
 }
