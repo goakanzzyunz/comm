@@ -2,322 +2,292 @@
  "key": "ruliweb",
  "name": "루리웹",
  "source": "https://bbs.ruliweb.com/best/all/now",
- "ok": false,
- "error": "HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /best/all/now (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7ffb8cb8f050>",
- "updated": "2026-12-17T19:27:44Z",
+ "ok": true,
+ "error": null,
+ "updated": "2026-12-17T20:58:25Z",
  "items": [
   {
-   "title": "인방)아스트라 6.3 진짜 ㅈ땐거 같은데...",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77773218",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77773218",
-   "comments": 62,
+   "title": "게임 개발자들의 공감을 많이 받았다는 Ai에 대한 느낌",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77774887",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77774887",
+   "comments": 57,
    "cat": null,
    "rank": 1,
-   "first_seen": 1797524350
+   "first_seen": 1797541100
   },
   {
-   "title": "아스트라 6.3으로 난리난 유명인들 파묘 근황.mp4",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77773490",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77773490",
-   "comments": 49,
+   "title": "mcu) 확실한건 둠스데이는 망작은 아닌듯",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775094",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775094",
+   "comments": 45,
    "cat": null,
    "rank": 2,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   },
   {
-   "title": "대부분의 사람이 은근히 취향 갈리는 분야",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77773873",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77773873",
-   "comments": 55,
+   "title": "2D를 3D로 만들어주는 Astra 6.3",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77774103",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77774103",
+   "comments": 45,
    "cat": null,
    "rank": 3,
-   "first_seen": 1797517655
+   "first_seen": 1797541100
   },
   {
-   "title": "10억을 벌었습니다.",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738911",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77738911",
+   "title": "베스킨라빈스 이순채",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77737714",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77737714",
    "comments": 4,
    "cat": null,
    "rank": 4,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   },
   {
-   "title": "가챠 암컷 마왕님 피규어가 나오는데",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775319",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775319",
-   "comments": 3,
+   "title": "트릭컬) 럭키비비키디언이 일본판에서는?",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775436",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775436",
+   "comments": 4,
    "cat": null,
    "rank": 5,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   },
   {
-   "title": "일개 하꼬 나라가 세계사에서 중요한 이유",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738922",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77738922",
-   "comments": 2,
+   "title": "마작피카츄 소름돋는거",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775430",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775430",
+   "comments": 10,
    "cat": null,
    "rank": 6,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   },
   {
-   "title": "(수마) 그때도 한 말인거같지만",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738923",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77738923",
-   "comments": 3,
+   "title": "나 잘게...유게이들아..대신 할말이 있어...",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775418",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775418",
+   "comments": 7,
    "cat": null,
    "rank": 7,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   },
   {
-   "title": "마운자로 175~177일차",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775320",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775320",
+   "title": "이사람보다 특이하게 걷는사람 본적 있냐",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77737728",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77737728",
    "comments": 6,
    "cat": null,
    "rank": 8,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   },
   {
-   "title": "연백딸기모찌",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775297",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775297",
-   "comments": 8,
-   "cat": null,
-   "rank": 9,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "'가능한 사랑' 런던 영화 비평가 협회상 5개 부문 노미네이트",
-   "url": "https://bbs.ruliweb.com/best/board/300013/read/3838923",
-   "murl": "https://m.ruliweb.com/best/board/300013/read/3838923",
+   "title": "페그오) 변화 E+ 랭크의 구다오",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77773985",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77773985",
    "comments": null,
    "cat": null,
-   "rank": 10,
-   "first_seen": 1797535663
+   "rank": 9,
+   "first_seen": 1797541100
   },
   {
-   "title": "블루아카)뭐야, 스즈미네?",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738966",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77738966",
+   "title": "실버팰리스) 신데렐라 스킨 보다가 스포 당한 느낌인데..?",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77737753",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77737753",
+   "comments": 9,
+   "cat": null,
+   "rank": 10,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "무직전생) 실피 그렸습니다.",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775439",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775439",
    "comments": 3,
    "cat": null,
    "rank": 11,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   },
   {
-   "title": "팜 술 겜 시발 ㅋㅋ 나도 술마시고 한잔씩 걸치기 컨셉플 해봤는데",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775314",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775314",
-   "comments": 7,
+   "title": "트릭컬) 공식놈들 진짜 피도 눈물도 없냐",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77737884",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77737884",
+   "comments": 2,
    "cat": null,
    "rank": 12,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   },
   {
-   "title": "자동네 두야 고양이별 갔었구나",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775280",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775280",
-   "comments": 2,
-   "cat": null,
-   "rank": 13,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "퇴근한 여자친구를 맞이하는 방법",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738991",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77738991",
-   "comments": 3,
-   "cat": null,
-   "rank": 14,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "'올바른 세 모녀'",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775321",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775321",
-   "comments": 4,
-   "cat": null,
-   "rank": 15,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "선넘으려는 소꿉친구 여사친 어떡하면 좋나요.jpg",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775312",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775312",
-   "comments": 10,
-   "cat": null,
-   "rank": 16,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "투 미 마이 엑스맨",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775307",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775307",
-   "comments": 12,
-   "cat": null,
-   "rank": 17,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "블루아카)의 순수함을 책임진다..!",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77739078",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77739078",
-   "comments": 1,
-   "cat": null,
-   "rank": 18,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "대구 라면집에서 전메뉴 먹방한 쯔양",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77739084",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77739084",
-   "comments": 3,
-   "cat": null,
-   "rank": 19,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "무정자증과 불임의 부모님이 낳아 기른 자식",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77739086",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77739086",
-   "comments": 3,
-   "cat": null,
-   "rank": 20,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "버튜버)동탄 벨즈 뒷태.jpg",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775298",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775298",
-   "comments": 5,
-   "cat": null,
-   "rank": 21,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "MCU) 스포) 솔직히 자신도 놀랐을 것",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77763023",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77763023",
-   "comments": 7,
-   "cat": null,
-   "rank": 22,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "메가박스앱 듄 예매 특이하더라",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775221",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775221",
-   "comments": 4,
-   "cat": null,
-   "rank": 23,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "마비M) 스포X 이번 스토리는 나쁘지 않긴한데",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77772785",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77772785",
-   "comments": 7,
-   "cat": null,
-   "rank": 24,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "테무/아마존에서 구매한 저가 낙하산 테스트",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77774172",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77774172",
-   "comments": 8,
-   "cat": null,
-   "rank": 25,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "대호평 중인 모두의 AI(?)",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77774794",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77774794",
-   "comments": 2,
-   "cat": null,
-   "rank": 26,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "녹십자 대표이사 갑질 폭언",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77759159",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77759159",
+   "title": "쁘띠플래닛) 너 거기서 뭐하니..",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77737889",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77737889",
    "comments": 6,
    "cat": null,
-   "rank": 27,
-   "first_seen": 1797535663
+   "rank": 13,
+   "first_seen": 1797541100
   },
   {
-   "title": "2차 대전 이전 일본 역사 두 짤 요약.jpg",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775294",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775294",
+   "title": "난 머리 염색이 이렇게 하는거 가능한걸 첨 알았어",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77773296",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77773296",
    "comments": 9,
    "cat": null,
-   "rank": 28,
-   "first_seen": 1797535663
+   "rank": 14,
+   "first_seen": 1797541100
   },
   {
-   "title": "은근히 갈린다는 컴퓨터 관련 취향",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775279",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775279",
-   "comments": 35,
-   "cat": null,
-   "rank": 29,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "원신)악마잡으러 출장간 아나스타샤 여왕",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775287",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77775287",
-   "comments": 4,
-   "cat": null,
-   "rank": 30,
-   "first_seen": 1797535663
-  },
-  {
-   "title": "일상에서 찍은 사진을 조심해서 올려야 하는 이유.jpg",
-   "url": "https://bbs.ruliweb.com/best/board/300143/read/77739252",
-   "murl": "https://m.ruliweb.com/best/board/300143/read/77739252",
+   "title": "개쩌는 특전사 검술교관",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77737945",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77737945",
    "comments": 5,
    "cat": null,
+   "rank": 15,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "[스팀] 2026년 스팀 어워드 후보작 공개",
+   "url": "https://bbs.ruliweb.com/best/board/300007/read/2361373",
+   "murl": "https://m.ruliweb.com/best/board/300007/read/2361373",
+   "comments": 2,
+   "cat": null,
+   "rank": 16,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "실버팰리스) 잿더미 신데렐라 -완-",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77773599",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77773599",
+   "comments": null,
+   "cat": null,
+   "rank": 17,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "실버팰리스) 약스포) 메인스 완료 후기",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77774234",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77774234",
+   "comments": 3,
+   "cat": null,
+   "rank": 18,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "인빙) 자기와 꼭닮은 신규 캐릭터를 보고 어리둥절한 버츄얼",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775398",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775398",
+   "comments": 18,
+   "cat": null,
+   "rank": 19,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "MCU) 스포) 지금과 달랐던 어벤져스 둠스데이 3막 초기 각본.jpg",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775419",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775419",
+   "comments": 19,
+   "cat": null,
+   "rank": 20,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "중국사에서 조모시해가 큰 사건이 맞다고 하는 중화권 유튜버",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775416",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775416",
+   "comments": 11,
+   "cat": null,
+   "rank": 21,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "버튜버) 할로윈 미라 모코코",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775386",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775386",
+   "comments": 3,
+   "cat": null,
+   "rank": 22,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "트릭컬) 와! 쌍둥이 크레페!",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77773159",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77773159",
+   "comments": 1,
+   "cat": null,
+   "rank": 23,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "한국인이라니까 동공지진 온 랜덤채팅 mp4",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775410",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775410",
+   "comments": 14,
+   "cat": null,
+   "rank": 24,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "영구와땡칠이 촬영때를 추억하는 김지선",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738195",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77738195",
+   "comments": 6,
+   "cat": null,
+   "rank": 25,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "[굿스마일] 하츠네 미쿠 하오Ver. 스케일 피규어화 결정",
+   "url": "https://bbs.ruliweb.com/best/board/300017/read/2446545",
+   "murl": "https://m.ruliweb.com/best/board/300017/read/2446545",
+   "comments": null,
+   "cat": null,
+   "rank": 26,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "아주르)애들 캐디 잘뽑긴했음",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738231",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77738231",
+   "comments": 2,
+   "cat": null,
+   "rank": 27,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "\"저를 자웅동체라고 불러주시겠어요?\"",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775380",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775380",
+   "comments": 19,
+   "cat": null,
+   "rank": 28,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "죠죠) 6부 더빙보면서 제일 당황했던거",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738313",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77738313",
+   "comments": 2,
+   "cat": null,
+   "rank": 29,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "듄 파트3> 일반관 vs 용아맥 화면비 차이",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77738325",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77738325",
+   "comments": 5,
+   "cat": null,
+   "rank": 30,
+   "first_seen": 1797541100
+  },
+  {
+   "title": "유게 글리젠 뭐임",
+   "url": "https://bbs.ruliweb.com/best/board/300143/read/77775383",
+   "murl": "https://m.ruliweb.com/best/board/300143/read/77775383",
+   "comments": 12,
+   "cat": null,
    "rank": 31,
-   "first_seen": 1797535663
+   "first_seen": 1797541100
   }
  ],
- "checked": "2026-12-17T20:13:29Z",
+ "checked": "2026-12-17T20:58:25Z",
  "seen": {
-  "https://bbs.ruliweb.com/best/board/300143/read/77737808": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77737441": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738938": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300017/read/2446087": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77723990": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738919": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77733473": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77730334": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738891": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300001/read/2368426": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738909": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738882": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738886": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738884": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738871": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738885": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300117/read/30704433": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738876": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738883": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738877": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738873": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77724124": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300064/read/30663087": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738859": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738845": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77737557": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738844": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738862": 1797279851,
-  "https://bbs.ruliweb.com/best/board/185342/read/35765": 1797279851,
-  "https://bbs.ruliweb.com/best/board/300143/read/77738679": 1797279851,
   "https://bbs.ruliweb.com/best/board/300143/read/77738223": 1797284581,
   "https://bbs.ruliweb.com/best/board/300143/read/77738620": 1797284581,
   "https://bbs.ruliweb.com/best/board/300143/read/77738463": 1797284581,
@@ -1986,6 +1956,37 @@
   "https://bbs.ruliweb.com/best/board/300143/read/77775294": 1797535663,
   "https://bbs.ruliweb.com/best/board/300143/read/77775279": 1797535663,
   "https://bbs.ruliweb.com/best/board/300143/read/77775287": 1797535663,
-  "https://bbs.ruliweb.com/best/board/300143/read/77739252": 1797535663
+  "https://bbs.ruliweb.com/best/board/300143/read/77739252": 1797535663,
+  "https://bbs.ruliweb.com/best/board/300143/read/77774887": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775094": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77774103": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77737714": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775436": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775430": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775418": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77737728": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77773985": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77737753": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775439": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77737884": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77737889": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77773296": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77737945": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300007/read/2361373": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77773599": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77774234": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775398": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775419": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775416": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775386": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77773159": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775410": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77738195": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300017/read/2446545": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77738231": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775380": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77738313": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77738325": 1797541100,
+  "https://bbs.ruliweb.com/best/board/300143/read/77775383": 1797541100
  }
 }

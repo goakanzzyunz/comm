@@ -4,24 +4,15 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-17T20:13:35Z",
+ "updated": "2026-12-17T20:58:30Z",
  "items": [
-  {
-   "title": "김민석은 정말 한심하네요",
-   "url": "https://www.clien.net/service/board/park/19309933",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1797500665
-  },
   {
    "title": "이재명은 정말 한심하네요",
    "url": "https://www.clien.net/service/board/park/19309944",
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1797500665
   },
   {
@@ -30,7 +21,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797513765
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797517662
   },
   {
@@ -48,17 +39,8 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797517662
-  },
-  {
-   "title": "李대통령 지지율 27.3%…부정 평가 71.1%",
-   "url": "https://www.clien.net/service/board/park/19309941",
-   "murl": null,
-   "comments": 36,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797500665
   },
   {
    "title": "돌아온 서울의 봄, 김오랑 중령",
@@ -66,17 +48,8 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 7,
+   "rank": 5,
    "first_seen": 1797509707
-  },
-  {
-   "title": "정청래는 정말 한심하네요",
-   "url": "https://www.clien.net/service/board/park/19309932",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797500665
   },
   {
    "title": "지지율로 보면 한준호가 아주 결정적이죠",
@@ -84,7 +57,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 9,
+   "rank": 6,
    "first_seen": 1797507262
   },
   {
@@ -93,7 +66,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 10,
+   "rank": 7,
    "first_seen": 1797520981
   },
   {
@@ -102,7 +75,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 11,
+   "rank": 8,
    "first_seen": 1797517662
   },
   {
@@ -111,7 +84,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 12,
+   "rank": 9,
    "first_seen": 1797513765
   },
   {
@@ -120,7 +93,7 @@
    "murl": null,
    "comments": 55,
    "cat": "모공",
-   "rank": 13,
+   "rank": 10,
    "first_seen": 1797524357
   },
   {
@@ -129,8 +102,17 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1797500665
+  },
+  {
+   "title": "대법원장 탄핵 뿐인가요 검찰개혁 부동산정책",
+   "url": "https://www.clien.net/service/board/park/19310132",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797530114
   },
   {
    "title": "공명정대한 우리 언론이 풀파워로 쏟아낸 법원장 사의표명 기사..",
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797517662
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1797520981
   },
   {
@@ -156,26 +138,8 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1797504044
-  },
-  {
-   "title": "대법원장 탄핵 뿐인가요 검찰개혁 부동산정책",
-   "url": "https://www.clien.net/service/board/park/19310132",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1797530114
-  },
-  {
-   "title": "원래 민주당이면 탄핵을 다르게 했을겁니다",
-   "url": "https://www.clien.net/service/board/park/19310004",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797520981
   },
   {
    "title": "뭔가 역사의 변곡점을 본 것 같은 기분이네요",
@@ -183,7 +147,25 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 20,
+   "rank": 16,
+   "first_seen": 1797538414
+  },
+  {
+   "title": "원래 민주당이면 탄핵을 다르게 했을겁니다",
+   "url": "https://www.clien.net/service/board/park/19310004",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797520981
+  },
+  {
+   "title": "사법부 수장의 탄핵은 왜 무게감이 다르다는 건지 모르겠습니다.",
+   "url": "https://www.clien.net/service/board/park/19310129",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 18,
    "first_seen": 1797538414
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 73,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1797530114
   },
   {
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1797524357
   },
   {
@@ -210,7 +192,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1797524357
   },
   {
@@ -219,7 +201,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1797524357
   },
   {
@@ -228,25 +210,16 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1797535669
-  },
-  {
-   "title": "사법부 수장의 탄핵은 왜 무게감이 다르다는 건지 모르겠습니다.",
-   "url": "https://www.clien.net/service/board/park/19310129",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797538414
   },
   {
    "title": "고대 학생총회는 뭔가 코미디네요",
    "url": "https://www.clien.net/service/board/park/19310128",
    "murl": null,
-   "comments": 28,
+   "comments": 29,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1797538414
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1797530114
   },
   {
@@ -264,7 +237,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1797530114
   },
   {
@@ -273,21 +246,39 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 30,
+   "rank": 27,
    "first_seen": 1797532757
+  },
+  {
+   "title": "금리 만큼이나 부동산에 결정적인 한방은 무엇이냐면",
+   "url": "https://www.clien.net/service/board/park/19309980",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797532757
+  },
+  {
+   "title": "1종대형 면허 합격했습니다!",
+   "url": "https://www.clien.net/service/board/cm_car/19309970",
+   "murl": null,
+   "comments": 10,
+   "cat": "굴당",
+   "rank": 29,
+   "first_seen": 1797535669
+  },
+  {
+   "title": "이재명 대통령은 지금 너무 잘 하고 있습니다",
+   "url": "https://www.clien.net/service/board/park/19310152",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797541110
   }
  ],
- "checked": "2026-12-17T20:13:35Z",
+ "checked": "2026-12-17T20:58:30Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19308231": 1797279856,
-  "https://www.clien.net/service/board/park/19308181": 1797279856,
-  "https://www.clien.net/service/board/park/19308077": 1797279856,
-  "https://www.clien.net/service/board/park/19308267": 1797279856,
-  "https://www.clien.net/service/board/park/19308257": 1797279856,
-  "https://www.clien.net/service/board/park/19308220": 1797279856,
-  "https://www.clien.net/service/board/park/19308136": 1797279856,
-  "https://www.clien.net/service/board/park/19308094": 1797279856,
-  "https://www.clien.net/service/board/park/19308250": 1797279856,
   "https://www.clien.net/service/board/park/19308274": 1797284587,
   "https://www.clien.net/service/board/park/19308121": 1797284587,
   "https://www.clien.net/service/board/park/19308206": 1797284587,
@@ -556,6 +547,7 @@
   "https://www.clien.net/service/board/cm_car/19309970": 1797535669,
   "https://www.clien.net/service/board/park/19310146": 1797538414,
   "https://www.clien.net/service/board/park/19310129": 1797538414,
-  "https://www.clien.net/service/board/park/19310128": 1797538414
+  "https://www.clien.net/service/board/park/19310128": 1797538414,
+  "https://www.clien.net/service/board/park/19310152": 1797541110
  }
 }
