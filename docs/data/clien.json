@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T21:15:37Z",
+ "updated": "2026-12-18T21:54:28Z",
  "items": [
   {
    "title": "조희대 업무추진비 1억 넘게 썻다고 탄핵사유라고 하는 분들",
@@ -82,19 +82,10 @@
    "title": "민주당이 20~30대 남성들에게 배척당한 이유는..",
    "url": "https://www.clien.net/service/board/park/19310763",
    "murl": null,
-   "comments": 34,
+   "comments": 35,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1797613038
-  },
-  {
-   "title": "2030에게 들려주는 4050 이야기",
-   "url": "https://www.clien.net/service/board/park/19310595",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797595146
   },
   {
    "title": "뭐 솔직히 바보도 아니고 몰라서 그러겠습니까...",
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797604952
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797604952
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797615346
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797604952
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797608113
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797604952
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797608113
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797610635
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797610635
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797608113
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797621129
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797615346
   },
   {
@@ -210,16 +201,16 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797621129
   },
   {
    "title": "뉴비가 보는 클리앙 이상한 점.",
    "url": "https://www.clien.net/service/board/park/19310780",
    "murl": null,
-   "comments": 7,
+   "comments": 10,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1797628537
   },
   {
@@ -228,16 +219,16 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797623931
   },
   {
    "title": "이번 정권이 하나는 확실히 했군요",
    "url": "https://www.clien.net/service/board/park/19310770",
    "murl": null,
-   "comments": 36,
+   "comments": 38,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1797628537
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797617533
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797617533
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797621129
   },
   {
@@ -273,17 +264,21 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1797623931
+  },
+  {
+   "title": "반민주 = 국힘지지, 일베/리박스쿨",
+   "url": "https://www.clien.net/service/board/park/19310613",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797621129
   }
  ],
- "checked": "2026-12-18T21:15:37Z",
+ "checked": "2026-12-18T21:54:28Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19308917": 1797370552,
-  "https://www.clien.net/service/board/park/19308911": 1797370552,
-  "https://www.clien.net/service/board/park/19308916": 1797370552,
-  "https://www.clien.net/service/board/park/19308843": 1797370552,
-  "https://www.clien.net/service/board/park/19308839": 1797370552,
   "https://www.clien.net/service/board/park/19308913": 1797375243,
   "https://www.clien.net/service/board/cm_car/19308812": 1797375243,
   "https://www.clien.net/service/board/park/19308932": 1797375243,

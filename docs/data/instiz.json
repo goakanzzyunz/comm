@@ -4,13 +4,13 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T21:15:41Z",
+ "updated": "2026-12-18T21:54:32Z",
  "items": [
   {
    "title": "지금 난리난 한국은행 ㄷㄷ",
    "url": "https://www.instiz.net/pt/7937395",
    "murl": null,
-   "comments": 283,
+   "comments": 284,
    "cat": null,
    "rank": 1,
    "first_seen": 1797574678
@@ -19,7 +19,7 @@
    "title": "💥악에 받친 대한항공 직원 수준....JPG",
    "url": "https://www.instiz.net/pt/7937408",
    "murl": null,
-   "comments": 114,
+   "comments": 116,
    "cat": null,
    "rank": 2,
    "first_seen": 1797579176
@@ -28,7 +28,7 @@
    "title": "생각외로 출산 선물로 별로라는 아기 옷.jpg",
    "url": "https://www.instiz.net/pt/7937404",
    "murl": null,
-   "comments": 185,
+   "comments": 193,
    "cat": null,
    "rank": 3,
    "first_seen": 1797582508
@@ -37,7 +37,7 @@
    "title": "건강검진하다가 프로필 키 4~5cm 높인 거 다 들통난 남돌ㅋㅋㅋㅋㅋ",
    "url": "https://www.instiz.net/pt/7937396",
    "murl": null,
-   "comments": 73,
+   "comments": 76,
    "cat": null,
    "rank": 4,
    "first_seen": 1797579176
@@ -46,7 +46,7 @@
    "title": "최대한 스트레스 없이 방어를 잡는다는 횟집사장님",
    "url": "https://www.instiz.net/pt/7937391",
    "murl": null,
-   "comments": 94,
+   "comments": 95,
    "cat": null,
    "rank": 5,
    "first_seen": 1797574678
@@ -55,7 +55,7 @@
    "title": "내 반려동물이 소방견 또는 소방묘가 되겠다고 한다면?",
    "url": "https://www.instiz.net/pt/7937384",
    "murl": null,
-   "comments": 55,
+   "comments": 57,
    "cat": null,
    "rank": 6,
    "first_seen": 1797586023
@@ -64,7 +64,7 @@
    "title": "산후조리원 침입해 산모들 성추행한 30대남을 잡은 당시 상황 댓글..",
    "url": "https://www.instiz.net/pt/7937497",
    "murl": null,
-   "comments": 66,
+   "comments": 67,
    "cat": null,
    "rank": 7,
    "first_seen": 1797604956
@@ -73,34 +73,34 @@
    "title": "아 일본은 크리스마스에 안쉬어?ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
    "url": "https://www.instiz.net/pt/7937415",
    "murl": null,
-   "comments": 43,
+   "comments": 44,
    "cat": null,
    "rank": 8,
    "first_seen": 1797608118
   },
   {
-   "title": "[네이트판] 첫 월급 세후 얼마였어?",
-   "url": "https://www.instiz.net/pt/7937373",
-   "murl": null,
-   "comments": 25,
-   "cat": null,
-   "rank": 9,
-   "first_seen": 1797621133
-  },
-  {
    "title": "광주 두달 살기한 유튜버가 광주에서 먹은것들",
    "url": "https://www.instiz.net/pt/7937617",
    "murl": null,
-   "comments": 150,
+   "comments": 159,
+   "cat": null,
+   "rank": 9,
+   "first_seen": 1797617537
+  },
+  {
+   "title": "뇌손상이 심한 사람의 습관이래",
+   "url": "https://www.instiz.net/pt/7937654",
+   "murl": null,
+   "comments": 37,
    "cat": null,
    "rank": 10,
-   "first_seen": 1797617537
+   "first_seen": 1797628541
   },
   {
    "title": "긍정적인 효과밖에 없는 이순채 트렌드",
    "url": "https://www.instiz.net/pt/7937474",
    "murl": null,
-   "comments": 46,
+   "comments": 47,
    "cat": null,
    "rank": 11,
    "first_seen": 1797623935
@@ -109,19 +109,28 @@
    "title": "네일샵 문자 날 싸가지로 저장해놨는데",
    "url": "https://www.instiz.net/pt/7937557",
    "murl": null,
-   "comments": 39,
+   "comments": 40,
    "cat": null,
    "rank": 12,
    "first_seen": 1797621133
   },
   {
-   "title": "뇌손상이 심한 사람의 습관이래",
-   "url": "https://www.instiz.net/pt/7937654",
+   "title": "중국어 타이핑도 우리나라만큼 쉽습니다",
+   "url": "https://www.instiz.net/pt/7937548",
    "murl": null,
-   "comments": 33,
+   "comments": 26,
    "cat": null,
    "rank": 13,
-   "first_seen": 1797628541
+   "first_seen": 1797626203
+  },
+  {
+   "title": "메이크업 하나로 확 바뀐 권또또, 이모카세, 솔지 김민지 (진짜 와~ 소리 나옴ㄷㄷ)",
+   "url": "https://www.instiz.net/pt/7937498",
+   "murl": null,
+   "comments": 23,
+   "cat": null,
+   "rank": 14,
+   "first_seen": 1797630871
   },
   {
    "title": "속보)일본 홋카이도 규모 7.2 강진 발생",
@@ -129,20 +138,11 @@
    "murl": null,
    "comments": 25,
    "cat": null,
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1797628541
   },
   {
-   "title": "중국어 타이핑도 우리나라만큼 쉽습니다",
-   "url": "https://www.instiz.net/pt/7937548",
-   "murl": null,
-   "comments": 25,
-   "cat": null,
-   "rank": 15,
-   "first_seen": 1797626203
-  },
-  {
-   "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111612",
+   "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111613",
    "url": "https://www.instiz.net/pt/7935346",
    "murl": null,
    "comments": 357,
@@ -151,7 +151,7 @@
    "first_seen": 1797617537
   },
   {
-   "title": "이순채식 이름짓기 12.16 05:48 l 조회 97298 l 좋아요 1",
+   "title": "이순채식 이름짓기 12.16 05:48 l 조회 97299 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936592",
    "murl": null,
    "comments": 325,
@@ -160,7 +160,7 @@
    "first_seen": 1797379925
   },
   {
-   "title": "다비치 현장반응 안좋았다는 쭉빵 12.13 12:49 l 조회 136501",
+   "title": "다비치 현장반응 안좋았다는 쭉빵 12.13 12:49 l 조회 136502",
    "url": "https://www.instiz.net/pt/7935540",
    "murl": null,
    "comments": 366,
@@ -178,7 +178,7 @@
    "first_seen": 1797595151
   },
   {
-   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119897",
+   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119898",
    "url": "https://www.instiz.net/pt/7935898",
    "murl": null,
    "comments": 252,
@@ -241,7 +241,7 @@
    "first_seen": 1797394972
   },
   {
-   "title": "한국에 외국인 갈수록 많아지는 거 너무 싫은데 어캄... 12.15 13:14 l 조회 88709 l 좋아요 1",
+   "title": "한국에 외국인 갈수록 많아지는 거 너무 싫은데 어캄... 12.15 13:14 l 조회 88711 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936271",
    "murl": null,
    "comments": 201,
@@ -250,7 +250,7 @@
    "first_seen": 1797586023
   },
   {
-   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 117847",
+   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 117848",
    "url": "https://www.instiz.net/pt/7936810",
    "murl": null,
    "comments": 209,
@@ -259,7 +259,7 @@
    "first_seen": 1797429203
   },
   {
-   "title": "이거 우리집 가난해서 헤어지자는 거 맞지?.jpg 12.13 10:21 l 조회 116400",
+   "title": "이거 우리집 가난해서 헤어지자는 거 맞지?.jpg 12.13 10:21 l 조회 116402",
    "url": "https://www.instiz.net/pt/7935509",
    "murl": null,
    "comments": 207,
@@ -286,7 +286,7 @@
    "first_seen": 1797449057
   },
   {
-   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 91859 l 좋아요 2",
+   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 91861 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936960",
    "murl": null,
    "comments": 338,
@@ -304,7 +304,7 @@
    "first_seen": 1797384821
   },
   {
-   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 77906",
+   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 77907",
    "url": "https://www.instiz.net/pt/7936784",
    "murl": null,
    "comments": 188,
@@ -313,7 +313,7 @@
    "first_seen": 1797425309
   },
   {
-   "title": "도대체 '막내' '여직원'한테 뭘바라는거야? 12.15 15:56 l 조회 102048 l 좋아요 5",
+   "title": "도대체 '막내' '여직원'한테 뭘바라는거야? 12.15 15:56 l 조회 102049 l 좋아요 5",
    "url": "https://www.instiz.net/pt/7936301",
    "murl": null,
    "comments": 219,
@@ -322,9 +322,8 @@
    "first_seen": 1797621133
   }
  ],
- "checked": "2026-12-18T21:15:41Z",
+ "checked": "2026-12-18T21:54:32Z",
  "seen": {
-  "https://www.instiz.net/pt/7936480": 1797370558,
   "https://www.instiz.net/pt/7936398": 1797375248,
   "https://www.instiz.net/pt/7936408": 1797375248,
   "https://www.instiz.net/pt/7936419": 1797375248,
@@ -438,6 +437,7 @@
   "https://www.instiz.net/pt/7937474": 1797623935,
   "https://www.instiz.net/pt/7937548": 1797626203,
   "https://www.instiz.net/pt/7937654": 1797628541,
-  "https://www.instiz.net/pt/7937566": 1797628541
+  "https://www.instiz.net/pt/7937566": 1797628541,
+  "https://www.instiz.net/pt/7937498": 1797630871
  }
 }
