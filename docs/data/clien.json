@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T16:57:19Z",
+ "updated": "2026-12-18T17:35:47Z",
  "items": [
   {
    "title": "와 민주당 조희대 이거 새빨간 거짓말이었네요",
@@ -34,21 +34,12 @@
    "first_seen": 1797598367
   },
   {
-   "title": "실망을 시키지 않는 한준호씨.j0g",
-   "url": "https://www.clien.net/service/board/park/19310458",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797579171
-  },
-  {
    "title": "임은정 '헌혈·골수 기증 구별 못하는 한준호, 경찰청·중수청 구별하겠냐'",
    "url": "https://www.clien.net/service/board/park/19310574",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797589411
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797601748
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797582504
   },
   {
@@ -75,8 +66,17 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797579171
+  },
+  {
+   "title": "사법부의 삼권분립에 대한 인식수준",
+   "url": "https://www.clien.net/service/board/park/19310656",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797601748
   },
   {
    "title": "이삭토스트 이순채 의외인 점",
@@ -88,22 +88,13 @@
    "first_seen": 1797598367
   },
   {
-   "title": "사법부의 삼권분립에 대한 인식수준",
-   "url": "https://www.clien.net/service/board/park/19310656",
+   "title": "민생지원금 자꾸 뿌리지말라고 하면 하는소리가",
+   "url": "https://www.clien.net/service/board/park/19310739",
    "murl": null,
-   "comments": 4,
+   "comments": 10,
    "cat": "모공",
    "rank": 10,
-   "first_seen": 1797601748
-  },
-  {
-   "title": "김어준 “고대생 전체 98% 아냐”…학생총회 의장 “그럼 국회는 대표성 있나",
-   "url": "https://www.clien.net/service/board/park/19310683",
-   "murl": null,
-   "comments": 39,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797604952
+   "first_seen": 1797608113
   },
   {
    "title": "2030에게 들려주는 4050 이야기",
@@ -111,8 +102,17 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797595146
+  },
+  {
+   "title": "김어준 “고대생 전체 98% 아냐”…학생총회 의장 “그럼 국회는 대표성 있나",
+   "url": "https://www.clien.net/service/board/park/19310683",
+   "murl": null,
+   "comments": 40,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797604952
   },
   {
    "title": "정영진은 어쩌다 뉴재명 스럽게 된걸까요",
@@ -124,21 +124,12 @@
    "first_seen": 1797595146
   },
   {
-   "title": "40/50이 기득권이라고요? 무엇에 대한 기득권입니까?",
-   "url": "https://www.clien.net/service/board/park/19310462",
-   "murl": null,
-   "comments": 44,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797582504
-  },
-  {
    "title": "뭐 솔직히 바보도 아니고 몰라서 그러겠습니까...",
    "url": "https://www.clien.net/service/board/park/19310678",
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797604952
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797604952
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797604952
   },
   {
@@ -165,14 +156,23 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797608113
   },
   {
-   "title": "민생지원금 자꾸 뿌리지말라고 하면 하는소리가",
-   "url": "https://www.clien.net/service/board/park/19310739",
+   "title": "민주당이 20~30대 남성들에게 배척당한 이유는..",
+   "url": "https://www.clien.net/service/board/park/19310763",
    "murl": null,
-   "comments": 10,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797613038
+  },
+  {
+   "title": "[단독] 서울대, 학생총회 요건 충족...연대·한양대도 추진",
+   "url": "https://www.clien.net/service/board/park/19310702",
+   "murl": null,
+   "comments": 9,
    "cat": "모공",
    "rank": 19,
    "first_seen": 1797608113
@@ -196,13 +196,22 @@
    "first_seen": 1797608113
   },
   {
-   "title": "[단독] 서울대, 학생총회 요건 충족...연대·한양대도 추진",
-   "url": "https://www.clien.net/service/board/park/19310702",
+   "title": "조희대 탄핵 가야죠",
+   "url": "https://www.clien.net/service/board/park/19310519",
    "murl": null,
-   "comments": 9,
+   "comments": 8,
    "cat": "모공",
    "rank": 22,
-   "first_seen": 1797608113
+   "first_seen": 1797610635
+  },
+  {
+   "title": "김민석은 요즘 끈떨어진 신발같은 느낌",
+   "url": "https://www.clien.net/service/board/park/19310766",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797613038
   },
   {
    "title": "뉴재명들 문재인은 왜 자꾸 끌고오는지 모르겠습니다.",
@@ -210,7 +219,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797610635
   },
   {
@@ -218,15 +227,6 @@
    "url": "https://www.clien.net/service/board/park/19310679",
    "murl": null,
    "comments": 3,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797610635
-  },
-  {
-   "title": "조희대 탄핵 가야죠",
-   "url": "https://www.clien.net/service/board/park/19310519",
-   "murl": null,
-   "comments": 8,
    "cat": "모공",
    "rank": 25,
    "first_seen": 1797610635
@@ -241,51 +241,44 @@
    "first_seen": 1797610635
   },
   {
-   "title": "사법부의 독립을 외치기 전에, 사법부는 과연 공정했는가? [고대생필독]",
-   "url": "https://www.clien.net/service/board/park/19310471",
+   "title": "IQ 54 남성에 현역 판정' 병무청 '진심으로 사과‥시스템 개선'",
+   "url": "https://www.clien.net/service/board/park/19310751",
    "murl": null,
-   "comments": 31,
+   "comments": 12,
    "cat": "모공",
    "rank": 27,
-   "first_seen": 1797613038
+   "first_seen": 1797615346
   },
   {
-   "title": "재키 량 살인사건 15세 가해자 가석방",
-   "url": "https://www.clien.net/service/board/park/19310453",
+   "title": "주가 떨어지면서 계획이 다 어긋난거라 봅니다",
+   "url": "https://www.clien.net/service/board/park/19310681",
    "murl": null,
-   "comments": 6,
+   "comments": 15,
    "cat": "모공",
    "rank": 28,
-   "first_seen": 1797613038
+   "first_seen": 1797615346
   },
   {
-   "title": "김민석은 요즘 끈떨어진 신발같은 느낌",
-   "url": "https://www.clien.net/service/board/park/19310766",
+   "title": "우리 20대들 정말 똑똑한 세대입니다.",
+   "url": "https://www.clien.net/service/board/park/19310542",
    "murl": null,
-   "comments": 4,
+   "comments": 17,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1797613038
+   "first_seen": 1797615346
   },
   {
-   "title": "민주당이 20~30대 남성들에게 배척당한 이유는..",
-   "url": "https://www.clien.net/service/board/park/19310763",
+   "title": "4050은 참 살기 피곤하네요",
+   "url": "https://www.clien.net/service/board/park/19310536",
    "murl": null,
-   "comments": 25,
+   "comments": 32,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797613038
+   "first_seen": 1797615346
   }
  ],
- "checked": "2026-12-18T16:57:19Z",
+ "checked": "2026-12-18T17:35:47Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19308852": 1797355579,
-  "https://www.clien.net/service/board/park/19308734": 1797355579,
-  "https://www.clien.net/service/board/park/19308694": 1797355579,
-  "https://www.clien.net/service/board/park/19308598": 1797355579,
-  "https://www.clien.net/service/board/park/19308628": 1797355579,
-  "https://www.clien.net/service/board/park/19308863": 1797355579,
-  "https://www.clien.net/service/board/park/19308701": 1797355579,
   "https://www.clien.net/service/board/park/19308888": 1797360786,
   "https://www.clien.net/service/board/park/19308854": 1797360786,
   "https://www.clien.net/service/board/park/19308807": 1797360786,
@@ -551,6 +544,10 @@
   "https://www.clien.net/service/board/park/19310471": 1797613038,
   "https://www.clien.net/service/board/park/19310453": 1797613038,
   "https://www.clien.net/service/board/park/19310766": 1797613038,
-  "https://www.clien.net/service/board/park/19310763": 1797613038
+  "https://www.clien.net/service/board/park/19310763": 1797613038,
+  "https://www.clien.net/service/board/park/19310751": 1797615346,
+  "https://www.clien.net/service/board/park/19310681": 1797615346,
+  "https://www.clien.net/service/board/park/19310542": 1797615346,
+  "https://www.clien.net/service/board/park/19310536": 1797615346
  }
 }
