@@ -4,24 +4,15 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T17:35:51Z",
+ "updated": "2026-12-18T18:12:17Z",
  "items": [
-  {
-   "title": "\"제발 사라지지 마\" 주문 폭주…폐업 앞두고 '기적'",
-   "url": "https://www.instiz.net/pt/7937329",
-   "murl": null,
-   "comments": 168,
-   "cat": null,
-   "rank": 1,
-   "first_seen": 1797557136
-  },
   {
    "title": "지금 난리난 한국은행 ㄷㄷ",
    "url": "https://www.instiz.net/pt/7937395",
    "murl": null,
-   "comments": 272,
+   "comments": 274,
    "cat": null,
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1797574678
   },
   {
@@ -30,25 +21,25 @@
    "murl": null,
    "comments": 156,
    "cat": null,
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797560593
   },
   {
    "title": "오늘자 9주기인 아이돌",
    "url": "https://www.instiz.net/pt/7937369",
    "murl": null,
-   "comments": 147,
+   "comments": 152,
    "cat": null,
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797567994
   },
   {
    "title": "💥악에 받친 대한항공 직원 수준....JPG",
    "url": "https://www.instiz.net/pt/7937408",
    "murl": null,
-   "comments": 98,
+   "comments": 103,
    "cat": null,
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797579176
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 81,
    "cat": null,
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797564209
   },
   {
@@ -66,16 +57,16 @@
    "murl": null,
    "comments": 73,
    "cat": null,
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797567994
   },
   {
    "title": "[속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정",
    "url": "https://www.instiz.net/pt/7937358",
    "murl": null,
-   "comments": 79,
+   "comments": 82,
    "cat": null,
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797567994
   },
   {
@@ -84,17 +75,8 @@
    "murl": null,
    "comments": 90,
    "cat": null,
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797574678
-  },
-  {
-   "title": "생각외로 출산 선물로 별로라는 아기 옷.jpg",
-   "url": "https://www.instiz.net/pt/7937404",
-   "murl": null,
-   "comments": 165,
-   "cat": null,
-   "rank": 10,
-   "first_seen": 1797582508
   },
   {
    "title": "건강검진하다가 프로필 키 4~5cm 높인 거 다 들통난 남돌ㅋㅋㅋㅋㅋ",
@@ -102,16 +84,25 @@
    "murl": null,
    "comments": 69,
    "cat": null,
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1797579176
+  },
+  {
+   "title": "생각외로 출산 선물로 별로라는 아기 옷.jpg",
+   "url": "https://www.instiz.net/pt/7937404",
+   "murl": null,
+   "comments": 168,
+   "cat": null,
+   "rank": 10,
+   "first_seen": 1797582508
   },
   {
    "title": "내 반려동물이 소방견 또는 소방묘가 되겠다고 한다면?",
    "url": "https://www.instiz.net/pt/7937384",
    "murl": null,
-   "comments": 50,
+   "comments": 51,
    "cat": null,
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797586023
   },
   {
@@ -120,26 +111,35 @@
    "murl": null,
    "comments": 62,
    "cat": null,
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797604956
-  },
-  {
-   "title": "[공식] 유재석 대상 못 받는다…성시경→전현무 7人, '2026 KBS 연예대상' 후보 발표",
-   "url": "https://www.instiz.net/pt/7937330",
-   "murl": null,
-   "comments": 44,
-   "cat": null,
-   "rank": 14,
-   "first_seen": 1797560593
   },
   {
    "title": "아 일본은 크리스마스에 안쉬어?ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
    "url": "https://www.instiz.net/pt/7937415",
    "murl": null,
-   "comments": 38,
+   "comments": 39,
+   "cat": null,
+   "rank": 13,
+   "first_seen": 1797608118
+  },
+  {
+   "title": "박보검이 60대 남성에게 해드린 머리",
+   "url": "https://www.instiz.net/pt/7937354",
+   "murl": null,
+   "comments": 24,
+   "cat": null,
+   "rank": 14,
+   "first_seen": 1797617537
+  },
+  {
+   "title": "광주 두달 살기한 유튜버가 광주에서 먹은것들",
+   "url": "https://www.instiz.net/pt/7937617",
+   "murl": null,
+   "comments": 110,
    "cat": null,
    "rank": 15,
-   "first_seen": 1797608118
+   "first_seen": 1797617537
   },
   {
    "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111610",
@@ -148,10 +148,10 @@
    "comments": 357,
    "cat": null,
    "rank": 16,
-   "first_seen": 1797355584
+   "first_seen": 1797617537
   },
   {
-   "title": "이순채식 이름짓기 12.16 05:48 l 조회 97293 l 좋아요 1",
+   "title": "이순채식 이름짓기 12.16 05:48 l 조회 97295 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936592",
    "murl": null,
    "comments": 325,
@@ -259,7 +259,7 @@
    "first_seen": 1797538418
   },
   {
-   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 117839",
+   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 117842",
    "url": "https://www.instiz.net/pt/7936810",
    "murl": null,
    "comments": 209,
@@ -277,7 +277,7 @@
    "first_seen": 1797402051
   },
   {
-   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱 12.17 10:57 l 조회 87448",
+   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱 12.17 10:57 l 조회 87449",
    "url": "https://www.instiz.net/pt/7936980",
    "murl": null,
    "comments": 169,
@@ -295,7 +295,7 @@
    "first_seen": 1797449057
   },
   {
-   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 91854 l 좋아요 2",
+   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 91856 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936960",
    "murl": null,
    "comments": 338,
@@ -304,7 +304,7 @@
    "first_seen": 1797470759
   },
   {
-   "title": "이삭토스트, 전국 아르바이트 근무자 2340여 명에 상품권 전달 12.16 08:41 l 조회 99183 l 좋아요 5",
+   "title": "이삭토스트, 전국 아르바이트 근무자 2340여 명에 상품권 전달 12.16 08:41 l 조회 99184 l 좋아요 5",
    "url": "https://www.instiz.net/pt/7936611",
    "murl": null,
    "comments": 162,
@@ -313,7 +313,7 @@
    "first_seen": 1797384821
   },
   {
-   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 77900",
+   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 77901",
    "url": "https://www.instiz.net/pt/7936784",
    "murl": null,
    "comments": 188,
@@ -322,7 +322,7 @@
    "first_seen": 1797425309
   }
  ],
- "checked": "2026-12-18T17:35:51Z",
+ "checked": "2026-12-18T18:12:17Z",
  "seen": {
   "https://www.instiz.net/pt/7934210": 1797360791,
   "https://www.instiz.net/pt/7936365": 1797365833,
@@ -432,6 +432,9 @@
   "https://www.instiz.net/pt/7936271": 1797586023,
   "https://www.instiz.net/pt/7936311": 1797595151,
   "https://www.instiz.net/pt/7937497": 1797604956,
-  "https://www.instiz.net/pt/7937415": 1797608118
+  "https://www.instiz.net/pt/7937415": 1797608118,
+  "https://www.instiz.net/pt/7937354": 1797617537,
+  "https://www.instiz.net/pt/7937617": 1797617537,
+  "https://www.instiz.net/pt/7935346": 1797617537
  }
 }

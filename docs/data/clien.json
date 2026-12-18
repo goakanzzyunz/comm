@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T17:35:47Z",
+ "updated": "2026-12-18T18:12:14Z",
  "items": [
   {
    "title": "와 민주당 조희대 이거 새빨간 거짓말이었네요",
@@ -61,21 +61,12 @@
    "first_seen": 1797582504
   },
   {
-   "title": "서영교는....",
-   "url": "https://www.clien.net/service/board/park/19310487",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797579171
-  },
-  {
    "title": "사법부의 삼권분립에 대한 인식수준",
    "url": "https://www.clien.net/service/board/park/19310656",
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797601748
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797598367
   },
   {
@@ -93,8 +84,17 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797608113
+  },
+  {
+   "title": "김어준 “고대생 전체 98% 아냐”…학생총회 의장 “그럼 국회는 대표성 있나",
+   "url": "https://www.clien.net/service/board/park/19310683",
+   "murl": null,
+   "comments": 40,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1797604952
   },
   {
    "title": "2030에게 들려주는 4050 이야기",
@@ -106,22 +106,22 @@
    "first_seen": 1797595146
   },
   {
-   "title": "김어준 “고대생 전체 98% 아냐”…학생총회 의장 “그럼 국회는 대표성 있나",
-   "url": "https://www.clien.net/service/board/park/19310683",
-   "murl": null,
-   "comments": 40,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797604952
-  },
-  {
    "title": "정영진은 어쩌다 뉴재명 스럽게 된걸까요",
    "url": "https://www.clien.net/service/board/park/19310493",
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797595146
+  },
+  {
+   "title": "김민석은 요즘 끈떨어진 신발같은 느낌",
+   "url": "https://www.clien.net/service/board/park/19310766",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797613038
   },
   {
    "title": "뭐 솔직히 바보도 아니고 몰라서 그러겠습니까...",
@@ -163,10 +163,19 @@
    "title": "민주당이 20~30대 남성들에게 배척당한 이유는..",
    "url": "https://www.clien.net/service/board/park/19310763",
    "murl": null,
-   "comments": 29,
+   "comments": 31,
    "cat": "모공",
    "rank": 18,
    "first_seen": 1797613038
+  },
+  {
+   "title": "IQ 54 남성에 현역 판정' 병무청 '진심으로 사과‥시스템 개선'",
+   "url": "https://www.clien.net/service/board/park/19310751",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1797615346
   },
   {
    "title": "[단독] 서울대, 학생총회 요건 충족...연대·한양대도 추진",
@@ -174,8 +183,17 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797608113
+  },
+  {
+   "title": "뉴재명들 문재인은 왜 자꾸 끌고오는지 모르겠습니다.",
+   "url": "https://www.clien.net/service/board/park/19310694",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797610635
   },
   {
    "title": "여론조사기관 대표의 의견",
@@ -183,7 +201,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 20,
+   "rank": 22,
    "first_seen": 1797604952
   },
   {
@@ -192,7 +210,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 21,
+   "rank": 23,
    "first_seen": 1797608113
   },
   {
@@ -201,53 +219,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797610635
-  },
-  {
-   "title": "김민석은 요즘 끈떨어진 신발같은 느낌",
-   "url": "https://www.clien.net/service/board/park/19310766",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797613038
-  },
-  {
-   "title": "뉴재명들 문재인은 왜 자꾸 끌고오는지 모르겠습니다.",
-   "url": "https://www.clien.net/service/board/park/19310694",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
    "rank": 24,
    "first_seen": 1797610635
-  },
-  {
-   "title": "여기 예산 자랑하러 왔나!'‥호남 민심마저 '흔들'",
-   "url": "https://www.clien.net/service/board/park/19310679",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797610635
-  },
-  {
-   "title": "토허제 전격 연장",
-   "url": "https://www.clien.net/service/board/park/19310489",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797610635
-  },
-  {
-   "title": "IQ 54 남성에 현역 판정' 병무청 '진심으로 사과‥시스템 개선'",
-   "url": "https://www.clien.net/service/board/park/19310751",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797615346
   },
   {
    "title": "주가 떨어지면서 계획이 다 어긋난거라 봅니다",
@@ -255,8 +228,17 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1797615346
+  },
+  {
+   "title": "여기 예산 자랑하러 왔나!'‥호남 민심마저 '흔들'",
+   "url": "https://www.clien.net/service/board/park/19310679",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797610635
   },
   {
    "title": "우리 20대들 정말 똑똑한 세대입니다.",
@@ -264,7 +246,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 29,
+   "rank": 27,
    "first_seen": 1797615346
   },
   {
@@ -273,11 +255,29 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1797615346
+  },
+  {
+   "title": "뉴재명들과 김민석이ᆢ유구한 역사의 민주당을 완전히 망쳤네요!",
+   "url": "https://www.clien.net/service/board/park/19310712",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797617533
+  },
+  {
+   "title": "아니 그러게 왜 복붙이라고 폄하해서 학생들을 열받게하나요",
+   "url": "https://www.clien.net/service/board/park/19310673",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797617533
   }
  ],
- "checked": "2026-12-18T17:35:47Z",
+ "checked": "2026-12-18T18:12:14Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308888": 1797360786,
   "https://www.clien.net/service/board/park/19308854": 1797360786,
@@ -548,6 +548,8 @@
   "https://www.clien.net/service/board/park/19310751": 1797615346,
   "https://www.clien.net/service/board/park/19310681": 1797615346,
   "https://www.clien.net/service/board/park/19310542": 1797615346,
-  "https://www.clien.net/service/board/park/19310536": 1797615346
+  "https://www.clien.net/service/board/park/19310536": 1797615346,
+  "https://www.clien.net/service/board/park/19310712": 1797617533,
+  "https://www.clien.net/service/board/park/19310673": 1797617533
  }
 }
