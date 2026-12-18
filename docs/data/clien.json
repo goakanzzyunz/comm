@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T21:54:28Z",
+ "updated": "2026-12-18T22:29:46Z",
  "items": [
   {
    "title": "조희대 업무추진비 1억 넘게 썻다고 탄핵사유라고 하는 분들",
@@ -34,12 +34,21 @@
    "first_seen": 1797601748
   },
   {
+   "title": "김민석은 요즘 끈떨어진 신발같은 느낌",
+   "url": "https://www.clien.net/service/board/park/19310766",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1797613038
+  },
+  {
    "title": "민생지원금 자꾸 뿌리지말라고 하면 하는소리가",
    "url": "https://www.clien.net/service/board/park/19310739",
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 4,
+   "rank": 5,
    "first_seen": 1797608113
   },
   {
@@ -48,7 +57,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1797604952
   },
   {
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797601748
   },
   {
@@ -66,17 +75,8 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797598367
-  },
-  {
-   "title": "김민석은 요즘 끈떨어진 신발같은 느낌",
-   "url": "https://www.clien.net/service/board/park/19310766",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
    "rank": 8,
-   "first_seen": 1797613038
+   "first_seen": 1797598367
   },
   {
    "title": "민주당이 20~30대 남성들에게 배척당한 이유는..",
@@ -190,7 +190,7 @@
    "title": "주가 떨어지면서 계획이 다 어긋난거라 봅니다",
    "url": "https://www.clien.net/service/board/park/19310681",
    "murl": null,
-   "comments": 15,
+   "comments": 16,
    "cat": "모공",
    "rank": 21,
    "first_seen": 1797615346
@@ -208,7 +208,7 @@
    "title": "뉴비가 보는 클리앙 이상한 점.",
    "url": "https://www.clien.net/service/board/park/19310780",
    "murl": null,
-   "comments": 10,
+   "comments": 19,
    "cat": "모공",
    "rank": 23,
    "first_seen": 1797628537
@@ -268,16 +268,16 @@
    "first_seen": 1797623931
   },
   {
-   "title": "반민주 = 국힘지지, 일베/리박스쿨",
-   "url": "https://www.clien.net/service/board/park/19310613",
+   "title": "좋은 약은 입에 쓰고, 충성스러운 말은 귀에 거슬린다는 고사성어",
+   "url": "https://www.clien.net/service/board/park/19310767",
    "murl": null,
-   "comments": 18,
+   "comments": 8,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797621129
+   "first_seen": 1797632985
   }
  ],
- "checked": "2026-12-18T21:54:28Z",
+ "checked": "2026-12-18T22:29:46Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308913": 1797375243,
   "https://www.clien.net/service/board/cm_car/19308812": 1797375243,
@@ -546,6 +546,7 @@
   "https://www.clien.net/service/board/park/19310647": 1797623931,
   "https://www.clien.net/service/board/park/19310611": 1797626198,
   "https://www.clien.net/service/board/park/19310780": 1797628537,
-  "https://www.clien.net/service/board/park/19310770": 1797628537
+  "https://www.clien.net/service/board/park/19310770": 1797628537,
+  "https://www.clien.net/service/board/park/19310767": 1797632985
  }
 }
