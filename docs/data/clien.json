@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T16:17:15Z",
+ "updated": "2026-12-18T16:57:19Z",
  "items": [
   {
    "title": "와 민주당 조희대 이거 새빨간 거짓말이었네요",
@@ -16,21 +16,12 @@
    "first_seen": 1797579171
   },
   {
-   "title": "우리가 6070 노인들을 어떤 시선으로 바라봤나요?",
-   "url": "https://www.clien.net/service/board/park/19310437",
-   "murl": null,
-   "comments": 65,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797571364
-  },
-  {
    "title": "조희대 업무추진비 1억 넘게 썻다고 탄핵사유라고 하는 분들",
    "url": "https://www.clien.net/service/board/park/19310665",
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797598367
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797598367
   },
   {
@@ -48,17 +39,8 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797579171
-  },
-  {
-   "title": "반도체 재원가지고 국민배당 소리말고",
-   "url": "https://www.clien.net/service/board/park/19310425",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797571364
   },
   {
    "title": "임은정 '헌혈·골수 기증 구별 못하는 한준호, 경찰청·중수청 구별하겠냐'",
@@ -66,7 +48,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 7,
+   "rank": 5,
    "first_seen": 1797589411
   },
   {
@@ -75,7 +57,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 8,
+   "rank": 6,
    "first_seen": 1797601748
   },
   {
@@ -84,7 +66,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 9,
+   "rank": 7,
    "first_seen": 1797582504
   },
   {
@@ -93,7 +75,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1797579171
   },
   {
@@ -102,7 +84,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1797598367
   },
   {
@@ -111,17 +93,8 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1797601748
-  },
-  {
-   "title": "[장도리 만평]낙엽",
-   "url": "https://www.clien.net/service/board/park/19310441",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797579171
   },
   {
    "title": "김어준 “고대생 전체 98% 아냐”…학생총회 의장 “그럼 국회는 대표성 있나",
@@ -129,8 +102,17 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1797604952
+  },
+  {
+   "title": "2030에게 들려주는 4050 이야기",
+   "url": "https://www.clien.net/service/board/park/19310595",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797595146
   },
   {
    "title": "정영진은 어쩌다 뉴재명 스럽게 된걸까요",
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797595146
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1797582504
   },
   {
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1797604952
   },
   {
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1797604952
   },
   {
@@ -174,7 +156,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1797604952
   },
   {
@@ -183,17 +165,8 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1797608113
-  },
-  {
-   "title": "2030에게 들려주는 4050 이야기",
-   "url": "https://www.clien.net/service/board/park/19310595",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797595146
   },
   {
    "title": "민생지원금 자꾸 뿌리지말라고 하면 하는소리가",
@@ -201,7 +174,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1797608113
   },
   {
@@ -210,7 +183,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1797604952
   },
   {
@@ -219,16 +192,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797608113
-  },
-  {
-   "title": "한준호 임명은 이재명의 속내가 뻔히보입니다.",
-   "url": "https://www.clien.net/service/board/park/19310439",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 25,
+   "rank": 21,
    "first_seen": 1797608113
   },
   {
@@ -237,7 +201,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 26,
+   "rank": 22,
    "first_seen": 1797608113
   },
   {
@@ -246,7 +210,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 27,
+   "rank": 23,
    "first_seen": 1797610635
   },
   {
@@ -255,7 +219,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 28,
+   "rank": 24,
    "first_seen": 1797610635
   },
   {
@@ -264,7 +228,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 29,
+   "rank": 25,
    "first_seen": 1797610635
   },
   {
@@ -273,11 +237,47 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 30,
+   "rank": 26,
    "first_seen": 1797610635
+  },
+  {
+   "title": "사법부의 독립을 외치기 전에, 사법부는 과연 공정했는가? [고대생필독]",
+   "url": "https://www.clien.net/service/board/park/19310471",
+   "murl": null,
+   "comments": 31,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797613038
+  },
+  {
+   "title": "재키 량 살인사건 15세 가해자 가석방",
+   "url": "https://www.clien.net/service/board/park/19310453",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797613038
+  },
+  {
+   "title": "김민석은 요즘 끈떨어진 신발같은 느낌",
+   "url": "https://www.clien.net/service/board/park/19310766",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797613038
+  },
+  {
+   "title": "민주당이 20~30대 남성들에게 배척당한 이유는..",
+   "url": "https://www.clien.net/service/board/park/19310763",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797613038
   }
  ],
- "checked": "2026-12-18T16:17:15Z",
+ "checked": "2026-12-18T16:57:19Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308852": 1797355579,
   "https://www.clien.net/service/board/park/19308734": 1797355579,
@@ -547,6 +547,10 @@
   "https://www.clien.net/service/board/park/19310694": 1797610635,
   "https://www.clien.net/service/board/park/19310679": 1797610635,
   "https://www.clien.net/service/board/park/19310519": 1797610635,
-  "https://www.clien.net/service/board/park/19310489": 1797610635
+  "https://www.clien.net/service/board/park/19310489": 1797610635,
+  "https://www.clien.net/service/board/park/19310471": 1797613038,
+  "https://www.clien.net/service/board/park/19310453": 1797613038,
+  "https://www.clien.net/service/board/park/19310766": 1797613038,
+  "https://www.clien.net/service/board/park/19310763": 1797613038
  }
 }
