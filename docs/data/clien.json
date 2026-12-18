@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T11:17:23Z",
+ "updated": "2026-12-18T11:59:07Z",
  "items": [
   {
    "title": "내일이면 딸래미가 시집을 갑니다.",
@@ -16,21 +16,12 @@
    "first_seen": 1797564204
   },
   {
-   "title": "오늘 클리앙 보다 충격적인 댓글 봤네요...",
-   "url": "https://www.clien.net/service/board/park/19310209",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797550151
-  },
-  {
    "title": "와 민주당 조희대 이거 새빨간 거짓말이었네요",
    "url": "https://www.clien.net/service/board/park/19310498",
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797579171
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797564204
   },
   {
@@ -48,17 +39,8 @@
    "murl": null,
    "comments": 65,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797571364
-  },
-  {
-   "title": "결국 유시민 작가님 말씀이 맞았네요!",
-   "url": "https://www.clien.net/service/board/park/19310207",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797550151
   },
   {
    "title": "여론조사는 갤럽만 보죠",
@@ -66,26 +48,8 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 7,
+   "rank": 5,
    "first_seen": 1797560589
-  },
-  {
-   "title": "경고성 계엄이나 당 분위기 일신용 탄핵이나",
-   "url": "https://www.clien.net/service/board/park/19310211",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797550151
-  },
-  {
-   "title": "실망을 시키지 않는 한준호씨.j0g",
-   "url": "https://www.clien.net/service/board/park/19310458",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1797579171
   },
   {
    "title": "반도체 재원가지고 국민배당 소리말고",
@@ -93,7 +57,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 10,
+   "rank": 6,
    "first_seen": 1797571364
   },
   {
@@ -102,17 +66,35 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 11,
+   "rank": 7,
    "first_seen": 1797567989
+  },
+  {
+   "title": "실망을 시키지 않는 한준호씨.j0g",
+   "url": "https://www.clien.net/service/board/park/19310458",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797579171
   },
   {
    "title": "민주당은 그저 탄핵에 중독된겁니다.",
    "url": "https://www.clien.net/service/board/park/19310382",
    "murl": null,
-   "comments": 24,
+   "comments": 25,
    "cat": "모공",
-   "rank": 12,
+   "rank": 9,
    "first_seen": 1797567989
+  },
+  {
+   "title": "임은정 '헌혈·골수 기증 구별 못하는 한준호, 경찰청·중수청 구별하겠냐'",
+   "url": "https://www.clien.net/service/board/park/19310574",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1797589411
   },
   {
    "title": "민주당은 지금부터라도 이재명정권과 손을 끊으세요.",
@@ -120,7 +102,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1797567989
   },
   {
@@ -129,7 +111,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1797567989
   },
   {
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797582504
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1797579171
   },
   {
@@ -156,17 +138,8 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1797560589
-  },
-  {
-   "title": "임은정 '헌혈·골수 기증 구별 못하는 한준호, 경찰청·중수청 구별하겠냐'",
-   "url": "https://www.clien.net/service/board/park/19310574",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1797589411
   },
   {
    "title": "민주당 보면 메타인지가 박살났다고 느껴집니다.",
@@ -174,7 +147,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 19,
+   "rank": 16,
    "first_seen": 1797560589
   },
   {
@@ -183,7 +156,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 20,
+   "rank": 17,
    "first_seen": 1797564204
   },
   {
@@ -192,7 +165,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1797579171
   },
   {
@@ -201,7 +174,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1797564204
   },
   {
@@ -210,7 +183,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1797557132
   },
   {
@@ -219,7 +192,7 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1797582504
   },
   {
@@ -228,7 +201,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1797574673
   },
   {
@@ -237,7 +210,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1797582504
   },
   {
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1797564204
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1797560589
   },
   {
@@ -264,11 +237,47 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1797560589
+  },
+  {
+   "title": "지금 민주당은 정권 넘어가고 야당 되고나면",
+   "url": "https://www.clien.net/service/board/park/19310230",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797557132
+  },
+  {
+   "title": "2030에게 들려주는 4050 이야기",
+   "url": "https://www.clien.net/service/board/park/19310595",
+   "murl": null,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797595146
+  },
+  {
+   "title": "정영진은 어쩌다 뉴재명 스럽게 된걸까요",
+   "url": "https://www.clien.net/service/board/park/19310493",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797595146
+  },
+  {
+   "title": "자동차페달 오인사고는 잘못된 자세의 문제입니다",
+   "url": "https://www.clien.net/service/board/park/19310416",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797595146
   }
  ],
- "checked": "2026-12-18T11:17:23Z",
+ "checked": "2026-12-18T11:59:07Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308763": 1797336450,
   "https://www.clien.net/service/board/park/19308765": 1797336450,
@@ -530,6 +539,9 @@
   "https://www.clien.net/service/board/park/19310501": 1797582504,
   "https://www.clien.net/service/board/park/19310462": 1797582504,
   "https://www.clien.net/service/board/park/19310393": 1797582504,
-  "https://www.clien.net/service/board/park/19310574": 1797589411
+  "https://www.clien.net/service/board/park/19310574": 1797589411,
+  "https://www.clien.net/service/board/park/19310595": 1797595146,
+  "https://www.clien.net/service/board/park/19310493": 1797595146,
+  "https://www.clien.net/service/board/park/19310416": 1797595146
  }
 }
