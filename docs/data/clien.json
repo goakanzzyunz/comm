@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T08:28:25Z",
+ "updated": "2026-12-18T09:26:59Z",
  "items": [
   {
    "title": "내일이면 딸래미가 시집을 갑니다.",
@@ -37,7 +37,7 @@
    "title": "와 민주당 조희대 이거 새빨간 거짓말이었네요",
    "url": "https://www.clien.net/service/board/park/19310498",
    "murl": null,
-   "comments": 52,
+   "comments": 53,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797579171
@@ -46,7 +46,7 @@
    "title": "우리가 6070 노인들을 어떤 시선으로 바라봤나요?",
    "url": "https://www.clien.net/service/board/park/19310437",
    "murl": null,
-   "comments": 64,
+   "comments": 65,
    "cat": "모공",
    "rank": 5,
    "first_seen": 1797571364
@@ -124,12 +124,21 @@
    "first_seen": 1797567989
   },
   {
+   "title": "고대 학생총회 결과보고 부들대시는분들이많네요.",
+   "url": "https://www.clien.net/service/board/park/19310171",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1797547934
+  },
+  {
    "title": "실망을 시키지 않는 한준호씨.j0g",
    "url": "https://www.clien.net/service/board/park/19310458",
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1797579171
   },
   {
@@ -138,17 +147,8 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797567989
-  },
-  {
-   "title": "고대 학생총회 결과보고 부들대시는분들이많네요.",
-   "url": "https://www.clien.net/service/board/park/19310171",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
    "rank": 16,
-   "first_seen": 1797547934
+   "first_seen": 1797567989
   },
   {
    "title": "서영교는....",
@@ -244,7 +244,7 @@
    "title": "40/50이 기득권이라고요? 무엇에 대한 기득권입니까?",
    "url": "https://www.clien.net/service/board/park/19310462",
    "murl": null,
-   "comments": 43,
+   "comments": 44,
    "cat": "모공",
    "rank": 27,
    "first_seen": 1797582504
@@ -268,7 +268,7 @@
    "first_seen": 1797582504
   }
  ],
- "checked": "2026-12-18T08:28:25Z",
+ "checked": "2026-12-18T09:26:59Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308697": 1797330215,
   "https://www.clien.net/service/board/park/19308748": 1797330215,
