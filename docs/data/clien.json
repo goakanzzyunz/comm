@@ -4,22 +4,22 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T20:36:39Z",
+ "updated": "2026-12-18T21:15:37Z",
  "items": [
-  {
-   "title": "전투형+노무현 부끄럽고 수치스럽습니다.",
-   "url": "https://www.clien.net/service/board/park/19310649",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1797598367
-  },
   {
    "title": "조희대 업무추진비 1억 넘게 썻다고 탄핵사유라고 하는 분들",
    "url": "https://www.clien.net/service/board/park/19310665",
    "murl": null,
    "comments": 39,
+   "cat": "모공",
+   "rank": 1,
+   "first_seen": 1797598367
+  },
+  {
+   "title": "전투형+노무현 부끄럽고 수치스럽습니다.",
+   "url": "https://www.clien.net/service/board/park/19310649",
+   "murl": null,
+   "comments": 18,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1797598367
@@ -79,40 +79,22 @@
    "first_seen": 1797613038
   },
   {
+   "title": "민주당이 20~30대 남성들에게 배척당한 이유는..",
+   "url": "https://www.clien.net/service/board/park/19310763",
+   "murl": null,
+   "comments": 34,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797613038
+  },
+  {
    "title": "2030에게 들려주는 4050 이야기",
    "url": "https://www.clien.net/service/board/park/19310595",
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 9,
-   "first_seen": 1797595146
-  },
-  {
-   "title": "민주당이 20~30대 남성들에게 배척당한 이유는..",
-   "url": "https://www.clien.net/service/board/park/19310763",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
    "rank": 10,
-   "first_seen": 1797613038
-  },
-  {
-   "title": "조희대 같은 사람을 탄핵을 안 시키면 누굴 탄핵을 시켜야 하나요?",
-   "url": "https://www.clien.net/service/board/park/19310655",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797604952
-  },
-  {
-   "title": "IQ 54 남성에 현역 판정' 병무청 '진심으로 사과‥시스템 개선'",
-   "url": "https://www.clien.net/service/board/park/19310751",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797615346
+   "first_seen": 1797595146
   },
   {
    "title": "뭐 솔직히 바보도 아니고 몰라서 그러겠습니까...",
@@ -120,8 +102,26 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1797604952
+  },
+  {
+   "title": "조희대 같은 사람을 탄핵을 안 시키면 누굴 탄핵을 시켜야 하나요?",
+   "url": "https://www.clien.net/service/board/park/19310655",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797604952
+  },
+  {
+   "title": "IQ 54 남성에 현역 판정' 병무청 '진심으로 사과‥시스템 개선'",
+   "url": "https://www.clien.net/service/board/park/19310751",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797615346
   },
   {
    "title": "정치에 인생이 매몰된 사람들은 성향이 같나봐요",
@@ -169,49 +169,22 @@
    "first_seen": 1797610635
   },
   {
-   "title": "청래 씨, 큰일 났네요.",
-   "url": "https://www.clien.net/service/board/park/19310641",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797608113
-  },
-  {
-   "title": "주가 떨어지면서 계획이 다 어긋난거라 봅니다",
-   "url": "https://www.clien.net/service/board/park/19310681",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797615346
-  },
-  {
    "title": "여기 예산 자랑하러 왔나!'‥호남 민심마저 '흔들'",
    "url": "https://www.clien.net/service/board/park/19310679",
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1797610635
   },
   {
-   "title": "탄핵 기각시 정치적 책임 뭐 질거냐에 입꾹닫은",
-   "url": "https://www.clien.net/service/board/park/19310642",
+   "title": "청래 씨, 큰일 났네요.",
+   "url": "https://www.clien.net/service/board/park/19310641",
    "murl": null,
-   "comments": 20,
+   "comments": 5,
    "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797621129
-  },
-  {
-   "title": "베스티 기어코 공중파1위 했네요",
-   "url": "https://www.clien.net/service/board/park/19310771",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797623931
+   "rank": 20,
+   "first_seen": 1797608113
   },
   {
    "title": "왜 청년층과 4050이 다른가 생각해봤어요",
@@ -219,8 +192,53 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1797621129
+  },
+  {
+   "title": "주가 떨어지면서 계획이 다 어긋난거라 봅니다",
+   "url": "https://www.clien.net/service/board/park/19310681",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797615346
+  },
+  {
+   "title": "탄핵 기각시 정치적 책임 뭐 질거냐에 입꾹닫은",
+   "url": "https://www.clien.net/service/board/park/19310642",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797621129
+  },
+  {
+   "title": "뉴비가 보는 클리앙 이상한 점.",
+   "url": "https://www.clien.net/service/board/park/19310780",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797628537
+  },
+  {
+   "title": "베스티 기어코 공중파1위 했네요",
+   "url": "https://www.clien.net/service/board/park/19310771",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797623931
+  },
+  {
+   "title": "이번 정권이 하나는 확실히 했군요",
+   "url": "https://www.clien.net/service/board/park/19310770",
+   "murl": null,
+   "comments": 36,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797628537
   },
   {
    "title": "뉴재명들과 김민석이ᆢ유구한 역사의 민주당을 완전히 망쳤네요!",
@@ -228,7 +246,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 25,
+   "rank": 27,
    "first_seen": 1797617533
   },
   {
@@ -237,7 +255,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1797617533
   },
   {
@@ -246,7 +264,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1797621129
   },
   {
@@ -255,29 +273,11 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797623931
-  },
-  {
-   "title": "반민주 = 국힘지지, 일베/리박스쿨",
-   "url": "https://www.clien.net/service/board/park/19310613",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797621129
-  },
-  {
-   "title": "ai로 3천만원 버는 방법..",
-   "url": "https://www.clien.net/service/board/park/19310611",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797626198
+   "first_seen": 1797623931
   }
  ],
- "checked": "2026-12-18T20:36:39Z",
+ "checked": "2026-12-18T21:15:37Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308917": 1797370552,
   "https://www.clien.net/service/board/park/19308911": 1797370552,
@@ -549,6 +549,8 @@
   "https://www.clien.net/service/board/park/19310613": 1797621129,
   "https://www.clien.net/service/board/park/19310771": 1797623931,
   "https://www.clien.net/service/board/park/19310647": 1797623931,
-  "https://www.clien.net/service/board/park/19310611": 1797626198
+  "https://www.clien.net/service/board/park/19310611": 1797626198,
+  "https://www.clien.net/service/board/park/19310780": 1797628537,
+  "https://www.clien.net/service/board/park/19310770": 1797628537
  }
 }
