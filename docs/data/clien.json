@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T06:17:54Z",
+ "updated": "2026-12-18T07:32:52Z",
  "items": [
   {
    "title": "내일이면 딸래미가 시집을 갑니다.",
    "url": "https://www.clien.net/service/board/park/19310335",
    "murl": null,
-   "comments": 37,
+   "comments": 40,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797564204
@@ -37,7 +37,7 @@
    "title": "조희대 탄핵이 뭐가 잘 못인가요?",
    "url": "https://www.clien.net/service/board/park/19310375",
    "murl": null,
-   "comments": 34,
+   "comments": 36,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797564204
@@ -46,10 +46,19 @@
    "title": "우리가 6070 노인들을 어떤 시선으로 바라봤나요?",
    "url": "https://www.clien.net/service/board/park/19310437",
    "murl": null,
-   "comments": 59,
+   "comments": 64,
    "cat": "모공",
    "rank": 5,
    "first_seen": 1797571364
+  },
+  {
+   "title": "와 민주당 조희대 이거 새빨간 거짓말이었네요",
+   "url": "https://www.clien.net/service/board/park/19310498",
+   "murl": null,
+   "comments": 48,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1797579171
   },
   {
    "title": "결국 유시민 작가님 말씀이 맞았네요!",
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797550151
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1797550151
   },
   {
@@ -75,7 +84,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1797560589
   },
   {
@@ -84,17 +93,17 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1797550151
   },
   {
-   "title": "뭔가 역사의 변곡점을 본 것 같은 기분이네요",
-   "url": "https://www.clien.net/service/board/park/19310146",
+   "title": "반도체 재원가지고 국민배당 소리말고",
+   "url": "https://www.clien.net/service/board/park/19310425",
    "murl": null,
-   "comments": 14,
+   "comments": 17,
    "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797538414
+   "rank": 11,
+   "first_seen": 1797571364
   },
   {
    "title": "민주당은 그저 탄핵에 중독된겁니다.",
@@ -102,7 +111,16 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
+   "first_seen": 1797567989
+  },
+  {
+   "title": "민주당+지지자들의 가장 큰 문제는",
+   "url": "https://www.clien.net/service/board/park/19310413",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 13,
    "first_seen": 1797567989
   },
   {
@@ -111,17 +129,17 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 12,
+   "rank": 14,
    "first_seen": 1797547934
   },
   {
-   "title": "반도체 재원가지고 국민배당 소리말고",
-   "url": "https://www.clien.net/service/board/park/19310425",
+   "title": "서영교는....",
+   "url": "https://www.clien.net/service/board/park/19310487",
    "murl": null,
-   "comments": 17,
+   "comments": 14,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797571364
+   "rank": 15,
+   "first_seen": 1797579171
   },
   {
    "title": "민주당은 지금부터라도 이재명정권과 손을 끊으세요.",
@@ -129,26 +147,8 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797567989
-  },
-  {
-   "title": "간밤에 많은 일이 있었네요...",
-   "url": "https://www.clien.net/service/board/park/19310180",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797547934
-  },
-  {
-   "title": "이재명 대통령은 지금 너무 잘 하고 있습니다",
-   "url": "https://www.clien.net/service/board/park/19310152",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
    "rank": 16,
-   "first_seen": 1797541110
+   "first_seen": 1797567989
   },
   {
    "title": "갤럽에서 민주당 지지율 크로스 났네요",
@@ -160,13 +160,31 @@
    "first_seen": 1797560589
   },
   {
-   "title": "민주당+지지자들의 가장 큰 문제는",
-   "url": "https://www.clien.net/service/board/park/19310413",
+   "title": "간밤에 많은 일이 있었네요...",
+   "url": "https://www.clien.net/service/board/park/19310180",
    "murl": null,
-   "comments": 22,
+   "comments": 18,
    "cat": "모공",
    "rank": 18,
-   "first_seen": 1797567989
+   "first_seen": 1797547934
+  },
+  {
+   "title": "이재명 대통령은 지금 너무 잘 하고 있습니다",
+   "url": "https://www.clien.net/service/board/park/19310152",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1797541110
+  },
+  {
+   "title": "실망을 시키지 않는 한준호씨.j0g",
+   "url": "https://www.clien.net/service/board/park/19310458",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797579171
   },
   {
    "title": "김민석은 제발 쓸데없는 TF점 그만 만드세요.",
@@ -174,17 +192,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 19,
+   "rank": 21,
    "first_seen": 1797567989
-  },
-  {
-   "title": "유승민 딸.",
-   "url": "https://www.clien.net/service/board/park/19310187",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797550151
   },
   {
    "title": "민주당 보면 메타인지가 박살났다고 느껴집니다.",
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797560589
   },
   {
@@ -201,16 +210,34 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797564204
+  },
+  {
+   "title": "유승민 딸.",
+   "url": "https://www.clien.net/service/board/park/19310187",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797550151
+  },
+  {
+   "title": "[장도리 만평]낙엽",
+   "url": "https://www.clien.net/service/board/park/19310441",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797579171
   },
   {
    "title": "이젠 바보가 된 것 같은 헬마우스",
    "url": "https://www.clien.net/service/board/park/19310400",
    "murl": null,
-   "comments": 10,
+   "comments": 11,
    "cat": "모공",
-   "rank": 23,
+   "rank": 26,
    "first_seen": 1797574673
   },
   {
@@ -219,7 +246,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 24,
+   "rank": 27,
    "first_seen": 1797564204
   },
   {
@@ -228,7 +255,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 25,
+   "rank": 28,
    "first_seen": 1797564204
   },
   {
@@ -237,38 +264,11 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797560589
-  },
-  {
-   "title": "대학생 운동권 기반으로 성장한 세력들이",
-   "url": "https://www.clien.net/service/board/park/19310265",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797560589
-  },
-  {
-   "title": "요즘 클리앙 재밌네요",
-   "url": "https://www.clien.net/service/board/park/19310239",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797557132
-  },
-  {
-   "title": "지금 민주당은 정권 넘어가고 야당 되고나면",
-   "url": "https://www.clien.net/service/board/park/19310230",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1797557132
+   "first_seen": 1797560589
   }
  ],
- "checked": "2026-12-18T06:17:54Z",
+ "checked": "2026-12-18T07:32:52Z",
  "seen": {
   "https://www.clien.net/service/board/park/19308614": 1797323172,
   "https://www.clien.net/service/board/park/19308639": 1797323172,
@@ -531,6 +531,10 @@
   "https://www.clien.net/service/board/park/19310413": 1797567989,
   "https://www.clien.net/service/board/park/19310437": 1797571364,
   "https://www.clien.net/service/board/park/19310425": 1797571364,
-  "https://www.clien.net/service/board/park/19310400": 1797574673
+  "https://www.clien.net/service/board/park/19310400": 1797574673,
+  "https://www.clien.net/service/board/park/19310498": 1797579171,
+  "https://www.clien.net/service/board/park/19310487": 1797579171,
+  "https://www.clien.net/service/board/park/19310458": 1797579171,
+  "https://www.clien.net/service/board/park/19310441": 1797579171
  }
 }
