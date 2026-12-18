@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-18T10:23:32Z",
+ "updated": "2026-12-18T11:17:23Z",
  "items": [
   {
    "title": "내일이면 딸래미가 시집을 갑니다.",
@@ -25,21 +25,12 @@
    "first_seen": 1797550151
   },
   {
-   "title": "대체 뉴재명들은 왜 계속 남탓일까요",
-   "url": "https://www.clien.net/service/board/park/19310176",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1797547934
-  },
-  {
    "title": "와 민주당 조희대 이거 새빨간 거짓말이었네요",
    "url": "https://www.clien.net/service/board/park/19310498",
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797579171
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797564204
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 65,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797571364
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797550151
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797560589
   },
   {
@@ -84,16 +75,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 9,
-   "first_seen": 1797550151
-  },
-  {
-   "title": "요즘 분위기가 이해안되시는건",
-   "url": "https://www.clien.net/service/board/park/19310183",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1797550151
   },
   {
@@ -102,7 +84,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1797579171
   },
   {
@@ -111,17 +93,8 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1797571364
-  },
-  {
-   "title": "민주당은 그저 탄핵에 중독된겁니다.",
-   "url": "https://www.clien.net/service/board/park/19310382",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797567989
   },
   {
    "title": "민주당+지지자들의 가장 큰 문제는",
@@ -129,7 +102,16 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 14,
+   "rank": 11,
+   "first_seen": 1797567989
+  },
+  {
+   "title": "민주당은 그저 탄핵에 중독된겁니다.",
+   "url": "https://www.clien.net/service/board/park/19310382",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 12,
    "first_seen": 1797567989
   },
   {
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797567989
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1797567989
   },
   {
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1797582504
   },
   {
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1797579171
   },
   {
@@ -174,17 +156,17 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1797560589
   },
   {
-   "title": "간밤에 많은 일이 있었네요...",
-   "url": "https://www.clien.net/service/board/park/19310180",
+   "title": "임은정 '헌혈·골수 기증 구별 못하는 한준호, 경찰청·중수청 구별하겠냐'",
+   "url": "https://www.clien.net/service/board/park/19310574",
    "murl": null,
-   "comments": 18,
+   "comments": 10,
    "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797547934
+   "rank": 18,
+   "first_seen": 1797589411
   },
   {
    "title": "민주당 보면 메타인지가 박살났다고 느껴집니다.",
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1797560589
   },
   {
@@ -201,17 +183,8 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1797564204
-  },
-  {
-   "title": "유승민 딸.",
-   "url": "https://www.clien.net/service/board/park/19310187",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797550151
   },
   {
    "title": "[장도리 만평]낙엽",
@@ -219,7 +192,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1797579171
   },
   {
@@ -228,17 +201,17 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1797564204
   },
   {
-   "title": "임은정 '헌혈·골수 기증 구별 못하는 한준호, 경찰청·중수청 구별하겠냐'",
-   "url": "https://www.clien.net/service/board/park/19310574",
+   "title": "요즘 클리앙 재밌네요",
+   "url": "https://www.clien.net/service/board/park/19310239",
    "murl": null,
-   "comments": 8,
+   "comments": 12,
    "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797589411
+   "rank": 23,
+   "first_seen": 1797557132
   },
   {
    "title": "40/50이 기득권이라고요? 무엇에 대한 기득권입니까?",
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1797582504
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1797574673
   },
   {
@@ -264,16 +237,39 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1797582504
+  },
+  {
+   "title": "마치 최근의 클량 분위기는 일제 강점기와 6.25를 보는듯 하네요.",
+   "url": "https://www.clien.net/service/board/park/19310340",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797564204
+  },
+  {
+   "title": "요새 기분이 좋습니다.",
+   "url": "https://www.clien.net/service/board/park/19310289",
+   "murl": null,
+   "comments": null,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797560589
+  },
+  {
+   "title": "대학생 운동권 기반으로 성장한 세력들이",
+   "url": "https://www.clien.net/service/board/park/19310265",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797560589
   }
  ],
- "checked": "2026-12-18T10:23:32Z",
+ "checked": "2026-12-18T11:17:23Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19308697": 1797330215,
-  "https://www.clien.net/service/board/park/19308748": 1797330215,
-  "https://www.clien.net/service/board/park/19308654": 1797330215,
-  "https://www.clien.net/service/board/park/19308522": 1797330215,
   "https://www.clien.net/service/board/park/19308763": 1797336450,
   "https://www.clien.net/service/board/park/19308765": 1797336450,
   "https://www.clien.net/service/board/park/19308733": 1797336450,
