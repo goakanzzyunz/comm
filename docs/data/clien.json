@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T13:55:04Z",
+ "updated": "2026-12-19T14:28:30Z",
  "items": [
   {
    "title": "뉴재명들이 이 상황 되니까 대법원장 탄핵은 문조털래유 때문이라고...",
@@ -16,21 +16,12 @@
    "first_seen": 1797650455
   },
   {
-   "title": "무능의 극치",
-   "url": "https://www.clien.net/service/board/park/19310889",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797648004
-  },
-  {
    "title": "국힘 지지하는 순간 다 개소리인거죠.",
    "url": "https://www.clien.net/service/board/park/19311077",
    "murl": null,
    "comments": 93,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797673032
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797661003
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797670670
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 57,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797667228
   },
   {
@@ -66,8 +57,17 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797661003
+  },
+  {
+   "title": "강금실 국정원장 임명도 다 큰 뜻이 있었군요",
+   "url": "https://www.clien.net/service/board/park/19311151",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1797685815
   },
   {
    "title": "와! 진짜 뻔뻔하네요.jpg",
@@ -79,21 +79,12 @@
    "first_seen": 1797656405
   },
   {
-   "title": "강금실 국정원장 임명도 다 큰 뜻이 있었군요",
-   "url": "https://www.clien.net/service/board/park/19311151",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1797685815
-  },
-  {
    "title": "조희대 탄핵 가능성이 높은 이유",
    "url": "https://www.clien.net/service/board/park/19310922",
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797653959
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797650455
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797682183
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797677528
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797664628
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 69,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797653959
   },
   {
@@ -147,14 +138,23 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797653959
+  },
+  {
+   "title": "김어준의 진단이 맞는거같은데요",
+   "url": "https://www.clien.net/service/board/park/19311187",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797688503
   },
   {
    "title": "한은이 자기들 서울 못 살까봐 저러나요",
    "url": "https://www.clien.net/service/board/park/19311180",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
    "cat": "모공",
    "rank": 17,
    "first_seen": 1797685815
@@ -178,12 +178,21 @@
    "first_seen": 1797653959
   },
   {
+   "title": "조국 '국민배당 100만원 줘도 국민들 민주당 안 찍어… 돈 받고 욕할 것",
+   "url": "https://www.clien.net/service/board/park/19311195",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797690510
+  },
+  {
    "title": "공공기관 지방 이전은 한국은행 스스로가 주장했던 겁니다.",
    "url": "https://www.clien.net/service/board/park/19311158",
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797685815
   },
   {
@@ -192,62 +201,17 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797653959
   },
   {
-   "title": "김어준의 진단이 맞는거같은데요",
-   "url": "https://www.clien.net/service/board/park/19311187",
+   "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
+   "url": "https://www.clien.net/service/board/park/19311208",
    "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797688503
-  },
-  {
-   "title": "내수살리게 그냥 천만원씩 뿌리면 안되나요",
-   "url": "https://www.clien.net/service/board/park/19311134",
-   "murl": null,
-   "comments": 25,
+   "comments": 40,
    "cat": "모공",
    "rank": 23,
-   "first_seen": 1797688503
-  },
-  {
-   "title": "틈만 나면 윤석열 가스라이팅 하는 사람들이 있어요",
-   "url": "https://www.clien.net/service/board/park/19311005",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797667228
-  },
-  {
-   "title": "미군의 한국주둔은 ….",
-   "url": "https://www.clien.net/service/board/park/19310906",
-   "murl": null,
-   "comments": 29,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797656405
-  },
-  {
-   "title": "강금실 누님이 국정원장 됐네요",
-   "url": "https://www.clien.net/service/board/park/19310882",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797648004
-  },
-  {
-   "title": "누적 전과자는 사회 악 입니다.",
-   "url": "https://www.clien.net/service/board/park/19311164",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797688503
+   "first_seen": 1797690510
   },
   {
    "title": "이제는 노무현 탄핵이 한나라당이 주도한거라 하네요",
@@ -255,16 +219,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797688503
-  },
-  {
-   "title": "공공기관 이전이 국토 균형 발전 이라는건",
-   "url": "https://www.clien.net/service/board/park/19311154",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 29,
+   "rank": 24,
    "first_seen": 1797688503
   },
   {
@@ -273,11 +228,56 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 30,
+   "rank": 25,
    "first_seen": 1797688503
+  },
+  {
+   "title": "내수살리게 그냥 천만원씩 뿌리면 안되나요",
+   "url": "https://www.clien.net/service/board/park/19311134",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797688503
+  },
+  {
+   "title": "한국은행 지방 이전 가능합니다",
+   "url": "https://www.clien.net/service/board/park/19311111",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797690510
+  },
+  {
+   "title": "틈만 나면 윤석열 가스라이팅 하는 사람들이 있어요",
+   "url": "https://www.clien.net/service/board/park/19311005",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797667228
+  },
+  {
+   "title": "미군의 한국주둔은 ….",
+   "url": "https://www.clien.net/service/board/park/19310906",
+   "murl": null,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797656405
+  },
+  {
+   "title": "동학농민수당으로 지방자치가 얼마나 아마추어적일 수 있게 된 거죠",
+   "url": "https://www.clien.net/service/board/park/19311186",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797690510
   }
  ],
- "checked": "2026-12-19T13:55:04Z",
+ "checked": "2026-12-19T14:28:30Z",
  "seen": {
   "https://www.clien.net/service/board/park/19309468": 1797432484,
   "https://www.clien.net/service/board/park/19309473": 1797432484,
@@ -547,6 +547,10 @@
   "https://www.clien.net/service/board/park/19311164": 1797688503,
   "https://www.clien.net/service/board/park/19311163": 1797688503,
   "https://www.clien.net/service/board/park/19311154": 1797688503,
-  "https://www.clien.net/service/board/park/19311150": 1797688503
+  "https://www.clien.net/service/board/park/19311150": 1797688503,
+  "https://www.clien.net/service/board/park/19311195": 1797690510,
+  "https://www.clien.net/service/board/park/19311208": 1797690510,
+  "https://www.clien.net/service/board/park/19311111": 1797690510,
+  "https://www.clien.net/service/board/park/19311186": 1797690510
  }
 }
