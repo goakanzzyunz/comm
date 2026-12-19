@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T08:57:50Z",
+ "updated": "2026-12-19T09:37:13Z",
  "items": [
   {
    "title": "뉴재명들이 이 상황 되니까 대법원장 탄핵은 문조털래유 때문이라고...",
@@ -43,12 +43,21 @@
    "first_seen": 1797645003
   },
   {
+   "title": "45살 취업했습니다",
+   "url": "https://www.clien.net/service/board/park/19311042",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797670670
+  },
+  {
    "title": "조희대 탄핵을 진작했어야지",
    "url": "https://www.clien.net/service/board/park/19310856",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1797645003
   },
   {
@@ -57,17 +66,17 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797661003
   },
   {
-   "title": "45살 취업했습니다",
-   "url": "https://www.clien.net/service/board/park/19311042",
+   "title": "이재명은 모두의 적이 되는군요",
+   "url": "https://www.clien.net/service/board/park/19311037",
    "murl": null,
-   "comments": 18,
+   "comments": 45,
    "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797670670
+   "rank": 8,
+   "first_seen": 1797667228
   },
   {
    "title": "와! 진짜 뻔뻔하네요.jpg",
@@ -75,23 +84,14 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797656405
-  },
-  {
-   "title": "이재명은 모두의 적이 되는군요",
-   "url": "https://www.clien.net/service/board/park/19311037",
-   "murl": null,
-   "comments": 42,
-   "cat": "모공",
    "rank": 9,
-   "first_seen": 1797667228
+   "first_seen": 1797656405
   },
   {
    "title": "조희대 탄핵 가능성이 높은 이유",
    "url": "https://www.clien.net/service/board/park/19310922",
    "murl": null,
-   "comments": 32,
+   "comments": 33,
    "cat": "모공",
    "rank": 10,
    "first_seen": 1797653959
@@ -118,7 +118,7 @@
    "title": "자주국방을 왜 해야하는건가요?",
    "url": "https://www.clien.net/service/board/park/19310924",
    "murl": null,
-   "comments": 68,
+   "comments": 69,
    "cat": "모공",
    "rank": 13,
    "first_seen": 1797653959
@@ -133,12 +133,21 @@
    "first_seen": 1797641347
   },
   {
+   "title": "40년된 커피잔",
+   "url": "https://www.clien.net/service/board/park/19310994",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797664628
+  },
+  {
    "title": "조희대 탄핵보다 한준호가 지지율 하락의 더 큰 이유에요",
    "url": "https://www.clien.net/service/board/park/19310930",
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1797653959
   },
   {
@@ -147,7 +156,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 16,
+   "rank": 17,
    "first_seen": 1797653959
   },
   {
@@ -156,7 +165,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1797648004
   },
   {
@@ -165,7 +174,7 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1797645003
   },
   {
@@ -174,7 +183,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797641347
   },
   {
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797653959
   },
   {
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797648004
   },
   {
@@ -201,7 +210,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797645003
   },
   {
@@ -210,17 +219,8 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797667228
-  },
-  {
-   "title": "40년된 커피잔",
-   "url": "https://www.clien.net/service/board/park/19310994",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
    "rank": 24,
-   "first_seen": 1797664628
+   "first_seen": 1797667228
   },
   {
    "title": "미군의 한국주둔은 ….",
@@ -250,12 +250,21 @@
    "first_seen": 1797645003
   },
   {
+   "title": "국힘 지지하는 순간 다 개소리인거죠.",
+   "url": "https://www.clien.net/service/board/park/19311077",
+   "murl": null,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797673032
+  },
+  {
    "title": "주식이 떨어지면 민주당은 호재아닌가요?",
    "url": "https://www.clien.net/service/board/park/19310967",
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1797661003
   },
   {
@@ -264,20 +273,11 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797650455
-  },
-  {
-   "title": "윤석열 이재명 지지율 비교",
-   "url": "https://www.clien.net/service/board/park/19310892",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
    "rank": 30,
    "first_seen": 1797650455
   }
  ],
- "checked": "2026-12-19T08:57:50Z",
+ "checked": "2026-12-19T09:37:13Z",
  "seen": {
   "https://www.clien.net/service/board/park/19309340": 1797414520,
   "https://www.clien.net/service/board/park/19309328": 1797414520,
@@ -549,6 +549,7 @@
   "https://www.clien.net/service/board/park/19310994": 1797664628,
   "https://www.clien.net/service/board/park/19311037": 1797667228,
   "https://www.clien.net/service/board/park/19311005": 1797667228,
-  "https://www.clien.net/service/board/park/19311042": 1797670670
+  "https://www.clien.net/service/board/park/19311042": 1797670670,
+  "https://www.clien.net/service/board/park/19311077": 1797673032
  }
 }
