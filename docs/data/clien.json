@@ -4,24 +4,15 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T21:08:36Z",
+ "updated": "2026-12-19T21:50:59Z",
  "items": [
-  {
-   "title": "국힘 지지하는 순간 다 개소리인거죠.",
-   "url": "https://www.clien.net/service/board/park/19311077",
-   "murl": null,
-   "comments": 93,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1797673032
-  },
   {
    "title": "강금실 국정원장 임명도 다 큰 뜻이 있었군요",
    "url": "https://www.clien.net/service/board/park/19311151",
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1797685815
   },
   {
@@ -30,7 +21,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797692987
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797690510
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797685815
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797682183
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 68,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797690510
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797688503
   },
   {
@@ -84,8 +75,17 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797677528
+  },
+  {
+   "title": "동학농민수당으로 지방자치가 얼마나 아마추어적일 수 있게 된 거죠",
+   "url": "https://www.clien.net/service/board/park/19311186",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797690510
   },
   {
    "title": "공공기관 지방 이전은 한국은행 스스로가 주장했던 겁니다.",
@@ -115,21 +115,12 @@
    "first_seen": 1797695584
   },
   {
-   "title": "동학농민수당으로 지방자치가 얼마나 아마추어적일 수 있게 된 거죠",
-   "url": "https://www.clien.net/service/board/park/19311186",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797690510
-  },
-  {
    "title": "내수살리게 그냥 천만원씩 뿌리면 안되나요",
    "url": "https://www.clien.net/service/board/park/19311134",
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797688503
   },
   {
@@ -138,8 +129,17 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797700264
+  },
+  {
+   "title": "편의점 물류 알바 해보았습니다.",
+   "url": "https://www.clien.net/service/board/park/19311267",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797717058
   },
   {
    "title": "근데 솔직히 4050 중에 40은 민주화운동을 한 세대도 아니잖아요?",
@@ -205,12 +205,21 @@
    "first_seen": 1797690510
   },
   {
+   "title": "왕수박 낙지의 새미래 민주당 현황",
+   "url": "https://www.clien.net/service/board/park/19311246",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797714515
+  },
+  {
    "title": "주한미군 철수",
    "url": "https://www.clien.net/service/board/park/19311245",
    "murl": null,
-   "comments": 8,
+   "comments": 9,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797714515
   },
   {
@@ -219,7 +228,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797702544
   },
   {
@@ -228,7 +237,7 @@
    "murl": null,
    "comments": 9,
    "cat": "굴당",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1797692987
   },
   {
@@ -237,7 +246,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1797688503
   },
   {
@@ -246,7 +255,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797688503
   },
   {
@@ -255,32 +264,21 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797707922
-  },
-  {
-   "title": "왕수박 낙지의 새미래 민주당 현황",
-   "url": "https://www.clien.net/service/board/park/19311246",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1797714515
+   "first_seen": 1797707922
   },
   {
    "title": "40대도 안심하시면 안됩니다. 민주당은...",
    "url": "https://www.clien.net/service/board/park/19311232",
    "murl": null,
-   "comments": 12,
+   "comments": 13,
    "cat": "모공",
    "rank": 30,
    "first_seen": 1797707922
   }
  ],
- "checked": "2026-12-19T21:08:36Z",
+ "checked": "2026-12-19T21:50:59Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309440": 1797457193,
-  "https://www.clien.net/service/board/park/19309535": 1797457193,
   "https://www.clien.net/service/board/park/19309554": 1797459542,
   "https://www.clien.net/service/board/park/19309560": 1797459542,
   "https://www.clien.net/service/board/park/19309536": 1797459542,
@@ -546,6 +544,7 @@
   "https://www.clien.net/service/board/park/19311227": 1797709939,
   "https://www.clien.net/service/board/park/19311174": 1797712146,
   "https://www.clien.net/service/board/park/19311245": 1797714515,
-  "https://www.clien.net/service/board/park/19311246": 1797714515
+  "https://www.clien.net/service/board/park/19311246": 1797714515,
+  "https://www.clien.net/service/board/park/19311267": 1797717058
  }
 }
