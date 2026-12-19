@@ -4,13 +4,13 @@
  "source": "https://www.bobaedream.co.kr/list?code=best",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T17:11:03Z",
+ "updated": "2026-12-19T17:49:02Z",
  "items": [
   {
    "title": "이것만 알아라",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056603",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056603",
-   "comments": 3,
+   "comments": 4,
    "cat": "유머게시판",
    "rank": 1,
    "first_seen": 1797700261
@@ -19,10 +19,37 @@
    "title": "이재명에게 저주 퍼붓는 딴천지",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056604",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056604",
-   "comments": 1,
+   "comments": 3,
    "cat": "정치게시판",
    "rank": 2,
    "first_seen": 1797700261
+  },
+  {
+   "title": "학력위조 유시민도 장관되었구만 ㅎ",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056611",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056611",
+   "comments": 1,
+   "cat": "정치게시판",
+   "rank": 3,
+   "first_seen": 1797702541
+  },
+  {
+   "title": "헌법학자",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056606",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056606",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 4,
+   "first_seen": 1797702541
+  },
+  {
+   "title": "판사가 날뛰면 나라가망함",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056614",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056614",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 5,
+   "first_seen": 1797702541
   },
   {
    "title": "친청파 이제 장경태까지 대놓고 합류시키는 건가",
@@ -30,7 +57,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056602",
    "comments": null,
    "cat": "정치게시판",
-   "rank": 3,
+   "rank": 6,
    "first_seen": 1797700261
   },
   {
@@ -39,8 +66,26 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056596",
    "comments": 7,
    "cat": "유머게시판",
-   "rank": 4,
+   "rank": 7,
    "first_seen": 1797697903
+  },
+  {
+   "title": "ㅇㅈㅊ 시그널2에 공수처 얘기 나오는데 너무 문정부 생각남ㅋㅋㅋ",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056607",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056607",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 8,
+   "first_seen": 1797702541
+  },
+  {
+   "title": "봉지욱을 초청한 얼 빠진 김승원",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056608",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056608",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 9,
+   "first_seen": 1797702541
   },
   {
    "title": "인간화환 ㅋㅋㅋㅋㅋㅋㅋㅋ 역시 그놈이 그놈임",
@@ -48,16 +93,25 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056605",
    "comments": 1,
    "cat": "정치게시판",
-   "rank": 5,
+   "rank": 10,
    "first_seen": 1797700261
+  },
+  {
+   "title": "받) 신당창당 (낙지가발계)",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056612",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056612",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 11,
+   "first_seen": 1797702541
   },
   {
    "title": "꼭 기억해야 할 쓰레기들",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056597",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056597",
-   "comments": 3,
+   "comments": 4,
    "cat": "유머게시판",
-   "rank": 6,
+   "rank": 12,
    "first_seen": 1797700261
   },
   {
@@ -66,7 +120,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056592",
    "comments": 11,
    "cat": "유머게시판",
-   "rank": 7,
+   "rank": 13,
    "first_seen": 1797692984
   },
   {
@@ -75,7 +129,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056590",
    "comments": 8,
    "cat": "자동차뉴스..",
-   "rank": 8,
+   "rank": 14,
    "first_seen": 1797688500
   },
   {
@@ -84,34 +138,34 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056595",
    "comments": 3,
    "cat": "신유머/이..",
-   "rank": 9,
+   "rank": 15,
    "first_seen": 1797697903
   },
   {
    "title": "한문철tv 통틀어 최강이라 불리는 사연",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056593",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056593",
-   "comments": 11,
+   "comments": 12,
    "cat": "신유머/이..",
-   "rank": 10,
+   "rank": 16,
    "first_seen": 1797692984
   },
   {
    "title": "대학생들은 조희대 관련 시국선언을 부끄러워 해야한다!",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056588",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056588",
-   "comments": 27,
+   "comments": 28,
    "cat": "유머게시판",
-   "rank": 11,
+   "rank": 17,
    "first_seen": 1797685811
   },
   {
    "title": "정청래·최민희 등 22일 사법개혁 토론 공동주최…",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056601",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056601",
-   "comments": 2,
+   "comments": 1,
    "cat": "유머게시판",
-   "rank": 12,
+   "rank": 18,
    "first_seen": 1797700261
   },
   {
@@ -120,7 +174,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056586",
    "comments": 9,
    "cat": "교통사고/..",
-   "rank": 13,
+   "rank": 19,
    "first_seen": 1797685811
   },
   {
@@ -129,7 +183,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056599",
    "comments": null,
    "cat": "유머게시판",
-   "rank": 14,
+   "rank": 20,
    "first_seen": 1797700261
   },
   {
@@ -138,7 +192,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056589",
    "comments": 8,
    "cat": "신유머/이..",
-   "rank": 15,
+   "rank": 21,
    "first_seen": 1797685811
   },
   {
@@ -147,8 +201,17 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056598",
    "comments": 4,
    "cat": "유머게시판",
-   "rank": 16,
+   "rank": 22,
    "first_seen": 1797700261
+  },
+  {
+   "title": "부동산갤 진짜 이잼 찬양중임?",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056609",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056609",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 23,
+   "first_seen": 1797702541
   },
   {
    "title": "씨발 똥파리 병신들이랑 2찍들이 몰려오네.",
@@ -156,16 +219,34 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056585",
    "comments": 3,
    "cat": "유머게시판",
-   "rank": 17,
+   "rank": 24,
    "first_seen": 1797685811
+  },
+  {
+   "title": "카운터스 극우 추적단 트윗 - 윤어게인 자유대학 박준영(연세대)과 김준희(한양대)가 학생총회 개입",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056613",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056613",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 25,
+   "first_seen": 1797702541
+  },
+  {
+   "title": "고려대랑 토건족 최종보스 나타난시점이 수상함",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056610",
+   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056610",
+   "comments": null,
+   "cat": "정치게시판",
+   "rank": 26,
+   "first_seen": 1797702541
   },
   {
    "title": "대형 suv 열받네요",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056568",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056568",
-   "comments": 20,
+   "comments": 21,
    "cat": "국산차게..",
-   "rank": 18,
+   "rank": 27,
    "first_seen": 1797685811
   },
   {
@@ -174,7 +255,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056552",
    "comments": 10,
    "cat": "신유머/이..",
-   "rank": 19,
+   "rank": 28,
    "first_seen": 1797682180
   },
   {
@@ -183,7 +264,7 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056566",
    "comments": 4,
    "cat": "유머게시판",
-   "rank": 20,
+   "rank": 29,
    "first_seen": 1797685811
   },
   {
@@ -192,92 +273,11 @@
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056600",
    "comments": 2,
    "cat": "유머게시판",
-   "rank": 21,
-   "first_seen": 1797700261
-  },
-  {
-   "title": "보배드림 님들 정말 죄송합니다~~",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056550",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056550",
-   "comments": 7,
-   "cat": "신유머/이..",
-   "rank": 22,
-   "first_seen": 1797682180
-  },
-  {
-   "title": "ㅋㅋ주진우 쓰레드계정 삭제ㅋㅋ",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056551",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056551",
-   "comments": 7,
-   "cat": "유머게시판",
-   "rank": 23,
-   "first_seen": 1797682180
-  },
-  {
-   "title": "조국 또 남의당 일에 참견하네?",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056591",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056591",
-   "comments": 14,
-   "cat": "유머게시판",
-   "rank": 24,
-   "first_seen": 1797688500
-  },
-  {
-   "title": "이래서 조희대가 탄핵당해야 합니다.",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056546",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056546",
-   "comments": 20,
-   "cat": "유머게시판",
-   "rank": 25,
-   "first_seen": 1797679703
-  },
-  {
-   "title": "큰일 나실분....",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056542",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056542",
-   "comments": 18,
-   "cat": "신유머/이..",
-   "rank": 26,
-   "first_seen": 1797677525
-  },
-  {
-   "title": "사장님 말한마디에 23천만원 날린 회사",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056553",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056553",
-   "comments": 20,
-   "cat": "신유머/이..",
-   "rank": 27,
-   "first_seen": 1797682180
-  },
-  {
-   "title": "성향 들키자마자 다구리 당하는 남자",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056547",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056547",
-   "comments": 8,
-   "cat": "신유머/이..",
-   "rank": 28,
-   "first_seen": 1797679703
-  },
-  {
-   "title": "사회초년생 앞범퍼 긁은거 수리비 얼마나 나올까요?",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056583",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056583",
-   "comments": 19,
-   "cat": "교통사고/..",
-   "rank": 29,
-   "first_seen": 1797685811
-  },
-  {
-   "title": "열차랑 배틀 후기",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056564",
-   "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056564",
-   "comments": 4,
-   "cat": "시승기/배..",
    "rank": 30,
-   "first_seen": 1797685811
+   "first_seen": 1797700261
   }
  ],
- "checked": "2026-12-19T17:11:03Z",
+ "checked": "2026-12-19T17:49:02Z",
  "seen": {
   "https://www.bobaedream.co.kr/view?code=best&No=1055761": 1797443572,
   "https://www.bobaedream.co.kr/view?code=best&No=1055766": 1797443572,
@@ -831,6 +831,15 @@
   "https://www.bobaedream.co.kr/view?code=best&No=1056601": 1797700261,
   "https://www.bobaedream.co.kr/view?code=best&No=1056599": 1797700261,
   "https://www.bobaedream.co.kr/view?code=best&No=1056598": 1797700261,
-  "https://www.bobaedream.co.kr/view?code=best&No=1056600": 1797700261
+  "https://www.bobaedream.co.kr/view?code=best&No=1056600": 1797700261,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056611": 1797702541,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056606": 1797702541,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056614": 1797702541,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056607": 1797702541,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056608": 1797702541,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056612": 1797702541,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056609": 1797702541,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056613": 1797702541,
+  "https://www.bobaedream.co.kr/view?code=best&No=1056610": 1797702541
  }
 }
