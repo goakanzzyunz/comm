@@ -4,13 +4,13 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T11:28:32Z",
+ "updated": "2026-12-19T12:09:47Z",
  "items": [
   {
    "title": "한소희, 고윤정급 외모라는 전소영.jpg",
    "url": "https://www.instiz.net/pt/7937751",
    "murl": null,
-   "comments": 96,
+   "comments": 102,
    "cat": null,
    "rank": 1,
    "first_seen": 1797658747
@@ -19,7 +19,7 @@
    "title": "💥현재 n이든 p든 난리난 오레오 새 로고..JPG",
    "url": "https://www.instiz.net/pt/7937775",
    "murl": null,
-   "comments": 74,
+   "comments": 79,
    "cat": null,
    "rank": 2,
    "first_seen": 1797667232
@@ -28,7 +28,7 @@
    "title": "난 언니 잇는 애들 제일 부러운게 걔네는 언니만 잇어도됨",
    "url": "https://www.instiz.net/pt/7937830",
    "murl": null,
-   "comments": 52,
+   "comments": 73,
    "cat": null,
    "rank": 3,
    "first_seen": 1797677533
@@ -37,7 +37,7 @@
    "title": "우리나라 AI가 망하게 되는 구조적 이유가 있다",
    "url": "https://www.instiz.net/pt/7937731",
    "murl": null,
-   "comments": 63,
+   "comments": 65,
    "cat": null,
    "rank": 4,
    "first_seen": 1797656410
@@ -46,7 +46,7 @@
    "title": "베트남인이 올린 '아시아가 한 반이라면'",
    "url": "https://www.instiz.net/pt/7937754",
    "murl": null,
-   "comments": 57,
+   "comments": 63,
    "cat": null,
    "rank": 5,
    "first_seen": 1797664632
@@ -55,10 +55,19 @@
    "title": "여연들 가슴수술 윤곽 양악 개많이하나봐",
    "url": "https://www.instiz.net/pt/7937806",
    "murl": null,
-   "comments": 58,
+   "comments": 61,
    "cat": null,
    "rank": 6,
    "first_seen": 1797673036
+  },
+  {
+   "title": "해도해도 너무한 우유팩 분리수거 의무화",
+   "url": "https://www.instiz.net/pt/7937799",
+   "murl": null,
+   "comments": 43,
+   "cat": null,
+   "rank": 7,
+   "first_seen": 1797675221
   },
   {
    "title": "강동원 \"감사합니다 베스티\"",
@@ -66,50 +75,41 @@
    "murl": null,
    "comments": 60,
    "cat": null,
-   "rank": 7,
-   "first_seen": 1797661007
-  },
-  {
-   "title": "해도해도 너무한 우유팩 분리수거 의무화",
-   "url": "https://www.instiz.net/pt/7937799",
-   "murl": null,
-   "comments": 41,
-   "cat": null,
    "rank": 8,
-   "first_seen": 1797675221
-  },
-  {
-   "title": "최근에 급증하고 있다는 신혼 이혼",
-   "url": "https://www.instiz.net/pt/7937680",
-   "murl": null,
-   "comments": 49,
-   "cat": null,
-   "rank": 9,
-   "first_seen": 1797656410
-  },
-  {
-   "title": "소개팅 나가서 50분중 30분동안 똥싼 공무원",
-   "url": "https://www.instiz.net/pt/7937663",
-   "murl": null,
-   "comments": 42,
-   "cat": null,
-   "rank": 10,
-   "first_seen": 1797648008
+   "first_seen": 1797661007
   },
   {
    "title": "\"특별시 됐으니 서울시 수준으로”···전남광주, 막무가내 의정비 대폭 인상 추진",
    "url": "https://www.instiz.net/pt/7937778",
    "murl": null,
-   "comments": 42,
+   "comments": 48,
+   "cat": null,
+   "rank": 9,
+   "first_seen": 1797673036
+  },
+  {
+   "title": "소개팅 나가서 50분중 30분동안 똥싼 공무원",
+   "url": "https://www.instiz.net/pt/7937663",
+   "murl": null,
+   "comments": 44,
+   "cat": null,
+   "rank": 10,
+   "first_seen": 1797648008
+  },
+  {
+   "title": "최근에 급증하고 있다는 신혼 이혼",
+   "url": "https://www.instiz.net/pt/7937680",
+   "murl": null,
+   "comments": 50,
    "cat": null,
    "rank": 11,
-   "first_seen": 1797673036
+   "first_seen": 1797656410
   },
   {
    "title": "예전엔 나이들면 부모 탓하는거 한심하다고 생각 했는데",
    "url": "https://www.instiz.net/pt/7937750",
    "murl": null,
-   "comments": 52,
+   "comments": 55,
    "cat": null,
    "rank": 12,
    "first_seen": 1797670674
@@ -118,7 +118,7 @@
    "title": "[속보] 아버지가 망치로 때리자 똑같이 때려 숨지게 한 아들…2심도 징역 4년",
    "url": "https://www.instiz.net/pt/7937820",
    "murl": null,
-   "comments": 28,
+   "comments": 29,
    "cat": null,
    "rank": 13,
    "first_seen": 1797675221
@@ -127,7 +127,7 @@
    "title": "내가 투어스 여도 민망할듯",
    "url": "https://www.instiz.net/pt/7937764",
    "murl": null,
-   "comments": 30,
+   "comments": 32,
    "cat": null,
    "rank": 14,
    "first_seen": 1797667232
@@ -136,13 +136,13 @@
    "title": "새벽1시에 의총열면 여학생은 참가할수없다",
    "url": "https://www.instiz.net/pt/7937687",
    "murl": null,
-   "comments": 35,
+   "comments": 36,
    "cat": null,
    "rank": 15,
    "first_seen": 1797667232
   },
   {
-   "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111630",
+   "title": "엄청 거절한 거다 vs 거절한 적 없다로 갈리는 대화 12.12 21:52 l 조회 111631",
    "url": "https://www.instiz.net/pt/7935346",
    "murl": null,
    "comments": 359,
@@ -151,7 +151,7 @@
    "first_seen": 1797617537
   },
   {
-   "title": "이순채식 이름짓기 12.16 05:48 l 조회 97323 l 좋아요 1",
+   "title": "이순채식 이름짓기 12.16 05:48 l 조회 97324 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936592",
    "murl": null,
    "comments": 326,
@@ -178,7 +178,7 @@
    "first_seen": 1797595151
   },
   {
-   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119909",
+   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 119910",
    "url": "https://www.instiz.net/pt/7935898",
    "murl": null,
    "comments": 252,
@@ -268,7 +268,7 @@
    "first_seen": 1797667232
   },
   {
-   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱 12.17 10:57 l 조회 87514",
+   "title": "대한항공 직원들 \"망한 아시아나 출신, 인정해라…찐댄인 척 역겹다\" 조롱 12.17 10:57 l 조회 87515",
    "url": "https://www.instiz.net/pt/7936980",
    "murl": null,
    "comments": 169,
@@ -286,10 +286,10 @@
    "first_seen": 1797449057
   },
   {
-   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 91891 l 좋아요 2",
+   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 91892 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936960",
    "murl": null,
-   "comments": 341,
+   "comments": 340,
    "cat": null,
    "rank": 32,
    "first_seen": 1797470759
@@ -304,7 +304,7 @@
    "first_seen": 1797648008
   },
   {
-   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 78058",
+   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 78059",
    "url": "https://www.instiz.net/pt/7936784",
    "murl": null,
    "comments": 188,
@@ -322,10 +322,8 @@
    "first_seen": 1797621133
   }
  ],
- "checked": "2026-12-19T11:28:32Z",
+ "checked": "2026-12-19T12:09:47Z",
  "seen": {
-  "https://www.instiz.net/pt/7936761": 1797421320,
-  "https://www.instiz.net/pt/7936734": 1797421320,
   "https://www.instiz.net/pt/7936784": 1797425309,
   "https://www.instiz.net/pt/7936777": 1797425309,
   "https://www.instiz.net/pt/7935646": 1797425309,

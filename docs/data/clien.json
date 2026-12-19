@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T11:28:28Z",
+ "updated": "2026-12-19T12:09:44Z",
  "items": [
   {
    "title": "뉴재명들이 이 상황 되니까 대법원장 탄핵은 문조털래유 때문이라고...",
@@ -19,7 +19,7 @@
    "title": "무능의 극치",
    "url": "https://www.clien.net/service/board/park/19310889",
    "murl": null,
-   "comments": 25,
+   "comments": 26,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1797648004
@@ -28,7 +28,7 @@
    "title": "국힘 지지하는 순간 다 개소리인거죠.",
    "url": "https://www.clien.net/service/board/park/19311077",
    "murl": null,
-   "comments": 82,
+   "comments": 91,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1797673032
@@ -46,7 +46,7 @@
    "title": "45살 취업했습니다",
    "url": "https://www.clien.net/service/board/park/19311042",
    "murl": null,
-   "comments": 27,
+   "comments": 28,
    "cat": "모공",
    "rank": 5,
    "first_seen": 1797670670
@@ -73,7 +73,7 @@
    "title": "이재명은 모두의 적이 되는군요",
    "url": "https://www.clien.net/service/board/park/19311037",
    "murl": null,
-   "comments": 53,
+   "comments": 55,
    "cat": "모공",
    "rank": 8,
    "first_seen": 1797667228
@@ -124,12 +124,21 @@
    "first_seen": 1797641347
   },
   {
+   "title": "100세 시대가 걱정이라는 여배우.",
+   "url": "https://www.clien.net/service/board/park/19311086",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1797677528
+  },
+  {
    "title": "40년된 커피잔",
    "url": "https://www.clien.net/service/board/park/19310994",
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1797664628
   },
   {
@@ -138,7 +147,7 @@
    "murl": null,
    "comments": 69,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1797653959
   },
   {
@@ -147,7 +156,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 16,
+   "rank": 17,
    "first_seen": 1797653959
   },
   {
@@ -156,17 +165,8 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 17,
-   "first_seen": 1797641347
-  },
-  {
-   "title": "100세 시대가 걱정이라는 여배우.",
-   "url": "https://www.clien.net/service/board/park/19311086",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
    "rank": 18,
-   "first_seen": 1797677528
+   "first_seen": 1797641347
   },
   {
    "title": "조희대 탄핵보다 한준호가 지지율 하락의 더 큰 이유에요",
@@ -196,13 +196,13 @@
    "first_seen": 1797645003
   },
   {
-   "title": "조희대 탄핵 = 내란",
-   "url": "https://www.clien.net/service/board/park/19310822",
+   "title": "이재명 대통령이 국가를 위해 옳은 일을 밀어부치고 있다고 생각합니다.",
+   "url": "https://www.clien.net/service/board/park/19311127",
    "murl": null,
-   "comments": 33,
+   "comments": 14,
    "cat": "모공",
    "rank": 22,
-   "first_seen": 1797641347
+   "first_seen": 1797682183
   },
   {
    "title": "전작권 환수 이야기 하기전에 정찰 자산 문제부터 해결해야죠",
@@ -232,12 +232,21 @@
    "first_seen": 1797645003
   },
   {
+   "title": "기득권이 아니라고 믿고 싶은 분들의 언더독 콤플렉스",
+   "url": "https://www.clien.net/service/board/park/19311147",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797682183
+  },
+  {
    "title": "틈만 나면 윤석열 가스라이팅 하는 사람들이 있어요",
    "url": "https://www.clien.net/service/board/park/19311005",
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1797667228
   },
   {
@@ -246,7 +255,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797656405
   },
   {
@@ -255,7 +264,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1797648004
   },
   {
@@ -264,24 +273,12 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797645003
-  },
-  {
-   "title": "한국은행은 세금으로 운영하는 기관도 아닙니다.",
-   "url": "https://www.clien.net/service/board/park/19311116",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797679707
+   "first_seen": 1797645003
   }
  ],
- "checked": "2026-12-19T11:28:28Z",
+ "checked": "2026-12-19T12:09:44Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309389": 1797421315,
-  "https://www.clien.net/service/board/park/19309381": 1797421315,
-  "https://www.clien.net/service/board/park/19309368": 1797421315,
   "https://www.clien.net/service/board/park/19309412": 1797425304,
   "https://www.clien.net/service/board/park/19309420": 1797425304,
   "https://www.clien.net/service/board/park/19309372": 1797425304,
@@ -549,6 +546,8 @@
   "https://www.clien.net/service/board/park/19311077": 1797673032,
   "https://www.clien.net/service/board/park/19311086": 1797677528,
   "https://www.clien.net/service/board/park/19311015": 1797677528,
-  "https://www.clien.net/service/board/park/19311116": 1797679707
+  "https://www.clien.net/service/board/park/19311116": 1797679707,
+  "https://www.clien.net/service/board/park/19311127": 1797682183,
+  "https://www.clien.net/service/board/park/19311147": 1797682183
  }
 }
