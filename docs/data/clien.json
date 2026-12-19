@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T22:26:52Z",
+ "updated": "2026-12-19T23:07:06Z",
  "items": [
   {
    "title": "답답해서 씁니다 진짜...",
@@ -34,40 +34,58 @@
    "first_seen": 1797690510
   },
   {
-   "title": "한은이 자기들 서울 못 살까봐 저러나요",
-   "url": "https://www.clien.net/service/board/park/19311180",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797685815
-  },
-  {
    "title": "기득권이 아니라고 믿고 싶은 분들의 언더독 콤플렉스",
    "url": "https://www.clien.net/service/board/park/19311147",
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797682183
   },
   {
    "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
    "url": "https://www.clien.net/service/board/park/19311208",
    "murl": null,
-   "comments": 68,
+   "comments": 71,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797690510
+  },
+  {
+   "title": "한은이 자기들 서울 못 살까봐 저러나요",
+   "url": "https://www.clien.net/service/board/park/19311180",
+   "murl": null,
+   "comments": 13,
    "cat": "모공",
    "rank": 6,
-   "first_seen": 1797690510
+   "first_seen": 1797685815
+  },
+  {
+   "title": "편의점 물류 알바 해보았습니다.",
+   "url": "https://www.clien.net/service/board/park/19311267",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1797717058
   },
   {
    "title": "김어준의 진단이 맞는거같은데요",
    "url": "https://www.clien.net/service/board/park/19311187",
    "murl": null,
-   "comments": 28,
+   "comments": 30,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1797688503
+  },
+  {
+   "title": "주한미군 철수",
+   "url": "https://www.clien.net/service/board/park/19311245",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797714515
   },
   {
    "title": "동학농민수당으로 지방자치가 얼마나 아마추어적일 수 있게 된 거죠",
@@ -75,7 +93,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 8,
+   "rank": 10,
    "first_seen": 1797690510
   },
   {
@@ -84,7 +102,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 9,
+   "rank": 11,
    "first_seen": 1797685815
   },
   {
@@ -93,17 +111,8 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 10,
+   "rank": 12,
    "first_seen": 1797682183
-  },
-  {
-   "title": "편의점 물류 알바 해보았습니다.",
-   "url": "https://www.clien.net/service/board/park/19311267",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797717058
   },
   {
    "title": "미국가서 협박만 받고 왔네요",
@@ -111,7 +120,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1797695584
   },
   {
@@ -120,23 +129,14 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797688503
-  },
-  {
-   "title": "한은 지방 이전.. 너무너무 멍청합니다",
-   "url": "https://www.clien.net/service/board/park/19311108",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
    "rank": 14,
-   "first_seen": 1797700264
+   "first_seen": 1797688503
   },
   {
    "title": "근데 솔직히 4050 중에 40은 민주화운동을 한 세대도 아니잖아요?",
    "url": "https://www.clien.net/service/board/park/19311222",
    "murl": null,
-   "comments": 38,
+   "comments": 39,
    "cat": "모공",
    "rank": 15,
    "first_seen": 1797697906
@@ -178,22 +178,13 @@
    "first_seen": 1797692987
   },
   {
-   "title": "한국은행은 세금으로 운영하는 기관도 아닙니다.",
-   "url": "https://www.clien.net/service/board/park/19311116",
+   "title": "한국은행 지방이전해도 얻는 이득이 없어요",
+   "url": "https://www.clien.net/service/board/park/19311262",
    "murl": null,
-   "comments": 80,
+   "comments": 44,
    "cat": "모공",
    "rank": 20,
-   "first_seen": 1797679707
-  },
-  {
-   "title": "한국은행 지방 이전 가능합니다",
-   "url": "https://www.clien.net/service/board/park/19311111",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797690510
+   "first_seen": 1797721626
   },
   {
    "title": "6년 전 이탄희의 예언. 법관 탄핵 왜 그렇게 중요하냐고?!",
@@ -201,16 +192,16 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797719212
   },
   {
    "title": "너무나도 상식적이고 맞는말을 왜 MBC는 못하나",
    "url": "https://www.clien.net/service/board/park/19311247",
    "murl": null,
-   "comments": 6,
+   "comments": 7,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797707922
   },
   {
@@ -219,34 +210,34 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797714515
-  },
-  {
-   "title": "주한미군 철수",
-   "url": "https://www.clien.net/service/board/park/19311245",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1797714515
   },
   {
    "title": "??? : 한은 지방 이전 누칼협? 너 없어도 들어갈 사람 많아요",
    "url": "https://www.clien.net/service/board/park/19311244",
    "murl": null,
-   "comments": 7,
+   "comments": 8,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1797702544
+  },
+  {
+   "title": "오늘 광화문에서 기분 나쁜 일",
+   "url": "https://www.clien.net/service/board/park/19311228",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797721626
   },
   {
    "title": "뷰익 가격 댓글을 보다가요",
    "url": "https://www.clien.net/service/board/cm_car/19311218",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "굴당",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797692987
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797688503
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797688503
   },
   {
@@ -273,17 +264,21 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1797707922
+  },
+  {
+   "title": "《어벤져스: 둠스데이》 어느덧 아버지가 된 영웅들 ※ 스포일러 포함",
+   "url": "https://www.clien.net/service/board/park/19311227",
+   "murl": null,
+   "comments": null,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797709939
   }
  ],
- "checked": "2026-12-19T22:26:52Z",
+ "checked": "2026-12-19T23:07:06Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309549": 1797461743,
-  "https://www.clien.net/service/board/park/19309553": 1797461743,
-  "https://www.clien.net/service/board/park/19309413": 1797461743,
-  "https://www.clien.net/service/board/park/19309401": 1797461743,
-  "https://www.clien.net/service/board/park/19309566": 1797461743,
   "https://www.clien.net/service/board/park/19309534": 1797463808,
   "https://www.clien.net/service/board/park/19309574": 1797463808,
   "https://www.clien.net/service/board/park/19309564": 1797463808,
@@ -543,6 +538,8 @@
   "https://www.clien.net/service/board/park/19311245": 1797714515,
   "https://www.clien.net/service/board/park/19311246": 1797714515,
   "https://www.clien.net/service/board/park/19311267": 1797717058,
-  "https://www.clien.net/service/board/park/19311252": 1797719212
+  "https://www.clien.net/service/board/park/19311252": 1797719212,
+  "https://www.clien.net/service/board/park/19311262": 1797721626,
+  "https://www.clien.net/service/board/park/19311228": 1797721626
  }
 }
