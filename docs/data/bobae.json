@@ -4,13 +4,13 @@
  "source": "https://www.bobaedream.co.kr/list?code=best",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T19:52:18Z",
+ "updated": "2026-12-19T20:29:04Z",
  "items": [
   {
    "title": "이것만 알아라",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056603",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056603",
-   "comments": 6,
+   "comments": 8,
    "cat": "유머게시판",
    "rank": 1,
    "first_seen": 1797700261
@@ -271,15 +271,14 @@
    "title": "MBC 9시뉴스?",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056566",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056566",
-   "comments": 4,
+   "comments": 5,
    "cat": "유머게시판",
    "rank": 30,
    "first_seen": 1797685811
   }
  ],
- "checked": "2026-12-19T19:52:18Z",
+ "checked": "2026-12-19T20:29:04Z",
  "seen": {
-  "https://www.bobaedream.co.kr/view?code=best&No=1055774": 1797452003,
   "https://www.bobaedream.co.kr/view?code=best&No=1055775": 1797454735,
   "https://www.bobaedream.co.kr/view?code=best&No=1055776": 1797454735,
   "https://www.bobaedream.co.kr/view?code=best&No=1055778": 1797457190,

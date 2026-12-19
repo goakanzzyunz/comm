@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T19:52:20Z",
+ "updated": "2026-12-19T20:29:06Z",
  "items": [
   {
    "title": "국힘 지지하는 순간 다 개소리인거죠.",
@@ -16,21 +16,12 @@
    "first_seen": 1797673032
   },
   {
-   "title": "45살 취업했습니다",
-   "url": "https://www.clien.net/service/board/park/19311042",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797670670
-  },
-  {
    "title": "강금실 국정원장 임명도 다 큰 뜻이 있었군요",
    "url": "https://www.clien.net/service/board/park/19311151",
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797685815
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797692987
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797690510
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797685815
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797682183
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 67,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797690510
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797688503
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797677528
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797685815
   },
   {
@@ -111,17 +102,26 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797682183
   },
   {
    "title": "미국가서 협박만 받고 왔네요",
    "url": "https://www.clien.net/service/board/park/19311200",
    "murl": null,
-   "comments": 25,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797695584
+  },
+  {
+   "title": "동학농민수당으로 지방자치가 얼마나 아마추어적일 수 있게 된 거죠",
+   "url": "https://www.clien.net/service/board/park/19311186",
+   "murl": null,
+   "comments": 13,
    "cat": "모공",
    "rank": 13,
-   "first_seen": 1797695584
+   "first_seen": 1797690510
   },
   {
    "title": "내수살리게 그냥 천만원씩 뿌리면 안되나요",
@@ -145,19 +145,10 @@
    "title": "근데 솔직히 4050 중에 40은 민주화운동을 한 세대도 아니잖아요?",
    "url": "https://www.clien.net/service/board/park/19311222",
    "murl": null,
-   "comments": 36,
+   "comments": 38,
    "cat": "모공",
    "rank": 16,
    "first_seen": 1797697906
-  },
-  {
-   "title": "동학농민수당으로 지방자치가 얼마나 아마추어적일 수 있게 된 거죠",
-   "url": "https://www.clien.net/service/board/park/19311186",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1797690510
   },
   {
    "title": "공공기관 이전의 한계",
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797695584
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797688503
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797688503
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797692987
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 79,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797679707
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797690510
   },
   {
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1797702544
   },
   {
@@ -228,16 +219,16 @@
    "murl": null,
    "comments": 8,
    "cat": "굴당",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797692987
   },
   {
    "title": "누적 전과자는 사회 악 입니다.",
    "url": "https://www.clien.net/service/board/park/19311164",
    "murl": null,
-   "comments": 12,
+   "comments": 13,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1797688503
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797688503
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797707922
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797707922
   },
   {
@@ -273,15 +264,21 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1797709939
+  },
+  {
+   "title": "그래도 윤어게인 세력이 있어서 다행입니다",
+   "url": "https://www.clien.net/service/board/park/19311174",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797712146
   }
  ],
- "checked": "2026-12-19T19:52:20Z",
+ "checked": "2026-12-19T20:29:06Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309404": 1797452006,
-  "https://www.clien.net/service/board/park/19309344": 1797452006,
-  "https://www.clien.net/service/board/park/19309321": 1797452006,
   "https://www.clien.net/service/board/park/19309495": 1797454738,
   "https://www.clien.net/service/board/park/19309522": 1797454738,
   "https://www.clien.net/service/board/park/19309502": 1797454738,
@@ -551,6 +548,7 @@
   "https://www.clien.net/service/board/park/19311244": 1797702544,
   "https://www.clien.net/service/board/park/19311247": 1797707922,
   "https://www.clien.net/service/board/park/19311232": 1797707922,
-  "https://www.clien.net/service/board/park/19311227": 1797709939
+  "https://www.clien.net/service/board/park/19311227": 1797709939,
+  "https://www.clien.net/service/board/park/19311174": 1797712146
  }
 }
