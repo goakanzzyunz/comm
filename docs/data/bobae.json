@@ -4,13 +4,13 @@
  "source": "https://www.bobaedream.co.kr/list?code=best",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T20:29:04Z",
+ "updated": "2026-12-19T21:08:34Z",
  "items": [
   {
    "title": "이것만 알아라",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056603",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056603",
-   "comments": 8,
+   "comments": 11,
    "cat": "유머게시판",
    "rank": 1,
    "first_seen": 1797700261
@@ -28,7 +28,7 @@
    "title": "축의금 천만원",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056615",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056615",
-   "comments": 2,
+   "comments": 4,
    "cat": "자유게시판",
    "rank": 3,
    "first_seen": 1797707919
@@ -37,7 +37,7 @@
    "title": "학력위조 유시민도 장관되었구만 ㅎ",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056611",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056611",
-   "comments": 2,
+   "comments": 3,
    "cat": "정치게시판",
    "rank": 4,
    "first_seen": 1797702541
@@ -190,7 +190,7 @@
    "title": "다계정 가로치기",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056599",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056599",
-   "comments": null,
+   "comments": 2,
    "cat": "유머게시판",
    "rank": 21,
    "first_seen": 1797700261
@@ -253,7 +253,7 @@
    "title": "대형 suv 열받네요",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056568",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056568",
-   "comments": 23,
+   "comments": 27,
    "cat": "국산차게..",
    "rank": 28,
    "first_seen": 1797685811
@@ -277,10 +277,8 @@
    "first_seen": 1797685811
   }
  ],
- "checked": "2026-12-19T20:29:04Z",
+ "checked": "2026-12-19T21:08:34Z",
  "seen": {
-  "https://www.bobaedream.co.kr/view?code=best&No=1055775": 1797454735,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055776": 1797454735,
   "https://www.bobaedream.co.kr/view?code=best&No=1055778": 1797457190,
   "https://www.bobaedream.co.kr/view?code=best&No=1055781": 1797459539,
   "https://www.bobaedream.co.kr/view?code=best&No=1055782": 1797459539,

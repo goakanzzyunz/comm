@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T20:29:06Z",
+ "updated": "2026-12-19T21:08:36Z",
  "items": [
   {
    "title": "국힘 지지하는 순간 다 개소리인거죠.",
@@ -64,7 +64,7 @@
    "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
    "url": "https://www.clien.net/service/board/park/19311208",
    "murl": null,
-   "comments": 67,
+   "comments": 68,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1797690510
@@ -205,21 +205,30 @@
    "first_seen": 1797690510
   },
   {
+   "title": "주한미군 철수",
+   "url": "https://www.clien.net/service/board/park/19311245",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797714515
+  },
+  {
    "title": "??? : 한은 지방 이전 누칼협? 너 없어도 들어갈 사람 많아요",
    "url": "https://www.clien.net/service/board/park/19311244",
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797702544
   },
   {
    "title": "뷰익 가격 댓글을 보다가요",
    "url": "https://www.clien.net/service/board/cm_car/19311218",
    "murl": null,
-   "comments": 8,
+   "comments": 9,
    "cat": "굴당",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797692987
   },
   {
@@ -228,7 +237,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1797688503
   },
   {
@@ -237,7 +246,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1797688503
   },
   {
@@ -246,8 +255,17 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797707922
+  },
+  {
+   "title": "왕수박 낙지의 새미래 민주당 현황",
+   "url": "https://www.clien.net/service/board/park/19311246",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797714515
   },
   {
    "title": "40대도 안심하시면 안됩니다. 민주당은...",
@@ -255,35 +273,12 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797707922
-  },
-  {
-   "title": "《어벤져스: 둠스데이》 어느덧 아버지가 된 영웅들 ※ 스포일러 포함",
-   "url": "https://www.clien.net/service/board/park/19311227",
-   "murl": null,
-   "comments": null,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797709939
-  },
-  {
-   "title": "그래도 윤어게인 세력이 있어서 다행입니다",
-   "url": "https://www.clien.net/service/board/park/19311174",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797712146
+   "first_seen": 1797707922
   }
  ],
- "checked": "2026-12-19T20:29:06Z",
+ "checked": "2026-12-19T21:08:36Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309495": 1797454738,
-  "https://www.clien.net/service/board/park/19309522": 1797454738,
-  "https://www.clien.net/service/board/park/19309502": 1797454738,
-  "https://www.clien.net/service/board/park/19309496": 1797454738,
-  "https://www.clien.net/service/board/park/19309480": 1797454738,
   "https://www.clien.net/service/board/park/19309440": 1797457193,
   "https://www.clien.net/service/board/park/19309535": 1797457193,
   "https://www.clien.net/service/board/park/19309554": 1797459542,
@@ -549,6 +544,8 @@
   "https://www.clien.net/service/board/park/19311247": 1797707922,
   "https://www.clien.net/service/board/park/19311232": 1797707922,
   "https://www.clien.net/service/board/park/19311227": 1797709939,
-  "https://www.clien.net/service/board/park/19311174": 1797712146
+  "https://www.clien.net/service/board/park/19311174": 1797712146,
+  "https://www.clien.net/service/board/park/19311245": 1797714515,
+  "https://www.clien.net/service/board/park/19311246": 1797714515
  }
 }
