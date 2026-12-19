@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T17:49:04Z",
+ "updated": "2026-12-19T18:33:24Z",
  "items": [
   {
    "title": "국힘 지지하는 순간 다 개소리인거죠.",
@@ -16,21 +16,12 @@
    "first_seen": 1797673032
   },
   {
-   "title": "유시민작가의 이재명정권에 대한 통찰력과 예측력은 거의 신급이네요.",
-   "url": "https://www.clien.net/service/board/park/19310990",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797661003
-  },
-  {
    "title": "45살 취업했습니다",
    "url": "https://www.clien.net/service/board/park/19311042",
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797670670
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 57,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797667228
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797685815
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797692987
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797690510
   },
   {
@@ -75,14 +66,23 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797685815
+  },
+  {
+   "title": "기득권이 아니라고 믿고 싶은 분들의 언더독 콤플렉스",
+   "url": "https://www.clien.net/service/board/park/19311147",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797682183
   },
   {
    "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
    "url": "https://www.clien.net/service/board/park/19311208",
    "murl": null,
-   "comments": 62,
+   "comments": 64,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1797690510
@@ -97,31 +97,13 @@
    "first_seen": 1797688503
   },
   {
-   "title": "기득권이 아니라고 믿고 싶은 분들의 언더독 콤플렉스",
-   "url": "https://www.clien.net/service/board/park/19311147",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797682183
-  },
-  {
    "title": "100세 시대가 걱정이라는 여배우.",
    "url": "https://www.clien.net/service/board/park/19311086",
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797677528
-  },
-  {
-   "title": "40년된 커피잔",
-   "url": "https://www.clien.net/service/board/park/19310994",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797664628
   },
   {
    "title": "공공기관 지방 이전은 한국은행 스스로가 주장했던 겁니다.",
@@ -129,7 +111,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1797685815
   },
   {
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797682183
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1797695584
   },
   {
@@ -156,8 +138,17 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1797688503
+  },
+  {
+   "title": "한은 지방 이전.. 너무너무 멍청합니다",
+   "url": "https://www.clien.net/service/board/park/19311108",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797700264
   },
   {
    "title": "틈만 나면 윤석열 가스라이팅 하는 사람들이 있어요",
@@ -165,16 +156,16 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797667228
   },
   {
    "title": "근데 솔직히 4050 중에 40은 민주화운동을 한 세대도 아니잖아요?",
    "url": "https://www.clien.net/service/board/park/19311222",
    "murl": null,
-   "comments": 35,
+   "comments": 36,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797697906
   },
   {
@@ -183,8 +174,17 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797690510
+  },
+  {
+   "title": "공공기관 이전의 한계",
+   "url": "https://www.clien.net/service/board/park/19311172",
+   "murl": null,
+   "comments": 41,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797695584
   },
   {
    "title": "이제는 노무현 탄핵이 한나라당이 주도한거라 하네요",
@@ -232,21 +232,12 @@
    "first_seen": 1797690510
   },
   {
-   "title": "한은 지방 이전.. 너무너무 멍청합니다",
-   "url": "https://www.clien.net/service/board/park/19311108",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797700264
-  },
-  {
    "title": "??? : 한은 지방 이전 누칼협? 너 없어도 들어갈 사람 많아요",
    "url": "https://www.clien.net/service/board/park/19311244",
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797702544
   },
   {
@@ -255,17 +246,8 @@
    "murl": null,
    "comments": 8,
    "cat": "굴당",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797692987
-  },
-  {
-   "title": "공공기관 이전의 한계",
-   "url": "https://www.clien.net/service/board/park/19311172",
-   "murl": null,
-   "comments": 41,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797695584
   },
   {
    "title": "누적 전과자는 사회 악 입니다.",
@@ -273,13 +255,30 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1797688503
+  },
+  {
+   "title": "공공기관 이전이 국토 균형 발전 이라는건",
+   "url": "https://www.clien.net/service/board/park/19311154",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797688503
+  },
+  {
+   "title": "조희대가 이재명 선거법 유죄파기 환송해서 민주당이 조희대 탄핵한다는 주장",
+   "url": "https://www.clien.net/service/board/park/19311015",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797677528
   }
  ],
- "checked": "2026-12-19T17:49:04Z",
+ "checked": "2026-12-19T18:33:24Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309360": 1797443576,
   "https://www.clien.net/service/board/park/19309489": 1797446353,
   "https://www.clien.net/service/board/park/19309465": 1797449053,
   "https://www.clien.net/service/board/park/19309404": 1797452006,

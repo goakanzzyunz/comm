@@ -4,7 +4,7 @@
  "source": "https://www.bobaedream.co.kr/list?code=best",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T17:49:02Z",
+ "updated": "2026-12-19T18:33:22Z",
  "items": [
   {
    "title": "이것만 알아라",
@@ -19,7 +19,7 @@
    "title": "이재명에게 저주 퍼붓는 딴천지",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056604",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056604",
-   "comments": 3,
+   "comments": 4,
    "cat": "정치게시판",
    "rank": 2,
    "first_seen": 1797700261
@@ -37,7 +37,7 @@
    "title": "헌법학자",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056606",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056606",
-   "comments": null,
+   "comments": 1,
    "cat": "정치게시판",
    "rank": 4,
    "first_seen": 1797702541
@@ -46,7 +46,7 @@
    "title": "판사가 날뛰면 나라가망함",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056614",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056614",
-   "comments": null,
+   "comments": 1,
    "cat": "정치게시판",
    "rank": 5,
    "first_seen": 1797702541
@@ -118,7 +118,7 @@
    "title": "씨발 다 기각되었었구나... 저런 새끼들이 왜 기각되었지? 아, 사법부가 썩었구나!!!",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056592",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056592",
-   "comments": 11,
+   "comments": 12,
    "cat": "유머게시판",
    "rank": 13,
    "first_seen": 1797692984
@@ -145,7 +145,7 @@
    "title": "한문철tv 통틀어 최강이라 불리는 사연",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056593",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056593",
-   "comments": 12,
+   "comments": 13,
    "cat": "신유머/이..",
    "rank": 16,
    "first_seen": 1797692984
@@ -244,7 +244,7 @@
    "title": "대형 suv 열받네요",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056568",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056568",
-   "comments": 21,
+   "comments": 22,
    "cat": "국산차게..",
    "rank": 27,
    "first_seen": 1797685811
@@ -253,7 +253,7 @@
    "title": "오늘도 고생이 많으시읍니다.",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056552",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056552",
-   "comments": 10,
+   "comments": 11,
    "cat": "신유머/이..",
    "rank": 28,
    "first_seen": 1797682180
@@ -271,27 +271,14 @@
    "title": "이재명 대통령이 만만하지???",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056600",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1056600",
-   "comments": 2,
+   "comments": 3,
    "cat": "유머게시판",
    "rank": 30,
    "first_seen": 1797700261
   }
  ],
- "checked": "2026-12-19T17:49:02Z",
+ "checked": "2026-12-19T18:33:22Z",
  "seen": {
-  "https://www.bobaedream.co.kr/view?code=best&No=1055761": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055766": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055765": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055751": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055754": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055746": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055760": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055755": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055753": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055762": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055756": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055757": 1797443572,
-  "https://www.bobaedream.co.kr/view?code=best&No=1055749": 1797443572,
   "https://www.bobaedream.co.kr/view?code=best&No=1055767": 1797446350,
   "https://www.bobaedream.co.kr/view?code=best&No=1055770": 1797446350,
   "https://www.bobaedream.co.kr/view?code=best&No=1055769": 1797446350,
