@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T19:18:43Z",
+ "updated": "2026-12-19T19:52:20Z",
  "items": [
   {
    "title": "국힘 지지하는 순간 다 개소리인거죠.",
@@ -25,21 +25,12 @@
    "first_seen": 1797670670
   },
   {
-   "title": "이재명은 모두의 적이 되는군요",
-   "url": "https://www.clien.net/service/board/park/19311037",
-   "murl": null,
-   "comments": 57,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1797667228
-  },
-  {
    "title": "강금실 국정원장 임명도 다 큰 뜻이 있었군요",
    "url": "https://www.clien.net/service/board/park/19311151",
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797685815
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797692987
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797690510
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797685815
   },
   {
@@ -75,16 +66,16 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797682183
   },
   {
    "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
    "url": "https://www.clien.net/service/board/park/19311208",
    "murl": null,
-   "comments": 66,
+   "comments": 67,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797690510
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797688503
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797677528
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797685815
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797682183
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797695584
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797688503
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797700264
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797697906
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797690510
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797695584
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797688503
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797688503
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797692987
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 79,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797679707
   },
   {
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1797690510
   },
   {
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797702544
   },
   {
@@ -237,7 +228,7 @@
    "murl": null,
    "comments": 8,
    "cat": "굴당",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1797692987
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797688503
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797688503
   },
   {
@@ -264,22 +255,30 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797707922
   },
   {
    "title": "40대도 안심하시면 안됩니다. 민주당은...",
    "url": "https://www.clien.net/service/board/park/19311232",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797707922
+  },
+  {
+   "title": "《어벤져스: 둠스데이》 어느덧 아버지가 된 영웅들 ※ 스포일러 포함",
+   "url": "https://www.clien.net/service/board/park/19311227",
+   "murl": null,
+   "comments": null,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797707922
+   "first_seen": 1797709939
   }
  ],
- "checked": "2026-12-19T19:18:43Z",
+ "checked": "2026-12-19T19:52:20Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309465": 1797449053,
   "https://www.clien.net/service/board/park/19309404": 1797452006,
   "https://www.clien.net/service/board/park/19309344": 1797452006,
   "https://www.clien.net/service/board/park/19309321": 1797452006,
@@ -551,6 +550,7 @@
   "https://www.clien.net/service/board/park/19311108": 1797700264,
   "https://www.clien.net/service/board/park/19311244": 1797702544,
   "https://www.clien.net/service/board/park/19311247": 1797707922,
-  "https://www.clien.net/service/board/park/19311232": 1797707922
+  "https://www.clien.net/service/board/park/19311232": 1797707922,
+  "https://www.clien.net/service/board/park/19311227": 1797709939
  }
 }
