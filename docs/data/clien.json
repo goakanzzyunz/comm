@@ -4,25 +4,25 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-20T11:08:24Z",
+ "updated": "2026-12-20T11:51:26Z",
  "items": [
-  {
-   "title": "건국 이래 가장 한심한 20대",
-   "url": "https://www.clien.net/service/board/park/19311427",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1797744953
-  },
   {
    "title": "전국 법학 교수 및 연구자 '조희대 파면 촉구' 연명서",
    "url": "https://www.clien.net/service/board/park/19311480",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1797751247
+  },
+  {
+   "title": "건국 이래 가장 한심한 20대",
+   "url": "https://www.clien.net/service/board/park/19311427",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1797744953
   },
   {
    "title": "제 주위 40대들은 민주당 욕 많이 합니다.",
@@ -64,7 +64,7 @@
    "title": "솔직히 까놓고 이재명이 뭘 잘못했나요?",
    "url": "https://www.clien.net/service/board/park/19311509",
    "murl": null,
-   "comments": 66,
+   "comments": 69,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1797754926
@@ -97,12 +97,30 @@
    "first_seen": 1797727429
   },
   {
+   "title": "자꾸 탄핵 찬성하는 대학생들도 있다고 아시는거 같은데",
+   "url": "https://www.clien.net/service/board/park/19311581",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797764903
+  },
+  {
+   "title": "정말 극단적으로 가고 있네요.",
+   "url": "https://www.clien.net/service/board/park/19311528",
+   "murl": null,
+   "comments": 45,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797758068
+  },
+  {
    "title": "이정도로 조롱당하는 장관이 있었나요?",
    "url": "https://www.clien.net/service/board/park/19311421",
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 11,
+   "rank": 13,
    "first_seen": 1797744953
   },
   {
@@ -111,32 +129,14 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797727429
-  },
-  {
-   "title": "조희대 탄핵이 시끄러운 이유가",
-   "url": "https://www.clien.net/service/board/park/19311289",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797727429
-  },
-  {
-   "title": "정말 극단적으로 가고 있네요.",
-   "url": "https://www.clien.net/service/board/park/19311528",
-   "murl": null,
-   "comments": 43,
-   "cat": "모공",
    "rank": 14,
-   "first_seen": 1797758068
+   "first_seen": 1797727429
   },
   {
    "title": "입법부와 사법부가 동등한가",
    "url": "https://www.clien.net/service/board/park/19311476",
    "murl": null,
-   "comments": 46,
+   "comments": 49,
    "cat": "모공",
    "rank": 15,
    "first_seen": 1797751247
@@ -151,13 +151,22 @@
    "first_seen": 1797727429
   },
   {
-   "title": "자꾸 탄핵 찬성하는 대학생들도 있다고 아시는거 같은데",
-   "url": "https://www.clien.net/service/board/park/19311581",
+   "title": "이재명 대통령 청와대 세종 이전!!!!!",
+   "url": "https://www.clien.net/service/board/park/19311580",
    "murl": null,
-   "comments": 12,
+   "comments": 41,
    "cat": "모공",
    "rank": 17,
    "first_seen": 1797764903
+  },
+  {
+   "title": "시국선언하는 대학생들을 비난하는 이들에게 묻습니다",
+   "url": "https://www.clien.net/service/board/park/19311518",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797754926
   },
   {
    "title": "본인이 민주당 국회의원인줄 아는분이 많군요",
@@ -165,7 +174,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1797751247
   },
   {
@@ -174,7 +183,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797751247
   },
   {
@@ -183,26 +192,17 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797751247
   },
   {
    "title": "지지율이 떨어진다는건 잼통이 잘하고 있다는 증거!!",
    "url": "https://www.clien.net/service/board/park/19311541",
    "murl": null,
-   "comments": 35,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797760481
-  },
-  {
-   "title": "시국선언하는 대학생들을 비난하는 이들에게 묻습니다",
-   "url": "https://www.clien.net/service/board/park/19311518",
-   "murl": null,
-   "comments": 26,
+   "comments": 37,
    "cat": "모공",
    "rank": 22,
-   "first_seen": 1797754926
+   "first_seen": 1797760481
   },
   {
    "title": "요즘 20대 대학생을 비난하는 사람들이 봐야될 글",
@@ -250,21 +250,12 @@
    "first_seen": 1797727429
   },
   {
-   "title": "이재명 대통령 청와대 세종 이전!!!!!",
-   "url": "https://www.clien.net/service/board/park/19311580",
-   "murl": null,
-   "comments": 32,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797764903
-  },
-  {
    "title": "근데 김남희는 윤리위 안보내나요.",
    "url": "https://www.clien.net/service/board/park/19311431",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797754926
   },
   {
@@ -273,13 +264,21 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1797747235
+  },
+  {
+   "title": "조희대 이재명 사건 파기환송 9만페이지도 선동이라고 생각합니다",
+   "url": "https://www.clien.net/service/board/park/19311420",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797742686
   }
  ],
- "checked": "2026-12-20T11:08:24Z",
+ "checked": "2026-12-20T11:51:26Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309984": 1797507262,
   "https://www.clien.net/service/board/park/19310013": 1797509707,
   "https://www.clien.net/service/board/park/19310044": 1797513765,
   "https://www.clien.net/service/board/park/19310032": 1797513765,
