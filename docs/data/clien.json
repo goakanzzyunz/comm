@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-20T19:24:09Z",
+ "updated": "2026-12-20T20:15:26Z",
  "items": [
   {
    "title": "40대가 40대에게 쓰는 글",
@@ -25,21 +25,12 @@
    "first_seen": 1797774574
   },
   {
-   "title": "솔직히 까놓고 이재명이 뭘 잘못했나요?",
-   "url": "https://www.clien.net/service/board/park/19311509",
-   "murl": null,
-   "comments": 70,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1797754926
-  },
-  {
    "title": "클리앙을 멈추어야 하나봅니다.",
    "url": "https://www.clien.net/service/board/park/19311716",
    "murl": null,
    "comments": 63,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797777886
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797770561
   },
   {
@@ -57,8 +48,17 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797764903
+  },
+  {
+   "title": "클리앙이 어쩌다가 2찍 천지가 되었나요 ?",
+   "url": "https://www.clien.net/service/board/park/19311740",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1797784118
   },
   {
    "title": "이재명 대통령 청와대 세종 이전!!!!!",
@@ -79,31 +79,13 @@
    "first_seen": 1797758068
   },
   {
-   "title": "클리앙이 어쩌다가 2찍 천지가 되었나요 ?",
-   "url": "https://www.clien.net/service/board/park/19311740",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1797784118
-  },
-  {
    "title": "특정 세대의 비대한 자의식을 세대 전체로 일반화하지 마십시오",
    "url": "https://www.clien.net/service/board/park/19311722",
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797777886
-  },
-  {
-   "title": "시국선언하는 대학생들을 비난하는 이들에게 묻습니다",
-   "url": "https://www.clien.net/service/board/park/19311518",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797754926
   },
   {
    "title": "대학생들이 총궐기시위에 나서는군요",
@@ -111,7 +93,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1797777886
   },
   {
@@ -120,7 +102,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1797787997
   },
   {
@@ -129,7 +111,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1797780802
   },
   {
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797774574
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 66,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1797774574
   },
   {
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1797784118
   },
   {
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1797780802
   },
   {
@@ -174,7 +156,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1797787997
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1797777886
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1797760481
   },
   {
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1797790967
   },
   {
@@ -210,7 +192,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1797777886
   },
   {
@@ -219,7 +201,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1797790967
   },
   {
@@ -228,7 +210,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1797790967
   },
   {
@@ -237,7 +219,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1797794648
   },
   {
@@ -246,7 +228,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 27,
+   "rank": 25,
    "first_seen": 1797794648
   },
   {
@@ -255,17 +237,30 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1797794648
+  },
+  {
+   "title": "리박스쿨에 대해 다들 너무 얕보시는데",
+   "url": "https://www.clien.net/service/board/park/19311611",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797797725
+  },
+  {
+   "title": "당장 제가 30인데요.",
+   "url": "https://www.clien.net/service/board/park/19311610",
+   "murl": null,
+   "comments": 42,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797797725
   }
  ],
- "checked": "2026-12-20T19:24:09Z",
+ "checked": "2026-12-20T20:15:26Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19310134": 1797535669,
-  "https://www.clien.net/service/board/cm_car/19309970": 1797535669,
-  "https://www.clien.net/service/board/park/19310146": 1797538414,
-  "https://www.clien.net/service/board/park/19310129": 1797538414,
-  "https://www.clien.net/service/board/park/19310128": 1797538414,
   "https://www.clien.net/service/board/park/19310152": 1797541110,
   "https://www.clien.net/service/board/park/19310145": 1797543533,
   "https://www.clien.net/service/board/park/19310049": 1797543533,
@@ -529,6 +524,8 @@
   "https://www.clien.net/service/board/park/19311755": 1797790967,
   "https://www.clien.net/service/board/park/19311748": 1797794648,
   "https://www.clien.net/service/board/park/19311721": 1797794648,
-  "https://www.clien.net/service/board/park/19311672": 1797794648
+  "https://www.clien.net/service/board/park/19311672": 1797794648,
+  "https://www.clien.net/service/board/park/19311611": 1797797725,
+  "https://www.clien.net/service/board/park/19311610": 1797797725
  }
 }
