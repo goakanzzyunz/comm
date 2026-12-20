@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-19T23:46:35Z",
+ "updated": "2026-12-20T00:43:49Z",
  "items": [
   {
    "title": "답답해서 씁니다 진짜...",
@@ -16,13 +16,13 @@
    "first_seen": 1797692987
   },
   {
-   "title": "강금실 국정원장 임명도 다 큰 뜻이 있었군요",
-   "url": "https://www.clien.net/service/board/park/19311151",
+   "title": "편의점 물류 알바 해보았습니다.",
+   "url": "https://www.clien.net/service/board/park/19311267",
    "murl": null,
-   "comments": 21,
+   "comments": 4,
    "cat": "모공",
    "rank": 2,
-   "first_seen": 1797685815
+   "first_seen": 1797717058
   },
   {
    "title": "조국 '국민배당 100만원 줘도 국민들 민주당 안 찍어… 돈 받고 욕할 것",
@@ -34,31 +34,22 @@
    "first_seen": 1797690510
   },
   {
+   "title": "한국은행 지방이전해도 얻는 이득이 없어요",
+   "url": "https://www.clien.net/service/board/park/19311262",
+   "murl": null,
+   "comments": 56,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1797721626
+  },
+  {
    "title": "한국은행이 지방 이전하면 안되는 이유라도 있나요?",
    "url": "https://www.clien.net/service/board/park/19311208",
    "murl": null,
-   "comments": 73,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797690510
-  },
-  {
-   "title": "기득권이 아니라고 믿고 싶은 분들의 언더독 콤플렉스",
-   "url": "https://www.clien.net/service/board/park/19311147",
-   "murl": null,
-   "comments": 21,
+   "comments": 75,
    "cat": "모공",
    "rank": 5,
-   "first_seen": 1797682183
-  },
-  {
-   "title": "편의점 물류 알바 해보았습니다.",
-   "url": "https://www.clien.net/service/board/park/19311267",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797717058
+   "first_seen": 1797690510
   },
   {
    "title": "김어준의 진단이 맞는거같은데요",
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797688503
   },
   {
@@ -75,17 +66,44 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797685815
+  },
+  {
+   "title": "그냥 그동안 쌓은 업보가 한번에 밀려오는거죠",
+   "url": "https://www.clien.net/service/board/park/19311295",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797727429
   },
   {
    "title": "주한미군 철수",
    "url": "https://www.clien.net/service/board/park/19311245",
    "murl": null,
-   "comments": 17,
+   "comments": 18,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1797714515
+  },
+  {
+   "title": "원래 탄핵이란건 여론의 압도적 지지가 있어야합니다",
+   "url": "https://www.clien.net/service/board/park/19311300",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1797727429
+  },
+  {
+   "title": "근데 솔직히 4050 중에 40은 민주화운동을 한 세대도 아니잖아요?",
+   "url": "https://www.clien.net/service/board/park/19311222",
+   "murl": null,
+   "comments": 40,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797697906
   },
   {
    "title": "동학농민수당으로 지방자치가 얼마나 아마추어적일 수 있게 된 거죠",
@@ -93,26 +111,17 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 10,
+   "rank": 12,
    "first_seen": 1797690510
   },
   {
-   "title": "공공기관 지방 이전은 한국은행 스스로가 주장했던 겁니다.",
-   "url": "https://www.clien.net/service/board/park/19311158",
+   "title": "조희대 탄핵이 시끄러운 이유가",
+   "url": "https://www.clien.net/service/board/park/19311289",
    "murl": null,
-   "comments": 13,
+   "comments": 28,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797685815
-  },
-  {
-   "title": "한국은행 지방이전해도 얻는 이득이 없어요",
-   "url": "https://www.clien.net/service/board/park/19311262",
-   "murl": null,
-   "comments": 49,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797721626
+   "rank": 13,
+   "first_seen": 1797727429
   },
   {
    "title": "미국가서 협박만 받고 왔네요",
@@ -120,71 +129,35 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1797695584
+  },
+  {
+   "title": "그 추운 새벽에 2천명이 모였다는게 대단합니다",
+   "url": "https://www.clien.net/service/board/park/19311304",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797727429
+  },
+  {
+   "title": "국회도 이제 지방이전 할 때가 되었습니다",
+   "url": "https://www.clien.net/service/board/park/19311288",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797727429
   },
   {
    "title": "6년 전 이탄희의 예언. 법관 탄핵 왜 그렇게 중요하냐고?!",
    "url": "https://www.clien.net/service/board/park/19311252",
    "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797719212
-  },
-  {
-   "title": "왕수박 낙지의 새미래 민주당 현황",
-   "url": "https://www.clien.net/service/board/park/19311246",
-   "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797714515
-  },
-  {
-   "title": "근데 솔직히 4050 중에 40은 민주화운동을 한 세대도 아니잖아요?",
-   "url": "https://www.clien.net/service/board/park/19311222",
-   "murl": null,
-   "comments": 39,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1797697906
-  },
-  {
-   "title": "뷰익 가격 댓글을 보다가요",
-   "url": "https://www.clien.net/service/board/cm_car/19311218",
-   "murl": null,
-   "comments": 11,
-   "cat": "굴당",
    "rank": 17,
-   "first_seen": 1797692987
-  },
-  {
-   "title": "공공기관 이전의 한계",
-   "url": "https://www.clien.net/service/board/park/19311172",
-   "murl": null,
-   "comments": 41,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1797695584
-  },
-  {
-   "title": "이제는 노무현 탄핵이 한나라당이 주도한거라 하네요",
-   "url": "https://www.clien.net/service/board/park/19311163",
-   "murl": null,
-   "comments": 29,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797688503
-  },
-  {
-   "title": "[삼남매 아빠] 결혼 전엔 김밥 냄새도 피했는데, 새벽에 손가락으로 아이 똥 팠던 썰",
-   "url": "https://www.clien.net/service/board/park/19311150",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797688503
+   "first_seen": 1797719212
   },
   {
    "title": "너무나도 상식적이고 맞는말을 왜 MBC는 못하나",
@@ -192,8 +165,44 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1797707922
+  },
+  {
+   "title": "왕수박 낙지의 새미래 민주당 현황",
+   "url": "https://www.clien.net/service/board/park/19311246",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1797714515
+  },
+  {
+   "title": "뷰익 가격 댓글을 보다가요",
+   "url": "https://www.clien.net/service/board/cm_car/19311218",
+   "murl": null,
+   "comments": 13,
+   "cat": "굴당",
+   "rank": 20,
+   "first_seen": 1797692987
+  },
+  {
+   "title": "부경대 시국선언 '이 혼란을 빌미로 윤석열 내란을 정당화 하지마라'",
+   "url": "https://www.clien.net/service/board/park/19311305",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797727429
+  },
+  {
+   "title": "3군사관학교 통합, 한국은행 이전이 무슨 의미기 있나요?",
+   "url": "https://www.clien.net/service/board/park/19311291",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797727429
   },
   {
    "title": "??? : 한은 지방 이전 누칼협? 너 없어도 들어갈 사람 많아요",
@@ -201,7 +210,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797702544
   },
   {
@@ -210,35 +219,35 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797721626
-  },
-  {
-   "title": "누적 전과자는 사회 악 입니다.",
-   "url": "https://www.clien.net/service/board/park/19311164",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
    "rank": 24,
-   "first_seen": 1797688503
-  },
-  {
-   "title": "공공기관 이전이 국토 균형 발전 이라는건",
-   "url": "https://www.clien.net/service/board/park/19311154",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797688503
+   "first_seen": 1797721626
   },
   {
    "title": "결국 골프는 못쳤군요",
    "url": "https://www.clien.net/service/board/park/19311281",
    "murl": null,
-   "comments": 20,
+   "comments": 44,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797723995
+  },
+  {
+   "title": "조희대 탄핵반대 법관회의에 열받은 헌법학자의 일침",
+   "url": "https://www.clien.net/service/board/park/19311279",
+   "murl": null,
+   "comments": 8,
    "cat": "모공",
    "rank": 26,
-   "first_seen": 1797723995
+   "first_seen": 1797727429
+  },
+  {
+   "title": "클리앙 글들을 읽어보니,,",
+   "url": "https://www.clien.net/service/board/park/19311253",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797727429
   },
   {
    "title": "40대도 안심하시면 안됩니다. 민주당은...",
@@ -246,7 +255,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797707922
   },
   {
@@ -255,7 +264,7 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1797709939
   },
   {
@@ -264,25 +273,12 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797723995
-  },
-  {
-   "title": "그래도 윤어게인 세력이 있어서 다행입니다",
-   "url": "https://www.clien.net/service/board/park/19311174",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797712146
+   "first_seen": 1797723995
   }
  ],
- "checked": "2026-12-19T23:46:35Z",
+ "checked": "2026-12-20T00:43:49Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309592": 1797466290,
-  "https://www.clien.net/service/board/park/19309576": 1797466290,
-  "https://www.clien.net/service/board/park/19309561": 1797466290,
-  "https://www.clien.net/service/board/park/19309559": 1797466290,
   "https://www.clien.net/service/board/park/19309629": 1797470754,
   "https://www.clien.net/service/board/park/19309666": 1797470754,
   "https://www.clien.net/service/board/park/19309518": 1797470754,
@@ -539,6 +535,15 @@
   "https://www.clien.net/service/board/park/19311262": 1797721626,
   "https://www.clien.net/service/board/park/19311228": 1797721626,
   "https://www.clien.net/service/board/park/19311281": 1797723995,
-  "https://www.clien.net/service/board/park/19311219": 1797723995
+  "https://www.clien.net/service/board/park/19311219": 1797723995,
+  "https://www.clien.net/service/board/park/19311295": 1797727429,
+  "https://www.clien.net/service/board/park/19311300": 1797727429,
+  "https://www.clien.net/service/board/park/19311289": 1797727429,
+  "https://www.clien.net/service/board/park/19311304": 1797727429,
+  "https://www.clien.net/service/board/park/19311288": 1797727429,
+  "https://www.clien.net/service/board/park/19311305": 1797727429,
+  "https://www.clien.net/service/board/park/19311291": 1797727429,
+  "https://www.clien.net/service/board/park/19311279": 1797727429,
+  "https://www.clien.net/service/board/park/19311253": 1797727429
  }
 }
