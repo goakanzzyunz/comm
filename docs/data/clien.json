@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-20T09:54:42Z",
+ "updated": "2026-12-20T10:29:08Z",
  "items": [
   {
    "title": "건국 이래 가장 한심한 20대",
@@ -34,22 +34,22 @@
    "first_seen": 1797736630
   },
   {
-   "title": "진중권씨 다 두들겨 패면서 무쌍 찍네요",
-   "url": "https://www.clien.net/service/board/park/19311316",
-   "murl": null,
-   "comments": 35,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797731046
-  },
-  {
    "title": "민주당은 그저 뼈속까지 무능한 집단 아닐까요?",
    "url": "https://www.clien.net/service/board/park/19311463",
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1797751247
+  },
+  {
+   "title": "진중권씨 다 두들겨 패면서 무쌍 찍네요",
+   "url": "https://www.clien.net/service/board/park/19311316",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797731046
   },
   {
    "title": "고대 총학은 계엄땐 뭐하다가...",
@@ -64,7 +64,7 @@
    "title": "솔직히 까놓고 이재명이 뭘 잘못했나요?",
    "url": "https://www.clien.net/service/board/park/19311509",
    "murl": null,
-   "comments": 59,
+   "comments": 64,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1797754926
@@ -136,7 +136,7 @@
    "title": "입법부와 사법부가 동등한가",
    "url": "https://www.clien.net/service/board/park/19311476",
    "murl": null,
-   "comments": 45,
+   "comments": 46,
    "cat": "모공",
    "rank": 15,
    "first_seen": 1797751247
@@ -172,7 +172,7 @@
    "title": "전두환 때랑 다를바가 없군요",
    "url": "https://www.clien.net/service/board/park/19311447",
    "murl": null,
-   "comments": 26,
+   "comments": 27,
    "cat": "모공",
    "rank": 19,
    "first_seen": 1797751247
@@ -277,7 +277,7 @@
    "first_seen": 1797742686
   }
  ],
- "checked": "2026-12-20T09:54:42Z",
+ "checked": "2026-12-20T10:29:08Z",
  "seen": {
   "https://www.clien.net/service/board/park/19309968": 1797504044,
   "https://www.clien.net/service/board/park/19309984": 1797507262,
