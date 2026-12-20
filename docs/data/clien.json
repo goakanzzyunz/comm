@@ -4,25 +4,25 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-20T04:58:07Z",
+ "updated": "2026-12-20T05:35:53Z",
  "items": [
-  {
-   "title": "진중권씨 다 두들겨 패면서 무쌍 찍네요",
-   "url": "https://www.clien.net/service/board/park/19311316",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1797731046
-  },
   {
    "title": "제 주위 40대들은 민주당 욕 많이 합니다.",
    "url": "https://www.clien.net/service/board/park/19311372",
    "murl": null,
-   "comments": 27,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 1,
+   "first_seen": 1797736630
+  },
+  {
+   "title": "진중권씨 다 두들겨 패면서 무쌍 찍네요",
+   "url": "https://www.clien.net/service/board/park/19311316",
+   "murl": null,
+   "comments": 34,
    "cat": "모공",
    "rank": 2,
-   "first_seen": 1797736630
+   "first_seen": 1797731046
   },
   {
    "title": "조희대 탄핵은 발작버튼일 뿐입니다.",
@@ -34,12 +34,21 @@
    "first_seen": 1797734237
   },
   {
+   "title": "고대 총학은 계엄땐 뭐하다가...",
+   "url": "https://www.clien.net/service/board/park/19311395",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1797739242
+  },
+  {
    "title": "부경대 시국선언 '이 혼란을 빌미로 윤석열 내란을 정당화 하지마라'",
    "url": "https://www.clien.net/service/board/park/19311305",
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 4,
+   "rank": 5,
    "first_seen": 1797727429
   },
   {
@@ -48,7 +57,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1797717058
   },
   {
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 63,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797721626
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1797727429
   },
   {
@@ -75,43 +84,25 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1797727429
   },
   {
-   "title": "고대 총학은 계엄땐 뭐하다가...",
-   "url": "https://www.clien.net/service/board/park/19311395",
+   "title": "건국 이래 가장 한심한 20대",
+   "url": "https://www.clien.net/service/board/park/19311427",
    "murl": null,
-   "comments": 23,
+   "comments": 21,
    "cat": "모공",
-   "rank": 9,
-   "first_seen": 1797739242
+   "rank": 10,
+   "first_seen": 1797744953
   },
   {
    "title": "그 추운 새벽에 2천명이 모였다는게 대단합니다",
    "url": "https://www.clien.net/service/board/park/19311304",
    "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797727429
-  },
-  {
-   "title": "민주당이 윤석열 국힘보다 나은게 뭔가요",
-   "url": "https://www.clien.net/service/board/park/19311349",
-   "murl": null,
    "comments": 20,
    "cat": "모공",
    "rank": 11,
-   "first_seen": 1797734237
-  },
-  {
-   "title": "그냥 그동안 쌓은 업보가 한번에 밀려오는거죠",
-   "url": "https://www.clien.net/service/board/park/19311295",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 12,
    "first_seen": 1797727429
   },
   {
@@ -120,8 +111,35 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797739242
+  },
+  {
+   "title": "민주당이 윤석열 국힘보다 나은게 뭔가요",
+   "url": "https://www.clien.net/service/board/park/19311349",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797734237
+  },
+  {
+   "title": "그냥 그동안 쌓은 업보가 한번에 밀려오는거죠",
+   "url": "https://www.clien.net/service/board/park/19311295",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1797727429
+  },
+  {
+   "title": "이정도로 조롱당하는 장관이 있었나요?",
+   "url": "https://www.clien.net/service/board/park/19311421",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797744953
   },
   {
    "title": "계엄은 내부결집용이고 경고성이였다",
@@ -129,26 +147,26 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 14,
+   "rank": 16,
    "first_seen": 1797731046
   },
   {
-   "title": "국회도 이제 지방이전 할 때가 되었습니다",
-   "url": "https://www.clien.net/service/board/park/19311288",
+   "title": "요즘 미국 빅테크 개발자 현실ㄷㄷㄷ",
+   "url": "https://www.clien.net/service/board/park/19311287",
    "murl": null,
-   "comments": 16,
+   "comments": 19,
    "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797727429
+   "rank": 17,
+   "first_seen": 1797731046
   },
   {
-   "title": "6년 전 이탄희의 예언. 법관 탄핵 왜 그렇게 중요하냐고?!",
-   "url": "https://www.clien.net/service/board/park/19311252",
+   "title": "조희대 이재명 사건 파기환송 9만페이지도 선동이라고 생각합니다",
+   "url": "https://www.clien.net/service/board/park/19311420",
    "murl": null,
-   "comments": 4,
+   "comments": 18,
    "cat": "모공",
-   "rank": 16,
-   "first_seen": 1797719212
+   "rank": 18,
+   "first_seen": 1797742686
   },
   {
    "title": "민주당을 분열시키고, 지지율 바닥의 원인ᆢ 김민석 대표는 즉시 사퇴하길 바랍니다!",
@@ -156,7 +174,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1797739242
   },
   {
@@ -165,79 +183,16 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 18,
-   "first_seen": 1797736630
-  },
-  {
-   "title": "적극적으로 의견 얘기하고 공감 눌러야겠네요",
-   "url": "https://www.clien.net/service/board/park/19311315",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797734237
-  },
-  {
-   "title": "이번 정부의 부동산 전세 대책은 진짜 욕도 아깝네요",
-   "url": "https://www.clien.net/service/board/park/19311307",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
    "rank": 20,
-   "first_seen": 1797731046
-  },
-  {
-   "title": "요즘 미국 빅테크 개발자 현실ㄷㄷㄷ",
-   "url": "https://www.clien.net/service/board/park/19311287",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797731046
-  },
-  {
-   "title": "조희대 이재명 사건 파기환송 9만페이지도 선동이라고 생각합니다",
-   "url": "https://www.clien.net/service/board/park/19311420",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797742686
-  },
-  {
-   "title": "대학생들의 시국선언을 폄하는 일부 유저들은 민주시민이 아닙니다.",
-   "url": "https://www.clien.net/service/board/park/19311399",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797742686
-  },
-  {
-   "title": "부업으로 배달과 퀵을 하고 있습니다.",
-   "url": "https://www.clien.net/service/board/park/19311368",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 24,
    "first_seen": 1797736630
-  },
-  {
-   "title": "한은총재도 그냥 탄핵하죠?",
-   "url": "https://www.clien.net/service/board/park/19311367",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797739242
   },
   {
    "title": "세뇌당했다고 세뇌당한 거 같네요.",
    "url": "https://www.clien.net/service/board/park/19311357",
    "murl": null,
-   "comments": 14,
+   "comments": 16,
    "cat": "모공",
-   "rank": 26,
+   "rank": 21,
    "first_seen": 1797734237
   },
   {
@@ -246,8 +201,53 @@
    "murl": null,
    "comments": 16,
    "cat": "굴당",
-   "rank": 27,
+   "rank": 22,
    "first_seen": 1797742686
+  },
+  {
+   "title": "적극적으로 의견 얘기하고 공감 눌러야겠네요",
+   "url": "https://www.clien.net/service/board/park/19311315",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797734237
+  },
+  {
+   "title": "이번 정부의 부동산 전세 대책은 진짜 욕도 아깝네요",
+   "url": "https://www.clien.net/service/board/park/19311307",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797731046
+  },
+  {
+   "title": "대학생들의 시국선언을 폄하는 일부 유저들은 민주시민이 아닙니다.",
+   "url": "https://www.clien.net/service/board/park/19311399",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797742686
+  },
+  {
+   "title": "부업으로 배달과 퀵을 하고 있습니다.",
+   "url": "https://www.clien.net/service/board/park/19311368",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797736630
+  },
+  {
+   "title": "한은총재도 그냥 탄핵하죠?",
+   "url": "https://www.clien.net/service/board/park/19311367",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797739242
   },
   {
    "title": "차오루 기억하시나요?",
@@ -277,12 +277,8 @@
    "first_seen": 1797727429
   }
  ],
- "checked": "2026-12-20T04:58:07Z",
+ "checked": "2026-12-20T05:35:53Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309760": 1797485078,
-  "https://www.clien.net/service/board/park/19309762": 1797485078,
-  "https://www.clien.net/service/board/park/19309756": 1797485078,
-  "https://www.clien.net/service/board/park/19309712": 1797485078,
   "https://www.clien.net/service/board/park/19309807": 1797488590,
   "https://www.clien.net/service/board/park/19309812": 1797488590,
   "https://www.clien.net/service/board/park/19309870": 1797493362,
@@ -546,6 +542,8 @@
   "https://www.clien.net/service/board/park/19311364": 1797739242,
   "https://www.clien.net/service/board/park/19311420": 1797742686,
   "https://www.clien.net/service/board/park/19311399": 1797742686,
-  "https://www.clien.net/service/board/cm_car/19311344": 1797742686
+  "https://www.clien.net/service/board/cm_car/19311344": 1797742686,
+  "https://www.clien.net/service/board/park/19311427": 1797744953,
+  "https://www.clien.net/service/board/park/19311421": 1797744953
  }
 }
