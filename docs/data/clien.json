@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-20T20:15:26Z",
+ "updated": "2026-12-20T21:14:33Z",
  "items": [
   {
    "title": "40대가 40대에게 쓰는 글",
    "url": "https://www.clien.net/service/board/park/19311741",
    "murl": null,
-   "comments": 39,
+   "comments": 40,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797780802
@@ -25,13 +25,13 @@
    "first_seen": 1797774574
   },
   {
-   "title": "클리앙을 멈추어야 하나봅니다.",
-   "url": "https://www.clien.net/service/board/park/19311716",
+   "title": "클리앙이 어쩌다가 2찍 천지가 되었나요 ?",
+   "url": "https://www.clien.net/service/board/park/19311740",
    "murl": null,
-   "comments": 63,
+   "comments": 26,
    "cat": "모공",
    "rank": 3,
-   "first_seen": 1797777886
+   "first_seen": 1797784118
   },
   {
    "title": "이번 조희대 탄핵에 대학가 시국선언 이해가 안되네요",
@@ -52,31 +52,13 @@
    "first_seen": 1797764903
   },
   {
-   "title": "클리앙이 어쩌다가 2찍 천지가 되었나요 ?",
-   "url": "https://www.clien.net/service/board/park/19311740",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797784118
-  },
-  {
    "title": "이재명 대통령 청와대 세종 이전!!!!!",
    "url": "https://www.clien.net/service/board/park/19311580",
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797764903
-  },
-  {
-   "title": "정말 극단적으로 가고 있네요.",
-   "url": "https://www.clien.net/service/board/park/19311528",
-   "murl": null,
-   "comments": 45,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797758068
   },
   {
    "title": "특정 세대의 비대한 자의식을 세대 전체로 일반화하지 마십시오",
@@ -84,7 +66,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 9,
+   "rank": 7,
    "first_seen": 1797777886
   },
   {
@@ -93,7 +75,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1797777886
   },
   {
@@ -102,7 +84,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1797787997
   },
   {
@@ -111,7 +93,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1797780802
   },
   {
@@ -120,7 +102,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1797774574
   },
   {
@@ -129,7 +111,7 @@
    "murl": null,
    "comments": 66,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1797774574
   },
   {
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797784118
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1797780802
   },
   {
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1797787997
   },
   {
@@ -165,25 +147,16 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1797777886
-  },
-  {
-   "title": "지지율이 떨어진다는건 잼통이 잘하고 있다는 증거!!",
-   "url": "https://www.clien.net/service/board/park/19311541",
-   "murl": null,
-   "comments": 39,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797760481
   },
   {
    "title": "뭔가 조직적으로 움직이고 있다는 의심이 듭니다.",
    "url": "https://www.clien.net/service/board/park/19311755",
    "murl": null,
-   "comments": 19,
+   "comments": 20,
    "cat": "모공",
-   "rank": 20,
+   "rank": 17,
    "first_seen": 1797790967
   },
   {
@@ -192,7 +165,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1797777886
   },
   {
@@ -201,7 +174,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1797790967
   },
   {
@@ -210,7 +183,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1797790967
   },
   {
@@ -219,7 +192,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1797794648
   },
   {
@@ -228,7 +201,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1797794648
   },
   {
@@ -237,7 +210,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1797794648
   },
   {
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1797797725
   },
   {
@@ -255,13 +228,39 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1797797725
+  },
+  {
+   "title": "한국은행이 수도권 집중의 원인을 밝혀냈다",
+   "url": "https://www.clien.net/service/board/park/19311589",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797801273
+  },
+  {
+   "title": "대학연합 결론이 강하게 나온 것 같습니다",
+   "url": "https://www.clien.net/service/board/park/19311669",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797801273
+  },
+  {
+   "title": "고려대생 고발 당했나보네요",
+   "url": "https://www.clien.net/service/board/park/19311594",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797801273
   }
  ],
- "checked": "2026-12-20T20:15:26Z",
+ "checked": "2026-12-20T21:14:33Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19310152": 1797541110,
   "https://www.clien.net/service/board/park/19310145": 1797543533,
   "https://www.clien.net/service/board/park/19310049": 1797543533,
   "https://www.clien.net/service/board/park/19310028": 1797543533,
@@ -526,6 +525,9 @@
   "https://www.clien.net/service/board/park/19311721": 1797794648,
   "https://www.clien.net/service/board/park/19311672": 1797794648,
   "https://www.clien.net/service/board/park/19311611": 1797797725,
-  "https://www.clien.net/service/board/park/19311610": 1797797725
+  "https://www.clien.net/service/board/park/19311610": 1797797725,
+  "https://www.clien.net/service/board/park/19311589": 1797801273,
+  "https://www.clien.net/service/board/park/19311669": 1797801273,
+  "https://www.clien.net/service/board/park/19311594": 1797801273
  }
 }
