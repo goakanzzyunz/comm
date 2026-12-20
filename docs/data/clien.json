@@ -4,15 +4,24 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-20T06:13:56Z",
+ "updated": "2026-12-20T07:20:48Z",
  "items": [
   {
-   "title": "제 주위 40대들은 민주당 욕 많이 합니다.",
-   "url": "https://www.clien.net/service/board/park/19311372",
+   "title": "건국 이래 가장 한심한 20대",
+   "url": "https://www.clien.net/service/board/park/19311427",
    "murl": null,
    "comments": 29,
    "cat": "모공",
    "rank": 1,
+   "first_seen": 1797744953
+  },
+  {
+   "title": "제 주위 40대들은 민주당 욕 많이 합니다.",
+   "url": "https://www.clien.net/service/board/park/19311372",
+   "murl": null,
+   "comments": 31,
+   "cat": "모공",
+   "rank": 2,
    "first_seen": 1797736630
   },
   {
@@ -21,17 +30,8 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797731046
-  },
-  {
-   "title": "건국 이래 가장 한심한 20대",
-   "url": "https://www.clien.net/service/board/park/19311427",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
    "rank": 3,
-   "first_seen": 1797744953
+   "first_seen": 1797731046
   },
   {
    "title": "고대 총학은 계엄땐 뭐하다가...",
@@ -43,12 +43,21 @@
    "first_seen": 1797739242
   },
   {
+   "title": "민주당은 그저 뼈속까지 무능한 집단 아닐까요?",
+   "url": "https://www.clien.net/service/board/park/19311463",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797751247
+  },
+  {
    "title": "조희대 탄핵은 발작버튼일 뿐입니다.",
    "url": "https://www.clien.net/service/board/park/19311336",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1797734237
   },
   {
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797727429
   },
   {
@@ -66,8 +75,17 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1797717058
+  },
+  {
+   "title": "애초에 2030 남자들 머리를 오함마로 선빵 갈긴게 팩트아닙니까",
+   "url": "https://www.clien.net/service/board/park/19311460",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797751247
   },
   {
    "title": "한국은행 지방이전해도 얻는 이득이 없어요",
@@ -75,7 +93,7 @@
    "murl": null,
    "comments": 63,
    "cat": "모공",
-   "rank": 8,
+   "rank": 10,
    "first_seen": 1797721626
   },
   {
@@ -84,7 +102,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 9,
+   "rank": 11,
    "first_seen": 1797727429
   },
   {
@@ -93,8 +111,17 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 10,
+   "rank": 12,
    "first_seen": 1797727429
+  },
+  {
+   "title": "전국 법학 교수 및 연구자 '조희대 파면 촉구' 연명서",
+   "url": "https://www.clien.net/service/board/park/19311480",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797751247
   },
   {
    "title": "그 추운 새벽에 2천명이 모였다는게 대단합니다",
@@ -102,17 +129,26 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 11,
+   "rank": 14,
    "first_seen": 1797727429
   },
   {
    "title": "이정도로 조롱당하는 장관이 있었나요?",
    "url": "https://www.clien.net/service/board/park/19311421",
    "murl": null,
-   "comments": 23,
+   "comments": 25,
    "cat": "모공",
-   "rank": 12,
+   "rank": 15,
    "first_seen": 1797744953
+  },
+  {
+   "title": "클리앙에 많이들 놀러오셨는데요",
+   "url": "https://www.clien.net/service/board/park/19311448",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797751247
   },
   {
    "title": "우고차베스는 대법관을 증원시켜 그중 17명을 자신이 원하는 인사로 앉쳤습니다",
@@ -120,16 +156,16 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 13,
+   "rank": 17,
    "first_seen": 1797739242
   },
   {
    "title": "민주당이 윤석열 국힘보다 나은게 뭔가요",
    "url": "https://www.clien.net/service/board/park/19311349",
    "murl": null,
-   "comments": 20,
+   "comments": 21,
    "cat": "모공",
-   "rank": 14,
+   "rank": 18,
    "first_seen": 1797734237
   },
   {
@@ -138,8 +174,62 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 15,
+   "rank": 19,
    "first_seen": 1797727429
+  },
+  {
+   "title": "본인이 민주당 국회의원인줄 아는분이 많군요",
+   "url": "https://www.clien.net/service/board/park/19311481",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797751247
+  },
+  {
+   "title": "입법부와 사법부가 동등한가",
+   "url": "https://www.clien.net/service/board/park/19311476",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797751247
+  },
+  {
+   "title": "전두환 때랑 다를바가 없군요",
+   "url": "https://www.clien.net/service/board/park/19311447",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797751247
+  },
+  {
+   "title": "요즘 20대 대학생을 비난하는 사람들이 봐야될 글",
+   "url": "https://www.clien.net/service/board/park/19311434",
+   "murl": null,
+   "comments": 38,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797747235
+  },
+  {
+   "title": "조희대 이재명 사건 파기환송 9만페이지도 선동이라고 생각합니다",
+   "url": "https://www.clien.net/service/board/park/19311420",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797742686
+  },
+  {
+   "title": "민주당을 분열시키고, 지지율 바닥의 원인ᆢ 김민석 대표는 즉시 사퇴하길 바랍니다!",
+   "url": "https://www.clien.net/service/board/park/19311364",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797739242
   },
   {
    "title": "이번 정부의 부동산 전세 대책은 진짜 욕도 아깝네요",
@@ -147,7 +237,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 16,
+   "rank": 26,
    "first_seen": 1797731046
   },
   {
@@ -156,7 +246,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 17,
+   "rank": 27,
    "first_seen": 1797731046
   },
   {
@@ -165,122 +255,30 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 18,
+   "rank": 28,
    "first_seen": 1797731046
   },
   {
-   "title": "요즘 20대 대학생을 비난하는 사람들이 봐야될 글",
-   "url": "https://www.clien.net/service/board/park/19311434",
+   "title": "아무리 민주당이 무능해도요",
+   "url": "https://www.clien.net/service/board/park/19311487",
    "murl": null,
-   "comments": 37,
+   "comments": 14,
    "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797747235
+   "rank": 29,
+   "first_seen": 1797751247
   },
   {
    "title": "김민석같은 사람을 총리까지 시키니 이사단나는거죠",
    "url": "https://www.clien.net/service/board/park/19311425",
    "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797747235
-  },
-  {
-   "title": "조희대 이재명 사건 파기환송 9만페이지도 선동이라고 생각합니다",
-   "url": "https://www.clien.net/service/board/park/19311420",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797742686
-  },
-  {
-   "title": "한은총재도 그냥 탄핵하죠?",
-   "url": "https://www.clien.net/service/board/park/19311367",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1797739242
-  },
-  {
-   "title": "민주당을 분열시키고, 지지율 바닥의 원인ᆢ 김민석 대표는 즉시 사퇴하길 바랍니다!",
-   "url": "https://www.clien.net/service/board/park/19311364",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797739242
-  },
-  {
-   "title": "이재명대통령 지방이전 추진력은 인정해야겠네요",
-   "url": "https://www.clien.net/service/board/park/19311360",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797736630
-  },
-  {
-   "title": "세뇌당했다고 세뇌당한 거 같네요.",
-   "url": "https://www.clien.net/service/board/park/19311357",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797734237
-  },
-  {
-   "title": "현기차 부품 품질 정말 좋네요.",
-   "url": "https://www.clien.net/service/board/cm_car/19311344",
-   "murl": null,
-   "comments": 19,
-   "cat": "굴당",
-   "rank": 26,
-   "first_seen": 1797742686
-  },
-  {
-   "title": "차오루 기억하시나요?",
-   "url": "https://www.clien.net/service/board/park/19311337",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797734237
-  },
-  {
-   "title": "적극적으로 의견 얘기하고 공감 눌러야겠네요",
-   "url": "https://www.clien.net/service/board/park/19311315",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797734237
-  },
-  {
-   "title": "대학생들의 시국선언을 폄하는 일부 유저들은 민주시민이 아닙니다.",
-   "url": "https://www.clien.net/service/board/park/19311399",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797742686
-  },
-  {
-   "title": "부업으로 배달과 퀵을 하고 있습니다.",
-   "url": "https://www.clien.net/service/board/park/19311368",
-   "murl": null,
-   "comments": 11,
+   "comments": 9,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797736630
+   "first_seen": 1797747235
   }
  ],
- "checked": "2026-12-20T06:13:56Z",
+ "checked": "2026-12-20T07:20:48Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309807": 1797488590,
-  "https://www.clien.net/service/board/park/19309812": 1797488590,
   "https://www.clien.net/service/board/park/19309870": 1797493362,
   "https://www.clien.net/service/board/cm_iphonien/19309823": 1797493362,
   "https://www.clien.net/service/board/park/19309868": 1797493362,
@@ -546,6 +544,14 @@
   "https://www.clien.net/service/board/park/19311427": 1797744953,
   "https://www.clien.net/service/board/park/19311421": 1797744953,
   "https://www.clien.net/service/board/park/19311434": 1797747235,
-  "https://www.clien.net/service/board/park/19311425": 1797747235
+  "https://www.clien.net/service/board/park/19311425": 1797747235,
+  "https://www.clien.net/service/board/park/19311463": 1797751247,
+  "https://www.clien.net/service/board/park/19311460": 1797751247,
+  "https://www.clien.net/service/board/park/19311480": 1797751247,
+  "https://www.clien.net/service/board/park/19311448": 1797751247,
+  "https://www.clien.net/service/board/park/19311481": 1797751247,
+  "https://www.clien.net/service/board/park/19311476": 1797751247,
+  "https://www.clien.net/service/board/park/19311447": 1797751247,
+  "https://www.clien.net/service/board/park/19311487": 1797751247
  }
 }
