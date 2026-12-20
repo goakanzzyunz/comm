@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-20T02:37:17Z",
+ "updated": "2026-12-20T03:17:10Z",
  "items": [
   {
    "title": "진중권씨 다 두들겨 패면서 무쌍 찍네요",
    "url": "https://www.clien.net/service/board/park/19311316",
    "murl": null,
-   "comments": 28,
+   "comments": 32,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797731046
@@ -19,28 +19,10 @@
    "title": "조희대 탄핵은 발작버튼일 뿐입니다.",
    "url": "https://www.clien.net/service/board/park/19311336",
    "murl": null,
-   "comments": 12,
+   "comments": 13,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1797734237
-  },
-  {
-   "title": "편의점 물류 알바 해보았습니다.",
-   "url": "https://www.clien.net/service/board/park/19311267",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1797717058
-  },
-  {
-   "title": "한국은행 지방이전해도 얻는 이득이 없어요",
-   "url": "https://www.clien.net/service/board/park/19311262",
-   "murl": null,
-   "comments": 62,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797721626
   },
   {
    "title": "부경대 시국선언 '이 혼란을 빌미로 윤석열 내란을 정당화 하지마라'",
@@ -48,8 +30,26 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 5,
+   "rank": 3,
    "first_seen": 1797727429
+  },
+  {
+   "title": "편의점 물류 알바 해보았습니다.",
+   "url": "https://www.clien.net/service/board/park/19311267",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1797717058
+  },
+  {
+   "title": "한국은행 지방이전해도 얻는 이득이 없어요",
+   "url": "https://www.clien.net/service/board/park/19311262",
+   "murl": null,
+   "comments": 63,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797721626
   },
   {
    "title": "원래 탄핵이란건 여론의 압도적 지지가 있어야합니다",
@@ -61,22 +61,31 @@
    "first_seen": 1797727429
   },
   {
-   "title": "조희대 탄핵이 시끄러운 이유가",
-   "url": "https://www.clien.net/service/board/park/19311289",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797727429
-  },
-  {
    "title": "그 추운 새벽에 2천명이 모였다는게 대단합니다",
    "url": "https://www.clien.net/service/board/park/19311304",
    "murl": null,
    "comments": 16,
    "cat": "모공",
+   "rank": 7,
+   "first_seen": 1797727429
+  },
+  {
+   "title": "조희대 탄핵이 시끄러운 이유가",
+   "url": "https://www.clien.net/service/board/park/19311289",
+   "murl": null,
+   "comments": 33,
+   "cat": "모공",
    "rank": 8,
    "first_seen": 1797727429
+  },
+  {
+   "title": "제 주위 40대들은 민주당 욕 많이 합니다.",
+   "url": "https://www.clien.net/service/board/park/19311372",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1797736630
   },
   {
    "title": "그냥 그동안 쌓은 업보가 한번에 밀려오는거죠",
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1797727429
   },
   {
@@ -93,23 +102,14 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1797714515
   },
   {
    "title": "민주당이 윤석열 국힘보다 나은게 뭔가요",
    "url": "https://www.clien.net/service/board/park/19311349",
    "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797734237
-  },
-  {
-   "title": "적극적으로 의견 얘기하고 공감 눌러야겠네요",
-   "url": "https://www.clien.net/service/board/park/19311315",
-   "murl": null,
-   "comments": 9,
+   "comments": 19,
    "cat": "모공",
    "rank": 12,
    "first_seen": 1797734237
@@ -127,10 +127,28 @@
    "title": "국회도 이제 지방이전 할 때가 되었습니다",
    "url": "https://www.clien.net/service/board/park/19311288",
    "murl": null,
-   "comments": 15,
+   "comments": 16,
    "cat": "모공",
    "rank": 14,
    "first_seen": 1797727429
+  },
+  {
+   "title": "적극적으로 의견 얘기하고 공감 눌러야겠네요",
+   "url": "https://www.clien.net/service/board/park/19311315",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797734237
+  },
+  {
+   "title": "이번 정부의 부동산 전세 대책은 진짜 욕도 아깝네요",
+   "url": "https://www.clien.net/service/board/park/19311307",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797731046
   },
   {
    "title": "요즘 미국 빅테크 개발자 현실ㄷㄷㄷ",
@@ -138,7 +156,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 15,
+   "rank": 17,
    "first_seen": 1797731046
   },
   {
@@ -147,7 +165,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 16,
+   "rank": 18,
    "first_seen": 1797719212
   },
   {
@@ -156,17 +174,26 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1797707922
   },
   {
-   "title": "이번 정부의 부동산 전세 대책은 진짜 욕도 아깝네요",
-   "url": "https://www.clien.net/service/board/park/19311307",
+   "title": "이재명대통령 지방이전 추진력은 인정해야겠네요",
+   "url": "https://www.clien.net/service/board/park/19311360",
    "murl": null,
-   "comments": 24,
+   "comments": 16,
    "cat": "모공",
-   "rank": 18,
-   "first_seen": 1797731046
+   "rank": 20,
+   "first_seen": 1797736630
+  },
+  {
+   "title": "3군사관학교 통합, 한국은행 이전이 무슨 의미기 있나요?",
+   "url": "https://www.clien.net/service/board/park/19311291",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797727429
   },
   {
    "title": "조희대 탄핵반대 법관회의에 열받은 헌법학자의 일침",
@@ -174,7 +201,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 19,
+   "rank": 22,
    "first_seen": 1797727429
   },
   {
@@ -183,16 +210,25 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 20,
+   "rank": 23,
    "first_seen": 1797714515
+  },
+  {
+   "title": "부업으로 배달과 퀵을 하고 있습니다.",
+   "url": "https://www.clien.net/service/board/park/19311368",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1797736630
   },
   {
    "title": "세뇌당했다고 세뇌당한 거 같네요.",
    "url": "https://www.clien.net/service/board/park/19311357",
    "murl": null,
-   "comments": 10,
+   "comments": 13,
    "cat": "모공",
-   "rank": 21,
+   "rank": 25,
    "first_seen": 1797734237
   },
   {
@@ -201,7 +237,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 22,
+   "rank": 26,
    "first_seen": 1797734237
   },
   {
@@ -210,26 +246,26 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 23,
+   "rank": 27,
    "first_seen": 1797734237
   },
   {
    "title": "전작권 환수는 미군철수 눈속임 입니다",
    "url": "https://www.clien.net/service/board/park/19311314",
    "murl": null,
-   "comments": 40,
+   "comments": 47,
    "cat": "모공",
-   "rank": 24,
+   "rank": 28,
    "first_seen": 1797731046
   },
   {
-   "title": "3군사관학교 통합, 한국은행 이전이 무슨 의미기 있나요?",
-   "url": "https://www.clien.net/service/board/park/19311291",
+   "title": "2030보고 일베타령은 아주 신박하네요",
+   "url": "https://www.clien.net/service/board/park/19311292",
    "murl": null,
-   "comments": 16,
+   "comments": 18,
    "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797727429
+   "rank": 29,
+   "first_seen": 1797731046
   },
   {
    "title": "??? : 한은 지방 이전 누칼협? 너 없어도 들어갈 사람 많아요",
@@ -237,47 +273,11 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797702544
-  },
-  {
-   "title": "오늘 광화문에서 기분 나쁜 일",
-   "url": "https://www.clien.net/service/board/park/19311228",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797721626
-  },
-  {
-   "title": "학생총회 예정 학교 목록",
-   "url": "https://www.clien.net/service/board/park/19311341",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797734237
-  },
-  {
-   "title": "2030보고 일베타령은 아주 신박하네요",
-   "url": "https://www.clien.net/service/board/park/19311292",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797731046
-  },
-  {
-   "title": "결국 골프는 못쳤군요",
-   "url": "https://www.clien.net/service/board/park/19311281",
-   "murl": null,
-   "comments": 64,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797723995
+   "first_seen": 1797702544
   }
  ],
- "checked": "2026-12-20T02:37:17Z",
+ "checked": "2026-12-20T03:17:10Z",
  "seen": {
   "https://www.clien.net/service/board/park/19309702": 1797477665,
   "https://www.clien.net/service/board/park/19309707": 1797477665,
@@ -547,6 +547,9 @@
   "https://www.clien.net/service/board/park/19311357": 1797734237,
   "https://www.clien.net/service/board/park/19311337": 1797734237,
   "https://www.clien.net/service/board/park/19311317": 1797734237,
-  "https://www.clien.net/service/board/park/19311341": 1797734237
+  "https://www.clien.net/service/board/park/19311341": 1797734237,
+  "https://www.clien.net/service/board/park/19311372": 1797736630,
+  "https://www.clien.net/service/board/park/19311360": 1797736630,
+  "https://www.clien.net/service/board/park/19311368": 1797736630
  }
 }
