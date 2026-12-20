@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-20T10:29:08Z",
+ "updated": "2026-12-20T11:08:24Z",
  "items": [
   {
    "title": "건국 이래 가장 한심한 20대",
@@ -64,7 +64,7 @@
    "title": "솔직히 까놓고 이재명이 뭘 잘못했나요?",
    "url": "https://www.clien.net/service/board/park/19311509",
    "murl": null,
-   "comments": 64,
+   "comments": 66,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1797754926
@@ -127,7 +127,7 @@
    "title": "정말 극단적으로 가고 있네요.",
    "url": "https://www.clien.net/service/board/park/19311528",
    "murl": null,
-   "comments": 42,
+   "comments": 43,
    "cat": "모공",
    "rank": 14,
    "first_seen": 1797758068
@@ -145,18 +145,27 @@
    "title": "그 추운 새벽에 2천명이 모였다는게 대단합니다",
    "url": "https://www.clien.net/service/board/park/19311304",
    "murl": null,
-   "comments": 20,
+   "comments": 22,
    "cat": "모공",
    "rank": 16,
    "first_seen": 1797727429
   },
   {
+   "title": "자꾸 탄핵 찬성하는 대학생들도 있다고 아시는거 같은데",
+   "url": "https://www.clien.net/service/board/park/19311581",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797764903
+  },
+  {
    "title": "본인이 민주당 국회의원인줄 아는분이 많군요",
    "url": "https://www.clien.net/service/board/park/19311481",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1797751247
   },
   {
@@ -165,16 +174,16 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1797751247
   },
   {
    "title": "전두환 때랑 다를바가 없군요",
    "url": "https://www.clien.net/service/board/park/19311447",
    "murl": null,
-   "comments": 27,
+   "comments": 26,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797751247
   },
   {
@@ -183,16 +192,16 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797760481
   },
   {
    "title": "시국선언하는 대학생들을 비난하는 이들에게 묻습니다",
    "url": "https://www.clien.net/service/board/park/19311518",
    "murl": null,
-   "comments": 25,
+   "comments": 26,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797754926
   },
   {
@@ -201,7 +210,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797747235
   },
   {
@@ -210,7 +219,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797739242
   },
   {
@@ -219,7 +228,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797739242
   },
   {
@@ -228,7 +237,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1797734237
   },
   {
@@ -237,8 +246,17 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1797727429
+  },
+  {
+   "title": "이재명 대통령 청와대 세종 이전!!!!!",
+   "url": "https://www.clien.net/service/board/park/19311580",
+   "murl": null,
+   "comments": 32,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797764903
   },
   {
    "title": "근데 김남희는 윤리위 안보내나요.",
@@ -246,7 +264,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1797754926
   },
   {
@@ -255,31 +273,12 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797747235
-  },
-  {
-   "title": "조희대 이재명 사건 파기환송 9만페이지도 선동이라고 생각합니다",
-   "url": "https://www.clien.net/service/board/park/19311420",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797742686
-  },
-  {
-   "title": "현기차 부품 품질 정말 좋네요.",
-   "url": "https://www.clien.net/service/board/cm_car/19311344",
-   "murl": null,
-   "comments": 27,
-   "cat": "굴당",
    "rank": 30,
-   "first_seen": 1797742686
+   "first_seen": 1797747235
   }
  ],
- "checked": "2026-12-20T10:29:08Z",
+ "checked": "2026-12-20T11:08:24Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19309968": 1797504044,
   "https://www.clien.net/service/board/park/19309984": 1797507262,
   "https://www.clien.net/service/board/park/19310013": 1797509707,
   "https://www.clien.net/service/board/park/19310044": 1797513765,
@@ -545,6 +544,8 @@
   "https://www.clien.net/service/board/park/19311518": 1797754926,
   "https://www.clien.net/service/board/park/19311431": 1797754926,
   "https://www.clien.net/service/board/park/19311528": 1797758068,
-  "https://www.clien.net/service/board/park/19311541": 1797760481
+  "https://www.clien.net/service/board/park/19311541": 1797760481,
+  "https://www.clien.net/service/board/park/19311581": 1797764903,
+  "https://www.clien.net/service/board/park/19311580": 1797764903
  }
 }
