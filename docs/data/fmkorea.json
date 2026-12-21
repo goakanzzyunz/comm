@@ -4,34 +4,34 @@
  "source": "https://www.fmkorea.com/best",
  "ok": true,
  "error": null,
- "updated": "2026-12-21T08:36:38Z",
+ "updated": "2026-12-21T08:39:03Z",
  "items": [
   {
-   "title": "갑자기 모르는 번호로 전화와서 나대지말라고함",
-   "url": "https://www.fmkorea.com/10676761246",
-   "murl": "https://m.fmkorea.com/10676761246",
-   "comments": 278,
+   "title": "실시간 전남대학교 학생총회 공고 ㄷㄷ",
+   "url": "https://www.fmkorea.com/10677129597",
+   "murl": "https://m.fmkorea.com/10677129597",
+   "comments": 262,
    "cat": "유머",
    "rank": 1,
-   "first_seen": 1797842198
+   "first_seen": 1797842343
   },
   {
-   "title": "인터넷에 잘못 퍼져있는 남자 친구들 사이의 인식",
-   "url": "https://www.fmkorea.com/10677025204",
-   "murl": "https://m.fmkorea.com/10677025204",
-   "comments": 930,
+   "title": "다른남자 정자로 임신하고 싶다는 여친 ㄷㄷㄷ",
+   "url": "https://www.fmkorea.com/10676327374",
+   "murl": "https://m.fmkorea.com/10676327374",
+   "comments": 896,
    "cat": "유머",
    "rank": 2,
-   "first_seen": 1797842198
+   "first_seen": 1797842343
   },
   {
-   "title": "ㅇㅎ) 여돌 추구미 2.0 시대 오픈",
-   "url": "https://www.fmkorea.com/10676580213",
-   "murl": "https://m.fmkorea.com/10676580213",
-   "comments": 391,
+   "title": "안원잘부 휴재 민심 개박살나자 긴급 회동 한 솔파x원이",
+   "url": "https://www.fmkorea.com/10676528848",
+   "murl": "https://m.fmkorea.com/10676528848",
+   "comments": 4411,
    "cat": "유머",
    "rank": 3,
-   "first_seen": 1797842198
+   "first_seen": 1797842343
   },
   {
    "title": "[쿠팡] 메이지 갈보 알알이 으깬 딸기 파우치, 58g, 16개 (39,200원) (무료)",
@@ -43,11 +43,14 @@
    "first_seen": 1797842198
   }
  ],
- "checked": "2026-12-21T08:36:38Z",
+ "checked": "2026-12-21T08:39:03Z",
  "seen": {
   "https://www.fmkorea.com/10676761246": 1797842198,
   "https://www.fmkorea.com/10677025204": 1797842198,
   "https://www.fmkorea.com/10676580213": 1797842198,
-  "https://www.fmkorea.com/10677476173": 1797842198
+  "https://www.fmkorea.com/10677476173": 1797842198,
+  "https://www.fmkorea.com/10677129597": 1797842343,
+  "https://www.fmkorea.com/10676327374": 1797842343,
+  "https://www.fmkorea.com/10676528848": 1797842343
  }
 }
