@@ -210,6 +210,43 @@ def ppomppu(html):
     return out
 
 
+# ---------------------------------------------------------------- SLR클럽
+def slrclub(html):
+    out, seen = [], set()
+    for td in _soup(html).select("td.sbj"):
+        a = td.find("a", href=True)
+        if not a or "id=best_article" not in a["href"]:
+            continue
+        no = parse_qs(urlparse(a["href"]).query).get("no", [None])[0]
+        if not no or no in seen:
+            continue
+        seen.add(no)
+        m = re.search(r"\[(\d+)\]", td.get_text(" "))
+        out.append({"title": _clean(a.get_text(" ")),
+                    "url": f"https://www.slrclub.com/bbs/vx2.php?id=best_article&no={no}",
+                    "murl": f"https://m.slrclub.com/v/best_article/{no}",
+                    "comments": int(m.group(1)) if m else None, "cat": None})
+    return out
+
+
+# ---------------------------------------------------------------- 블라인드 (홈의 '토픽 베스트')
+def blind(html):
+    out = []
+    for art in _soup(html).select("div.topic-list.best div.article"):
+        a = art.select_one("a.tit")
+        if not a:
+            continue
+        for em in a.select("em, i"):
+            em.decompose()  # '이미지 첨부글' 같은 숨김 표시 제거
+        cmt = art.select_one("a.cmt")
+        topic = art.select_one(".topic_tit")
+        out.append({"title": _clean(a.get_text(" ")),
+                    "url": urljoin("https://www.teamblind.com", a["href"]), "murl": None,
+                    "comments": _int(cmt.get_text() if cmt else None),
+                    "cat": _clean(topic.get_text()) if topic else None})
+    return out
+
+
 # ---------------------------------------------------------------- 사이트 목록
 # where: "cloud" = GitHub 서버에서 수집 가능, "local" = 보안검사 때문에 내 PC에서 수집
 SOURCES = {
@@ -219,6 +256,8 @@ SOURCES = {
     "dcbest":  {"name": "디시 실베", "url": "https://gall.dcinside.com/board/lists/?id=dcbest", "parse": dcbest, "where": "cloud"},
     "instiz":  {"name": "인스티즈", "url": "https://www.instiz.net/pt?srt=3", "parse": instiz, "where": "cloud"},
     "pann":    {"name": "네이트판", "url": "https://pann.nate.com/talk/ranking", "parse": pann, "where": "cloud"},
+    "slrclub": {"name": "SLR클럽", "url": "https://www.slrclub.com/bbs/zboard.php?id=best_article", "parse": slrclub, "where": "cloud"},
+    "blind":   {"name": "블라인드", "url": "https://www.teamblind.com/kr/", "parse": blind, "where": "cloud"},
     "fmkorea": {"name": "에펨코리아", "url": "https://www.fmkorea.com/best", "parse": fmkorea, "where": "local"},
     "theqoo":  {"name": "더쿠", "url": "https://theqoo.net/hot", "parse": theqoo, "where": "local"},
     "ppomppu": {"name": "뽐뿌", "url": "https://www.ppomppu.co.kr/hot.php", "parse": ppomppu, "where": "local"},
