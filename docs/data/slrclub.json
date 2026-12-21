@@ -2,10 +2,312 @@
  "key": "slrclub",
  "name": "SLR클럽",
  "source": "https://www.slrclub.com/bbs/zboard.php?id=best_article",
- "ok": false,
- "error": "HTTPSConnectionPool(host='www.slrclub.com', port=443): Max retries exceeded with url: /bbs/zboard.php?id=best_article (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.slrclub.com', port=443) ",
- "updated": null,
- "items": [],
- "checked": "2026-12-21T07:53:14Z",
- "seen": {}
+ "ok": true,
+ "error": null,
+ "updated": "2026-12-21T08:36:36Z",
+ "items": [
+  {
+   "title": "요런 보조 배터리 쓸만한가요????",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680117",
+   "murl": "https://m.slrclub.com/v/best_article/680117",
+   "comments": 20,
+   "cat": null,
+   "rank": 1,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "현직 목사가 말하는 교회를 떠나는 청년들 .jpg",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680116",
+   "murl": "https://m.slrclub.com/v/best_article/680116",
+   "comments": 40,
+   "cat": null,
+   "rank": 2,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "부모 부부싸움에 흉기 든 10대 아들…아빠 살해하고 엄마도 해쳐",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680115",
+   "murl": "https://m.slrclub.com/v/best_article/680115",
+   "comments": 27,
+   "cat": null,
+   "rank": 3,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "조희대측 \"조희대는 사법부 자체다.\"",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680114",
+   "murl": "https://m.slrclub.com/v/best_article/680114",
+   "comments": 32,
+   "cat": null,
+   "rank": 4,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "택배기사 건강 위해 새벽배송 제한?…",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680113",
+   "murl": "https://m.slrclub.com/v/best_article/680113",
+   "comments": 65,
+   "cat": null,
+   "rank": 5,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "현직 올만에 오발탄에서 낮술 합니다",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680112",
+   "murl": "https://m.slrclub.com/v/best_article/680112",
+   "comments": 28,
+   "cat": null,
+   "rank": 6,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "지금 고막 째고왔습니다.ㄷㄷ",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680111",
+   "murl": "https://m.slrclub.com/v/best_article/680111",
+   "comments": 24,
+   "cat": null,
+   "rank": 7,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "목욕탕안에 핸드폰 들고 오는 무개념 새끼들",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680110",
+   "murl": "https://m.slrclub.com/v/best_article/680110",
+   "comments": 21,
+   "cat": null,
+   "rank": 8,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "아파트 가격 하락 지속된다네요",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680109",
+   "murl": "https://m.slrclub.com/v/best_article/680109",
+   "comments": 36,
+   "cat": null,
+   "rank": 9,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "조희대 탄핵 촉구가 당연한 것 아닌가요? 요즘 대학생들 반응이 궁금합니다.",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680108",
+   "murl": "https://m.slrclub.com/v/best_article/680108",
+   "comments": 52,
+   "cat": null,
+   "rank": 10,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "태극기부대가 나라를 일으켰다네요 ㅋㅋ",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680107",
+   "murl": "https://m.slrclub.com/v/best_article/680107",
+   "comments": 26,
+   "cat": null,
+   "rank": 11,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "언차티드 1 마지막 스테이지",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680106",
+   "murl": "https://m.slrclub.com/v/best_article/680106",
+   "comments": 26,
+   "cat": null,
+   "rank": 12,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "조선일보가 이러면 뭐다? ㅋ",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680105",
+   "murl": "https://m.slrclub.com/v/best_article/680105",
+   "comments": 39,
+   "cat": null,
+   "rank": 13,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "일본이 여전히 잘 살아가는 이유.",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680104",
+   "murl": "https://m.slrclub.com/v/best_article/680104",
+   "comments": 49,
+   "cat": null,
+   "rank": 14,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "입법=사법=행정 삼권분립!! 즉, 상호 견제!!",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680103",
+   "murl": "https://m.slrclub.com/v/best_article/680103",
+   "comments": 43,
+   "cat": null,
+   "rank": 15,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "취임81주차 지지율 비교",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680102",
+   "murl": "https://m.slrclub.com/v/best_article/680102",
+   "comments": 31,
+   "cat": null,
+   "rank": 16,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "버스기사 800원도 해고 됐자나",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680101",
+   "murl": "https://m.slrclub.com/v/best_article/680101",
+   "comments": 33,
+   "cat": null,
+   "rank": 17,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "어제 학꽁치회 먹었는데.. ㅎㄷㄷㄷㄷ.jpg 有",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680100",
+   "murl": "https://m.slrclub.com/v/best_article/680100",
+   "comments": 24,
+   "cat": null,
+   "rank": 18,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "그 어려운걸 해냈네요",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680099",
+   "murl": "https://m.slrclub.com/v/best_article/680099",
+   "comments": 39,
+   "cat": null,
+   "rank": 19,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "고액 체납자는 돈 있으면서 왜 세금 안내나요?",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680098",
+   "murl": "https://m.slrclub.com/v/best_article/680098",
+   "comments": 39,
+   "cat": null,
+   "rank": 20,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "짬뽕밥 이나 짬뽕에 밥 말아먹는 것나",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680097",
+   "murl": "https://m.slrclub.com/v/best_article/680097",
+   "comments": 47,
+   "cat": null,
+   "rank": 21,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "이재명 대통령 지지율 31.2% 최저…국민의힘 47.1% 최고 [여론조사꽃]",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680096",
+   "murl": "https://m.slrclub.com/v/best_article/680096",
+   "comments": 44,
+   "cat": null,
+   "rank": 22,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "Ai영향 안 받는 디자이너 월 매출",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680095",
+   "murl": "https://m.slrclub.com/v/best_article/680095",
+   "comments": 46,
+   "cat": null,
+   "rank": 23,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "어벤져스: 둠스데이 3시간 45분 버전 논의중",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680094",
+   "murl": "https://m.slrclub.com/v/best_article/680094",
+   "comments": 32,
+   "cat": null,
+   "rank": 24,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "냥이 인기순위 ㄷㄷㄷ.JPG",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680092",
+   "murl": "https://m.slrclub.com/v/best_article/680092",
+   "comments": 40,
+   "cat": null,
+   "rank": 25,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "국가유공자 맞음?.jpg",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680091",
+   "murl": "https://m.slrclub.com/v/best_article/680091",
+   "comments": 23,
+   "cat": null,
+   "rank": 26,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "대위기를 감지한 리센느 소속사",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680090",
+   "murl": "https://m.slrclub.com/v/best_article/680090",
+   "comments": 33,
+   "cat": null,
+   "rank": 27,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "외국인들이 와서 자영업 하는 문화가 아닌이유",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680089",
+   "murl": "https://m.slrclub.com/v/best_article/680089",
+   "comments": 27,
+   "cat": null,
+   "rank": 28,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "좌통령은 외국가서 주식 구걸이나하고",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680088",
+   "murl": "https://m.slrclub.com/v/best_article/680088",
+   "comments": 25,
+   "cat": null,
+   "rank": 29,
+   "first_seen": 1797842196
+  },
+  {
+   "title": "크리스마스 이브때 여자친구 만나러 갑니다.!",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680087",
+   "murl": "https://m.slrclub.com/v/best_article/680087",
+   "comments": 34,
+   "cat": null,
+   "rank": 30,
+   "first_seen": 1797842196
+  }
+ ],
+ "checked": "2026-12-21T08:36:36Z",
+ "seen": {
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680117": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680116": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680115": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680114": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680113": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680112": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680111": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680110": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680109": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680108": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680107": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680106": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680105": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680104": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680103": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680102": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680101": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680100": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680099": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680098": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680097": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680096": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680095": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680094": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680092": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680091": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680090": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680089": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680088": 1797842196,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680087": 1797842196
+ }
 }

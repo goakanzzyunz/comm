@@ -1,0 +1,53 @@
+{
+ "key": "fmkorea",
+ "name": "에펨코리아",
+ "source": "https://www.fmkorea.com/best",
+ "ok": true,
+ "error": null,
+ "updated": "2026-12-21T08:36:38Z",
+ "items": [
+  {
+   "title": "갑자기 모르는 번호로 전화와서 나대지말라고함",
+   "url": "https://www.fmkorea.com/10676761246",
+   "murl": "https://m.fmkorea.com/10676761246",
+   "comments": 278,
+   "cat": "유머",
+   "rank": 1,
+   "first_seen": 1797842198
+  },
+  {
+   "title": "인터넷에 잘못 퍼져있는 남자 친구들 사이의 인식",
+   "url": "https://www.fmkorea.com/10677025204",
+   "murl": "https://m.fmkorea.com/10677025204",
+   "comments": 930,
+   "cat": "유머",
+   "rank": 2,
+   "first_seen": 1797842198
+  },
+  {
+   "title": "ㅇㅎ) 여돌 추구미 2.0 시대 오픈",
+   "url": "https://www.fmkorea.com/10676580213",
+   "murl": "https://m.fmkorea.com/10676580213",
+   "comments": 391,
+   "cat": "유머",
+   "rank": 3,
+   "first_seen": 1797842198
+  },
+  {
+   "title": "[쿠팡] 메이지 갈보 알알이 으깬 딸기 파우치, 58g, 16개 (39,200원) (무료)",
+   "url": "https://www.fmkorea.com/10677476173",
+   "murl": "https://m.fmkorea.com/10677476173",
+   "comments": 72,
+   "cat": null,
+   "rank": 4,
+   "first_seen": 1797842198
+  }
+ ],
+ "checked": "2026-12-21T08:36:38Z",
+ "seen": {
+  "https://www.fmkorea.com/10676761246": 1797842198,
+  "https://www.fmkorea.com/10677025204": 1797842198,
+  "https://www.fmkorea.com/10676580213": 1797842198,
+  "https://www.fmkorea.com/10677476173": 1797842198
+ }
+}
