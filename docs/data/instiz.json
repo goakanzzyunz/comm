@@ -4,13 +4,13 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-21T05:55:57Z",
+ "updated": "2026-12-21T07:18:37Z",
  "items": [
   {
    "title": "요즘 mz들은 안먹는 과자 리스트",
    "url": "https://www.instiz.net/pt/7938270",
    "murl": null,
-   "comments": 111,
+   "comments": 120,
    "cat": null,
    "rank": 1,
    "first_seen": 1797784122
@@ -19,7 +19,7 @@
    "title": "빌게이츠 \"블루칼라 직종도 4년 남았다, 대중들은 AI 위험성을 이해 못 하고있어”",
    "url": "https://www.instiz.net/pt/7938294",
    "murl": null,
-   "comments": 102,
+   "comments": 114,
    "cat": null,
    "rank": 2,
    "first_seen": 1797804144
@@ -28,7 +28,7 @@
    "title": "일본에서 인기 많이 떨어졌다는 케이팝 아이돌.jpg",
    "url": "https://www.instiz.net/pt/7938246",
    "murl": null,
-   "comments": 96,
+   "comments": 98,
    "cat": null,
    "rank": 3,
    "first_seen": 1797777891
@@ -37,7 +37,7 @@
    "title": "20대 후반 모솔이면 하자",
    "url": "https://www.instiz.net/pt/7938336",
    "murl": null,
-   "comments": 73,
+   "comments": 86,
    "cat": null,
    "rank": 4,
    "first_seen": 1797807656
@@ -46,7 +46,7 @@
    "title": "리센느 유튜브 안원잘부 장기휴재 이유…jpg",
    "url": "https://www.instiz.net/pt/7938259",
    "murl": null,
-   "comments": 75,
+   "comments": 82,
    "cat": null,
    "rank": 5,
    "first_seen": 1797804144
@@ -55,64 +55,82 @@
    "title": "반응 안 좋은 프로미스나인 팬미팅 가격",
    "url": "https://www.instiz.net/pt/7938278",
    "murl": null,
-   "comments": 66,
+   "comments": 69,
    "cat": null,
    "rank": 6,
    "first_seen": 1797801277
   },
   {
-   "title": "아가씨 히데코 아역 최근.jpg",
-   "url": "https://www.instiz.net/pt/7938225",
-   "murl": null,
-   "comments": 78,
-   "cat": null,
-   "rank": 7,
-   "first_seen": 1797780806
-  },
-  {
-   "title": "요즘 시끄러운 지방이전, 진짜 세종으로 내려가야 할 기관",
-   "url": "https://www.instiz.net/pt/7938221",
-   "murl": null,
-   "comments": 62,
-   "cat": null,
-   "rank": 8,
-   "first_seen": 1797816294
-  },
-  {
    "title": "[안원잘부] 안원잘부는 원이의 개인 채널이 아님... 그러니까 소속사 채널이 아니라는 말",
    "url": "https://www.instiz.net/pt/7938327",
    "murl": null,
-   "comments": 64,
+   "comments": 67,
    "cat": null,
-   "rank": 9,
+   "rank": 7,
    "first_seen": 1797820858
   },
   {
    "title": "충주맨 김선태 조회수 근황",
    "url": "https://www.instiz.net/pt/7938313",
    "murl": null,
-   "comments": 46,
+   "comments": 47,
    "cat": null,
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1797811082
   },
   {
    "title": "대참패 했다는 천천히 강렬하게.jpg",
    "url": "https://www.instiz.net/pt/7938411",
    "murl": null,
-   "comments": 38,
+   "comments": 42,
+   "cat": null,
+   "rank": 9,
+   "first_seen": 1797828120
+  },
+  {
+   "title": "💥조회수 100만 찍은 버스기사 논란",
+   "url": "https://www.instiz.net/pt/7938430",
+   "murl": null,
+   "comments": 47,
+   "cat": null,
+   "rank": 10,
+   "first_seen": 1797837517
+  },
+  {
+   "title": "대한민국 현실이라고 알티탄 스핀이래",
+   "url": "https://www.instiz.net/pt/7938334",
+   "murl": null,
+   "comments": 43,
    "cat": null,
    "rank": 11,
-   "first_seen": 1797828120
+   "first_seen": 1797832557
   },
   {
    "title": "엑셀 방송 파묘된 35기 광수",
    "url": "https://www.instiz.net/pt/7938376",
    "murl": null,
-   "comments": 51,
+   "comments": 52,
    "cat": null,
    "rank": 12,
    "first_seen": 1797824233
+  },
+  {
+   "title": "ai로 잘리는거 겁주는거 아니고 찐임?",
+   "url": "https://www.instiz.net/pt/7938417",
+   "murl": null,
+   "comments": 35,
+   "cat": null,
+   "rank": 13,
+   "first_seen": 1797832557
+  },
+  {
+   "title": "솔직히 \"솔크\"라는 단어 쓰는 사람한테 편견 있음",
+   "url": "https://www.instiz.net/pt/7938422",
+   "murl": null,
+   "comments": 32,
+   "cat": null,
+   "rank": 14,
+   "first_seen": 1797837517
   },
   {
    "title": "아옳이 논란되는건 그거지",
@@ -120,29 +138,11 @@
    "murl": null,
    "comments": 36,
    "cat": null,
-   "rank": 13,
+   "rank": 15,
    "first_seen": 1797820858
   },
   {
-   "title": "ai로 잘리는거 겁주는거 아니고 찐임?",
-   "url": "https://www.instiz.net/pt/7938417",
-   "murl": null,
-   "comments": 32,
-   "cat": null,
-   "rank": 14,
-   "first_seen": 1797832557
-  },
-  {
-   "title": "대한민국 현실이라고 알티탄 스핀이래",
-   "url": "https://www.instiz.net/pt/7938334",
-   "murl": null,
-   "comments": 33,
-   "cat": null,
-   "rank": 15,
-   "first_seen": 1797832557
-  },
-  {
-   "title": "이순채식 이름짓기 12.16 05:48 l 조회 97510 l 좋아요 1",
+   "title": "이순채식 이름짓기 12.16 05:48 l 조회 97516 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7936592",
    "murl": null,
    "comments": 330,
@@ -160,7 +160,7 @@
    "first_seen": 1797595151
   },
   {
-   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 120095",
+   "title": "5년 사귀고 동거했는데 사라졌어 12.14 11:06 l 조회 120097",
    "url": "https://www.instiz.net/pt/7935898",
    "murl": null,
    "comments": 253,
@@ -169,7 +169,7 @@
    "first_seen": 1797744957
   },
   {
-   "title": "40대 싱글은 진짜 없어 보인다 12.19 23:51 l 조회 91615",
+   "title": "40대 싱글은 진짜 없어 보인다 12.19 23:51 l 조회 91634",
    "url": "https://www.instiz.net/pt/7937942",
    "murl": null,
    "comments": 241,
@@ -178,7 +178,7 @@
    "first_seen": 1797697911
   },
   {
-   "title": "난 언니 잇는 애들 제일 부러운게 걔네는 언니만 잇어도됨 12.19 18:56 l 조회 97195 l 좋아요 12",
+   "title": "난 언니 잇는 애들 제일 부러운게 걔네는 언니만 잇어도됨 12.19 18:56 l 조회 97238 l 좋아요 12",
    "url": "https://www.instiz.net/pt/7937830",
    "murl": null,
    "comments": 242,
@@ -196,7 +196,7 @@
    "first_seen": 1797579176
   },
   {
-   "title": "💥현재 난리난 동생 성심당 전부 친구들 준 엄마..JPG 12.19 23:00 l 조회 96755 l 좋아요 1",
+   "title": "💥현재 난리난 동생 성심당 전부 친구들 준 엄마..JPG 12.19 23:00 l 조회 96764 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7937922",
    "murl": null,
    "comments": 188,
@@ -214,7 +214,7 @@
    "first_seen": 1797586023
   },
   {
-   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 118158",
+   "title": "고아성은 이정도로 파장 몰고온거 알까 12.16 21:38 l 조회 118159",
    "url": "https://www.instiz.net/pt/7936810",
    "murl": null,
    "comments": 209,
@@ -223,10 +223,10 @@
    "first_seen": 1797690514
   },
   {
-   "title": "\"요즘 Z세대 연애 안하고 엄마랑 다닌다\" 엄미새 열풍 12.20 11:44 l 조회 90122 l 좋아요 8",
+   "title": "\"요즘 Z세대 연애 안하고 엄마랑 다닌다\" 엄미새 열풍 12.20 11:44 l 조회 90300 l 좋아요 8",
    "url": "https://www.instiz.net/pt/7938072",
    "murl": null,
-   "comments": 194,
+   "comments": 196,
    "cat": null,
    "rank": 25,
    "first_seen": 1797742690
@@ -241,7 +241,7 @@
    "first_seen": 1797742690
   },
   {
-   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 91995 l 좋아요 2",
+   "title": "정부, 새벽 배송 본격 규제 나선다 12.17 09:02 l 조회 91999 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7936960",
    "murl": null,
    "comments": 341,
@@ -250,7 +250,7 @@
    "first_seen": 1797734241
   },
   {
-   "title": "이삭토스트, 전국 아르바이트 근무자 2340여 명에 상품권 전달 12.16 08:41 l 조회 99261 l 좋아요 6",
+   "title": "이삭토스트, 전국 아르바이트 근무자 2340여 명에 상품권 전달 12.16 08:41 l 조회 99263 l 좋아요 6",
    "url": "https://www.instiz.net/pt/7936611",
    "murl": null,
    "comments": 163,
@@ -259,7 +259,7 @@
    "first_seen": 1797648008
   },
   {
-   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 78205",
+   "title": "가난하면 애낳지 말아야한다는 글 볼때마다 정 떨어짐 12.16 20:11 l 조회 78206",
    "url": "https://www.instiz.net/pt/7936784",
    "murl": null,
    "comments": 187,
@@ -268,7 +268,7 @@
    "first_seen": 1797688508
   },
   {
-   "title": "도대체 '막내' '여직원'한테 뭘바라는거야? 12.15 15:56 l 조회 102162 l 좋아요 5",
+   "title": "도대체 '막내' '여직원'한테 뭘바라는거야? 12.15 15:56 l 조회 102164 l 좋아요 5",
    "url": "https://www.instiz.net/pt/7936301",
    "murl": null,
    "comments": 219,
@@ -286,7 +286,7 @@
    "first_seen": 1797705208
   },
   {
-   "title": "엄청 거절한거다 vs 거절한적 없다로 갈리는 대화 12.14 13:02 l 조회 80751",
+   "title": "엄청 거절한거다 vs 거절한적 없다로 갈리는 대화 12.14 13:02 l 조회 80752",
    "url": "https://www.instiz.net/pt/7935915",
    "murl": null,
    "comments": 171,
@@ -295,7 +295,7 @@
    "first_seen": 1797705208
   },
   {
-   "title": "해도해도 너무한 우유팩 분리수거 의무화 12.19 17:30 l 조회 84637",
+   "title": "해도해도 너무한 우유팩 분리수거 의무화 12.19 17:30 l 조회 84646",
    "url": "https://www.instiz.net/pt/7937799",
    "murl": null,
    "comments": 169,
@@ -304,7 +304,7 @@
    "first_seen": 1797675221
   },
   {
-   "title": "이번 겨울 장마도 중국이 일부러 일으킨 인공강우라는 사람들 12.17 14:41 l 조회 79384",
+   "title": "이번 겨울 장마도 중국이 일부러 일으킨 인공강우라는 사람들 12.17 14:41 l 조회 79385",
    "url": "https://www.instiz.net/pt/7937018",
    "murl": null,
    "comments": 177,
@@ -313,7 +313,7 @@
    "first_seen": 1797794653
   },
   {
-   "title": "오늘자 회생 역대급 탕감 94%뜸ㅋㅋ 12.16 10:27 l 조회 95733 l 좋아요 3",
+   "title": "오늘자 회생 역대급 탕감 94%뜸ㅋㅋ 12.16 10:27 l 조회 95734 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7936629",
    "murl": null,
    "comments": 247,
@@ -322,10 +322,8 @@
    "first_seen": 1797794653
   }
  ],
- "checked": "2026-12-21T05:55:57Z",
+ "checked": "2026-12-21T07:18:37Z",
  "seen": {
-  "https://www.instiz.net/pt/7937395": 1797574678,
-  "https://www.instiz.net/pt/7937391": 1797574678,
   "https://www.instiz.net/pt/7937396": 1797579176,
   "https://www.instiz.net/pt/7937408": 1797579176,
   "https://www.instiz.net/pt/7935156": 1797579176,
@@ -439,6 +437,8 @@
   "https://www.instiz.net/pt/7938376": 1797824233,
   "https://www.instiz.net/pt/7938411": 1797828120,
   "https://www.instiz.net/pt/7938417": 1797832557,
-  "https://www.instiz.net/pt/7938334": 1797832557
+  "https://www.instiz.net/pt/7938334": 1797832557,
+  "https://www.instiz.net/pt/7938430": 1797837517,
+  "https://www.instiz.net/pt/7938422": 1797837517
  }
 }

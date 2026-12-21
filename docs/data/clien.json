@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-21T05:55:53Z",
+ "updated": "2026-12-21T07:18:33Z",
  "items": [
   {
    "title": "클리앙에 서식하는 알바들 너무 싫습니다.",
    "url": "https://www.clien.net/service/board/park/19311885",
    "murl": null,
-   "comments": 62,
+   "comments": 64,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797816290
@@ -37,7 +37,7 @@
    "title": "불법 비상계엄령에도 가만있던 판사들이 지금은",
    "url": "https://www.clien.net/service/board/park/19312020",
    "murl": null,
-   "comments": 10,
+   "comments": 12,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797832553
@@ -46,7 +46,7 @@
    "title": "이재명도 조희대 탄핵 관련해서 의견 냈군요",
    "url": "https://www.clien.net/service/board/park/19312004",
    "murl": null,
-   "comments": 30,
+   "comments": 33,
    "cat": "모공",
    "rank": 5,
    "first_seen": 1797828115
@@ -64,7 +64,7 @@
    "title": "결국 한은 돈도 쓰겠다는 소리였나 봅니다.",
    "url": "https://www.clien.net/service/board/park/19311888",
    "murl": null,
-   "comments": 64,
+   "comments": 65,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1797816290
@@ -97,22 +97,22 @@
    "first_seen": 1797807651
   },
   {
-   "title": "언제까지 저렇게 이슈던지기정책만 쓸건지",
-   "url": "https://www.clien.net/service/board/park/19311941",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797824229
-  },
-  {
    "title": "서부지법 난동할때도 가만있던 판사들이 지금은",
    "url": "https://www.clien.net/service/board/park/19312018",
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797832553
+  },
+  {
+   "title": "언제까지 저렇게 이슈던지기정책만 쓸건지",
+   "url": "https://www.clien.net/service/board/park/19311941",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797824229
   },
   {
    "title": "지방이전에 대한 생각",
@@ -133,21 +133,39 @@
    "first_seen": 1797811078
   },
   {
+   "title": "내란대구 검찰에 김기춘이 있었다면 법원엔 조희대",
+   "url": "https://www.clien.net/service/board/park/19312026",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797832553
+  },
+  {
    "title": "고려대 학생총회로 게임끝난거라니까요",
    "url": "https://www.clien.net/service/board/park/19311825",
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1797816290
   },
   {
-   "title": "내란대구 검찰에 김기춘이 있었다면 법원엔 조희대",
-   "url": "https://www.clien.net/service/board/park/19312026",
+   "title": "한국은행이 내로남불인 이유",
+   "url": "https://www.clien.net/service/board/park/19312064",
    "murl": null,
-   "comments": 3,
+   "comments": 20,
    "cat": "모공",
-   "rank": 16,
+   "rank": 17,
+   "first_seen": 1797837513
+  },
+  {
+   "title": "궁금한데 그냥 좀 '우리가 잘못했다, 반성한다' 하면 어디 덧나나요?",
+   "url": "https://www.clien.net/service/board/park/19312027",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 18,
    "first_seen": 1797832553
   },
   {
@@ -156,7 +174,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1797828115
   },
   {
@@ -165,7 +183,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 18,
+   "rank": 20,
    "first_seen": 1797820854
   },
   {
@@ -174,35 +192,17 @@
    "murl": null,
    "comments": 70,
    "cat": "모공",
-   "rank": 19,
+   "rank": 21,
    "first_seen": 1797816290
   },
   {
-   "title": "한국은행이 욕먹는 이유",
-   "url": "https://www.clien.net/service/board/park/19311871",
+   "title": "집값떨어진다? 음...",
+   "url": "https://www.clien.net/service/board/park/19312047",
    "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797820854
-  },
-  {
-   "title": "밴쿠버 교민들에게 제대로 사과하세요",
-   "url": "https://www.clien.net/service/board/park/19311776",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1797811078
-  },
-  {
-   "title": "궁금한데 그냥 좀 '우리가 잘못했다, 반성한다' 하면 어디 덧나나요?",
-   "url": "https://www.clien.net/service/board/park/19312027",
-   "murl": null,
-   "comments": 18,
+   "comments": 19,
    "cat": "모공",
    "rank": 22,
-   "first_seen": 1797832553
+   "first_seen": 1797837513
   },
   {
    "title": "정부, 한은 이익금으로 서민금융지원 검토…독립성 논란",
@@ -217,69 +217,68 @@
    "title": "저는 저희쪽이 든든하네요.",
    "url": "https://www.clien.net/service/board/park/19311972",
    "murl": null,
-   "comments": 21,
+   "comments": 27,
    "cat": "모공",
    "rank": 24,
    "first_seen": 1797828115
   },
   {
-   "title": "현재 정치권 상황이 노무현때랑 딱 똑같습니다.",
-   "url": "https://www.clien.net/service/board/park/19311966",
+   "title": "싼타페 취소하고 모델y 결정했네요",
+   "url": "https://www.clien.net/service/board/cm_car/19311952",
    "murl": null,
-   "comments": 31,
-   "cat": "모공",
+   "comments": 27,
+   "cat": "굴당",
    "rank": 25,
    "first_seen": 1797832553
   },
   {
-   "title": "청와대가 참 똑똑하네요",
-   "url": "https://www.clien.net/service/board/park/19311951",
+   "title": "한국은행이 욕먹는 이유",
+   "url": "https://www.clien.net/service/board/park/19311871",
    "murl": null,
-   "comments": 11,
+   "comments": 7,
    "cat": "모공",
    "rank": 26,
-   "first_seen": 1797828115
+   "first_seen": 1797820854
   },
   {
-   "title": "“청와대도 국회도 세종으로 이전한다”",
-   "url": "https://www.clien.net/service/board/park/19311934",
+   "title": "밴쿠버 교민들에게 제대로 사과하세요",
+   "url": "https://www.clien.net/service/board/park/19311776",
    "murl": null,
-   "comments": 20,
+   "comments": 25,
    "cat": "모공",
    "rank": 27,
-   "first_seen": 1797824229
+   "first_seen": 1797811078
   },
   {
-   "title": "한준호 행안부장관 대통령 귀국행사 안갔네요",
-   "url": "https://www.clien.net/service/board/park/19311876",
+   "title": "그래도 이재명이 우리나라의 대통령인데 여기서도 멸칭이 보이네요",
+   "url": "https://www.clien.net/service/board/park/19312086",
    "murl": null,
-   "comments": 10,
+   "comments": 15,
    "cat": "모공",
    "rank": 28,
-   "first_seen": 1797816290
+   "first_seen": 1797837513
   },
   {
-   "title": "다모앙에서 또 밭갈이 하러 왔나봅니다",
-   "url": "https://www.clien.net/service/board/park/19311852",
+   "title": "1년도 안되어서 또 말바꾸는 입벌구 찾았습니다.",
+   "url": "https://www.clien.net/service/board/park/19312078",
    "murl": null,
-   "comments": 11,
+   "comments": 23,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1797824229
+   "first_seen": 1797837513
   },
   {
-   "title": "싼타페 취소하고 모델y 결정했네요",
-   "url": "https://www.clien.net/service/board/cm_car/19311952",
+   "title": "쨈통령은 왜 안해도 될 일을 쓸데없이 해서 자해하는걸까요?",
+   "url": "https://www.clien.net/service/board/park/19312063",
    "murl": null,
-   "comments": 26,
-   "cat": "굴당",
+   "comments": 45,
+   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797832553
+   "first_seen": 1797837513
   }
  ],
- "checked": "2026-12-21T05:55:53Z",
+ "checked": "2026-12-21T07:18:33Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19310400": 1797574673,
   "https://www.clien.net/service/board/park/19310498": 1797579171,
   "https://www.clien.net/service/board/park/19310487": 1797579171,
   "https://www.clien.net/service/board/park/19310458": 1797579171,
@@ -545,6 +544,11 @@
   "https://www.clien.net/service/board/park/19312026": 1797832553,
   "https://www.clien.net/service/board/park/19312027": 1797832553,
   "https://www.clien.net/service/board/park/19311966": 1797832553,
-  "https://www.clien.net/service/board/cm_car/19311952": 1797832553
+  "https://www.clien.net/service/board/cm_car/19311952": 1797832553,
+  "https://www.clien.net/service/board/park/19312064": 1797837513,
+  "https://www.clien.net/service/board/park/19312047": 1797837513,
+  "https://www.clien.net/service/board/park/19312086": 1797837513,
+  "https://www.clien.net/service/board/park/19312078": 1797837513,
+  "https://www.clien.net/service/board/park/19312063": 1797837513
  }
 }
