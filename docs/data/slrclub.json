@@ -1,0 +1,11 @@
+{
+ "key": "slrclub",
+ "name": "SLR클럽",
+ "source": "https://www.slrclub.com/bbs/zboard.php?id=best_article",
+ "ok": false,
+ "error": "HTTPSConnectionPool(host='www.slrclub.com', port=443): Max retries exceeded with url: /bbs/zboard.php?id=best_article (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.slrclub.com', port=443) ",
+ "updated": null,
+ "items": [],
+ "checked": "2026-12-21T07:53:14Z",
+ "seen": {}
+}
