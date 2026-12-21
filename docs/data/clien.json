@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-21T19:59:07Z",
+ "updated": "2026-12-21T20:41:47Z",
  "items": [
   {
    "title": "이와중에 민주당이 하고 있는짓",
    "url": "https://www.clien.net/service/board/park/19312366",
    "murl": null,
-   "comments": 35,
+   "comments": 37,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797864561
@@ -100,7 +100,7 @@
    "title": "2030 극우화?",
    "url": "https://www.clien.net/service/board/park/19312439",
    "murl": null,
-   "comments": 28,
+   "comments": 29,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1797874711
@@ -151,12 +151,21 @@
    "first_seen": 1797867929
   },
   {
+   "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
+   "url": "https://www.clien.net/service/board/park/19312457",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797880473
+  },
+  {
    "title": "결국엔 탄핵 할 정도로 잘못했냐? 이걸 증명 못해서 이렇게 된거잖아요",
    "url": "https://www.clien.net/service/board/park/19312428",
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1797871437
   },
   {
@@ -165,7 +174,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1797864561
   },
   {
@@ -174,17 +183,8 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797852486
-  },
-  {
-   "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
-   "url": "https://www.clien.net/service/board/park/19312457",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
    "rank": 20,
-   "first_seen": 1797880473
+   "first_seen": 1797852486
   },
   {
    "title": "공식) 부산대학교 안건 1 가결 - 찬성 3,487표 반대 14표 기권 28표",
@@ -277,9 +277,8 @@
    "first_seen": 1797849169
   }
  ],
- "checked": "2026-12-21T19:59:07Z",
+ "checked": "2026-12-21T20:41:47Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19310611": 1797626198,
   "https://www.clien.net/service/board/park/19310780": 1797628537,
   "https://www.clien.net/service/board/park/19310770": 1797628537,
   "https://www.clien.net/service/board/park/19310767": 1797632985,
