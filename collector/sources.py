@@ -153,7 +153,7 @@ def pann(html):
 def fmkorea(html):
     out = []
     for a in _soup(html).select("li.li h3.title a"):
-        m = re.search(r"document_srl=(\d+)", a.get("href", "")) or re.match(r"^/(\d+)", a.get("href", ""))
+        m = re.search(r"document_srl=(\d+)", a.get("href", "")) or re.search(r"^/(?:best/)?(\d{6,})", a.get("href", ""))
         if not m:
             continue
         srl = m.group(1)
