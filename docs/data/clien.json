@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-21T20:41:47Z",
+ "updated": "2026-12-21T21:36:37Z",
  "items": [
   {
    "title": "이와중에 민주당이 하고 있는짓",
@@ -88,22 +88,31 @@
    "first_seen": 1797849169
   },
   {
-   "title": "아무리 어떻게 생각해도 사법개혁이랑",
-   "url": "https://www.clien.net/service/board/park/19312359",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797864561
-  },
-  {
    "title": "2030 극우화?",
    "url": "https://www.clien.net/service/board/park/19312439",
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797874711
+  },
+  {
+   "title": "아무리 어떻게 생각해도 사법개혁이랑",
+   "url": "https://www.clien.net/service/board/park/19312359",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797864561
+  },
+  {
+   "title": "시국선언문 의미없다, 행동으로 보여주지 않으면 안 믿는다 하신 분들",
+   "url": "https://www.clien.net/service/board/park/19312413",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797871437
   },
   {
    "title": "왜 자꾸 씹서결때 시국선언 없었다고 사기치는 댓글이 있을까요?",
@@ -111,7 +120,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1797867929
   },
   {
@@ -120,17 +129,17 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1797867929
   },
   {
-   "title": "시국선언문 의미없다, 행동으로 보여주지 않으면 안 믿는다 하신 분들",
-   "url": "https://www.clien.net/service/board/park/19312413",
+   "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
+   "url": "https://www.clien.net/service/board/park/19312457",
    "murl": null,
-   "comments": 17,
+   "comments": 13,
    "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797871437
+   "rank": 15,
+   "first_seen": 1797880473
   },
   {
    "title": "민주당엔 민주가 없고 국힘당엔 국민이 없고",
@@ -138,26 +147,17 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1797855914
   },
   {
-   "title": "본인이 끝단인지 확인하는 법 알려드립니다.",
-   "url": "https://www.clien.net/service/board/park/19312402",
+   "title": "서울대학생들의 호소 ) 대법원장의 헌법수호 의무를 저버린 조희대는 파면되어야 마땅",
+   "url": "https://www.clien.net/service/board/park/19312450",
    "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1797867929
-  },
-  {
-   "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
-   "url": "https://www.clien.net/service/board/park/19312457",
-   "murl": null,
-   "comments": 11,
+   "comments": 6,
    "cat": "모공",
    "rank": 17,
-   "first_seen": 1797880473
+   "first_seen": 1797877073
   },
   {
    "title": "결국엔 탄핵 할 정도로 잘못했냐? 이걸 증명 못해서 이렇게 된거잖아요",
@@ -169,12 +169,21 @@
    "first_seen": 1797871437
   },
   {
+   "title": "본인이 끝단인지 확인하는 법 알려드립니다.",
+   "url": "https://www.clien.net/service/board/park/19312402",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1797867929
+  },
+  {
    "title": "계엄한 놈이랑 순수 체급으로 동급된걸 쪽팔려해야 하는데",
    "url": "https://www.clien.net/service/board/park/19312342",
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797864561
   },
   {
@@ -183,8 +192,26 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797852486
+  },
+  {
+   "title": "부산대생의 탄핵 찬성 시국선언 '무엇에 침묵하고 있습니까'",
+   "url": "https://www.clien.net/service/board/park/19312471",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797888996
+  },
+  {
+   "title": "조희대 탄핵은 정말 선을 넘은겁니다",
+   "url": "https://www.clien.net/service/board/park/19312442",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797880473
   },
   {
    "title": "공식) 부산대학교 안건 1 가결 - 찬성 3,487표 반대 14표 기권 28표",
@@ -192,7 +219,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 21,
+   "rank": 24,
    "first_seen": 1797874711
   },
   {
@@ -201,17 +228,17 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 22,
+   "rank": 25,
    "first_seen": 1797864561
   },
   {
-   "title": "서울대학생들의 호소 ) 대법원장의 헌법수호 의무를 저버린 조희대는 파면되어야 마땅",
-   "url": "https://www.clien.net/service/board/park/19312450",
+   "title": "학생회 시국선언의 탈을 쓴 서울대 법대, 육사 중심 엘리트주의 파시즘 친위 쿠데타 세",
+   "url": "https://www.clien.net/service/board/park/19312423",
    "murl": null,
-   "comments": 5,
+   "comments": 26,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797877073
+   "rank": 26,
+   "first_seen": 1797888996
   },
   {
    "title": "100명도 안남은것같습니다",
@@ -219,7 +246,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 24,
+   "rank": 27,
    "first_seen": 1797871437
   },
   {
@@ -228,59 +255,30 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 25,
+   "rank": 28,
    "first_seen": 1797852486
   },
   {
-   "title": "조희대 탄핵은 정말 선을 넘은겁니다",
-   "url": "https://www.clien.net/service/board/park/19312442",
+   "title": "심각한 상황인 해남 배추 원산지 루머",
+   "url": "https://www.clien.net/service/board/park/19312465",
    "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797880473
-  },
-  {
-   "title": "재밌네요. 탄핵으로 정권 잡고 탄핵으로 날릴판이고",
-   "url": "https://www.clien.net/service/board/park/19312358",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797864561
-  },
-  {
-   "title": "불과 2년전 시국선언 현황판을 보세요",
-   "url": "https://www.clien.net/service/board/park/19312355",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797880473
-  },
-  {
-   "title": "최민희 당원권 정지 2년 확정…2028년 총선 민주당 공천 불가",
-   "url": "https://www.clien.net/service/board/park/19312196",
-   "murl": null,
-   "comments": 24,
+   "comments": 6,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1797852486
+   "first_seen": 1797888996
   },
   {
-   "title": "헌법재판관에 비법조인 포함시키는 법개정 추진한 놈들 바로 윤리위 회부하고 당에서",
-   "url": "https://www.clien.net/service/board/park/19312166",
+   "title": "평소처렁 어영부영 넘어갈것같지않네요..",
+   "url": "https://www.clien.net/service/board/park/19312431",
    "murl": null,
-   "comments": 21,
+   "comments": 8,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797849169
+   "first_seen": 1797888996
   }
  ],
- "checked": "2026-12-21T20:41:47Z",
+ "checked": "2026-12-21T21:36:37Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19310780": 1797628537,
-  "https://www.clien.net/service/board/park/19310770": 1797628537,
   "https://www.clien.net/service/board/park/19310767": 1797632985,
   "https://www.clien.net/service/board/park/19310722": 1797635420,
   "https://www.clien.net/service/board/park/19310791": 1797637815,
@@ -539,6 +537,10 @@
   "https://www.clien.net/service/board/park/19312415": 1797877073,
   "https://www.clien.net/service/board/park/19312457": 1797880473,
   "https://www.clien.net/service/board/park/19312442": 1797880473,
-  "https://www.clien.net/service/board/park/19312355": 1797880473
+  "https://www.clien.net/service/board/park/19312355": 1797880473,
+  "https://www.clien.net/service/board/park/19312471": 1797888996,
+  "https://www.clien.net/service/board/park/19312423": 1797888996,
+  "https://www.clien.net/service/board/park/19312465": 1797888996,
+  "https://www.clien.net/service/board/park/19312431": 1797888996
  }
 }
