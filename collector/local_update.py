@@ -9,7 +9,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = ["docs/data/fmkorea.json", "docs/data/theqoo.json", "docs/data/ppomppu.json"]
+FILES = ["docs/data/fmkorea.json", "docs/data/theqoo.json", "docs/data/ppomppu.json",
+         "docs/data/slrclub.json"]
 
 
 def git(*args, check=True):
