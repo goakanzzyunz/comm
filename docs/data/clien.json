@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-21T19:14:34Z",
+ "updated": "2026-12-21T19:59:07Z",
  "items": [
   {
    "title": "이와중에 민주당이 하고 있는짓",
@@ -100,7 +100,7 @@
    "title": "2030 극우화?",
    "url": "https://www.clien.net/service/board/park/19312439",
    "murl": null,
-   "comments": 27,
+   "comments": 28,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1797874711
@@ -277,10 +277,8 @@
    "first_seen": 1797849169
   }
  ],
- "checked": "2026-12-21T19:14:34Z",
+ "checked": "2026-12-21T19:59:07Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19310771": 1797623931,
-  "https://www.clien.net/service/board/park/19310647": 1797623931,
   "https://www.clien.net/service/board/park/19310611": 1797626198,
   "https://www.clien.net/service/board/park/19310780": 1797628537,
   "https://www.clien.net/service/board/park/19310770": 1797628537,
