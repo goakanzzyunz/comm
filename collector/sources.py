@@ -256,7 +256,7 @@ SOURCES = {
     "dcbest":  {"name": "디시 실베", "url": "https://gall.dcinside.com/board/lists/?id=dcbest", "parse": dcbest, "where": "cloud"},
     "instiz":  {"name": "인스티즈", "url": "https://www.instiz.net/pt?srt=3", "parse": instiz, "where": "cloud"},
     "pann":    {"name": "네이트판", "url": "https://pann.nate.com/talk/ranking", "parse": pann, "where": "cloud"},
-    "slrclub": {"name": "SLR클럽", "url": "https://www.slrclub.com/bbs/zboard.php?id=best_article", "parse": slrclub, "where": "cloud"},
+    "slrclub": {"name": "SLR클럽", "url": "https://www.slrclub.com/bbs/zboard.php?id=best_article", "parse": slrclub, "where": "local"},
     "blind":   {"name": "블라인드", "url": "https://www.teamblind.com/kr/", "parse": blind, "where": "cloud"},
     "fmkorea": {"name": "에펨코리아", "url": "https://www.fmkorea.com/best", "parse": fmkorea, "where": "local"},
     "theqoo":  {"name": "더쿠", "url": "https://theqoo.net/hot", "parse": theqoo, "where": "local"},
