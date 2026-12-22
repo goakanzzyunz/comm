@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T10:44:24Z",
+ "updated": "2026-12-22T11:39:39Z",
  "items": [
   {
    "title": "그냥 지금 경제가 망했어요",
    "url": "https://www.clien.net/service/board/park/19312936",
    "murl": null,
-   "comments": 56,
+   "comments": 57,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797929461
@@ -43,21 +43,12 @@
    "first_seen": 1797903050
   },
   {
-   "title": "학생총회를 폄하하고 조롱하는 분들 부끄럽습니다",
-   "url": "https://www.clien.net/service/board/park/19312530",
-   "murl": null,
-   "comments": 42,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1797898533
-  },
-  {
    "title": "대법원장 탄핵이 삼권분립의 핵심입니다.",
    "url": "https://www.clien.net/service/board/park/19312822",
    "murl": null,
    "comments": 48,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797920846
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 85,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797906596
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797910118
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797920846
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797917382
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797906596
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797906596
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797903050
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797910118
   },
   {
@@ -138,16 +129,16 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797910118
   },
   {
    "title": "삼권분립 시스템은 잘 작동하는데요?",
    "url": "https://www.clien.net/service/board/park/19312899",
    "murl": null,
-   "comments": 80,
+   "comments": 82,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797929461
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797913822
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797906596
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797936263
   },
   {
@@ -183,8 +174,26 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797913822
+  },
+  {
+   "title": "대진연이 이대와서 훼방 놓고 난리중이라네요",
+   "url": "https://www.clien.net/service/board/park/19313016",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1797939578
+  },
+  {
+   "title": "이게 사실이면 좀 아닌것 같네요",
+   "url": "https://www.clien.net/service/board/park/19312995",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797939578
   },
   {
    "title": "탄핵반대=희대수호로 이해하니깐 뭔가 꼬이는 것 같습니다.",
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797929461
   },
   {
@@ -201,7 +210,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797917382
   },
   {
@@ -210,7 +219,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797913822
   },
   {
@@ -219,7 +228,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797917382
   },
   {
@@ -228,7 +237,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1797932875
   },
   {
@@ -237,7 +246,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1797929461
   },
   {
@@ -246,7 +255,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797932875
   },
   {
@@ -255,15 +264,12 @@
    "murl": null,
    "comments": 59,
    "cat": "모공",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1797913822
   }
  ],
- "checked": "2026-12-22T10:44:24Z",
+ "checked": "2026-12-22T11:39:39Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311086": 1797677528,
-  "https://www.clien.net/service/board/park/19311015": 1797677528,
-  "https://www.clien.net/service/board/park/19311116": 1797679707,
   "https://www.clien.net/service/board/park/19311127": 1797682183,
   "https://www.clien.net/service/board/park/19311147": 1797682183,
   "https://www.clien.net/service/board/park/19311151": 1797685815,
@@ -505,6 +511,8 @@
   "https://www.clien.net/service/board/park/19312892": 1797929461,
   "https://www.clien.net/service/board/park/19312915": 1797932875,
   "https://www.clien.net/service/board/park/19312855": 1797932875,
-  "https://www.clien.net/service/board/park/19312986": 1797936263
+  "https://www.clien.net/service/board/park/19312986": 1797936263,
+  "https://www.clien.net/service/board/park/19313016": 1797939578,
+  "https://www.clien.net/service/board/park/19312995": 1797939578
  }
 }
