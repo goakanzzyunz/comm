@@ -4,42 +4,78 @@
  "source": "https://www.slrclub.com/bbs/zboard.php?id=best_article",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T01:09:04Z",
+ "updated": "2026-12-22T01:39:02Z",
  "items": [
+  {
+   "title": "이젠 대학생들이 생각이 없다고 헛소리하네",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680167",
+   "murl": "https://m.slrclub.com/v/best_article/680167",
+   "comments": 36,
+   "cat": null,
+   "rank": 1,
+   "first_seen": 1797903542
+  },
+  {
+   "title": "아침부터 댓글 알바님들 열심이네요 ㅎㅎ",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680166",
+   "murl": "https://m.slrclub.com/v/best_article/680166",
+   "comments": 35,
+   "cat": null,
+   "rank": 2,
+   "first_seen": 1797903542
+  },
+  {
+   "title": "왜 유담 뉴스는 하나도 안나오죠? ㄷㄷㄷㄷㄷㄷ",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680165",
+   "murl": "https://m.slrclub.com/v/best_article/680165",
+   "comments": 23,
+   "cat": null,
+   "rank": 3,
+   "first_seen": 1797903542
+  },
+  {
+   "title": "기아차 구매ㅠㅜ",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680164",
+   "murl": "https://m.slrclub.com/v/best_article/680164",
+   "comments": 23,
+   "cat": null,
+   "rank": 4,
+   "first_seen": 1797903542
+  },
   {
    "title": "민주 윤준병 “조희대 비판하지 않는 대학생 이해 안 돼”",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680163",
    "murl": "https://m.slrclub.com/v/best_article/680163",
-   "comments": 23,
+   "comments": 28,
    "cat": null,
-   "rank": 1,
+   "rank": 5,
    "first_seen": 1797901743
   },
   {
    "title": "에일리 이혼",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680162",
    "murl": "https://m.slrclub.com/v/best_article/680162",
-   "comments": 31,
+   "comments": 37,
    "cat": null,
-   "rank": 2,
+   "rank": 6,
    "first_seen": 1797901743
   },
   {
    "title": "대한항공 운임 인상률 ㄷㄷㄷㄷㄷㄷ",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680161",
    "murl": "https://m.slrclub.com/v/best_article/680161",
-   "comments": 23,
+   "comments": 24,
    "cat": null,
-   "rank": 3,
+   "rank": 7,
    "first_seen": 1797901743
   },
   {
    "title": "필리핀 두테르테 딸 근황",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680160",
    "murl": "https://m.slrclub.com/v/best_article/680160",
-   "comments": 29,
+   "comments": 31,
    "cat": null,
-   "rank": 4,
+   "rank": 8,
    "first_seen": 1797901743
   },
   {
@@ -48,34 +84,34 @@
    "murl": "https://m.slrclub.com/v/best_article/680159",
    "comments": 21,
    "cat": null,
-   "rank": 5,
+   "rank": 9,
    "first_seen": 1797901743
   },
   {
    "title": "얘들은 삼권분립이 뭔지도 모르나?",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680158",
    "murl": "https://m.slrclub.com/v/best_article/680158",
-   "comments": 33,
+   "comments": 46,
    "cat": null,
-   "rank": 6,
+   "rank": 10,
    "first_seen": 1797901743
   },
   {
    "title": "삼권분립 그러는데...",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680157",
    "murl": "https://m.slrclub.com/v/best_article/680157",
-   "comments": 46,
+   "comments": 55,
    "cat": null,
-   "rank": 7,
+   "rank": 11,
    "first_seen": 1797901743
   },
   {
    "title": "전남대도 총회 집회 하네요?",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680156",
    "murl": "https://m.slrclub.com/v/best_article/680156",
-   "comments": 36,
+   "comments": 43,
    "cat": null,
-   "rank": 8,
+   "rank": 12,
    "first_seen": 1797899941
   },
   {
@@ -84,16 +120,16 @@
    "murl": "https://m.slrclub.com/v/best_article/680155",
    "comments": 24,
    "cat": null,
-   "rank": 9,
+   "rank": 13,
    "first_seen": 1797899941
   },
   {
    "title": "조희대 탄핵은 왜 반대하는거예요?",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680154",
    "murl": "https://m.slrclub.com/v/best_article/680154",
-   "comments": 66,
+   "comments": 67,
    "cat": null,
-   "rank": 10,
+   "rank": 14,
    "first_seen": 1797898143
   },
   {
@@ -102,25 +138,25 @@
    "murl": "https://m.slrclub.com/v/best_article/680153",
    "comments": 31,
    "cat": null,
-   "rank": 11,
+   "rank": 15,
    "first_seen": 1797898143
   },
   {
    "title": "여야 합의 완료.jpg ㄷㄷㄷㄷㄷㄷㄷ",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680152",
    "murl": "https://m.slrclub.com/v/best_article/680152",
-   "comments": 26,
+   "comments": 27,
    "cat": null,
-   "rank": 12,
+   "rank": 16,
    "first_seen": 1797898143
   },
   {
    "title": "그런데 민주당의 무능도 문제지만",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680151",
    "murl": "https://m.slrclub.com/v/best_article/680151",
-   "comments": 47,
+   "comments": 48,
    "cat": null,
-   "rank": 13,
+   "rank": 17,
    "first_seen": 1797895943
   },
   {
@@ -129,7 +165,7 @@
    "murl": "https://m.slrclub.com/v/best_article/680150",
    "comments": 39,
    "cat": null,
-   "rank": 14,
+   "rank": 18,
    "first_seen": 1797895943
   },
   {
@@ -138,16 +174,16 @@
    "murl": "https://m.slrclub.com/v/best_article/680149",
    "comments": 28,
    "cat": null,
-   "rank": 15,
+   "rank": 19,
    "first_seen": 1797895943
   },
   {
    "title": "테슬라가 큰일 난 이유...",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680148",
    "murl": "https://m.slrclub.com/v/best_article/680148",
-   "comments": 71,
+   "comments": 73,
    "cat": null,
-   "rank": 16,
+   "rank": 20,
    "first_seen": 1797895943
   },
   {
@@ -156,7 +192,7 @@
    "murl": "https://m.slrclub.com/v/best_article/680147",
    "comments": 39,
    "cat": null,
-   "rank": 17,
+   "rank": 21,
    "first_seen": 1797895943
   },
   {
@@ -165,7 +201,7 @@
    "murl": "https://m.slrclub.com/v/best_article/680146",
    "comments": 52,
    "cat": null,
-   "rank": 18,
+   "rank": 22,
    "first_seen": 1797895943
   },
   {
@@ -174,7 +210,7 @@
    "murl": "https://m.slrclub.com/v/best_article/680145",
    "comments": 39,
    "cat": null,
-   "rank": 19,
+   "rank": 23,
    "first_seen": 1797895943
   },
   {
@@ -183,7 +219,7 @@
    "murl": "https://m.slrclub.com/v/best_article/680144",
    "comments": 30,
    "cat": null,
-   "rank": 20,
+   "rank": 24,
    "first_seen": 1797895943
   },
   {
@@ -192,25 +228,25 @@
    "murl": "https://m.slrclub.com/v/best_article/680143",
    "comments": 42,
    "cat": null,
-   "rank": 21,
+   "rank": 25,
    "first_seen": 1797895943
   },
   {
    "title": "한국인은 일본가서 살기 힘든 이유.. 有",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680142",
    "murl": "https://m.slrclub.com/v/best_article/680142",
-   "comments": 36,
+   "comments": 38,
    "cat": null,
-   "rank": 22,
+   "rank": 26,
    "first_seen": 1797895943
   },
   {
    "title": "\"파란불에 건넜는데\"…고3 여학생, 우회전 레미콘에 치여 사망",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680141",
    "murl": "https://m.slrclub.com/v/best_article/680141",
-   "comments": 46,
+   "comments": 47,
    "cat": null,
-   "rank": 23,
+   "rank": 27,
    "first_seen": 1797895943
   },
   {
@@ -219,7 +255,7 @@
    "murl": "https://m.slrclub.com/v/best_article/680140",
    "comments": 49,
    "cat": null,
-   "rank": 24,
+   "rank": 28,
    "first_seen": 1797895943
   },
   {
@@ -228,7 +264,7 @@
    "murl": "https://m.slrclub.com/v/best_article/680139",
    "comments": 37,
    "cat": null,
-   "rank": 25,
+   "rank": 29,
    "first_seen": 1797895943
   },
   {
@@ -237,47 +273,11 @@
    "murl": "https://m.slrclub.com/v/best_article/680138",
    "comments": 96,
    "cat": null,
-   "rank": 26,
-   "first_seen": 1797895943
-  },
-  {
-   "title": "현직 논란의 스레드 79년생들",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680137",
-   "murl": "https://m.slrclub.com/v/best_article/680137",
-   "comments": 66,
-   "cat": null,
-   "rank": 27,
-   "first_seen": 1797895943
-  },
-  {
-   "title": "내란때도 전국 모든 대학이 시국선언을 했나?",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680136",
-   "murl": "https://m.slrclub.com/v/best_article/680136",
-   "comments": 67,
-   "cat": null,
-   "rank": 28,
-   "first_seen": 1797895943
-  },
-  {
-   "title": "중앙대 2,000명 넘었네요.",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680135",
-   "murl": "https://m.slrclub.com/v/best_article/680135",
-   "comments": 32,
-   "cat": null,
-   "rank": 29,
-   "first_seen": 1797895943
-  },
-  {
-   "title": "오세훈 \"한미동맹 마지막 골든타임 놓쳐…대통령 직접 설명해야\"",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680134",
-   "murl": "https://m.slrclub.com/v/best_article/680134",
-   "comments": 46,
-   "cat": null,
    "rank": 30,
    "first_seen": 1797895943
   }
  ],
- "checked": "2026-12-22T01:09:04Z",
+ "checked": "2026-12-22T01:39:02Z",
  "seen": {
   "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680117": 1797842196,
   "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680116": 1797842196,
@@ -350,6 +350,10 @@
   "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680160": 1797901743,
   "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680159": 1797901743,
   "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680158": 1797901743,
-  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680157": 1797901743
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680157": 1797901743,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680167": 1797903542,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680166": 1797903542,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680165": 1797903542,
+  "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680164": 1797903542
  }
 }
