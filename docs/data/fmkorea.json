@@ -2,228 +2,228 @@
  "key": "fmkorea",
  "name": "에펨코리아",
  "source": "https://www.fmkorea.com/best",
- "ok": false,
- "error": "일반 접속이 막힘. Playwright 설치 시 브라우저 방식으로 재시도 가능",
- "updated": "2026-12-22T04:09:04Z",
+ "ok": true,
+ "error": null,
+ "updated": "2026-12-22T05:09:04Z",
  "items": [
+  {
+   "title": "대학생들 최루탄 좀 맞아봐야 한다는 분들 등장 ㄷㄷ",
+   "url": "https://www.fmkorea.com/10680000722",
+   "murl": "https://m.fmkorea.com/10680000722",
+   "comments": 907,
+   "cat": "유머",
+   "rank": 1,
+   "first_seen": 1797908943
+  },
+  {
+   "title": "연세대에서 대진연이 분탕친 방식",
+   "url": "https://www.fmkorea.com/10679473714",
+   "murl": "https://m.fmkorea.com/10679473714",
+   "comments": 434,
+   "cat": "유머",
+   "rank": 2,
+   "first_seen": 1797895945
+  },
   {
    "title": "대진연 분탕에 당했다는 경북대와 서울대",
    "url": "https://www.fmkorea.com/10679714893",
    "murl": "https://m.fmkorea.com/10679714893",
-   "comments": 501,
+   "comments": 554,
    "cat": "유머",
-   "rank": 1,
+   "rank": 3,
    "first_seen": 1797901745
   },
   {
-   "title": "이 700명은 진짜 무슨 일을 해낸거냐???",
-   "url": "https://www.fmkorea.com/10679201004",
-   "murl": "https://m.fmkorea.com/10679201004",
-   "comments": 285,
-   "cat": "유머",
-   "rank": 2,
-   "first_seen": 1797896344
-  },
-  {
-   "title": "현 사태가 순수체급으로 말도 안되는 이유",
-   "url": "https://www.fmkorea.com/10678929131",
-   "murl": "https://m.fmkorea.com/10678929131",
-   "comments": 637,
-   "cat": "유머",
-   "rank": 3,
-   "first_seen": 1797903544
-  },
-  {
-   "title": "[쿠팡] 메이지 갈보 알알이 으깬 딸기 파우치, 58g, 16개 (39,200원) (무료)",
-   "url": "https://www.fmkorea.com/10677476173",
-   "murl": "https://m.fmkorea.com/10677476173",
-   "comments": 277,
+   "title": "[알리코인딜] 벤션 45W 10000mAh/20000mAh 보조배터리 ($12.4/13.6) (무료)",
+   "url": "https://www.fmkorea.com/10679989136",
+   "murl": "https://m.fmkorea.com/10679989136",
+   "comments": 46,
    "cat": null,
    "rank": 4,
-   "first_seen": 1797842198
+   "first_seen": 1797916143
+  },
+  {
+   "title": "전남대 학총 장소 5.18광장으로 변경",
+   "url": "https://www.fmkorea.com/10680285939",
+   "murl": "https://m.fmkorea.com/10680285939",
+   "comments": 79,
+   "cat": "유머",
+   "rank": 5,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "부산대 근처 식당 근황",
+   "url": "https://www.fmkorea.com/10680276244",
+   "murl": "https://m.fmkorea.com/10680276244",
+   "comments": 122,
+   "cat": "유머",
+   "rank": 6,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "이런곳에서 음식하는 백종원 푸드트럭",
+   "url": "https://www.fmkorea.com/10680127560",
+   "murl": "https://m.fmkorea.com/10680127560",
+   "comments": 68,
+   "cat": "유머",
+   "rank": 7,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "일부 아시아계 미국인들이 한국 영화/드라마 처음 볼때 충격 받는 이유.jpg",
+   "url": "https://www.fmkorea.com/10679402786",
+   "murl": "https://m.fmkorea.com/10679402786",
+   "comments": 47,
+   "cat": "미스터리",
+   "rank": 8,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "일본에서 돌고있다는 가정필수교육",
+   "url": "https://www.fmkorea.com/10679520128",
+   "murl": "https://m.fmkorea.com/10679520128",
+   "comments": 367,
+   "cat": "유머",
+   "rank": 9,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "한은 강제이전에 노벨경제학상 수상자 등판 ㄷㄷ",
+   "url": "https://www.fmkorea.com/10680207764",
+   "murl": "https://m.fmkorea.com/10680207764",
+   "comments": 413,
+   "cat": "유머",
+   "rank": 10,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "백종원 닭튀김기 위에서 손 털기",
+   "url": "https://www.fmkorea.com/10679915908",
+   "murl": "https://m.fmkorea.com/10679915908",
+   "comments": 169,
+   "cat": "유머",
+   "rank": 11,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "대진연이 선동을 잘하는 이유",
+   "url": "https://www.fmkorea.com/10680212226",
+   "murl": "https://m.fmkorea.com/10680212226",
+   "comments": 221,
+   "cat": "유머",
+   "rank": 12,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "상당수 운전자들이 착각하는 신호체계 ㄷㄷㄷㄷㄷ",
+   "url": "https://www.fmkorea.com/10679766260",
+   "murl": "https://m.fmkorea.com/10679766260",
+   "comments": 795,
+   "cat": "유머",
+   "rank": 13,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "[종합] [OFFICIAL] 대학교 학생총회 \"슈퍼위크\"결과 및 향후 일정 총정리.jpg",
+   "url": "https://www.fmkorea.com/10679718523",
+   "murl": "https://m.fmkorea.com/10679718523",
+   "comments": 222,
+   "cat": "유머",
+   "rank": 14,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "[오피셜] 연세대학교 학생총회 인원 2200명 돌파",
+   "url": "https://www.fmkorea.com/10679036330",
+   "murl": "https://m.fmkorea.com/10679036330",
+   "comments": 56,
+   "cat": "유머",
+   "rank": 15,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "계란에 흰색 실같은거 뭐야?",
+   "url": "https://www.fmkorea.com/10679584458",
+   "murl": "https://m.fmkorea.com/10679584458",
+   "comments": 370,
+   "cat": "유머",
+   "rank": 16,
+   "first_seen": 1797916143
+  },
+  {
+   "title": "(Fact) 다들 착각하고 있는 운동권 조직 \"전대협\"",
+   "url": "https://www.fmkorea.com/10679737295",
+   "murl": "https://m.fmkorea.com/10679737295",
+   "comments": 196,
+   "cat": "유머",
+   "rank": 17,
+   "first_seen": 1797916143
   },
   {
    "title": "네타냐후, 아이젠코트 내각 전복하기 위한 특수조직 설립",
    "url": "https://www.fmkorea.com/10677424550",
    "murl": "https://m.fmkorea.com/10677424550",
-   "comments": 23,
+   "comments": 103,
    "cat": "미스터리",
-   "rank": 5,
+   "rank": 18,
    "first_seen": 1797912543
   },
   {
    "title": "ㅎㅂ) 리자몽 코스프레",
    "url": "https://www.fmkorea.com/10679546666",
    "murl": "https://m.fmkorea.com/10679546666",
-   "comments": 78,
+   "comments": 193,
    "cat": "유머",
-   "rank": 6,
+   "rank": 19,
    "first_seen": 1797912543
-  },
-  {
-   "title": "[지마켓] Logitech 로지텍 MX Keys S 무선 저소음키보드 (83,770원) (무료)",
-   "url": "https://www.fmkorea.com/10678488528",
-   "murl": "https://m.fmkorea.com/10678488528",
-   "comments": 106,
-   "cat": "핫딜",
-   "rank": 7,
-   "first_seen": 1797901745
   },
   {
    "title": "칼국수 팔아서 290억 건물 매입한 식당 ㄷㄷ",
    "url": "https://www.fmkorea.com/10679522190",
    "murl": "https://m.fmkorea.com/10679522190",
-   "comments": 324,
+   "comments": 891,
    "cat": "유머",
-   "rank": 8,
+   "rank": 20,
    "first_seen": 1797912543
   },
   {
    "title": "일본 특수청소업체 유품 정리중 포켓몬카드 발견 초대박ㄷㄷㄷ",
    "url": "https://www.fmkorea.com/10679932458",
    "murl": "https://m.fmkorea.com/10679932458",
-   "comments": 68,
+   "comments": 130,
    "cat": "유머",
-   "rank": 9,
+   "rank": 21,
    "first_seen": 1797912543
   },
   {
    "title": "라면 때문에 개빡친 직장 상사",
    "url": "https://www.fmkorea.com/10679392332",
    "murl": "https://m.fmkorea.com/10679392332",
-   "comments": 89,
+   "comments": 163,
    "cat": "유머",
-   "rank": 10,
+   "rank": 22,
    "first_seen": 1797912543
   },
   {
    "title": "ㅅㅍ)이미 둠스데이도 예견한 무한도전 ㄷㄷㄷㄷ.jpg",
    "url": "https://www.fmkorea.com/10680081168",
    "murl": "https://m.fmkorea.com/10680081168",
-   "comments": 68,
+   "comments": 95,
    "cat": "영화/TV",
-   "rank": 11,
+   "rank": 23,
    "first_seen": 1797912543
   },
   {
    "title": "중앙대 오전부터 전화테러 받는중 ㄷㄷ",
    "url": "https://www.fmkorea.com/10680118139",
    "murl": "https://m.fmkorea.com/10680118139",
-   "comments": 306,
-   "cat": "유머",
-   "rank": 12,
-   "first_seen": 1797912543
-  },
-  {
-   "title": "이제 교도소에서 수용자 가족을 지원하겠다고 난리네요.",
-   "url": "https://www.fmkorea.com/10680086281",
-   "murl": "https://m.fmkorea.com/10680086281",
-   "comments": 242,
-   "cat": "유머",
-   "rank": 13,
-   "first_seen": 1797912543
-  },
-  {
-   "title": "우는 여동생 챙기는 오빠",
-   "url": "https://www.fmkorea.com/10679658697",
-   "murl": "https://m.fmkorea.com/10679658697",
-   "comments": 59,
-   "cat": "유머",
-   "rank": 14,
-   "first_seen": 1797912543
-  },
-  {
-   "title": "MBC 시동건다. 제목 꼬라지 봐라ㅋㅋ",
-   "url": "https://www.fmkorea.com/10679708883",
-   "murl": "https://m.fmkorea.com/10679708883",
-   "comments": 119,
-   "cat": "유머",
-   "rank": 15,
-   "first_seen": 1797912543
-  },
-  {
-   "title": "듀란트 성명문 충격적이고 슬프다.",
-   "url": "https://www.fmkorea.com/10679982185",
-   "murl": "https://m.fmkorea.com/10679982185",
-   "comments": 128,
-   "cat": "농구",
-   "rank": 16,
-   "first_seen": 1797912543
-  },
-  {
-   "title": "[속보] 고대 학생총회 간식비 후원금 고발 근황",
-   "url": "https://www.fmkorea.com/10680013798",
-   "murl": "https://m.fmkorea.com/10680013798",
-   "comments": 240,
-   "cat": "유머",
-   "rank": 17,
-   "first_seen": 1797910744
-  },
-  {
-   "title": "취임 2년도 안돼서 범죄혐의 대통령 지지율 30%붕괴 ㄷㄷ",
-   "url": "https://www.fmkorea.com/10679932404",
-   "murl": "https://m.fmkorea.com/10679932404",
-   "comments": 157,
-   "cat": "유머",
-   "rank": 18,
-   "first_seen": 1797910744
-  },
-  {
-   "title": "최대한 근엄한 표정 지으려는 백종원ㅋㅋㅋ",
-   "url": "https://www.fmkorea.com/10679753997",
-   "murl": "https://m.fmkorea.com/10679753997",
-   "comments": 204,
-   "cat": "유머",
-   "rank": 19,
-   "first_seen": 1797910744
-  },
-  {
-   "title": "40은 민주화운동 이런거랑 전혀 상관없음",
-   "url": "https://www.fmkorea.com/10680029180",
-   "murl": "https://m.fmkorea.com/10680029180",
-   "comments": 359,
-   "cat": "유머",
-   "rank": 20,
-   "first_seen": 1797910744
-  },
-  {
-   "title": "본인 좆본가서 가장 놀랬던거",
-   "url": "https://www.fmkorea.com/10679963982",
-   "murl": "https://m.fmkorea.com/10679963982",
-   "comments": 162,
-   "cat": "유머",
-   "rank": 21,
-   "first_seen": 1797910744
-  },
-  {
-   "title": "안아키급인 ATM 마르코스 요렌테 ㅎㄷㄷ",
-   "url": "https://www.fmkorea.com/10679957021",
-   "murl": "https://m.fmkorea.com/10679957021",
-   "comments": 184,
-   "cat": "유머",
-   "rank": 22,
-   "first_seen": 1797910744
-  },
-  {
-   "title": "[오늘의집] 잘풀리는집 키친타월 150매 12롤 x 2팩 총24롤 (11,970원) (무료)",
-   "url": "https://www.fmkorea.com/10678991994",
-   "murl": "https://m.fmkorea.com/10678991994",
-   "comments": 49,
-   "cat": "핫딜",
-   "rank": 23,
-   "first_seen": 1797907144
-  },
-  {
-   "title": "2,800명이 모였던 중앙대 학생총회 현장 뒷정리 수준.jpg",
-   "url": "https://www.fmkorea.com/10679939723",
-   "murl": "https://m.fmkorea.com/10679939723",
-   "comments": 88,
+   "comments": 491,
    "cat": "유머",
    "rank": 24,
-   "first_seen": 1797910744
+   "first_seen": 1797912543
   }
  ],
- "checked": "2026-12-22T04:39:04Z",
+ "checked": "2026-12-22T05:09:04Z",
  "seen": {
   "https://www.fmkorea.com/10676761246": 1797842198,
   "https://www.fmkorea.com/10677025204": 1797842198,
@@ -348,6 +348,20 @@
   "https://www.fmkorea.com/10680086281": 1797912543,
   "https://www.fmkorea.com/10679658697": 1797912543,
   "https://www.fmkorea.com/10679708883": 1797912543,
-  "https://www.fmkorea.com/10679982185": 1797912543
+  "https://www.fmkorea.com/10679982185": 1797912543,
+  "https://www.fmkorea.com/10679989136": 1797916143,
+  "https://www.fmkorea.com/10680285939": 1797916143,
+  "https://www.fmkorea.com/10680276244": 1797916143,
+  "https://www.fmkorea.com/10680127560": 1797916143,
+  "https://www.fmkorea.com/10679402786": 1797916143,
+  "https://www.fmkorea.com/10679520128": 1797916143,
+  "https://www.fmkorea.com/10680207764": 1797916143,
+  "https://www.fmkorea.com/10679915908": 1797916143,
+  "https://www.fmkorea.com/10680212226": 1797916143,
+  "https://www.fmkorea.com/10679766260": 1797916143,
+  "https://www.fmkorea.com/10679718523": 1797916143,
+  "https://www.fmkorea.com/10679036330": 1797916143,
+  "https://www.fmkorea.com/10679584458": 1797916143,
+  "https://www.fmkorea.com/10679737295": 1797916143
  }
 }
