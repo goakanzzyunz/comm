@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T12:25:23Z",
+ "updated": "2026-12-22T13:43:28Z",
  "items": [
   {
    "title": "그냥 지금 경제가 망했어요",
@@ -25,30 +25,12 @@
    "first_seen": 1797910118
   },
   {
-   "title": "조희대 탄핵을 기원합니다",
-   "url": "https://www.clien.net/service/board/park/19312609",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1797903050
-  },
-  {
-   "title": "학생총회를 조롱하는 한심한 사람들",
-   "url": "https://www.clien.net/service/board/park/19312585",
-   "murl": null,
-   "comments": 43,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1797903050
-  },
-  {
    "title": "대학생들 행동 누가 설명 좀 해주세요.",
    "url": "https://www.clien.net/service/board/park/19312674",
    "murl": null,
    "comments": 85,
    "cat": "모공",
-   "rank": 5,
+   "rank": 3,
    "first_seen": 1797906596
   },
   {
@@ -57,8 +39,17 @@
    "murl": null,
    "comments": 48,
    "cat": "모공",
-   "rank": 6,
+   "rank": 4,
    "first_seen": 1797920846
+  },
+  {
+   "title": "조희대 탄핵이 이리 시끄러울 일인지",
+   "url": "https://www.clien.net/service/board/park/19313053",
+   "murl": null,
+   "comments": 31,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797942322
   },
   {
    "title": "대통령 반응 멋지네요 “어떤 가시밭길도 피하지 않겠다”",
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797910118
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797920846
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797917382
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797906596
   },
   {
@@ -102,8 +93,26 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797906596
+  },
+  {
+   "title": "탄핵반대집회는 대학 지성의 종말과 예비기득권 양성소라는 것 보여줌",
+   "url": "https://www.clien.net/service/board/park/19313083",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797947008
+  },
+  {
+   "title": "이재명은 정쟁하다가 정치를 실기했습니다.",
+   "url": "https://www.clien.net/service/board/park/19312986",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797936263
   },
   {
    "title": "그냥 일련의 흐름을 보세요.",
@@ -111,7 +120,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1797910118
   },
   {
@@ -120,16 +129,16 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1797910118
   },
   {
    "title": "대진연이 이대와서 훼방 놓고 난리중이라네요",
    "url": "https://www.clien.net/service/board/park/19313016",
    "murl": null,
-   "comments": 29,
+   "comments": 31,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1797939578
   },
   {
@@ -138,26 +147,35 @@
    "murl": null,
    "comments": 82,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1797929461
+  },
+  {
+   "title": "리박스쿨이 있다면 저도 제 자녀를 보내고싶네요",
+   "url": "https://www.clien.net/service/board/park/19313048",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797942322
+  },
+  {
+   "title": "윤석열 당선시키고 내란 직후 김문수 지지했던 이대남들이",
+   "url": "https://www.clien.net/service/board/park/19313038",
+   "murl": null,
+   "comments": 47,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797942322
   },
   {
    "title": "이게 사실이면 좀 아닌것 같네요",
    "url": "https://www.clien.net/service/board/park/19312995",
    "murl": null,
-   "comments": 18,
+   "comments": 20,
    "cat": "모공",
-   "rank": 16,
+   "rank": 19,
    "first_seen": 1797939578
-  },
-  {
-   "title": "이재명은 정쟁하다가 정치를 실기했습니다.",
-   "url": "https://www.clien.net/service/board/park/19312986",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1797936263
   },
   {
    "title": "내란 직후에도 대학생들은 김문수 지지했어요",
@@ -165,17 +183,8 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 18,
+   "rank": 20,
    "first_seen": 1797913822
-  },
-  {
-   "title": "이미 학생총회는 극우단체에 오염됐어요.",
-   "url": "https://www.clien.net/service/board/park/19312607",
-   "murl": null,
-   "comments": 40,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1797906596
   },
   {
    "title": "이재명 또 리트윗 징글징글(feat.정청래,최민희)",
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797913822
   },
   {
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797929461
   },
   {
@@ -201,43 +210,25 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797917382
   },
   {
-   "title": "조희대 탄핵이 이리 시끄러울 일인지",
-   "url": "https://www.clien.net/service/board/park/19313053",
+   "title": "청와대 출입기자발 찌라시",
+   "url": "https://www.clien.net/service/board/park/19313049",
    "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797942322
-  },
-  {
-   "title": "리박스쿨이 있다면 저도 제 자녀를 보내고싶네요",
-   "url": "https://www.clien.net/service/board/park/19313048",
-   "murl": null,
-   "comments": 6,
+   "comments": 23,
    "cat": "모공",
    "rank": 24,
-   "first_seen": 1797942322
-  },
-  {
-   "title": "윤석열 당선시키고 내란 직후 김문수 지지했던 이대남들이",
-   "url": "https://www.clien.net/service/board/park/19313038",
-   "murl": null,
-   "comments": 43,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797942322
+   "first_seen": 1797947008
   },
   {
    "title": "아주 주옥같은 탄핵사유군요.",
    "url": "https://www.clien.net/service/board/park/19313030",
    "murl": null,
-   "comments": 31,
+   "comments": 35,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1797942322
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797932875
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797929461
   },
   {
@@ -264,15 +255,21 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797932875
+  },
+  {
+   "title": "[속보] 정부, 내년 민생 회복에 50조 투입",
+   "url": "https://www.clien.net/service/board/park/19312769",
+   "murl": null,
+   "comments": 59,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797913822
   }
  ],
- "checked": "2026-12-22T12:25:23Z",
+ "checked": "2026-12-22T13:43:28Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311151": 1797685815,
-  "https://www.clien.net/service/board/park/19311158": 1797685815,
-  "https://www.clien.net/service/board/park/19311180": 1797685815,
   "https://www.clien.net/service/board/park/19311187": 1797688503,
   "https://www.clien.net/service/board/park/19311134": 1797688503,
   "https://www.clien.net/service/board/park/19311164": 1797688503,
@@ -515,6 +512,8 @@
   "https://www.clien.net/service/board/park/19313053": 1797942322,
   "https://www.clien.net/service/board/park/19313048": 1797942322,
   "https://www.clien.net/service/board/park/19313038": 1797942322,
-  "https://www.clien.net/service/board/park/19313030": 1797942322
+  "https://www.clien.net/service/board/park/19313030": 1797942322,
+  "https://www.clien.net/service/board/park/19313083": 1797947008,
+  "https://www.clien.net/service/board/park/19313049": 1797947008
  }
 }
