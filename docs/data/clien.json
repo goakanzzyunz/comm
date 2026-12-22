@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T07:49:14Z",
+ "updated": "2026-12-22T08:51:02Z",
  "items": [
   {
    "title": "민주당을 약자라고 생각하지마세요",
@@ -43,21 +43,12 @@
    "first_seen": 1797903050
   },
   {
-   "title": "부산대생의 탄핵 찬성 시국선언 '무엇에 침묵하고 있습니까'",
-   "url": "https://www.clien.net/service/board/park/19312471",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1797888996
-  },
-  {
    "title": "학생총회를 폄하하고 조롱하는 분들 부끄럽습니다",
    "url": "https://www.clien.net/service/board/park/19312530",
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1797898533
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 48,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797920846
   },
   {
@@ -75,17 +66,35 @@
    "murl": null,
    "comments": 84,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797906596
   },
   {
    "title": "대통령 반응 멋지네요 “어떤 가시밭길도 피하지 않겠다”",
    "url": "https://www.clien.net/service/board/park/19312692",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797910118
+  },
+  {
+   "title": "대법원, 비상계엄 관련 긴급 심야 간부회의 진행",
+   "url": "https://www.clien.net/service/board/park/19312863",
+   "murl": null,
+   "comments": 25,
    "cat": "모공",
    "rank": 9,
-   "first_seen": 1797910118
+   "first_seen": 1797920846
+  },
+  {
+   "title": "클리앙에서 아주 난리 치는 사람들......",
+   "url": "https://www.clien.net/service/board/park/19312775",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1797917382
   },
   {
    "title": "에... 그러니까 여기 분들 중 일부의 생각에 의하면...",
@@ -93,17 +102,17 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1797906596
   },
   {
-   "title": "클리앙에서 아주 난리 치는 사람들......",
-   "url": "https://www.clien.net/service/board/park/19312775",
+   "title": "그냥 지금 경제가 망했어요",
+   "url": "https://www.clien.net/service/board/park/19312936",
    "murl": null,
-   "comments": 20,
+   "comments": 42,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797917382
+   "rank": 12,
+   "first_seen": 1797929461
   },
   {
    "title": "가정폭력이 되풀이 되는 것 같은 모양새..",
@@ -111,17 +120,8 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797906596
-  },
-  {
-   "title": "대법원, 비상계엄 관련 긴급 심야 간부회의 진행",
-   "url": "https://www.clien.net/service/board/park/19312863",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
    "rank": 13,
-   "first_seen": 1797920846
+   "first_seen": 1797906596
   },
   {
    "title": "여기 좀 이상해졌습니다",
@@ -205,12 +205,21 @@
    "first_seen": 1797893947
   },
   {
+   "title": "삼권분립 시스템은 잘 작동하는데요?",
+   "url": "https://www.clien.net/service/board/park/19312899",
+   "murl": null,
+   "comments": 73,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797929461
+  },
+  {
    "title": "그냥 이재명의 엔딩은 윤석열이에요",
    "url": "https://www.clien.net/service/board/park/19312803",
    "murl": null,
-   "comments": 26,
+   "comments": 27,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797917382
   },
   {
@@ -219,7 +228,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797913822
   },
   {
@@ -228,41 +237,30 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1797917382
   },
   {
-   "title": "[속보] 정부, 내년 민생 회복에 50조 투입",
-   "url": "https://www.clien.net/service/board/park/19312769",
+   "title": "탄핵반대=희대수호로 이해하니깐 뭔가 꼬이는 것 같습니다.",
+   "url": "https://www.clien.net/service/board/park/19312908",
    "murl": null,
-   "comments": 59,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797913822
-  },
-  {
-   "title": "대학 시국선언이 와닿지 않는 이유",
-   "url": "https://www.clien.net/service/board/park/19312606",
-   "murl": null,
-   "comments": 15,
+   "comments": 19,
    "cat": "모공",
    "rank": 27,
-   "first_seen": 1797913822
+   "first_seen": 1797929461
   },
   {
-   "title": "김어준, 대학 여론 듣는다고 대진연하고 인터뷰를 하네요",
-   "url": "https://www.clien.net/service/board/park/19312512",
+   "title": "조희대 측, 헌재에 '대법관·재판연구관 증인 채택 말아야'",
+   "url": "https://www.clien.net/service/board/park/19312892",
    "murl": null,
-   "comments": 23,
+   "comments": 8,
    "cat": "모공",
    "rank": 28,
-   "first_seen": 1797917382
+   "first_seen": 1797929461
   }
  ],
- "checked": "2026-12-22T07:49:14Z",
+ "checked": "2026-12-22T08:51:02Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311037": 1797667228,
-  "https://www.clien.net/service/board/park/19311005": 1797667228,
   "https://www.clien.net/service/board/park/19311042": 1797670670,
   "https://www.clien.net/service/board/park/19311077": 1797673032,
   "https://www.clien.net/service/board/park/19311086": 1797677528,
@@ -502,6 +500,10 @@
   "https://www.clien.net/service/board/park/19312803": 1797917382,
   "https://www.clien.net/service/board/park/19312512": 1797917382,
   "https://www.clien.net/service/board/park/19312822": 1797920846,
-  "https://www.clien.net/service/board/park/19312863": 1797920846
+  "https://www.clien.net/service/board/park/19312863": 1797920846,
+  "https://www.clien.net/service/board/park/19312936": 1797929461,
+  "https://www.clien.net/service/board/park/19312899": 1797929461,
+  "https://www.clien.net/service/board/park/19312908": 1797929461,
+  "https://www.clien.net/service/board/park/19312892": 1797929461
  }
 }
