@@ -4,24 +4,15 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T19:46:44Z",
+ "updated": "2026-12-22T20:39:22Z",
  "items": [
-  {
-   "title": "그냥 지금 경제가 망했어요",
-   "url": "https://www.clien.net/service/board/park/19312936",
-   "murl": null,
-   "comments": 57,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1797929461
-  },
   {
    "title": "제발 현실직시합시다",
    "url": "https://www.clien.net/service/board/park/19313190",
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1797954242
   },
   {
@@ -30,7 +21,7 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797942322
   },
   {
@@ -38,6 +29,15 @@
    "url": "https://www.clien.net/service/board/park/19313189",
    "murl": null,
    "comments": 10,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1797954242
+  },
+  {
+   "title": "이대녀가 움직여서 민주당이 화들짝 놀랄거 생각하면 징그럽네요.",
+   "url": "https://www.clien.net/service/board/park/19313170",
+   "murl": null,
+   "comments": 13,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797954242
@@ -52,21 +52,12 @@
    "first_seen": 1797954242
   },
   {
-   "title": "이대녀가 움직여서 민주당이 화들짝 놀랄거 생각하면 징그럽네요.",
-   "url": "https://www.clien.net/service/board/park/19313170",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797954242
-  },
-  {
    "title": "리박스쿨이 있다면 저도 제 자녀를 보내고싶네요",
    "url": "https://www.clien.net/service/board/park/19313048",
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1797942322
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797954242
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797947008
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797939578
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797936263
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797954242
   },
   {
@@ -120,16 +111,16 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797939578
   },
   {
    "title": "이대도 학생총회 개회되었네요",
    "url": "https://www.clien.net/service/board/park/19313167",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797957905
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797950826
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797942322
   },
   {
@@ -155,6 +146,15 @@
    "url": "https://www.clien.net/service/board/park/19313211",
    "murl": null,
    "comments": 1,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1797961267
+  },
+  {
+   "title": "저도 조희대가 잘못이 많다고 생각하긴 하는데요...",
+   "url": "https://www.clien.net/service/board/park/19313210",
+   "murl": null,
+   "comments": 28,
    "cat": "모공",
    "rank": 17,
    "first_seen": 1797961267
@@ -214,13 +214,13 @@
    "first_seen": 1797961267
   },
   {
-   "title": "저도 조희대가 잘못이 많다고 생각하긴 하는데요...",
-   "url": "https://www.clien.net/service/board/park/19313210",
+   "title": "많은 분들이 클리앙 포기한 거 같네요",
+   "url": "https://www.clien.net/service/board/park/19313203",
    "murl": null,
-   "comments": 28,
+   "comments": 27,
    "cat": "모공",
    "rank": 24,
-   "first_seen": 1797961267
+   "first_seen": 1797968804
   },
   {
    "title": "전정권 때 탄핵을 수십번해도 별 반발이 없었으니",
@@ -250,13 +250,13 @@
    "first_seen": 1797965076
   },
   {
-   "title": "많은 분들이 클리앙 포기한 거 같네요",
-   "url": "https://www.clien.net/service/board/park/19313203",
+   "title": "탄핵 소추는 입법부 권리이니 맘껏 써도된다고들 하시는데",
+   "url": "https://www.clien.net/service/board/park/19313205",
    "murl": null,
-   "comments": 27,
+   "comments": 16,
    "cat": "모공",
    "rank": 28,
-   "first_seen": 1797968804
+   "first_seen": 1797971961
   },
   {
    "title": "시국선언한 대학생들은 서류컷 시켜야죠",
@@ -277,10 +277,8 @@
    "first_seen": 1797968804
   }
  ],
- "checked": "2026-12-22T19:46:44Z",
+ "checked": "2026-12-22T20:39:22Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311227": 1797709939,
-  "https://www.clien.net/service/board/park/19311174": 1797712146,
   "https://www.clien.net/service/board/park/19311245": 1797714515,
   "https://www.clien.net/service/board/park/19311246": 1797714515,
   "https://www.clien.net/service/board/park/19311267": 1797717058,
@@ -525,6 +523,7 @@
   "https://www.clien.net/service/board/park/19313199": 1797968804,
   "https://www.clien.net/service/board/park/19313203": 1797968804,
   "https://www.clien.net/service/board/park/19313196": 1797968804,
-  "https://www.clien.net/service/board/park/19313188": 1797968804
+  "https://www.clien.net/service/board/park/19313188": 1797968804,
+  "https://www.clien.net/service/board/park/19313205": 1797971961
  }
 }
