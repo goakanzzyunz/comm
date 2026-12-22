@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T18:44:37Z",
+ "updated": "2026-12-22T19:46:44Z",
  "items": [
   {
    "title": "그냥 지금 경제가 망했어요",
@@ -19,7 +19,7 @@
    "title": "제발 현실직시합시다",
    "url": "https://www.clien.net/service/board/park/19313190",
    "murl": null,
-   "comments": 39,
+   "comments": 40,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1797954242
@@ -106,31 +106,22 @@
    "first_seen": 1797936263
   },
   {
-   "title": "이게 사실이면 좀 아닌것 같네요",
-   "url": "https://www.clien.net/service/board/park/19312995",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1797939578
-  },
-  {
    "title": "한덕수 대선 출마하는 날 조희대가 이재명 날렸죠?",
    "url": "https://www.clien.net/service/board/park/19313144",
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797954242
   },
   {
-   "title": "삼권분립 시스템은 잘 작동하는데요?",
-   "url": "https://www.clien.net/service/board/park/19312899",
+   "title": "이게 사실이면 좀 아닌것 같네요",
+   "url": "https://www.clien.net/service/board/park/19312995",
    "murl": null,
-   "comments": 82,
+   "comments": 20,
    "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797929461
+   "rank": 13,
+   "first_seen": 1797939578
   },
   {
    "title": "이대도 학생총회 개회되었네요",
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797957905
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797950826
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797942322
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797961267
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1797954242
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1797950826
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797950826
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797947008
   },
   {
@@ -210,35 +201,35 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797942322
-  },
-  {
-   "title": "탄핵반대=희대수호로 이해하니깐 뭔가 꼬이는 것 같습니다.",
-   "url": "https://www.clien.net/service/board/park/19312908",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797929461
   },
   {
    "title": "(속보)경희대 학생총회 조희대 탄핵 규탄 결의안 가결",
    "url": "https://www.clien.net/service/board/park/19313215",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1797961267
   },
   {
    "title": "저도 조희대가 잘못이 많다고 생각하긴 하는데요...",
    "url": "https://www.clien.net/service/board/park/19313210",
    "murl": null,
-   "comments": 26,
+   "comments": 28,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1797961267
+  },
+  {
+   "title": "전정권 때 탄핵을 수십번해도 별 반발이 없었으니",
+   "url": "https://www.clien.net/service/board/park/19313199",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797968804
   },
   {
    "title": "이화여대 1300여명 모였네요",
@@ -246,26 +237,8 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797954242
-  },
-  {
-   "title": "탄핵소추권은 헌법이 부여한 입법부의 정당한 권한입니다.",
-   "url": "https://www.clien.net/service/board/park/19312915",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797932875
-  },
-  {
-   "title": "조희대 측, 헌재에 '대법관·재판연구관 증인 채택 말아야'",
-   "url": "https://www.clien.net/service/board/park/19312892",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797929461
   },
   {
    "title": "(속보)단국대 학생총회 조희대 탄핵 규탄 결의안 가결",
@@ -273,14 +246,39 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 30,
+   "rank": 27,
    "first_seen": 1797965076
+  },
+  {
+   "title": "많은 분들이 클리앙 포기한 거 같네요",
+   "url": "https://www.clien.net/service/board/park/19313203",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797968804
+  },
+  {
+   "title": "시국선언한 대학생들은 서류컷 시켜야죠",
+   "url": "https://www.clien.net/service/board/park/19313196",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797968804
+  },
+  {
+   "title": "이대남들의 정치운동 혈을 민주당이 터주네요.",
+   "url": "https://www.clien.net/service/board/park/19313188",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797968804
   }
  ],
- "checked": "2026-12-22T18:44:37Z",
+ "checked": "2026-12-22T19:46:44Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311247": 1797707922,
-  "https://www.clien.net/service/board/park/19311232": 1797707922,
   "https://www.clien.net/service/board/park/19311227": 1797709939,
   "https://www.clien.net/service/board/park/19311174": 1797712146,
   "https://www.clien.net/service/board/park/19311245": 1797714515,
@@ -523,6 +521,10 @@
   "https://www.clien.net/service/board/park/19313215": 1797961267,
   "https://www.clien.net/service/board/park/19313211": 1797961267,
   "https://www.clien.net/service/board/park/19313210": 1797961267,
-  "https://www.clien.net/service/board/park/19313216": 1797965076
+  "https://www.clien.net/service/board/park/19313216": 1797965076,
+  "https://www.clien.net/service/board/park/19313199": 1797968804,
+  "https://www.clien.net/service/board/park/19313203": 1797968804,
+  "https://www.clien.net/service/board/park/19313196": 1797968804,
+  "https://www.clien.net/service/board/park/19313188": 1797968804
  }
 }
