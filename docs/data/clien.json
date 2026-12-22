@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T00:15:34Z",
+ "updated": "2026-12-22T01:30:51Z",
  "items": [
   {
    "title": "민주당을 약자라고 생각하지마세요",
    "url": "https://www.clien.net/service/board/park/19312477",
    "murl": null,
-   "comments": 39,
+   "comments": 43,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797891545
@@ -28,7 +28,7 @@
    "title": "부산대생의 탄핵 찬성 시국선언 '무엇에 침묵하고 있습니까'",
    "url": "https://www.clien.net/service/board/park/19312471",
    "murl": null,
-   "comments": 6,
+   "comments": 8,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1797888996
@@ -43,12 +43,30 @@
    "first_seen": 1797864561
   },
   {
+   "title": "학생총회를 폄하하고 조롱하는 분들 부끄럽습니다",
+   "url": "https://www.clien.net/service/board/park/19312530",
+   "murl": null,
+   "comments": 40,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1797898533
+  },
+  {
+   "title": "학생총회를 조롱하는 한심한 사람들",
+   "url": "https://www.clien.net/service/board/park/19312585",
+   "murl": null,
+   "comments": 38,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1797903050
+  },
+  {
    "title": "조희대 파면을 촉구하는 이화여대 구성원 119인의 연서명",
    "url": "https://www.clien.net/service/board/park/19312457",
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 5,
+   "rank": 7,
    "first_seen": 1797880473
   },
   {
@@ -57,7 +75,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 6,
+   "rank": 8,
    "first_seen": 1797867929
   },
   {
@@ -66,7 +84,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 7,
+   "rank": 9,
    "first_seen": 1797864561
   },
   {
@@ -75,7 +93,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 8,
+   "rank": 10,
    "first_seen": 1797877073
   },
   {
@@ -84,17 +102,17 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 9,
+   "rank": 11,
    "first_seen": 1797874711
   },
   {
-   "title": "학생총회를 폄하하고 조롱하는 분들 부끄럽습니다",
-   "url": "https://www.clien.net/service/board/park/19312530",
+   "title": "조희대 탄핵을 기원합니다",
+   "url": "https://www.clien.net/service/board/park/19312609",
    "murl": null,
-   "comments": 38,
+   "comments": 15,
    "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797898533
+   "rank": 12,
+   "first_seen": 1797903050
   },
   {
    "title": "시국선언문 의미없다, 행동으로 보여주지 않으면 안 믿는다 하신 분들",
@@ -102,7 +120,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 11,
+   "rank": 13,
    "first_seen": 1797871437
   },
   {
@@ -111,7 +129,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 12,
+   "rank": 14,
    "first_seen": 1797867929
   },
   {
@@ -120,7 +138,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 13,
+   "rank": 15,
    "first_seen": 1797864561
   },
   {
@@ -129,7 +147,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 14,
+   "rank": 16,
    "first_seen": 1797871437
   },
   {
@@ -138,7 +156,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 15,
+   "rank": 17,
    "first_seen": 1797867929
   },
   {
@@ -147,7 +165,7 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 16,
+   "rank": 18,
    "first_seen": 1797880473
   },
   {
@@ -156,7 +174,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1797867929
   },
   {
@@ -165,8 +183,26 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 18,
+   "rank": 20,
    "first_seen": 1797864561
+  },
+  {
+   "title": "여기 좀 이상해졌습니다",
+   "url": "https://www.clien.net/service/board/park/19312550",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1797903050
+  },
+  {
+   "title": "조희대 탄핵 찬성하는 대진연 정체가 뭐죠??",
+   "url": "https://www.clien.net/service/board/park/19312487",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797896248
   },
   {
    "title": "심각한 상황인 해남 배추 원산지 루머",
@@ -174,7 +210,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 19,
+   "rank": 23,
    "first_seen": 1797888996
   },
   {
@@ -183,7 +219,7 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 20,
+   "rank": 24,
    "first_seen": 1797874711
   },
   {
@@ -192,7 +228,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 21,
+   "rank": 25,
    "first_seen": 1797893947
   },
   {
@@ -201,25 +237,16 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 22,
+   "rank": 26,
    "first_seen": 1797864561
-  },
-  {
-   "title": "조희대 탄핵 찬성하는 대진연 정체가 뭐죠??",
-   "url": "https://www.clien.net/service/board/park/19312487",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797896248
   },
   {
    "title": "유시민 말에 공감이 가네요",
    "url": "https://www.clien.net/service/board/park/19312474",
    "murl": null,
-   "comments": 14,
+   "comments": 17,
    "cat": "모공",
-   "rank": 24,
+   "rank": 27,
    "first_seen": 1797891545
   },
   {
@@ -228,7 +255,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 25,
+   "rank": 28,
    "first_seen": 1797888996
   },
   {
@@ -237,60 +264,12 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797888996
-  },
-  {
-   "title": "100명도 안남은것같습니다",
-   "url": "https://www.clien.net/service/board/park/19312409",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1797871437
-  },
-  {
-   "title": "그냥 2030에겐 이재명=전두환인거임",
-   "url": "https://www.clien.net/service/board/park/19312534",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797898533
-  },
-  {
-   "title": "인스타에서 본 멋진 글",
-   "url": "https://www.clien.net/service/board/park/19312491",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1797896248
-  },
-  {
-   "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
-   "url": "https://www.clien.net/service/board/park/19312461",
-   "murl": null,
-   "comments": 96,
-   "cat": "모공",
-   "rank": 30,
-   "first_seen": 1797898533
+   "first_seen": 1797888996
   }
  ],
- "checked": "2026-12-22T00:15:34Z",
+ "checked": "2026-12-22T01:30:51Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19310829": 1797641347,
-  "https://www.clien.net/service/board/park/19310822": 1797641347,
-  "https://www.clien.net/service/board/park/19310834": 1797641347,
-  "https://www.clien.net/service/board/park/19310809": 1797641347,
-  "https://www.clien.net/service/board/park/19310773": 1797641347,
-  "https://www.clien.net/service/board/park/19310719": 1797641347,
-  "https://www.clien.net/service/board/cm_car/19310717": 1797641347,
-  "https://www.clien.net/service/board/park/19310716": 1797641347,
-  "https://www.clien.net/service/board/park/19310695": 1797641347,
-  "https://www.clien.net/service/board/park/19310835": 1797641347,
-  "https://www.clien.net/service/board/park/19310831": 1797641347,
-  "https://www.clien.net/service/board/park/19310821": 1797641347,
   "https://www.clien.net/service/board/park/19310857": 1797645003,
   "https://www.clien.net/service/board/park/19310856": 1797645003,
   "https://www.clien.net/service/board/park/19310852": 1797645003,
@@ -544,6 +523,9 @@
   "https://www.clien.net/service/board/park/19312491": 1797896248,
   "https://www.clien.net/service/board/park/19312530": 1797898533,
   "https://www.clien.net/service/board/park/19312534": 1797898533,
-  "https://www.clien.net/service/board/park/19312461": 1797898533
+  "https://www.clien.net/service/board/park/19312461": 1797898533,
+  "https://www.clien.net/service/board/park/19312585": 1797903050,
+  "https://www.clien.net/service/board/park/19312609": 1797903050,
+  "https://www.clien.net/service/board/park/19312550": 1797903050
  }
 }
