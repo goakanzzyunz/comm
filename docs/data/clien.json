@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T21:18:37Z",
+ "updated": "2026-12-22T21:59:26Z",
  "items": [
   {
    "title": "제발 현실직시합시다",
@@ -61,21 +61,12 @@
    "first_seen": 1797942322
   },
   {
-   "title": "이재명은 정쟁하다가 정치를 실기했습니다.",
-   "url": "https://www.clien.net/service/board/park/19312986",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797936263
-  },
-  {
    "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
    "url": "https://www.clien.net/service/board/park/19313148",
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797954242
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797947008
   },
   {
@@ -93,16 +84,16 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797939578
   },
   {
    "title": "한덕수 대선 출마하는 날 조희대가 이재명 날렸죠?",
    "url": "https://www.clien.net/service/board/park/19313144",
    "murl": null,
-   "comments": 10,
+   "comments": 11,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797954242
   },
   {
@@ -111,8 +102,17 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797939578
+  },
+  {
+   "title": "많은 분들이 클리앙 포기한 거 같네요",
+   "url": "https://www.clien.net/service/board/park/19313203",
+   "murl": null,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797968804
   },
   {
    "title": "이대도 학생총회 개회되었네요",
@@ -151,12 +151,21 @@
    "first_seen": 1797961267
   },
   {
+   "title": "(속보)경희대 학생총회 조희대 탄핵 규탄 결의안 가결",
+   "url": "https://www.clien.net/service/board/park/19313215",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1797961267
+  },
+  {
    "title": "저도 조희대가 잘못이 많다고 생각하긴 하는데요...",
    "url": "https://www.clien.net/service/board/park/19313210",
    "murl": null,
-   "comments": 28,
+   "comments": 30,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1797961267
   },
   {
@@ -165,7 +174,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1797968804
   },
   {
@@ -174,7 +183,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797954242
   },
   {
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797950826
   },
   {
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797950826
   },
   {
@@ -201,7 +210,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797947008
   },
   {
@@ -210,35 +219,26 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797942322
   },
   {
    "title": "4050이 민주화 타령 하는게 웃긴거죠",
    "url": "https://www.clien.net/service/board/park/19313220",
    "murl": null,
-   "comments": 25,
+   "comments": 30,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797974317
   },
   {
-   "title": "(속보)경희대 학생총회 조희대 탄핵 규탄 결의안 가결",
-   "url": "https://www.clien.net/service/board/park/19313215",
+   "title": "(속보)단국대 학생총회 조희대 탄핵 규탄 결의안 가결",
+   "url": "https://www.clien.net/service/board/park/19313216",
    "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797961267
-  },
-  {
-   "title": "많은 분들이 클리앙 포기한 거 같네요",
-   "url": "https://www.clien.net/service/board/park/19313203",
-   "murl": null,
-   "comments": 27,
+   "comments": 3,
    "cat": "모공",
    "rank": 26,
-   "first_seen": 1797968804
+   "first_seen": 1797965076
   },
   {
    "title": "시국선언한 대학생들은 서류컷 시켜야죠",
@@ -259,27 +259,26 @@
    "first_seen": 1797954242
   },
   {
-   "title": "(속보)단국대 학생총회 조희대 탄핵 규탄 결의안 가결",
-   "url": "https://www.clien.net/service/board/park/19313216",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797965076
-  },
-  {
    "title": "탄핵 소추는 입법부 권리이니 맘껏 써도된다고들 하시는데",
    "url": "https://www.clien.net/service/board/park/19313205",
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1797971961
+  },
+  {
+   "title": "이대남들의 정치운동 혈을 민주당이 터주네요.",
+   "url": "https://www.clien.net/service/board/park/19313188",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797968804
   }
  ],
- "checked": "2026-12-22T21:18:37Z",
+ "checked": "2026-12-22T21:59:26Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311267": 1797717058,
   "https://www.clien.net/service/board/park/19311252": 1797719212,
   "https://www.clien.net/service/board/park/19311262": 1797721626,
   "https://www.clien.net/service/board/park/19311228": 1797721626,
