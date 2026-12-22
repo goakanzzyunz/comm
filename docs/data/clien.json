@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T05:29:43Z",
+ "updated": "2026-12-22T06:27:26Z",
  "items": [
   {
    "title": "민주당을 약자라고 생각하지마세요",
@@ -37,7 +37,7 @@
    "title": "조희대 탄핵을 기원합니다",
    "url": "https://www.clien.net/service/board/park/19312609",
    "murl": null,
-   "comments": 20,
+   "comments": 27,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797903050
@@ -61,22 +61,22 @@
    "first_seen": 1797898533
   },
   {
-   "title": "당신들이 20-30일땐 깨어있는 시민이고 지금 20-30이 비판하면 선동입니까?",
-   "url": "https://www.clien.net/service/board/park/19312738",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797913822
-  },
-  {
    "title": "대학생들 행동 누가 설명 좀 해주세요.",
    "url": "https://www.clien.net/service/board/park/19312674",
    "murl": null,
    "comments": 84,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797906596
+  },
+  {
+   "title": "대통령 반응 멋지네요 “어떤 가시밭길도 피하지 않겠다”",
+   "url": "https://www.clien.net/service/board/park/19312692",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797910118
   },
   {
    "title": "에... 그러니까 여기 분들 중 일부의 생각에 의하면...",
@@ -88,21 +88,12 @@
    "first_seen": 1797906596
   },
   {
-   "title": "대통령 반응 멋지네요 “어떤 가시밭길도 피하지 않겠다”",
-   "url": "https://www.clien.net/service/board/park/19312692",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797910118
-  },
-  {
    "title": "가정폭력이 되풀이 되는 것 같은 모양새..",
    "url": "https://www.clien.net/service/board/park/19312659",
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797906596
   },
   {
@@ -111,8 +102,26 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797903050
+  },
+  {
+   "title": "대법원장 탄핵이 삼권분립의 핵심입니다.",
+   "url": "https://www.clien.net/service/board/park/19312822",
+   "murl": null,
+   "comments": 33,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1797920846
+  },
+  {
+   "title": "클리앙에서 아주 난리 치는 사람들......",
+   "url": "https://www.clien.net/service/board/park/19312775",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797917382
   },
   {
    "title": "그냥 일련의 흐름을 보세요.",
@@ -120,17 +129,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1797910118
-  },
-  {
-   "title": "클리앙에서 아주 난리 치는 사람들......",
-   "url": "https://www.clien.net/service/board/park/19312775",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
    "rank": 14,
-   "first_seen": 1797917382
+   "first_seen": 1797910118
   },
   {
    "title": "방향만 다르지 윤어게인이랑 수준 비슷하신 분들 많네요",
@@ -169,13 +169,13 @@
    "first_seen": 1797891545
   },
   {
-   "title": "심각한 상황인 해남 배추 원산지 루머",
-   "url": "https://www.clien.net/service/board/park/19312465",
+   "title": "대법원, 비상계엄 관련 긴급 심야 간부회의 진행",
+   "url": "https://www.clien.net/service/board/park/19312863",
    "murl": null,
-   "comments": 10,
+   "comments": 24,
    "cat": "모공",
    "rank": 19,
-   "first_seen": 1797888996
+   "first_seen": 1797920846
   },
   {
    "title": "내란 직후에도 대학생들은 김문수 지지했어요",
@@ -196,22 +196,31 @@
    "first_seen": 1797893947
   },
   {
+   "title": "이재명 또 리트윗 징글징글(feat.정청래,최민희)",
+   "url": "https://www.clien.net/service/board/park/19312739",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1797913822
+  },
+  {
+   "title": "학생총회는 비웃고 조롱하십시오",
+   "url": "https://www.clien.net/service/board/park/19312545",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1797913822
+  },
+  {
    "title": "대학생들이 왜그러는지 조금은알 것 같습니다.",
    "url": "https://www.clien.net/service/board/park/19312543",
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 22,
+   "rank": 24,
    "first_seen": 1797917382
-  },
-  {
-   "title": "2년 전 개회 불발된 중앙대 학생총회, 이번엔…‘",
-   "url": "https://www.clien.net/service/board/park/19312461",
-   "murl": null,
-   "comments": 100,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797898533
   },
   {
    "title": "그냥 이재명의 엔딩은 윤석열이에요",
@@ -219,23 +228,14 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1797917382
   },
   {
    "title": "[속보] 정부, 내년 민생 회복에 50조 투입",
    "url": "https://www.clien.net/service/board/park/19312769",
    "murl": null,
-   "comments": 55,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1797913822
-  },
-  {
-   "title": "이재명 또 리트윗 징글징글(feat.정청래,최민희)",
-   "url": "https://www.clien.net/service/board/park/19312739",
-   "murl": null,
-   "comments": 12,
+   "comments": 57,
    "cat": "모공",
    "rank": 26,
    "first_seen": 1797913822
@@ -250,31 +250,17 @@
    "first_seen": 1797913822
   },
   {
-   "title": "학생총회는 비웃고 조롱하십시오",
-   "url": "https://www.clien.net/service/board/park/19312545",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1797913822
-  },
-  {
    "title": "김어준, 대학 여론 듣는다고 대진연하고 인터뷰를 하네요",
    "url": "https://www.clien.net/service/board/park/19312512",
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797917382
   }
  ],
- "checked": "2026-12-22T05:29:43Z",
+ "checked": "2026-12-22T06:27:26Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19310912": 1797658740,
-  "https://www.clien.net/service/board/park/19310911": 1797658740,
-  "https://www.clien.net/service/board/park/19310990": 1797661003,
-  "https://www.clien.net/service/board/park/19310970": 1797661003,
-  "https://www.clien.net/service/board/park/19310967": 1797661003,
   "https://www.clien.net/service/board/park/19310994": 1797664628,
   "https://www.clien.net/service/board/park/19311037": 1797667228,
   "https://www.clien.net/service/board/park/19311005": 1797667228,
@@ -515,6 +501,8 @@
   "https://www.clien.net/service/board/park/19312775": 1797917382,
   "https://www.clien.net/service/board/park/19312543": 1797917382,
   "https://www.clien.net/service/board/park/19312803": 1797917382,
-  "https://www.clien.net/service/board/park/19312512": 1797917382
+  "https://www.clien.net/service/board/park/19312512": 1797917382,
+  "https://www.clien.net/service/board/park/19312822": 1797920846,
+  "https://www.clien.net/service/board/park/19312863": 1797920846
  }
 }
