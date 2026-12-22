@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T17:41:08Z",
+ "updated": "2026-12-22T18:44:37Z",
  "items": [
   {
    "title": "그냥 지금 경제가 망했어요",
@@ -16,22 +16,22 @@
    "first_seen": 1797929461
   },
   {
-   "title": "조희대 탄핵이 이리 시끄러울 일인지",
-   "url": "https://www.clien.net/service/board/park/19313053",
-   "murl": null,
-   "comments": 32,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797942322
-  },
-  {
    "title": "제발 현실직시합시다",
    "url": "https://www.clien.net/service/board/park/19313190",
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797954242
+  },
+  {
+   "title": "조희대 탄핵이 이리 시끄러울 일인지",
+   "url": "https://www.clien.net/service/board/park/19313053",
+   "murl": null,
+   "comments": 32,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1797942322
   },
   {
    "title": "공소취소때는 대학생 집단행동이 없을 것 같습니까?",
@@ -43,13 +43,13 @@
    "first_seen": 1797954242
   },
   {
-   "title": "대법원, 비상계엄 관련 긴급 심야 간부회의 진행",
-   "url": "https://www.clien.net/service/board/park/19312863",
+   "title": "클리앙에서 빈댓글을 숱하게 받았던 사람으로서",
+   "url": "https://www.clien.net/service/board/park/19313172",
    "murl": null,
-   "comments": 25,
+   "comments": 16,
    "cat": "모공",
    "rank": 5,
-   "first_seen": 1797920846
+   "first_seen": 1797954242
   },
   {
    "title": "이대녀가 움직여서 민주당이 화들짝 놀랄거 생각하면 징그럽네요.",
@@ -70,21 +70,12 @@
    "first_seen": 1797942322
   },
   {
-   "title": "클리앙에서 빈댓글을 숱하게 받았던 사람으로서",
-   "url": "https://www.clien.net/service/board/park/19313172",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797954242
-  },
-  {
    "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
    "url": "https://www.clien.net/service/board/park/19313148",
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797954242
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797947008
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797939578
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1797936263
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1797939578
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1797954242
   },
   {
@@ -138,8 +129,17 @@
    "murl": null,
    "comments": 82,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797929461
+  },
+  {
+   "title": "이대도 학생총회 개회되었네요",
+   "url": "https://www.clien.net/service/board/park/19313167",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1797957905
   },
   {
    "title": "극우보다 대진연이 문제인거 같아요.",
@@ -160,13 +160,13 @@
    "first_seen": 1797942322
   },
   {
-   "title": "이대도 학생총회 개회되었네요",
-   "url": "https://www.clien.net/service/board/park/19313167",
+   "title": "대진연 행동보면 대한민국에서 갈등을 누가 일으켰는지 보이네요..",
+   "url": "https://www.clien.net/service/board/park/19313211",
    "murl": null,
-   "comments": 16,
+   "comments": 1,
    "cat": "모공",
    "rank": 18,
-   "first_seen": 1797957905
+   "first_seen": 1797961267
   },
   {
    "title": "‘희대요시’ 반탄 학생들이 삼권분립 얘기하는데",
@@ -232,21 +232,12 @@
    "first_seen": 1797961267
   },
   {
-   "title": "대진연 행동보면 대한민국에서 갈등을 누가 일으켰는지 보이네요..",
-   "url": "https://www.clien.net/service/board/park/19313211",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797961267
-  },
-  {
    "title": "저도 조희대가 잘못이 많다고 생각하긴 하는데요...",
    "url": "https://www.clien.net/service/board/park/19313210",
    "murl": null,
-   "comments": 22,
+   "comments": 26,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1797961267
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1797954242
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1797932875
   },
   {
@@ -273,13 +264,21 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1797929461
+  },
+  {
+   "title": "(속보)단국대 학생총회 조희대 탄핵 규탄 결의안 가결",
+   "url": "https://www.clien.net/service/board/park/19313216",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1797965076
   }
  ],
- "checked": "2026-12-22T17:41:08Z",
+ "checked": "2026-12-22T18:44:37Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311244": 1797702544,
   "https://www.clien.net/service/board/park/19311247": 1797707922,
   "https://www.clien.net/service/board/park/19311232": 1797707922,
   "https://www.clien.net/service/board/park/19311227": 1797709939,
@@ -523,6 +522,7 @@
   "https://www.clien.net/service/board/park/19313167": 1797957905,
   "https://www.clien.net/service/board/park/19313215": 1797961267,
   "https://www.clien.net/service/board/park/19313211": 1797961267,
-  "https://www.clien.net/service/board/park/19313210": 1797961267
+  "https://www.clien.net/service/board/park/19313210": 1797961267,
+  "https://www.clien.net/service/board/park/19313216": 1797965076
  }
 }
