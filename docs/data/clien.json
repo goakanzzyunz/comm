@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T16:45:06Z",
+ "updated": "2026-12-22T17:41:08Z",
  "items": [
   {
    "title": "그냥 지금 경제가 망했어요",
@@ -16,28 +16,28 @@
    "first_seen": 1797929461
   },
   {
-   "title": "대법원장 탄핵이 삼권분립의 핵심입니다.",
-   "url": "https://www.clien.net/service/board/park/19312822",
-   "murl": null,
-   "comments": 48,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797920846
-  },
-  {
    "title": "조희대 탄핵이 이리 시끄러울 일인지",
    "url": "https://www.clien.net/service/board/park/19313053",
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797942322
   },
   {
    "title": "제발 현실직시합시다",
    "url": "https://www.clien.net/service/board/park/19313190",
    "murl": null,
-   "comments": 38,
+   "comments": 39,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1797954242
+  },
+  {
+   "title": "공소취소때는 대학생 집단행동이 없을 것 같습니까?",
+   "url": "https://www.clien.net/service/board/park/19313189",
+   "murl": null,
+   "comments": 10,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1797954242
@@ -52,21 +52,39 @@
    "first_seen": 1797920846
   },
   {
+   "title": "이대녀가 움직여서 민주당이 화들짝 놀랄거 생각하면 징그럽네요.",
+   "url": "https://www.clien.net/service/board/park/19313170",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1797954242
+  },
+  {
    "title": "리박스쿨이 있다면 저도 제 자녀를 보내고싶네요",
    "url": "https://www.clien.net/service/board/park/19313048",
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1797942322
+  },
+  {
+   "title": "클리앙에서 빈댓글을 숱하게 받았던 사람으로서",
+   "url": "https://www.clien.net/service/board/park/19313172",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1797954242
   },
   {
    "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
    "url": "https://www.clien.net/service/board/park/19313148",
    "murl": null,
-   "comments": 38,
+   "comments": 40,
    "cat": "모공",
-   "rank": 7,
+   "rank": 9,
    "first_seen": 1797954242
   },
   {
@@ -75,7 +93,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 8,
+   "rank": 10,
    "first_seen": 1797947008
   },
   {
@@ -84,7 +102,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 9,
+   "rank": 11,
    "first_seen": 1797939578
   },
   {
@@ -93,26 +111,8 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 10,
-   "first_seen": 1797936263
-  },
-  {
-   "title": "공소취소때는 대학생 집단행동이 없을 것 같습니까?",
-   "url": "https://www.clien.net/service/board/park/19313189",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797954242
-  },
-  {
-   "title": "클리앙에서 빈댓글을 숱하게 받았던 사람으로서",
-   "url": "https://www.clien.net/service/board/park/19313172",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
    "rank": 12,
-   "first_seen": 1797954242
+   "first_seen": 1797936263
   },
   {
    "title": "이게 사실이면 좀 아닌것 같네요",
@@ -124,21 +124,12 @@
    "first_seen": 1797939578
   },
   {
-   "title": "이대녀가 움직여서 민주당이 화들짝 놀랄거 생각하면 징그럽네요.",
-   "url": "https://www.clien.net/service/board/park/19313170",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797954242
-  },
-  {
    "title": "한덕수 대선 출마하는 날 조희대가 이재명 날렸죠?",
    "url": "https://www.clien.net/service/board/park/19313144",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1797954242
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 82,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1797929461
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1797950826
   },
   {
@@ -165,16 +156,34 @@
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1797942322
+  },
+  {
+   "title": "이대도 학생총회 개회되었네요",
+   "url": "https://www.clien.net/service/board/park/19313167",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1797957905
+  },
+  {
+   "title": "‘희대요시’ 반탄 학생들이 삼권분립 얘기하는데",
+   "url": "https://www.clien.net/service/board/park/19313125",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1797954242
   },
   {
    "title": "언제나 앞세대는 타파의 대상이었고",
    "url": "https://www.clien.net/service/board/park/19313114",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1797950826
   },
   {
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1797950826
   },
   {
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1797947008
   },
   {
@@ -201,7 +210,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1797942322
   },
   {
@@ -210,26 +219,35 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1797929461
   },
   {
-   "title": "그냥 이재명의 엔딩은 윤석열이에요",
-   "url": "https://www.clien.net/service/board/park/19312803",
+   "title": "(속보)경희대 학생총회 조희대 탄핵 규탄 결의안 가결",
+   "url": "https://www.clien.net/service/board/park/19313215",
    "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1797917382
-  },
-  {
-   "title": "이대도 학생총회 개회되었네요",
-   "url": "https://www.clien.net/service/board/park/19313167",
-   "murl": null,
-   "comments": 16,
+   "comments": 9,
    "cat": "모공",
    "rank": 25,
-   "first_seen": 1797957905
+   "first_seen": 1797961267
+  },
+  {
+   "title": "대진연 행동보면 대한민국에서 갈등을 누가 일으켰는지 보이네요..",
+   "url": "https://www.clien.net/service/board/park/19313211",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1797961267
+  },
+  {
+   "title": "저도 조희대가 잘못이 많다고 생각하긴 하는데요...",
+   "url": "https://www.clien.net/service/board/park/19313210",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1797961267
   },
   {
    "title": "이화여대 1300여명 모였네요",
@@ -237,16 +255,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797954242
-  },
-  {
-   "title": "‘희대요시’ 반탄 학생들이 삼권분립 얘기하는데",
-   "url": "https://www.clien.net/service/board/park/19313125",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1797954242
   },
   {
@@ -255,7 +264,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1797932875
   },
   {
@@ -264,22 +273,12 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1797929461
-  },
-  {
-   "title": "연세대 총학 & 자유대학 콜라보",
-   "url": "https://www.clien.net/service/board/park/19312855",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1797932875
+   "first_seen": 1797929461
   }
  ],
- "checked": "2026-12-22T16:45:06Z",
+ "checked": "2026-12-22T17:41:08Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311108": 1797700264,
   "https://www.clien.net/service/board/park/19311244": 1797702544,
   "https://www.clien.net/service/board/park/19311247": 1797707922,
   "https://www.clien.net/service/board/park/19311232": 1797707922,
@@ -521,6 +520,9 @@
   "https://www.clien.net/service/board/park/19313189": 1797954242,
   "https://www.clien.net/service/board/park/19313128": 1797954242,
   "https://www.clien.net/service/board/park/19313125": 1797954242,
-  "https://www.clien.net/service/board/park/19313167": 1797957905
+  "https://www.clien.net/service/board/park/19313167": 1797957905,
+  "https://www.clien.net/service/board/park/19313215": 1797961267,
+  "https://www.clien.net/service/board/park/19313211": 1797961267,
+  "https://www.clien.net/service/board/park/19313210": 1797961267
  }
 }
