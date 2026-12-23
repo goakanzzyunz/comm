@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-23T19:43:55Z",
+ "updated": "2026-12-23T20:37:00Z",
  "items": [
   {
    "title": "이제야 클리앙이 정상화 되어가는 느낌이네요.",
@@ -28,7 +28,7 @@
    "title": "타인을 벌레로, 일베로 몰지 마십시오.",
    "url": "https://www.clien.net/service/board/park/19313952",
    "murl": null,
-   "comments": 15,
+   "comments": 14,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1798037340
@@ -70,22 +70,22 @@
    "first_seen": 1798037340
   },
   {
-   "title": "X / 대학생들 시국선언이 진짜 필요했던 때",
-   "url": "https://www.clien.net/service/board/park/19313814",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798028693
-  },
-  {
    "title": "참 많이도 들어와 있네요...",
    "url": "https://www.clien.net/service/board/park/19313914",
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798037340
+  },
+  {
+   "title": "X / 대학생들 시국선언이 진짜 필요했던 때",
+   "url": "https://www.clien.net/service/board/park/19313814",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798028693
   },
   {
    "title": "대통령님한테 충언하는 김용민 의원님",
@@ -97,12 +97,21 @@
    "first_seen": 1798019308
   },
   {
+   "title": "이재명 아들의 진실",
+   "url": "https://www.clien.net/service/board/park/19314018",
+   "murl": null,
+   "comments": 55,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798047725
+  },
+  {
    "title": "지지율 29프로밖에 안되는 대통령인데 왜 조희대 탄핵반대를 내란세력이라고 하시는지",
    "url": "https://www.clien.net/service/board/park/19313950",
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1798037340
   },
   {
@@ -111,17 +120,8 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1798033287
-  },
-  {
-   "title": "이재명 아들의 진실",
-   "url": "https://www.clien.net/service/board/park/19314018",
-   "murl": null,
-   "comments": 54,
-   "cat": "모공",
    "rank": 13,
-   "first_seen": 1798047725
+   "first_seen": 1798033287
   },
   {
    "title": "2026년 올해의 사진, 역사에 남을 순간",
@@ -232,12 +232,21 @@
    "first_seen": 1798047725
   },
   {
+   "title": "탄핵은 국민의 요구입니다",
+   "url": "https://www.clien.net/service/board/park/19313934",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798055035
+  },
+  {
    "title": "전남대도 이대도 다 돌아섰네요.",
    "url": "https://www.clien.net/service/board/park/19313900",
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1798040695
   },
   {
@@ -246,41 +255,30 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1798037340
   },
   {
-   "title": "탄핵은 국민의 요구입니다",
-   "url": "https://www.clien.net/service/board/park/19313934",
+   "title": "전남대생 '나는 오늘 부모님을 속였습니다'",
+   "url": "https://www.clien.net/service/board/park/19313913",
    "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798055035
-  },
-  {
-   "title": "탄핵 반대는 정당한 정치적 의견 표출입니다.",
-   "url": "https://www.clien.net/service/board/park/19313673",
-   "murl": null,
-   "comments": 6,
+   "comments": 34,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1798015864
+   "first_seen": 1798058220
   },
   {
-   "title": "조희대 탄핵 파면이 이루어져야 하는 이유.",
-   "url": "https://www.clien.net/service/board/park/19313664",
+   "title": "1987->2026",
+   "url": "https://www.clien.net/service/board/park/19313881",
    "murl": null,
-   "comments": 14,
+   "comments": 8,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798019308
+   "first_seen": 1798058220
   }
  ],
- "checked": "2026-12-23T19:43:55Z",
+ "checked": "2026-12-23T20:37:00Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311611": 1797797725,
-  "https://www.clien.net/service/board/park/19311610": 1797797725,
   "https://www.clien.net/service/board/park/19311589": 1797801273,
   "https://www.clien.net/service/board/park/19311669": 1797801273,
   "https://www.clien.net/service/board/park/19311594": 1797801273,
@@ -519,6 +517,8 @@
   "https://www.clien.net/service/board/park/19314018": 1798047725,
   "https://www.clien.net/service/board/park/19314013": 1798047725,
   "https://www.clien.net/service/board/park/19313994": 1798047725,
-  "https://www.clien.net/service/board/park/19313934": 1798055035
+  "https://www.clien.net/service/board/park/19313934": 1798055035,
+  "https://www.clien.net/service/board/park/19313913": 1798058220,
+  "https://www.clien.net/service/board/park/19313881": 1798058220
  }
 }
