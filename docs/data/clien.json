@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-22T23:32:17Z",
+ "updated": "2026-12-23T00:12:48Z",
  "items": [
   {
    "title": "제발 현실직시합시다",
@@ -16,31 +16,31 @@
    "first_seen": 1797954242
   },
   {
-   "title": "조희대 탄핵이 이리 시끄러울 일인지",
-   "url": "https://www.clien.net/service/board/park/19313053",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1797942322
-  },
-  {
    "title": "공소취소때는 대학생 집단행동이 없을 것 같습니까?",
    "url": "https://www.clien.net/service/board/park/19313189",
    "murl": null,
-   "comments": 10,
+   "comments": 11,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1797954242
   },
   {
    "title": "이대녀가 움직여서 민주당이 화들짝 놀랄거 생각하면 징그럽네요.",
    "url": "https://www.clien.net/service/board/park/19313170",
    "murl": null,
-   "comments": 13,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1797954242
+  },
+  {
+   "title": "많은 분들이 클리앙 포기한 거 같네요",
+   "url": "https://www.clien.net/service/board/park/19313203",
+   "murl": null,
+   "comments": 32,
    "cat": "모공",
    "rank": 4,
-   "first_seen": 1797954242
+   "first_seen": 1797968804
   },
   {
    "title": "클리앙에서 빈댓글을 숱하게 받았던 사람으로서",
@@ -52,22 +52,13 @@
    "first_seen": 1797954242
   },
   {
-   "title": "리박스쿨이 있다면 저도 제 자녀를 보내고싶네요",
-   "url": "https://www.clien.net/service/board/park/19313048",
+   "title": "용기있는 전국 교수연구자 453명, '조희대 파면 촉구'",
+   "url": "https://www.clien.net/service/board/park/19313305",
    "murl": null,
-   "comments": 6,
+   "comments": 12,
    "cat": "모공",
    "rank": 6,
-   "first_seen": 1797942322
-  },
-  {
-   "title": "많은 분들이 클리앙 포기한 거 같네요",
-   "url": "https://www.clien.net/service/board/park/19313203",
-   "murl": null,
-   "comments": 32,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1797968804
+   "first_seen": 1797984768
   },
   {
    "title": "조희대가 탄핵당한 6가지 사유와 삼권분립",
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1797954242
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1797954242
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1797947008
   },
   {
@@ -102,25 +93,52 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1797961267
+  },
+  {
+   "title": "지령이 떨어진 겁니까? 다중 아이디 입니까?",
+   "url": "https://www.clien.net/service/board/park/19313297",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1797984768
   },
   {
    "title": "진중권 “민주당, 너희들이 전두환이고 박정희”",
    "url": "https://www.clien.net/service/board/park/19313248",
    "murl": null,
-   "comments": 14,
+   "comments": 15,
    "cat": "모공",
    "rank": 12,
+   "first_seen": 1797982336
+  },
+  {
+   "title": "규탄 결의안 가결한 이화여대 품격있네요",
+   "url": "https://www.clien.net/service/board/park/19313278",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1797982336
+  },
+  {
+   "title": "(속보) 이화여자대학교 탄핵 규탄 찬성 1,312표(85.2%)",
+   "url": "https://www.clien.net/service/board/park/19313240",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 14,
    "first_seen": 1797982336
   },
   {
    "title": "4050이 민주화 타령 하는게 웃긴거죠",
    "url": "https://www.clien.net/service/board/park/19313220",
    "murl": null,
-   "comments": 32,
+   "comments": 33,
    "cat": "모공",
-   "rank": 13,
+   "rank": 15,
    "first_seen": 1797974317
   },
   {
@@ -129,32 +147,14 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 14,
-   "first_seen": 1797957905
-  },
-  {
-   "title": "극우보다 대진연이 문제인거 같아요.",
-   "url": "https://www.clien.net/service/board/park/19313051",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1797950826
-  },
-  {
-   "title": "(속보) 이화여자대학교 탄핵 규탄 찬성 1,312표(85.2%)",
-   "url": "https://www.clien.net/service/board/park/19313240",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
    "rank": 16,
-   "first_seen": 1797982336
+   "first_seen": 1797957905
   },
   {
    "title": "간만에 클리앙 와서 보는데 심각하네요 ㅋㅋ",
    "url": "https://www.clien.net/service/board/park/19313239",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
    "cat": "모공",
    "rank": 17,
    "first_seen": 1797979260
@@ -178,21 +178,12 @@
    "first_seen": 1797961267
   },
   {
-   "title": "규탄 결의안 가결한 이화여대 품격있네요",
-   "url": "https://www.clien.net/service/board/park/19313278",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1797982336
-  },
-  {
    "title": "(속보)단국대 학생총회 조희대 탄핵 규탄 결의안 가결",
    "url": "https://www.clien.net/service/board/park/19313216",
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1797965076
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1797968804
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1797954242
   },
   {
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1797950826
   },
   {
@@ -228,23 +219,32 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1797950826
   },
   {
-   "title": "청와대 출입기자발 찌라시",
-   "url": "https://www.clien.net/service/board/park/19313049",
+   "title": "파기환송이 왜 문제인지 진심 모르겠습니다",
+   "url": "https://www.clien.net/service/board/park/19313288",
    "murl": null,
-   "comments": 30,
+   "comments": 65,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1797984768
+  },
+  {
+   "title": "'탄핵철회 독재타도'",
+   "url": "https://www.clien.net/service/board/park/19313255",
+   "murl": null,
+   "comments": 9,
    "cat": "모공",
    "rank": 26,
-   "first_seen": 1797947008
+   "first_seen": 1797984768
   },
   {
    "title": "이재명은 지지율 회복이 쉽지 않겠네요",
    "url": "https://www.clien.net/service/board/park/19313221",
    "murl": null,
-   "comments": 26,
+   "comments": 27,
    "cat": "모공",
    "rank": 27,
    "first_seen": 1797979260
@@ -277,10 +277,8 @@
    "first_seen": 1797954242
   }
  ],
- "checked": "2026-12-22T23:32:17Z",
+ "checked": "2026-12-23T00:12:48Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311281": 1797723995,
-  "https://www.clien.net/service/board/park/19311219": 1797723995,
   "https://www.clien.net/service/board/park/19311295": 1797727429,
   "https://www.clien.net/service/board/park/19311300": 1797727429,
   "https://www.clien.net/service/board/park/19311289": 1797727429,
@@ -526,6 +524,10 @@
   "https://www.clien.net/service/board/park/19313248": 1797982336,
   "https://www.clien.net/service/board/park/19313240": 1797982336,
   "https://www.clien.net/service/board/park/19313278": 1797982336,
-  "https://www.clien.net/service/board/park/19313173": 1797982336
+  "https://www.clien.net/service/board/park/19313173": 1797982336,
+  "https://www.clien.net/service/board/park/19313305": 1797984768,
+  "https://www.clien.net/service/board/park/19313297": 1797984768,
+  "https://www.clien.net/service/board/park/19313288": 1797984768,
+  "https://www.clien.net/service/board/park/19313255": 1797984768
  }
 }
