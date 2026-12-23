@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-23T03:27:05Z",
+ "updated": "2026-12-23T04:31:51Z",
  "items": [
   {
    "title": "펨코및 준천지가 지배한 클리앙",
    "url": "https://www.clien.net/service/board/park/19313343",
    "murl": null,
-   "comments": 26,
+   "comments": 27,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1797989416
@@ -25,40 +25,22 @@
    "first_seen": 1797984768
   },
   {
-   "title": "제발 현실직시합시다",
-   "url": "https://www.clien.net/service/board/park/19313190",
-   "murl": null,
-   "comments": 40,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1797954242
-  },
-  {
    "title": "조희대 탄핵 반대가 무슨 '챌린지'입니까?",
    "url": "https://www.clien.net/service/board/park/19313390",
    "murl": null,
-   "comments": 55,
+   "comments": 59,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1797992884
   },
   {
-   "title": "지령이 떨어진 겁니까? 다중 아이디 입니까?",
-   "url": "https://www.clien.net/service/board/park/19313297",
+   "title": "펨코가 아니라 클리앙이었군요",
+   "url": "https://www.clien.net/service/board/park/19313514",
    "murl": null,
-   "comments": 20,
+   "comments": 13,
    "cat": "모공",
-   "rank": 5,
-   "first_seen": 1797984768
-  },
-  {
-   "title": "공소취소때는 대학생 집단행동이 없을 것 같습니까?",
-   "url": "https://www.clien.net/service/board/park/19313189",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1797954242
+   "rank": 4,
+   "first_seen": 1798000310
   },
   {
    "title": "클리앙에 감사드립니다.",
@@ -66,44 +48,35 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 7,
+   "rank": 5,
    "first_seen": 1797996424
   },
   {
-   "title": "많은 분들이 클리앙 포기한 거 같네요",
-   "url": "https://www.clien.net/service/board/park/19313203",
+   "title": "지령이 떨어진 겁니까? 다중 아이디 입니까?",
+   "url": "https://www.clien.net/service/board/park/19313297",
    "murl": null,
-   "comments": 35,
+   "comments": 20,
    "cat": "모공",
-   "rank": 8,
-   "first_seen": 1797968804
+   "rank": 6,
+   "first_seen": 1797984768
   },
   {
    "title": "거짓말도 적당히 해야지 4050이 어떻게 민주화운동 세대입니까?",
    "url": "https://www.clien.net/service/board/park/19313407",
    "murl": null,
-   "comments": 50,
+   "comments": 51,
    "cat": "모공",
-   "rank": 9,
+   "rank": 7,
    "first_seen": 1797992884
   },
   {
    "title": "진중권 “민주당, 너희들이 전두환이고 박정희”",
    "url": "https://www.clien.net/service/board/park/19313248",
    "murl": null,
-   "comments": 17,
+   "comments": 18,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1797982336
-  },
-  {
-   "title": "대진연 행동보면 대한민국에서 갈등을 누가 일으켰는지 보이네요..",
-   "url": "https://www.clien.net/service/board/park/19313211",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1797961267
   },
   {
    "title": "(속보) 이화여자대학교 탄핵 규탄 찬성 1,312표(85.2%)",
@@ -111,7 +84,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 12,
+   "rank": 9,
    "first_seen": 1797982336
   },
   {
@@ -120,7 +93,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 13,
+   "rank": 10,
    "first_seen": 1797979260
   },
   {
@@ -129,34 +102,43 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1797974317
+  },
+  {
+   "title": "절대권력이네요",
+   "url": "https://www.clien.net/service/board/park/19313513",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798000310
   },
   {
    "title": "[속보] 배우.클린트 이스트우드 별세..",
    "url": "https://www.clien.net/service/board/park/19313403",
    "murl": null,
-   "comments": 25,
+   "comments": 26,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1797992884
   },
   {
    "title": "누가봐도 사법 카르텔입니다",
    "url": "https://www.clien.net/service/board/park/19313366",
    "murl": null,
-   "comments": 27,
+   "comments": 31,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1797989416
   },
   {
    "title": "노무현재단에서 선물이 왔습니다.",
    "url": "https://www.clien.net/service/board/park/19313319",
    "murl": null,
-   "comments": 3,
+   "comments": 4,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1797989416
   },
   {
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1797982336
   },
   {
@@ -174,7 +156,7 @@
    "murl": null,
    "comments": 70,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1797984768
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1797989416
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1797984768
   },
   {
@@ -201,17 +183,17 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1797961267
   },
   {
-   "title": "저도 조희대가 잘못이 많다고 생각하긴 하는데요...",
-   "url": "https://www.clien.net/service/board/park/19313210",
+   "title": "진짜 이번 정부 나라 망치려고 작정했나요?",
+   "url": "https://www.clien.net/service/board/park/19313495",
    "murl": null,
-   "comments": 32,
+   "comments": 17,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1797961267
+   "rank": 21,
+   "first_seen": 1798000310
   },
   {
    "title": "탄핵을 남발했던 것도 이미지에 악영향을 미쳤다고 봅니다",
@@ -219,7 +201,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1797989416
   },
   {
@@ -228,17 +210,8 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1797965076
-  },
-  {
-   "title": "전정권 때 탄핵을 수십번해도 별 반발이 없었으니",
-   "url": "https://www.clien.net/service/board/park/19313199",
-   "murl": null,
-   "comments": 36,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1797968804
   },
   {
    "title": "노무현 때랑 지금이랑 같은 이유는",
@@ -246,16 +219,16 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1797996424
   },
   {
    "title": "GV60도 라디에이터 당첨이네요 ㅠㅠ",
    "url": "https://www.clien.net/service/board/cm_car/19313304",
    "murl": null,
-   "comments": 34,
+   "comments": 37,
    "cat": "굴당",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1797996424
   },
   {
@@ -264,25 +237,48 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1797996424
+  },
+  {
+   "title": "개인적으로 느낀 요즘 20대의 성향",
+   "url": "https://www.clien.net/service/board/park/19313229",
+   "murl": null,
+   "comments": 33,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798000310
   },
   {
    "title": "이재명은 지지율 회복이 쉽지 않겠네요",
    "url": "https://www.clien.net/service/board/park/19313221",
    "murl": null,
-   "comments": 28,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1797979260
+  },
+  {
+   "title": "이재명이 남녀노소 통합을 이룰거 같네요",
+   "url": "https://www.clien.net/service/board/park/19313219",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1797979260
+  },
+  {
+   "title": "'카리나에 무릎 꿇어!' '좌이유'…중앙대 학총 돌발발언에 항의전화",
+   "url": "https://www.clien.net/service/board/park/19313471",
+   "murl": null,
+   "comments": 18,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1797979260
+   "first_seen": 1798000310
   }
  ],
- "checked": "2026-12-23T03:27:05Z",
+ "checked": "2026-12-23T04:31:51Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311395": 1797739242,
-  "https://www.clien.net/service/board/park/19311388": 1797739242,
-  "https://www.clien.net/service/board/park/19311367": 1797739242,
-  "https://www.clien.net/service/board/park/19311364": 1797739242,
   "https://www.clien.net/service/board/park/19311420": 1797742686,
   "https://www.clien.net/service/board/park/19311399": 1797742686,
   "https://www.clien.net/service/board/cm_car/19311344": 1797742686,
@@ -515,6 +511,11 @@
   "https://www.clien.net/service/board/park/19313441": 1797996424,
   "https://www.clien.net/service/board/park/19313353": 1797996424,
   "https://www.clien.net/service/board/cm_car/19313304": 1797996424,
-  "https://www.clien.net/service/board/park/19313277": 1797996424
+  "https://www.clien.net/service/board/park/19313277": 1797996424,
+  "https://www.clien.net/service/board/park/19313514": 1798000310,
+  "https://www.clien.net/service/board/park/19313513": 1798000310,
+  "https://www.clien.net/service/board/park/19313495": 1798000310,
+  "https://www.clien.net/service/board/park/19313229": 1798000310,
+  "https://www.clien.net/service/board/park/19313471": 1798000310
  }
 }
