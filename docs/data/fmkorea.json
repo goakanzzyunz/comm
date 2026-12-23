@@ -2,228 +2,228 @@
  "key": "fmkorea",
  "name": "에펨코리아",
  "source": "https://www.fmkorea.com/best",
- "ok": false,
- "error": "일반 접속이 막힘. Playwright 설치 시 브라우저 방식으로 재시도 가능",
- "updated": "2026-12-23T01:09:05Z",
+ "ok": true,
+ "error": null,
+ "updated": "2026-12-23T06:09:04Z",
  "items": [
   {
-   "title": "서울대에타) 듣고있자니 현타 씨게와서 집 갈란다",
-   "url": "https://www.fmkorea.com/10682372399",
-   "murl": "https://m.fmkorea.com/10682372399",
-   "comments": 207,
+   "title": "전남대 14:20 기준 상황",
+   "url": "https://www.fmkorea.com/10683616981",
+   "murl": "https://m.fmkorea.com/10683616981",
+   "comments": 157,
    "cat": "유머",
    "rank": 1,
-   "first_seen": 1797988145
+   "first_seen": 1798006143
   },
   {
-   "title": "서울대 학생회장이 답답하다고?",
-   "url": "https://www.fmkorea.com/10681873653",
-   "murl": "https://m.fmkorea.com/10681873653",
-   "comments": 266,
+   "title": "대진연은 단순히 좌빨 단체가 아님",
+   "url": "https://www.fmkorea.com/10683454830",
+   "murl": "https://m.fmkorea.com/10683454830",
+   "comments": 278,
    "cat": "유머",
    "rank": 2,
-   "first_seen": 1797982744
+   "first_seen": 1798006143
   },
   {
-   "title": "조선일보 사설 제목 지리네ㅋㅋㅋㅋㅋ",
-   "url": "https://www.fmkorea.com/10682422369",
-   "murl": "https://m.fmkorea.com/10682422369",
-   "comments": 241,
+   "title": "\"어린애들이 뭘 안다고 저러는건지\"",
+   "url": "https://www.fmkorea.com/10682659750",
+   "murl": "https://m.fmkorea.com/10682659750",
+   "comments": 418,
    "cat": "유머",
    "rank": 3,
-   "first_seen": 1797982744
+   "first_seen": 1797982310
   },
   {
-   "title": "[지마켓] 2만원 이상 2천원 할인 장바구니 쿠폰 (/) (/)",
-   "url": "https://www.fmkorea.com/10682345961",
-   "murl": "https://m.fmkorea.com/10682345961",
-   "comments": 23,
+   "title": "[G마켓] 레이저 바이퍼 V4 PRO 무선 게이밍마우스 화이트/블랙 (169,000원) (무료)",
+   "url": "https://www.fmkorea.com/10680987062",
+   "murl": "https://m.fmkorea.com/10680987062",
+   "comments": 79,
    "cat": null,
    "rank": 4,
-   "first_seen": 1797988145
+   "first_seen": 1798006143
   },
   {
-   "title": "명지대학교 인문(서울) 학생총회 소집",
-   "url": "https://www.fmkorea.com/10681954545",
-   "murl": "https://m.fmkorea.com/10681954545",
-   "comments": 71,
+   "title": "솔직히 어제 이화여대생들이 큰 일했다고 생각합니다.",
+   "url": "https://www.fmkorea.com/10683528628",
+   "murl": "https://m.fmkorea.com/10683528628",
+   "comments": 26,
    "cat": "유머",
    "rank": 5,
-   "first_seen": 1797988145
+   "first_seen": 1798006143
   },
   {
-   "title": "에타펌) 제주대생이랑 전남대생 처지가 비슷한 이유 ㄷㄷ",
-   "url": "https://www.fmkorea.com/10682652069",
-   "murl": "https://m.fmkorea.com/10682652069",
-   "comments": 126,
+   "title": "당근 온도 71도의 품격",
+   "url": "https://www.fmkorea.com/10683605459",
+   "murl": "https://m.fmkorea.com/10683605459",
+   "comments": 11,
    "cat": "유머",
    "rank": 6,
-   "first_seen": 1797988145
+   "first_seen": 1798006143
   },
   {
-   "title": "명실상부한 대한민국 \"JOAT\"",
-   "url": "https://www.fmkorea.com/10682849692",
-   "murl": "https://m.fmkorea.com/10682849692",
-   "comments": 245,
+   "title": "먼데이키즈 故김민수가 잠시 들어왔다는 관객과의 듀엣 ㄷㄷㄷ",
+   "url": "https://www.fmkorea.com/10683511196",
+   "murl": "https://m.fmkorea.com/10683511196",
+   "comments": 53,
    "cat": "유머",
    "rank": 7,
-   "first_seen": 1797988145
+   "first_seen": 1798006143
   },
   {
-   "title": "만화 나폴레옹: 제국의 길 - 2화. 코르시카의 애국청년",
-   "url": "https://www.fmkorea.com/10681808877",
-   "murl": "https://m.fmkorea.com/10681808877",
-   "comments": 15,
-   "cat": "미스터리",
+   "title": "천상지희 천무스테파니 근황",
+   "url": "https://www.fmkorea.com/10683559512",
+   "murl": "https://m.fmkorea.com/10683559512",
+   "comments": 133,
+   "cat": "유머",
    "rank": 8,
-   "first_seen": 1797988145
+   "first_seen": 1798006143
   },
   {
-   "title": "오늘도 열심히 살고있는 대진연",
-   "url": "https://www.fmkorea.com/10682834101",
-   "murl": "https://m.fmkorea.com/10682834101",
-   "comments": 166,
+   "title": "[속보] 전남대학교 학생총회 450여명 참석중, 개의정족수 30% 달성",
+   "url": "https://www.fmkorea.com/10683662905",
+   "murl": "https://m.fmkorea.com/10683662905",
+   "comments": 144,
    "cat": "유머",
    "rank": 9,
-   "first_seen": 1797988145
+   "first_seen": 1798006143
   },
   {
-   "title": "중세 최대 도시의 몰락",
-   "url": "https://www.fmkorea.com/10681660296",
-   "murl": "https://m.fmkorea.com/10681660296",
-   "comments": 25,
-   "cat": "미스터리",
+   "title": "[속보] 서울과기대 학생총회, 대법원장 소추 규탄안 가결",
+   "url": "https://www.fmkorea.com/10683652523",
+   "murl": "https://m.fmkorea.com/10683652523",
+   "comments": 73,
+   "cat": "유머",
    "rank": 10,
-   "first_seen": 1797988145
+   "first_seen": 1798006143
   },
   {
-   "title": "한 피자 브랜드의 크리스마스의 기적.jpg",
-   "url": "https://www.fmkorea.com/10682820347",
-   "murl": "https://m.fmkorea.com/10682820347",
-   "comments": 348,
+   "title": "전남대 대진연 출현ㄷㄷㄷ",
+   "url": "https://www.fmkorea.com/10683519233",
+   "murl": "https://m.fmkorea.com/10683519233",
+   "comments": 74,
    "cat": "유머",
    "rank": 11,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "대만의 미스테리한 신호체계",
-   "url": "https://www.fmkorea.com/10680361364",
-   "murl": "https://m.fmkorea.com/10680361364",
-   "comments": 156,
-   "cat": "미스터리",
+   "title": "건국대 학생총회 실시간",
+   "url": "https://www.fmkorea.com/10683647414",
+   "murl": "https://m.fmkorea.com/10683647414",
+   "comments": 98,
+   "cat": "유머",
    "rank": 12,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "실시간 이화여대 조롱 중인 모 40대 여성 커뮤 ㄷㄷㄷ",
-   "url": "https://www.fmkorea.com/10682672119",
-   "murl": "https://m.fmkorea.com/10682672119",
-   "comments": 222,
+   "title": "학생운동 울림 진짜 큰 거 같음",
+   "url": "https://www.fmkorea.com/10683636810",
+   "murl": "https://m.fmkorea.com/10683636810",
+   "comments": 139,
    "cat": "유머",
    "rank": 13,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "아이폰 듀오쓰는 유연석 돌리는 유재석ㅋㅋㅋㅋㅋ",
-   "url": "https://www.fmkorea.com/10682850425",
-   "murl": "https://m.fmkorea.com/10682850425",
-   "comments": 345,
-   "cat": "유머",
+   "title": "[공홈] 포항스틸러스, 제14대 감독 멜빈 불 선임",
+   "url": "https://www.fmkorea.com/10681105237",
+   "murl": "https://m.fmkorea.com/10681105237",
+   "comments": 97,
+   "cat": "축구소식",
    "rank": 14,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "학생총회 대응법 퍼지는중 ㄷㄷ.jpg",
-   "url": "https://www.fmkorea.com/10682803565",
-   "murl": "https://m.fmkorea.com/10682803565",
-   "comments": 207,
+   "title": "전남대 학총에 훈수두는 88학번 선배",
+   "url": "https://www.fmkorea.com/10683667835",
+   "murl": "https://m.fmkorea.com/10683667835",
+   "comments": 244,
    "cat": "유머",
    "rank": 15,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "간호사 그만 두는게 맞을까요..?.jpg",
-   "url": "https://www.fmkorea.com/10682840226",
-   "murl": "https://m.fmkorea.com/10682840226",
-   "comments": 331,
+   "title": "영화배우 클린트 이스트우드 별세",
+   "url": "https://www.fmkorea.com/10683035271",
+   "murl": "https://m.fmkorea.com/10683035271",
+   "comments": 95,
    "cat": "유머",
    "rank": 16,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "이란의 가장 이상적인 국경을 만든 왕조",
-   "url": "https://www.fmkorea.com/10681059010",
-   "murl": "https://m.fmkorea.com/10681059010",
-   "comments": 84,
-   "cat": "미스터리",
+   "title": "전남대 400명 돌파했다고 함",
+   "url": "https://www.fmkorea.com/10683638528",
+   "murl": "https://m.fmkorea.com/10683638528",
+   "comments": 190,
+   "cat": "유머",
    "rank": 17,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "[핑크 플로이드 베스트 75] 46위. 우리는 대체 무엇에 쫓기고 있는 걸까, <On the Run>",
-   "url": "https://www.fmkorea.com/10679349193",
-   "murl": "https://m.fmkorea.com/10679349193",
-   "comments": 43,
-   "cat": "힙합",
+   "title": "한국은행 지방이전 세계적인 경제 석학들의 반응",
+   "url": "https://www.fmkorea.com/10683317792",
+   "murl": "https://m.fmkorea.com/10683317792",
+   "comments": 384,
+   "cat": "유머",
    "rank": 18,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "땅울림 시작됐으면 개추",
-   "url": "https://www.fmkorea.com/10682156066",
-   "murl": "https://m.fmkorea.com/10682156066",
-   "comments": 45,
+   "title": "\"음료 잘못 나왔다\" 손님 말에 \"너는 사회악!\"…본사, 결국 사과 [포크뉴스]",
+   "url": "https://www.fmkorea.com/10683592007",
+   "murl": "https://m.fmkorea.com/10683592007",
+   "comments": 330,
    "cat": "유머",
    "rank": 19,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "전남대 \" 우린 난이도가 달러 , 부모랑 의절할 각오...\"",
-   "url": "https://www.fmkorea.com/10682227717",
-   "murl": "https://m.fmkorea.com/10682227717",
-   "comments": 413,
+   "title": "현재 전남대 유튜브 라이브 중단에 대한 전대방송 안내문",
+   "url": "https://www.fmkorea.com/10683602851",
+   "murl": "https://m.fmkorea.com/10683602851",
+   "comments": 126,
    "cat": "유머",
    "rank": 20,
-   "first_seen": 1797986344
+   "first_seen": 1798006143
   },
   {
-   "title": "[FA 리뷰] 두산은 왜 박동원과 배정대를 영입했을까?",
-   "url": "https://www.fmkorea.com/10682274496",
-   "murl": "https://m.fmkorea.com/10682274496",
-   "comments": 113,
-   "cat": "야구",
+   "title": "실시간) 국회 앞 현수막",
+   "url": "https://www.fmkorea.com/10683539503",
+   "murl": "https://m.fmkorea.com/10683539503",
+   "comments": 105,
+   "cat": "유머",
    "rank": 21,
-   "first_seen": 1797984545
+   "first_seen": 1798006143
   },
   {
-   "title": "트럼프, \"밴스는 사회주의자다!\"라는 내용이 담긴 영상을 업로드",
-   "url": "https://www.fmkorea.com/10682084674",
-   "murl": "https://m.fmkorea.com/10682084674",
-   "comments": 96,
-   "cat": "미스터리",
+   "title": "전남대 14:20 기준 상황",
+   "url": "https://www.fmkorea.com/10683616981",
+   "murl": "https://m.fmkorea.com/10683616981",
+   "comments": 157,
+   "cat": "유머",
    "rank": 22,
-   "first_seen": 1797984545
+   "first_seen": 1798006143
   },
   {
-   "title": "무능력한 멍청한 캐릭터가 권력을 가진다면...mp4",
-   "url": "https://www.fmkorea.com/10682456518",
-   "murl": "https://m.fmkorea.com/10682456518",
-   "comments": 143,
+   "title": "백종원 대표님X고기깡패 데이비드리 셰프의 야심작 '빽보이 열탄불고기피자' CF 전격 공개.avi",
+   "url": "https://www.fmkorea.com/10682958322",
+   "murl": "https://m.fmkorea.com/10682958322",
+   "comments": 202,
    "cat": "유머",
    "rank": 23,
-   "first_seen": 1797984545
+   "first_seen": 1798006143
   },
   {
-   "title": "7년만의 우승!!! 라치오 수페르코파 우승!!! 승리열차 출발ㄹㄹㄹㄹ",
-   "url": "https://www.fmkorea.com/10682697776",
-   "murl": "https://m.fmkorea.com/10682697776",
-   "comments": 94,
-   "cat": "해외축구",
+   "title": "님들 이 단어 라틴어인 거 알았음?",
+   "url": "https://www.fmkorea.com/10683313255",
+   "murl": "https://m.fmkorea.com/10683313255",
+   "comments": 194,
+   "cat": "미스터리",
    "rank": 24,
-   "first_seen": 1797984545
+   "first_seen": 1798006143
   }
  ],
- "checked": "2026-12-23T05:39:04Z",
+ "checked": "2026-12-23T06:09:04Z",
  "seen": {
   "https://www.fmkorea.com/10676761246": 1797842198,
   "https://www.fmkorea.com/10677025204": 1797842198,
@@ -468,6 +468,28 @@
   "https://www.fmkorea.com/10682849692": 1797988145,
   "https://www.fmkorea.com/10681808877": 1797988145,
   "https://www.fmkorea.com/10682834101": 1797988145,
-  "https://www.fmkorea.com/10681660296": 1797988145
+  "https://www.fmkorea.com/10681660296": 1797988145,
+  "https://www.fmkorea.com/10683616981": 1798006143,
+  "https://www.fmkorea.com/10683454830": 1798006143,
+  "https://www.fmkorea.com/10680987062": 1798006143,
+  "https://www.fmkorea.com/10683528628": 1798006143,
+  "https://www.fmkorea.com/10683605459": 1798006143,
+  "https://www.fmkorea.com/10683511196": 1798006143,
+  "https://www.fmkorea.com/10683559512": 1798006143,
+  "https://www.fmkorea.com/10683662905": 1798006143,
+  "https://www.fmkorea.com/10683652523": 1798006143,
+  "https://www.fmkorea.com/10683519233": 1798006143,
+  "https://www.fmkorea.com/10683647414": 1798006143,
+  "https://www.fmkorea.com/10683636810": 1798006143,
+  "https://www.fmkorea.com/10681105237": 1798006143,
+  "https://www.fmkorea.com/10683667835": 1798006143,
+  "https://www.fmkorea.com/10683035271": 1798006143,
+  "https://www.fmkorea.com/10683638528": 1798006143,
+  "https://www.fmkorea.com/10683317792": 1798006143,
+  "https://www.fmkorea.com/10683592007": 1798006143,
+  "https://www.fmkorea.com/10683602851": 1798006143,
+  "https://www.fmkorea.com/10683539503": 1798006143,
+  "https://www.fmkorea.com/10682958322": 1798006143,
+  "https://www.fmkorea.com/10683313255": 1798006143
  }
 }
