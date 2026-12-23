@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-23T21:17:44Z",
+ "updated": "2026-12-23T21:58:45Z",
  "items": [
   {
    "title": "이제야 클리앙이 정상화 되어가는 느낌이네요.",
@@ -52,13 +52,13 @@
    "first_seen": 1798037340
   },
   {
-   "title": "운동권 시대가 이렇게 끝나네요",
-   "url": "https://www.clien.net/service/board/park/19313819",
+   "title": "이재명 아들의 진실",
+   "url": "https://www.clien.net/service/board/park/19314018",
    "murl": null,
-   "comments": 11,
+   "comments": 60,
    "cat": "모공",
    "rank": 6,
-   "first_seen": 1798028693
+   "first_seen": 1798047725
   },
   {
    "title": "민주당은 더 이상 정의가 아니라 적폐입니다",
@@ -70,13 +70,13 @@
    "first_seen": 1798037340
   },
   {
-   "title": "이재명 아들의 진실",
-   "url": "https://www.clien.net/service/board/park/19314018",
+   "title": "운동권 시대가 이렇게 끝나네요",
+   "url": "https://www.clien.net/service/board/park/19313819",
    "murl": null,
-   "comments": 57,
+   "comments": 11,
    "cat": "모공",
    "rank": 8,
-   "first_seen": 1798047725
+   "first_seen": 1798028693
   },
   {
    "title": "참 많이도 들어와 있네요...",
@@ -115,8 +115,8 @@
    "first_seen": 1798033287
   },
   {
-   "title": "2026년 올해의 사진, 역사에 남을 순간",
-   "url": "https://www.clien.net/service/board/park/19313871",
+   "title": "전남대는 1500정족수인데 2000을 채웠네요.(10시16분)",
+   "url": "https://www.clien.net/service/board/park/19313878",
    "murl": null,
    "comments": 15,
    "cat": "모공",
@@ -124,21 +124,12 @@
    "first_seen": 1798033287
   },
   {
-   "title": "재판중인 사람 후보로 만들지를 말았어야했네요",
-   "url": "https://www.clien.net/service/board/park/19313747",
-   "murl": null,
-   "comments": 36,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798025981
-  },
-  {
-   "title": "전남대는 1500정족수인데 2000을 채웠네요.(10시16분)",
-   "url": "https://www.clien.net/service/board/park/19313878",
+   "title": "2026년 올해의 사진, 역사에 남을 순간",
+   "url": "https://www.clien.net/service/board/park/19313871",
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798033287
   },
   {
@@ -147,8 +138,17 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798033287
+  },
+  {
+   "title": "재판중인 사람 후보로 만들지를 말았어야했네요",
+   "url": "https://www.clien.net/service/board/park/19313747",
+   "murl": null,
+   "comments": 36,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798025981
   },
   {
    "title": "전남대학교 자유발언 학우라네요 ㄷㄷ",
@@ -160,21 +160,12 @@
    "first_seen": 1798033287
   },
   {
-   "title": "진짜로 감옥 안가려다가 정권을 내줬네요",
-   "url": "https://www.clien.net/service/board/park/19313729",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798025981
-  },
-  {
    "title": "조희대 탄핵을 대체 왜 실드치시는 건가요?",
    "url": "https://www.clien.net/service/board/park/19314013",
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798047725
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798044278
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798047725
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798055035
   },
   {
@@ -210,8 +201,17 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798037340
+  },
+  {
+   "title": "전남대도 이대도 다 돌아섰네요.",
+   "url": "https://www.clien.net/service/board/park/19313900",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1798040695
   },
   {
    "title": "(속보) 전남대학교 정족수 100% 학생총회 개회 되었습니다!",
@@ -223,22 +223,22 @@
    "first_seen": 1798033287
   },
   {
-   "title": "전남대도 이대도 다 돌아섰네요.",
-   "url": "https://www.clien.net/service/board/park/19313900",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798040695
-  },
-  {
    "title": "조희대 탄핵 촉구 교수•연구자 연서명 700명 돌파!",
    "url": "https://www.clien.net/service/board/park/19313829",
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1798037340
+  },
+  {
+   "title": "시위과정이 놀랍도록 완벽하네요..",
+   "url": "https://www.clien.net/service/board/park/19314008",
+   "murl": null,
+   "comments": 45,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798063124
   },
   {
    "title": "전남대 규탄 찬성 1914표....",
@@ -253,10 +253,19 @@
    "title": "전남대생 '나는 오늘 부모님을 속였습니다'",
    "url": "https://www.clien.net/service/board/park/19313913",
    "murl": null,
-   "comments": 34,
+   "comments": 35,
    "cat": "모공",
    "rank": 28,
    "first_seen": 1798058220
+  },
+  {
+   "title": "민주당이 갈라놓은걸 20대들은 봉합시키고있네요",
+   "url": "https://www.clien.net/service/board/park/19313906",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798063124
   },
   {
    "title": "1987->2026",
@@ -264,20 +273,11 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798058220
-  },
-  {
-   "title": "혜경궁 김씨 사건들 아시는지..",
-   "url": "https://www.clien.net/service/board/park/19313720",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1798028693
+   "first_seen": 1798058220
   }
  ],
- "checked": "2026-12-23T21:17:44Z",
+ "checked": "2026-12-23T21:58:45Z",
  "seen": {
   "https://www.clien.net/service/board/park/19311779": 1797804140,
   "https://www.clien.net/service/board/park/19311782": 1797804140,
@@ -517,6 +517,8 @@
   "https://www.clien.net/service/board/park/19313934": 1798055035,
   "https://www.clien.net/service/board/park/19313913": 1798058220,
   "https://www.clien.net/service/board/park/19313881": 1798058220,
-  "https://www.clien.net/service/board/park/19314005": 1798060664
+  "https://www.clien.net/service/board/park/19314005": 1798060664,
+  "https://www.clien.net/service/board/park/19314008": 1798063124,
+  "https://www.clien.net/service/board/park/19313906": 1798063124
  }
 }
