@@ -3,7 +3,7 @@
  "name": "루리웹",
  "source": "https://bbs.ruliweb.com/best/all/now",
  "ok": false,
- "error": "HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /best/all/now (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f24c9f97350>",
+ "error": "HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /best/all/now (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f8319b97350>",
  "updated": "2026-12-24T01:30:08Z",
  "items": [
   {
@@ -286,23 +286,8 @@
    "first_seen": 1798075804
   }
  ],
- "checked": "2026-12-24T20:41:03Z",
+ "checked": "2026-12-24T21:32:49Z",
  "seen": {
-  "https://bbs.ruliweb.com/best/board/300143/read/77817973": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300143/read/77819248": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300143/read/77819620": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300143/read/77819651": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300143/read/77819645": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300001/read/2368884": 1797885701,
-  "https://bbs.ruliweb.com/best/board/185438/read/1399784": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300075/read/30642518": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300143/read/77819565": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300143/read/77819616": 1797885701,
-  "https://bbs.ruliweb.com/best/board/320040/read/371764": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300117/read/30704647": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300143/read/77819612": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300007/read/2361624": 1797885701,
-  "https://bbs.ruliweb.com/best/board/300117/read/30704648": 1797885701,
   "https://bbs.ruliweb.com/best/board/300143/read/77818927": 1797888990,
   "https://bbs.ruliweb.com/best/board/300143/read/77819204": 1797888990,
   "https://bbs.ruliweb.com/best/board/300143/read/77819759": 1797888990,
