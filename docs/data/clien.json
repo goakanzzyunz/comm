@@ -4,52 +4,16 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T03:30:12Z",
+ "updated": "2026-12-24T04:32:33Z",
  "items": [
-  {
-   "title": "이재명 아들의 진실",
-   "url": "https://www.clien.net/service/board/park/19314018",
-   "murl": null,
-   "comments": 63,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798047725
-  },
   {
    "title": "젊은이들을 보고 배울점 하나는 있습니다.",
    "url": "https://www.clien.net/service/board/park/19314112",
    "murl": null,
    "comments": 70,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798071149
-  },
-  {
-   "title": "조희대 탄핵을 대체 왜 실드치시는 건가요?",
-   "url": "https://www.clien.net/service/board/park/19314013",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798047725
-  },
-  {
-   "title": "이화여대 보고도 아직 이대남만 붙잡고 있는군요",
-   "url": "https://www.clien.net/service/board/park/19314002",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798044278
-  },
-  {
-   "title": "어디서 쉰내나는 ai짤들로 선동하십니까?",
-   "url": "https://www.clien.net/service/board/park/19314037",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798065641
   },
   {
    "title": "조희대탄핵규탄 학생총회 선택적 분노모음",
@@ -57,7 +21,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 6,
+   "rank": 2,
    "first_seen": 1798079365
   },
   {
@@ -66,17 +30,26 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 7,
+   "rank": 3,
    "first_seen": 1798068843
   },
   {
-   "title": "시위과정이 놀랍도록 완벽하네요..",
-   "url": "https://www.clien.net/service/board/park/19314008",
+   "title": "어디서 쉰내나는 ai짤들로 선동하십니까?",
+   "url": "https://www.clien.net/service/board/park/19314037",
    "murl": null,
-   "comments": 46,
+   "comments": 30,
    "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798063124
+   "rank": 4,
+   "first_seen": 1798065641
+  },
+  {
+   "title": "전남대 학생총회에서 전남대 총학생회장이 보여준 모습이 정치인들의 기본 덕목이 되기",
+   "url": "https://www.clien.net/service/board/park/19314261",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798083012
   },
   {
    "title": "이재명은 다 반대로 되네요",
@@ -84,26 +57,35 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 9,
+   "rank": 6,
    "first_seen": 1798075813
+  },
+  {
+   "title": "대법관 탄핵이 지지 못 받는건 의도가 비열해서 그렇습니다",
+   "url": "https://www.clien.net/service/board/park/19314295",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798086752
+  },
+  {
+   "title": "대학생들의 삼권분립 주장에 대해 동의합니다.",
+   "url": "https://www.clien.net/service/board/park/19314203",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798079365
   },
   {
    "title": "아이들이 왜 반 민주당이 되겠습니까",
    "url": "https://www.clien.net/service/board/park/19314035",
    "murl": null,
-   "comments": 45,
+   "comments": 46,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798071149
-  },
-  {
-   "title": "전남대 규탄 찬성 1914표....",
-   "url": "https://www.clien.net/service/board/park/19314005",
-   "murl": null,
-   "comments": 39,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798060664
   },
   {
    "title": "대법, 김건희 이어 윤석열도 '명태균 무상 여론조사' 무죄 확정",
@@ -111,7 +93,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798083012
   },
   {
@@ -120,25 +102,16 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798079365
-  },
-  {
-   "title": "대학생들의 삼권분립 주장에 대해 동의합니다.",
-   "url": "https://www.clien.net/service/board/park/19314203",
-   "murl": null,
-   "comments": 41,
-   "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1798079365
   },
   {
    "title": "조희대 탄핵 반대하는 대학생들이 원하는 세상",
    "url": "https://www.clien.net/service/board/park/19314125",
    "murl": null,
-   "comments": 21,
+   "comments": 22,
    "cat": "모공",
-   "rank": 15,
+   "rank": 12,
    "first_seen": 1798075813
   },
   {
@@ -147,17 +120,8 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 16,
+   "rank": 13,
    "first_seen": 1798075813
-  },
-  {
-   "title": "전남대 학생총회에서 전남대 총학생회장이 보여준 모습이 정치인들의 기본 덕목이 되기",
-   "url": "https://www.clien.net/service/board/park/19314261",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798083012
   },
   {
    "title": "클리앙 극우 의견보니 예전에 뭐만하면 빨갱이로 몰던 놈들이 생각나네요",
@@ -165,26 +129,35 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 18,
+   "rank": 14,
    "first_seen": 1798075813
+  },
+  {
+   "title": "대학가 시국선언이 졸렬합니다.",
+   "url": "https://www.clien.net/service/board/park/19314307",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798086752
   },
   {
    "title": "김어준은 진짜 대학생의 목소리를 들을 줄 아네요.",
    "url": "https://www.clien.net/service/board/park/19314155",
    "murl": null,
-   "comments": 64,
+   "comments": 69,
    "cat": "모공",
-   "rank": 19,
+   "rank": 16,
    "first_seen": 1798075813
   },
   {
-   "title": "문재인때 20대를 보낸 사람으로서 2030이",
-   "url": "https://www.clien.net/service/board/park/19314025",
+   "title": "김어준은 민주당이 잘되는 걸 용납 못하네요",
+   "url": "https://www.clien.net/service/board/park/19314175",
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798079365
+   "rank": 17,
+   "first_seen": 1798083012
   },
   {
    "title": "클리앙은 테라포밍 당한게 아닙니다.",
@@ -192,7 +165,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1798075813
   },
   {
@@ -201,7 +174,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1798079365
   },
   {
@@ -210,35 +183,35 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1798075813
   },
   {
-   "title": "20대 남자들만 죽어라 두들겨팬 댓가가 돌아오는거죠 뭐",
-   "url": "https://www.clien.net/service/board/park/19314007",
+   "title": "대학생들, 아니 거기 모인 뜻을 같이하는 10%도 안되는 집단에게 물음",
+   "url": "https://www.clien.net/service/board/park/19314325",
    "murl": null,
-   "comments": 22,
+   "comments": 38,
    "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798079365
+   "rank": 21,
+   "first_seen": 1798086752
   },
   {
-   "title": "제주 총학사태 찾아봤는데 놀랍네요",
-   "url": "https://www.clien.net/service/board/park/19314004",
+   "title": "MB는 흐뭇하겠어요...",
+   "url": "https://www.clien.net/service/board/park/19314318",
    "murl": null,
-   "comments": 21,
+   "comments": 15,
    "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798079365
+   "rank": 22,
+   "first_seen": 1798086752
   },
   {
-   "title": "김어준은 민주당이 잘되는 걸 용납 못하네요",
-   "url": "https://www.clien.net/service/board/park/19314175",
+   "title": "주식 꺾인게 엄청 큽니다",
+   "url": "https://www.clien.net/service/board/park/19314291",
    "murl": null,
-   "comments": 28,
+   "comments": 29,
    "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798083012
+   "rank": 23,
+   "first_seen": 1798086752
   },
   {
    "title": "(영상) 조희대 탄핵 반대 대학생 집회 뒤풀이에 나타난 국힘 주진우 ㅋㅋㅋㅋㅋㅋㅋ",
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798079365
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798079365
   },
   {
@@ -264,7 +237,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1798079365
   },
   {
@@ -273,16 +246,39 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 30,
+   "rank": 27,
    "first_seen": 1798083012
+  },
+  {
+   "title": "선택적 분노 모음집",
+   "url": "https://www.clien.net/service/board/park/19314253",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798086752
+  },
+  {
+   "title": "대통령도 탄핵해서 헌제 결정한게 몇건인데?",
+   "url": "https://www.clien.net/service/board/park/19314085",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798086752
+  },
+  {
+   "title": "마냥 학생들 우쭈쭈하는 띨띨한 논객들",
+   "url": "https://www.clien.net/service/board/park/19314069",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798086752
   }
  ],
- "checked": "2026-12-24T03:30:12Z",
+ "checked": "2026-12-24T04:32:33Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19311941": 1797824229,
-  "https://www.clien.net/service/board/park/19311934": 1797824229,
-  "https://www.clien.net/service/board/park/19311854": 1797824229,
-  "https://www.clien.net/service/board/park/19311852": 1797824229,
   "https://www.clien.net/service/board/park/19311985": 1797828115,
   "https://www.clien.net/service/board/park/19312004": 1797828115,
   "https://www.clien.net/service/board/park/19311980": 1797828115,
@@ -522,6 +518,14 @@
   "https://www.clien.net/service/board/park/19314258": 1798083012,
   "https://www.clien.net/service/board/park/19314261": 1798083012,
   "https://www.clien.net/service/board/park/19314175": 1798083012,
-  "https://www.clien.net/service/board/park/19314059": 1798083012
+  "https://www.clien.net/service/board/park/19314059": 1798083012,
+  "https://www.clien.net/service/board/park/19314295": 1798086752,
+  "https://www.clien.net/service/board/park/19314307": 1798086752,
+  "https://www.clien.net/service/board/park/19314325": 1798086752,
+  "https://www.clien.net/service/board/park/19314318": 1798086752,
+  "https://www.clien.net/service/board/park/19314291": 1798086752,
+  "https://www.clien.net/service/board/park/19314253": 1798086752,
+  "https://www.clien.net/service/board/park/19314085": 1798086752,
+  "https://www.clien.net/service/board/park/19314069": 1798086752
  }
 }
