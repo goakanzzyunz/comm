@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T10:50:32Z",
+ "updated": "2026-12-24T11:43:38Z",
  "items": [
   {
    "title": "김어준씨가 대학생 시위 정확히 파악했네요",
@@ -16,13 +16,13 @@
    "first_seen": 1798093728
   },
   {
-   "title": "젊은이들을 보고 배울점 하나는 있습니다.",
-   "url": "https://www.clien.net/service/board/park/19314112",
+   "title": "이선생님의 적은 이재명 입니다",
+   "url": "https://www.clien.net/service/board/park/19314499",
    "murl": null,
-   "comments": 70,
+   "comments": 15,
    "cat": "모공",
    "rank": 2,
-   "first_seen": 1798071149
+   "first_seen": 1798105764
   },
   {
    "title": "대학교 시국선언이 열받으면 똑같이 하시면 됩니다",
@@ -37,7 +37,7 @@
    "title": "대법관 탄핵이 지지 못 받는건 의도가 비열해서 그렇습니다",
    "url": "https://www.clien.net/service/board/park/19314295",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1798086752
@@ -52,21 +52,12 @@
    "first_seen": 1798083012
   },
   {
-   "title": "이선생님의 적은 이재명 입니다",
-   "url": "https://www.clien.net/service/board/park/19314499",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798105764
-  },
-  {
    "title": "결국 다 공소취소 때문입니다",
    "url": "https://www.clien.net/service/board/park/19314388",
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798093728
   },
   {
@@ -75,16 +66,16 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798075813
   },
   {
    "title": "2030이 민주당에서 완전히 이탈하는데 김어준이 크게 일조했다 생각해요.",
    "url": "https://www.clien.net/service/board/park/19314466",
    "murl": null,
-   "comments": 45,
+   "comments": 47,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798102418
   },
   {
@@ -93,17 +84,17 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798079365
   },
   {
-   "title": "대학가 시국선언이 졸렬합니다.",
-   "url": "https://www.clien.net/service/board/park/19314307",
+   "title": "광우병이 선동이었다고요?",
+   "url": "https://www.clien.net/service/board/park/19314527",
    "murl": null,
-   "comments": 17,
+   "comments": 110,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798086752
+   "rank": 10,
+   "first_seen": 1798109432
   },
   {
    "title": "이선생님 재밌는 분이시네요",
@@ -111,14 +102,23 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798102418
+  },
+  {
+   "title": "대학가 시국선언이 졸렬합니다.",
+   "url": "https://www.clien.net/service/board/park/19314307",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798086752
   },
   {
    "title": "와 대법원, 윤석열 명씨 여론조사 대납의혹 무죄 ㅎㅎㅎㅎㅎㅎㅎ.txt",
    "url": "https://www.clien.net/service/board/park/19314449",
    "murl": null,
-   "comments": 14,
+   "comments": 15,
    "cat": "모공",
    "rank": 13,
    "first_seen": 1798098523
@@ -181,7 +181,7 @@
    "title": "야당후보 날리고 내란종사자 대통령 만들려던 대법원장",
    "url": "https://www.clien.net/service/board/park/19314233",
    "murl": null,
-   "comments": 34,
+   "comments": 37,
    "cat": "모공",
    "rank": 20,
    "first_seen": 1798079365
@@ -196,21 +196,12 @@
    "first_seen": 1798075813
   },
   {
-   "title": "광우병이 선동이었다고요?",
-   "url": "https://www.clien.net/service/board/park/19314527",
-   "murl": null,
-   "comments": 108,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798109432
-  },
-  {
    "title": "상식적인 국민이라면 마땅히 현재 사법부의 만행에 분노해야 합니다.",
    "url": "https://www.clien.net/service/board/park/19314422",
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798098523
   },
   {
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 48,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798086752
   },
   {
@@ -228,8 +219,17 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1798075813
+  },
+  {
+   "title": "부산 기장군수가 신앙촌 체납액 113억원 받아냈네요",
+   "url": "https://www.clien.net/service/board/park/19314579",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798112617
   },
   {
    "title": "핵심은 공소취소입니다",
@@ -241,12 +241,21 @@
    "first_seen": 1798105764
   },
   {
+   "title": "탄핵소추반대하는 학생들 수준이 잘 드러나는 인터뷰..",
+   "url": "https://www.clien.net/service/board/park/19314441",
+   "murl": null,
+   "comments": 40,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798102418
+  },
+  {
    "title": "“대학생들은 모르겠지? ”국힘 어제 청년 고용법 반대....",
    "url": "https://www.clien.net/service/board/park/19314385",
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1798093728
   },
   {
@@ -255,28 +264,12 @@
    "murl": null,
    "comments": 71,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798075813
-  },
-  {
-   "title": "탄핵소추반대하는 학생들 수준이 잘 드러나는 인터뷰..",
-   "url": "https://www.clien.net/service/board/park/19314441",
-   "murl": null,
-   "comments": 40,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1798102418
+   "first_seen": 1798075813
   }
  ],
- "checked": "2026-12-24T10:50:32Z",
+ "checked": "2026-12-24T11:43:38Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19312203": 1797852486,
-  "https://www.clien.net/service/board/park/19312190": 1797852486,
-  "https://www.clien.net/service/board/park/19312206": 1797852486,
-  "https://www.clien.net/service/board/park/19312205": 1797852486,
-  "https://www.clien.net/service/board/park/19312211": 1797852486,
-  "https://www.clien.net/service/board/park/19312195": 1797852486,
-  "https://www.clien.net/service/board/park/19312196": 1797852486,
   "https://www.clien.net/service/board/park/19312225": 1797855914,
   "https://www.clien.net/service/board/park/19312178": 1797855914,
   "https://www.clien.net/service/board/park/19312182": 1797860584,
@@ -510,6 +503,7 @@
   "https://www.clien.net/service/board/park/19314441": 1798102418,
   "https://www.clien.net/service/board/park/19314499": 1798105764,
   "https://www.clien.net/service/board/park/19314490": 1798105764,
-  "https://www.clien.net/service/board/park/19314527": 1798109432
+  "https://www.clien.net/service/board/park/19314527": 1798109432,
+  "https://www.clien.net/service/board/park/19314579": 1798112617
  }
 }
