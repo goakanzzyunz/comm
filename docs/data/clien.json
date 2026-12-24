@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T05:30:03Z",
+ "updated": "2026-12-24T06:28:49Z",
  "items": [
   {
    "title": "젊은이들을 보고 배울점 하나는 있습니다.",
@@ -16,21 +16,12 @@
    "first_seen": 1798071149
   },
   {
-   "title": "전남대 학생총회에서 전남대 총학생회장이 보여준 모습이 정치인들의 기본 덕목이 되기",
-   "url": "https://www.clien.net/service/board/park/19314261",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798083012
-  },
-  {
    "title": "대학교 시국선언이 열받으면 똑같이 하시면 됩니다",
    "url": "https://www.clien.net/service/board/park/19314333",
    "murl": null,
-   "comments": 38,
+   "comments": 43,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798090202
   },
   {
@@ -39,8 +30,17 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798086752
+  },
+  {
+   "title": "전남대 학생총회에서 전남대 총학생회장이 보여준 모습이 정치인들의 기본 덕목이 되기",
+   "url": "https://www.clien.net/service/board/park/19314261",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1798083012
   },
   {
    "title": "조희대탄핵규탄 학생총회 선택적 분노모음",
@@ -52,30 +52,21 @@
    "first_seen": 1798079365
   },
   {
-   "title": "표현의자유는 왜 민주당지지자 및 좌파에게만 허용되나요?",
-   "url": "https://www.clien.net/service/board/park/19314066",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798068843
-  },
-  {
-   "title": "어디서 쉰내나는 ai짤들로 선동하십니까?",
-   "url": "https://www.clien.net/service/board/park/19314037",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798065641
-  },
-  {
    "title": "MB는 흐뭇하겠어요...",
    "url": "https://www.clien.net/service/board/park/19314318",
    "murl": null,
-   "comments": 17,
+   "comments": 18,
    "cat": "모공",
-   "rank": 8,
+   "rank": 6,
+   "first_seen": 1798086752
+  },
+  {
+   "title": "대학가 시국선언이 졸렬합니다.",
+   "url": "https://www.clien.net/service/board/park/19314307",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 7,
    "first_seen": 1798086752
   },
   {
@@ -84,17 +75,35 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798075813
   },
   {
-   "title": "대학가 시국선언이 졸렬합니다.",
-   "url": "https://www.clien.net/service/board/park/19314307",
+   "title": "표현의자유는 왜 민주당지지자 및 좌파에게만 허용되나요?",
+   "url": "https://www.clien.net/service/board/park/19314066",
    "murl": null,
-   "comments": 10,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798068843
+  },
+  {
+   "title": "결국 다 공소취소 때문입니다",
+   "url": "https://www.clien.net/service/board/park/19314388",
+   "murl": null,
+   "comments": 15,
    "cat": "모공",
    "rank": 10,
-   "first_seen": 1798086752
+   "first_seen": 1798093728
+  },
+  {
+   "title": "김어준씨가 대학생 시위 정확히 파악했네요",
+   "url": "https://www.clien.net/service/board/park/19314420",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798093728
   },
   {
    "title": "대학생들의 삼권분립 주장에 대해 동의합니다.",
@@ -102,8 +111,26 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1798079365
+  },
+  {
+   "title": "언제나 감사한 클리앙",
+   "url": "https://www.clien.net/service/board/park/19314340",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1798090202
+  },
+  {
+   "title": "주식 꺾인게 엄청 큽니다",
+   "url": "https://www.clien.net/service/board/park/19314291",
+   "murl": null,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798086752
   },
   {
    "title": "대법, 김건희 이어 윤석열도 '명태균 무상 여론조사' 무죄 확정",
@@ -111,16 +138,16 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 12,
+   "rank": 15,
    "first_seen": 1798083012
   },
   {
    "title": "야당후보 날리고 내란종사자 대통령 만들려던 대법원장",
    "url": "https://www.clien.net/service/board/park/19314233",
    "murl": null,
-   "comments": 30,
+   "comments": 31,
    "cat": "모공",
-   "rank": 13,
+   "rank": 16,
    "first_seen": 1798079365
   },
   {
@@ -129,7 +156,7 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 14,
+   "rank": 17,
    "first_seen": 1798075813
   },
   {
@@ -138,17 +165,17 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 15,
+   "rank": 18,
    "first_seen": 1798075813
   },
   {
-   "title": "언제나 감사한 클리앙",
-   "url": "https://www.clien.net/service/board/park/19314340",
+   "title": "대학생들, 아니 거기 모인 뜻을 같이하는 10%도 안되는 집단에게 물음",
+   "url": "https://www.clien.net/service/board/park/19314325",
    "murl": null,
-   "comments": 3,
+   "comments": 47,
    "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798090202
+   "rank": 19,
+   "first_seen": 1798086752
   },
   {
    "title": "클리앙 극우 의견보니 예전에 뭐만하면 빨갱이로 몰던 놈들이 생각나네요",
@@ -156,26 +183,8 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 17,
+   "rank": 20,
    "first_seen": 1798075813
-  },
-  {
-   "title": "대학생들, 아니 거기 모인 뜻을 같이하는 10%도 안되는 집단에게 물음",
-   "url": "https://www.clien.net/service/board/park/19314325",
-   "murl": null,
-   "comments": 45,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798086752
-  },
-  {
-   "title": "주식 꺾인게 엄청 큽니다",
-   "url": "https://www.clien.net/service/board/park/19314291",
-   "murl": null,
-   "comments": 29,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798086752
   },
   {
    "title": "김어준은 진짜 대학생의 목소리를 들을 줄 아네요.",
@@ -183,25 +192,34 @@
    "murl": null,
    "comments": 71,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798075813
   },
   {
-   "title": "판사가 잘못하면 탄핵을 하는거지 뭐가 문제인가?",
-   "url": "https://www.clien.net/service/board/park/19314357",
+   "title": "“대학생들은 모르겠지? ”국힘 어제 청년 고용법 반대....",
+   "url": "https://www.clien.net/service/board/park/19314385",
    "murl": null,
-   "comments": 39,
+   "comments": 20,
    "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798090202
+   "rank": 22,
+   "first_seen": 1798093728
+  },
+  {
+   "title": "오늘 클리앙의 최고 문장",
+   "url": "https://www.clien.net/service/board/park/19314382",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1798093728
   },
   {
    "title": "청와대도 조희대 탄핵 모른다는데",
    "url": "https://www.clien.net/service/board/park/19314315",
    "murl": null,
-   "comments": 17,
+   "comments": 18,
    "cat": "모공",
-   "rank": 22,
+   "rank": 24,
    "first_seen": 1798090202
   },
   {
@@ -210,7 +228,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 23,
+   "rank": 25,
    "first_seen": 1798083012
   },
   {
@@ -219,7 +237,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1798075813
   },
   {
@@ -228,7 +246,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 25,
+   "rank": 27,
    "first_seen": 1798079365
   },
   {
@@ -237,45 +255,21 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1798075813
   },
   {
-   "title": "(영상) 조희대 탄핵 반대 대학생 집회 뒤풀이에 나타난 국힘 주진우 ㅋㅋㅋㅋㅋㅋㅋ",
-   "url": "https://www.clien.net/service/board/park/19314129",
+   "title": "최태성 강사, 전남대 학생총회 지켜본 뒤…'청춘의 마음이 늘 하늘의 마음'",
+   "url": "https://www.clien.net/service/board/park/19314362",
    "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798079365
-  },
-  {
-   "title": "제주대 회장은 뭘까요?",
-   "url": "https://www.clien.net/service/board/park/19314105",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798079365
-  },
-  {
-   "title": "선택적 분노?",
-   "url": "https://www.clien.net/service/board/park/19314059",
-   "murl": null,
-   "comments": 6,
+   "comments": 19,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1798083012
+   "first_seen": 1798093728
   }
  ],
- "checked": "2026-12-24T05:30:03Z",
+ "checked": "2026-12-24T06:28:49Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19312020": 1797832553,
-  "https://www.clien.net/service/board/park/19312018": 1797832553,
-  "https://www.clien.net/service/board/park/19312026": 1797832553,
-  "https://www.clien.net/service/board/park/19312027": 1797832553,
-  "https://www.clien.net/service/board/park/19311966": 1797832553,
-  "https://www.clien.net/service/board/cm_car/19311952": 1797832553,
   "https://www.clien.net/service/board/park/19312064": 1797837513,
   "https://www.clien.net/service/board/park/19312047": 1797837513,
   "https://www.clien.net/service/board/park/19312086": 1797837513,
@@ -515,6 +509,11 @@
   "https://www.clien.net/service/board/park/19314333": 1798090202,
   "https://www.clien.net/service/board/park/19314340": 1798090202,
   "https://www.clien.net/service/board/park/19314357": 1798090202,
-  "https://www.clien.net/service/board/park/19314315": 1798090202
+  "https://www.clien.net/service/board/park/19314315": 1798090202,
+  "https://www.clien.net/service/board/park/19314388": 1798093728,
+  "https://www.clien.net/service/board/park/19314420": 1798093728,
+  "https://www.clien.net/service/board/park/19314385": 1798093728,
+  "https://www.clien.net/service/board/park/19314382": 1798093728,
+  "https://www.clien.net/service/board/park/19314362": 1798093728
  }
 }
