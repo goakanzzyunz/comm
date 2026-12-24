@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T19:14:20Z",
+ "updated": "2026-12-24T19:58:48Z",
  "items": [
   {
    "title": "대학집회, 역대급 흑역사가 될거라고봅니다",
@@ -52,30 +52,12 @@
    "first_seen": 1798109432
   },
   {
-   "title": "2030이 민주당에서 완전히 이탈하는데 김어준이 크게 일조했다 생각해요.",
-   "url": "https://www.clien.net/service/board/park/19314466",
-   "murl": null,
-   "comments": 65,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798102418
-  },
-  {
-   "title": "이선생님 재밌는 분이시네요",
-   "url": "https://www.clien.net/service/board/park/19314471",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798102418
-  },
-  {
    "title": "광우병 누가 선동하는건지 알아보는 만화",
    "url": "https://www.clien.net/service/board/park/19314648",
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 8,
+   "rank": 6,
    "first_seen": 1798123661
   },
   {
@@ -84,7 +66,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 9,
+   "rank": 7,
    "first_seen": 1798120574
   },
   {
@@ -93,7 +75,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1798116665
   },
   {
@@ -102,7 +84,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1798112617
   },
   {
@@ -111,7 +93,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798130662
   },
   {
@@ -120,7 +102,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1798105764
   },
   {
@@ -129,7 +111,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1798130662
   },
   {
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1798133914
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1798120574
   },
   {
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1798136304
   },
   {
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 43,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798139659
   },
   {
@@ -174,7 +156,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1798133914
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1798133914
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1798120574
   },
   {
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1798116665
   },
   {
@@ -210,7 +192,7 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1798123661
   },
   {
@@ -219,17 +201,8 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1798123661
-  },
-  {
-   "title": "법관 탄핵에 대한 고대 명예 교수님 말씀",
-   "url": "https://www.clien.net/service/board/park/19314456",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798116665
   },
   {
    "title": "한국사 황현필 : 삼권분립이 훼손되었다는 거짓말은 해서는 안된다",
@@ -237,7 +210,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798133914
   },
   {
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798133914
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798136304
   },
   {
@@ -264,7 +237,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1798139659
   },
   {
@@ -273,15 +246,39 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 30,
+   "rank": 27,
    "first_seen": 1798139659
+  },
+  {
+   "title": "조희대 탄핵이 사법 억압이라고요?",
+   "url": "https://www.clien.net/service/board/park/19314694",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798142327
+  },
+  {
+   "title": "민주당) 조희대 관련 팩트체크",
+   "url": "https://www.clien.net/service/board/park/19314657",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798142327
+  },
+  {
+   "title": "개기지 말라던 헬마 근황입니다",
+   "url": "https://www.clien.net/service/board/park/19314655",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798142327
   }
  ],
- "checked": "2026-12-24T19:14:20Z",
+ "checked": "2026-12-24T19:58:48Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19312457": 1797880473,
-  "https://www.clien.net/service/board/park/19312442": 1797880473,
-  "https://www.clien.net/service/board/park/19312355": 1797880473,
   "https://www.clien.net/service/board/park/19312471": 1797888996,
   "https://www.clien.net/service/board/park/19312423": 1797888996,
   "https://www.clien.net/service/board/park/19312465": 1797888996,
@@ -518,6 +515,9 @@
   "https://www.clien.net/service/board/park/19314529": 1798136304,
   "https://www.clien.net/service/board/park/19314698": 1798139659,
   "https://www.clien.net/service/board/park/19314516": 1798139659,
-  "https://www.clien.net/service/board/park/19314506": 1798139659
+  "https://www.clien.net/service/board/park/19314506": 1798139659,
+  "https://www.clien.net/service/board/park/19314694": 1798142327,
+  "https://www.clien.net/service/board/park/19314657": 1798142327,
+  "https://www.clien.net/service/board/park/19314655": 1798142327
  }
 }

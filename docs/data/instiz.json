@@ -4,13 +4,13 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T19:14:25Z",
+ "updated": "2026-12-24T19:58:52Z",
  "items": [
   {
    "title": "아이유, '대학생 간식 선결제 요구' 쇄도에 SNS 댓글창 결국 폐쇄",
    "url": "https://www.instiz.net/pt/7939539",
    "murl": null,
-   "comments": 200,
+   "comments": 204,
    "cat": null,
    "rank": 1,
    "first_seen": 1798098528
@@ -19,7 +19,7 @@
    "title": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ",
    "url": "https://www.instiz.net/pt/7939495",
    "murl": null,
-   "comments": 320,
+   "comments": 324,
    "cat": null,
    "rank": 2,
    "first_seen": 1798086757
@@ -28,7 +28,7 @@
    "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지",
    "url": "https://www.instiz.net/pt/7939562",
    "murl": null,
-   "comments": 178,
+   "comments": 180,
    "cat": null,
    "rank": 3,
    "first_seen": 1798105769
@@ -37,7 +37,7 @@
    "title": "[속보] 김어준 \"청년이 말한다고 귀 기울일 필요 없어…무슨 짓을 하는거야 대체\"",
    "url": "https://www.instiz.net/pt/7939543",
    "murl": null,
-   "comments": 97,
+   "comments": 98,
    "cat": null,
    "rank": 4,
    "first_seen": 1798102422
@@ -46,7 +46,7 @@
    "title": "김건희에 이어 윤석열도 무죄 확정",
    "url": "https://www.instiz.net/pt/7939528",
    "murl": null,
-   "comments": 145,
+   "comments": 147,
    "cat": null,
    "rank": 5,
    "first_seen": 1798098528
@@ -55,7 +55,7 @@
    "title": "와이프가 쪽지 썼는데… 우리 와이프 통제형 맞지?",
    "url": "https://www.instiz.net/pt/7939522",
    "murl": null,
-   "comments": 90,
+   "comments": 91,
    "cat": null,
    "rank": 6,
    "first_seen": 1798093732
@@ -64,27 +64,9 @@
    "title": "신혼 첫 날밤 대놓고 몸매 자랑하는 아내…jpg",
    "url": "https://www.instiz.net/pt/7939471",
    "murl": null,
-   "comments": 70,
+   "comments": 71,
    "cat": null,
    "rank": 7,
-   "first_seen": 1798083016
-  },
-  {
-   "title": "남녀갈등 끝내자는 글에 인스타 댓글 ㄹㅈ.twt",
-   "url": "https://www.instiz.net/pt/7939599",
-   "murl": null,
-   "comments": 89,
-   "cat": null,
-   "rank": 8,
-   "first_seen": 1798127072
-  },
-  {
-   "title": "[속보] 대법, \"최태원, 노소영에 재산분할로 9440억 원 지급\" 확정",
-   "url": "https://www.instiz.net/pt/7939458",
-   "murl": null,
-   "comments": 66,
-   "cat": null,
-   "rank": 9,
    "first_seen": 1798083016
   },
   {
@@ -93,8 +75,17 @@
    "murl": null,
    "comments": 88,
    "cat": null,
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1798102422
+  },
+  {
+   "title": "남녀갈등 끝내자는 글에 인스타 댓글 ㄹㅈ.twt",
+   "url": "https://www.instiz.net/pt/7939599",
+   "murl": null,
+   "comments": 89,
+   "cat": null,
+   "rank": 9,
+   "first_seen": 1798127072
   },
   {
    "title": "가비랑 가비 예비 남편",
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 60,
    "cat": null,
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798109436
   },
   {
@@ -111,38 +102,47 @@
    "murl": null,
    "comments": 66,
    "cat": null,
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798090207
   },
   {
    "title": "무x도전에 미친 남편, 도와주세요ㅠㅠ",
    "url": "https://www.instiz.net/pt/7939673",
    "murl": null,
-   "comments": 56,
+   "comments": 58,
    "cat": null,
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798133918
   },
   {
    "title": "💥현재 난리난 (n) 조선팰리스 크리스마스케이크..JPG",
    "url": "https://www.instiz.net/pt/7939634",
    "murl": null,
-   "comments": 49,
+   "comments": 51,
    "cat": null,
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798139664
   },
   {
    "title": "🚨속보) 가비 결혼 + 임신🚨",
    "url": "https://www.instiz.net/pt/7939572",
    "murl": null,
-   "comments": 43,
+   "comments": 44,
    "cat": null,
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798133918
   },
   {
-   "title": "나 펜팔친구랑 거의 10년동안 연락했었는데.jpg 12.22 13:46 l 조회 115378 l 좋아요 191",
+   "title": "갑상선암 환자들이 듣는 말",
+   "url": "https://www.instiz.net/pt/7939506",
+   "murl": null,
+   "comments": 51,
+   "cat": null,
+   "rank": 15,
+   "first_seen": 1798090207
+  },
+  {
+   "title": "나 펜팔친구랑 거의 10년동안 연락했었는데.jpg 12.22 13:46 l 조회 115379 l 좋아요 191",
    "url": "https://www.instiz.net/pt/7938789",
    "murl": null,
    "comments": 828,
@@ -151,7 +151,7 @@
    "first_seen": 1797992888
   },
   {
-   "title": "40대 싱글은 진짜 없어 보인다 12.19 23:51 l 조회 92467",
+   "title": "40대 싱글은 진짜 없어 보인다 12.19 23:51 l 조회 92468",
    "url": "https://www.instiz.net/pt/7937942",
    "murl": null,
    "comments": 244,
@@ -178,34 +178,34 @@
    "first_seen": 1798044282
   },
   {
-   "title": "난임 시술 오억번 시도하는 기혼들..진실의입 열림 12.23 17:00 l 조회 123100 l 좋아요 3",
-   "url": "https://www.instiz.net/pt/7939179",
-   "murl": null,
-   "comments": 273,
-   "cat": null,
-   "rank": 20,
-   "first_seen": 1798019312
-  },
-  {
-   "title": "아이유, '대학생 간식 선결제 요구' 쇄도에 SNS 댓글창 결국 폐쇄 12.24 15:40 l 조회 70662",
+   "title": "아이유, '대학생 간식 선결제 요구' 쇄도에 SNS 댓글창 결국 폐쇄 12.24 15:40 l 조회 72548",
    "url": "https://www.instiz.net/pt/7939539",
    "murl": null,
-   "comments": 201,
+   "comments": 205,
    "cat": null,
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798098528
   },
   {
-   "title": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ 12.24 11:51 l 조회 88756",
+   "title": "난임 시술 오억번 시도하는 기혼들..진실의입 열림 12.23 17:00 l 조회 123100 l 좋아요 3",
+   "url": "https://www.instiz.net/pt/7939179",
+   "murl": null,
+   "comments": 274,
+   "cat": null,
+   "rank": 21,
+   "first_seen": 1798019312
+  },
+  {
+   "title": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ 12.24 11:51 l 조회 90409",
    "url": "https://www.instiz.net/pt/7939495",
    "murl": null,
-   "comments": 320,
+   "comments": 325,
    "cat": null,
    "rank": 22,
    "first_seen": 1798086757
   },
   {
-   "title": "성관계 안 하는 부부는 표정만 봐도 알아.jpg 12.21 15:31 l 조회 127457 l 좋아요 14",
+   "title": "성관계 안 하는 부부는 표정만 봐도 알아.jpg 12.21 15:31 l 조회 127458 l 좋아요 14",
    "url": "https://www.instiz.net/pt/7938452",
    "murl": null,
    "comments": 273,
@@ -232,7 +232,7 @@
    "first_seen": 1797992888
   },
   {
-   "title": "내년에 1993년생~2008년생까지 돈준단다 12.24 05:56 l 조회 112722 l 좋아요 8",
+   "title": "내년에 1993년생~2008년생까지 돈준단다 12.24 05:56 l 조회 112794 l 좋아요 8",
    "url": "https://www.instiz.net/pt/7939416",
    "murl": null,
    "comments": 292,
@@ -295,16 +295,16 @@
    "first_seen": 1797880477
   },
   {
-   "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지 12.24 17:00 l 조회 63555",
+   "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지 12.24 17:00 l 조회 65905",
    "url": "https://www.instiz.net/pt/7939562",
    "murl": null,
-   "comments": 178,
+   "comments": 180,
    "cat": null,
    "rank": 33,
    "first_seen": 1798105769
   },
   {
-   "title": "전라도가 뒤집어졌다...\"아버지, 제가 부끄럽습니까!\" 전남대 학생의 울림 12.23 23:26 l 조회 93798 l 좋아요 13",
+   "title": "전라도가 뒤집어졌다...\"아버지, 제가 부끄럽습니까!\" 전남대 학생의 울림 12.23 23:26 l 조회 93801 l 좋아요 13",
    "url": "https://www.instiz.net/pt/7939323",
    "murl": null,
    "comments": 242,
@@ -322,10 +322,8 @@
    "first_seen": 1797910122
   }
  ],
- "checked": "2026-12-24T19:14:25Z",
+ "checked": "2026-12-24T19:58:52Z",
  "seen": {
-  "https://www.instiz.net/pt/7937395": 1797880477,
-  "https://www.instiz.net/pt/7937329": 1797880477,
   "https://www.instiz.net/pt/7936301": 1797883151,
   "https://www.instiz.net/pt/7938602": 1797889001,
   "https://www.instiz.net/pt/7938641": 1797891550,
