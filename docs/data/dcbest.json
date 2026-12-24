@@ -4,222 +4,375 @@
  "source": "https://gall.dcinside.com/board/lists/?id=dcbest",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T06:28:51Z",
+ "updated": "2026-12-24T07:48:46Z",
  "items": [
+  {
+   "title": "서울&부산 3일 차 : 국밥, 맨두, 동묘, 복국 등등",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494434",
+   "murl": "https://m.dcinside.com/board/dcbest/494434",
+   "comments": 6,
+   "cat": "기음",
+   "rank": 1,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "따거헴 리브사진 올라왔다 ㄷㄷ",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494432",
+   "murl": "https://m.dcinside.com/board/dcbest/494432",
+   "comments": 18,
+   "cat": "아갤",
+   "rank": 2,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "1찍들아 강남 집값 빠지는게 너네랑 뭔 상관임? ㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494430",
+   "murl": "https://m.dcinside.com/board/dcbest/494430",
+   "comments": 116,
+   "cat": "더갤",
+   "rank": 3,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "오늘 새벽 난리났었던 던파 엠배서더 레바 편집자 해고 사건",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494426",
+   "murl": "https://m.dcinside.com/board/dcbest/494426",
+   "comments": 27,
+   "cat": "메갤",
+   "rank": 4,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "속보) 김x준 : 청년이 말한다고 귀기울필요 없어..",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494425",
+   "murl": "https://m.dcinside.com/board/dcbest/494425",
+   "comments": 191,
+   "cat": "국갤",
+   "rank": 5,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "레전드) 갤럭시식 사고방식",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494423",
+   "murl": "https://m.dcinside.com/board/dcbest/494423",
+   "comments": 48,
+   "cat": "스갤",
+   "rank": 6,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "김상준 인생 안타",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494420",
+   "murl": "https://m.dcinside.com/board/dcbest/494420",
+   "comments": 28,
+   "cat": "삼갤",
+   "rank": 7,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "교양?)우주에서도 메리 크리스마스",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494418",
+   "murl": "https://m.dcinside.com/board/dcbest/494418",
+   "comments": 12,
+   "cat": "카연",
+   "rank": 8,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "홀리데이 업데이트 상세 안내",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494415",
+   "murl": "https://m.dcinside.com/board/dcbest/494415",
+   "comments": 10,
+   "cat": "테갤",
+   "rank": 9,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "어제자 또 발생 할 뻔한 제2의 동탄경찰서 성범죄 누명",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494413",
+   "murl": "https://m.dcinside.com/board/dcbest/494413",
+   "comments": 262,
+   "cat": "주갤",
+   "rank": 10,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "한은 세종이전 확정.",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494410",
+   "murl": "https://m.dcinside.com/board/dcbest/494410",
+   "comments": 317,
+   "cat": "부갤",
+   "rank": 11,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "싱글벙글 군대 간부연구실",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494408",
+   "murl": "https://m.dcinside.com/board/dcbest/494408",
+   "comments": 131,
+   "cat": "싱갤",
+   "rank": 12,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "최태성 선생님 인스타 댓글 근황 극우 전남대 ㄷㄷㄷ",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494406",
+   "murl": "https://m.dcinside.com/board/dcbest/494406",
+   "comments": 114,
+   "cat": "국갤",
+   "rank": 13,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "총학회장들 트위터에서 난리남ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494404",
+   "murl": "https://m.dcinside.com/board/dcbest/494404",
+   "comments": 208,
+   "cat": "중갤",
+   "rank": 14,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "속보) 전 합참의장 내란가담혐의 무죄 선고",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494402",
+   "murl": "https://m.dcinside.com/board/dcbest/494402",
+   "comments": 99,
+   "cat": "국갤",
+   "rank": 15,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "X에서 중국인 외모 인종차별 병림픽",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494400",
+   "murl": "https://m.dcinside.com/board/dcbest/494400",
+   "comments": 187,
+   "cat": "싱갤",
+   "rank": 16,
+   "first_seen": 1798098525
+  },
+  {
+   "title": "속보/ 김명수 前 합참의장 1심 무죄",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494399",
+   "murl": "https://m.dcinside.com/board/dcbest/494399",
+   "comments": 29,
+   "cat": "국갤",
+   "rank": 17,
+   "first_seen": 1798098525
+  },
   {
    "title": "속보) 서울 아파트값 4주 연속 하락",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494397",
    "murl": "https://m.dcinside.com/board/dcbest/494397",
-   "comments": 27,
+   "comments": 179,
    "cat": "더갤",
-   "rank": 1,
+   "rank": 18,
    "first_seen": 1798093730
   },
   {
    "title": "리센느 메이. 일산에 온 ‘일산 핫걸’",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494395",
    "murl": "https://m.dcinside.com/board/dcbest/494395",
-   "comments": 39,
+   "comments": 83,
    "cat": "리갤",
-   "rank": 2,
+   "rank": 19,
    "first_seen": 1798093730
   },
   {
    "title": "ㅈ스데이보다 차라리 이게 더 개연성있고 재밌으면 개추",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494393",
    "murl": "https://m.dcinside.com/board/dcbest/494393",
-   "comments": 29,
+   "comments": 69,
    "cat": "상갤",
-   "rank": 3,
+   "rank": 20,
    "first_seen": 1798093730
   },
   {
    "title": "이때가 고점이었다는게 호러네 ㅋㅋㅋㅋㅋㅋㅋㅋ",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494391",
    "murl": "https://m.dcinside.com/board/dcbest/494391",
-   "comments": 56,
+   "comments": 95,
    "cat": "로갤",
-   "rank": 4,
+   "rank": 21,
    "first_seen": 1798093730
   },
   {
    "title": "실시간으로 xqc피드백 반영하는 앤트로픽 직원들 ㅋㅋㅋ",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494389",
    "murl": "https://m.dcinside.com/board/dcbest/494389",
-   "comments": 29,
+   "comments": 34,
    "cat": "특갤",
-   "rank": 5,
+   "rank": 22,
    "first_seen": 1798093730
   },
   {
    "title": "구자욱 8년 308억보다 이게 더 호구같은데",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494387",
    "murl": "https://m.dcinside.com/board/dcbest/494387",
-   "comments": 46,
+   "comments": 60,
    "cat": "두갤",
-   "rank": 6,
+   "rank": 23,
    "first_seen": 1798093730
   },
   {
    "title": "[26년 정산] 인물사진만 찍느라 갤질 소홀했습니다..",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494385",
    "murl": "https://m.dcinside.com/board/dcbest/494385",
-   "comments": 12,
+   "comments": 14,
    "cat": "디갤",
-   "rank": 7,
+   "rank": 24,
    "first_seen": 1798093730
   },
   {
    "title": "싱글벙글 뿌종원 요리 십압살하는 사람",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494383",
    "murl": "https://m.dcinside.com/board/dcbest/494383",
-   "comments": 102,
+   "comments": 120,
    "cat": "싱갤",
-   "rank": 8,
+   "rank": 25,
    "first_seen": 1798093730
   },
   {
    "title": "변호사가 말하는 독두꺼비는 욕이라 볼수있나???",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494381",
    "murl": "https://m.dcinside.com/board/dcbest/494381",
-   "comments": 67,
+   "comments": 85,
    "cat": "백갤",
-   "rank": 9,
+   "rank": 26,
    "first_seen": 1798093730
   },
   {
    "title": "코나미 슬리브 규정 발표",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494377",
    "murl": "https://m.dcinside.com/board/dcbest/494377",
-   "comments": 31,
+   "comments": 34,
    "cat": "트갤",
-   "rank": 10,
+   "rank": 27,
    "first_seen": 1798093730
   },
   {
    "title": "실시간 논란중인 중국게임 표절 이슈",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494375",
    "murl": "https://m.dcinside.com/board/dcbest/494375",
-   "comments": 185,
+   "comments": 239,
    "cat": "싱갤",
-   "rank": 11,
+   "rank": 28,
    "first_seen": 1798093730
   },
   {
    "title": "일부 한국계 미국인들이 반성 좀 했으면 좋겠다는 사람ㄷㄷ",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494373",
    "murl": "https://m.dcinside.com/board/dcbest/494373",
-   "comments": 229,
+   "comments": 314,
    "cat": "해갤",
-   "rank": 12,
+   "rank": 29,
    "first_seen": 1798093730
   },
   {
    "title": "레넥 버그를 고발하는 깨어있는 시민들",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494372",
    "murl": "https://m.dcinside.com/board/dcbest/494372",
-   "comments": 57,
+   "comments": 63,
    "cat": "전갤",
-   "rank": 13,
+   "rank": 30,
    "first_seen": 1798093730
   },
   {
    "title": "좌파들이 아이폰 쓴다.",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494370",
    "murl": "https://m.dcinside.com/board/dcbest/494370",
-   "comments": 133,
+   "comments": 153,
    "cat": "스갤",
-   "rank": 14,
+   "rank": 31,
    "first_seen": 1798090204
   },
   {
    "title": "eim1 보고서 뒤쪽 읽을수록 충격적인듯ㅋㅋㅋ",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494366",
    "murl": "https://m.dcinside.com/board/dcbest/494366",
-   "comments": 102,
+   "comments": 104,
    "cat": "특갤",
-   "rank": 15,
+   "rank": 32,
    "first_seen": 1798090204
   },
   {
    "title": "세븐나이츠 일러레 사이버 불링 사망이 구라로 밝혀짐",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494363",
    "murl": "https://m.dcinside.com/board/dcbest/494363",
-   "comments": 100,
+   "comments": 111,
    "cat": "중갤",
-   "rank": 16,
+   "rank": 33,
    "first_seen": 1798090204
   },
   {
    "title": "지피티 이미지 생성 신기능 생김",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494362",
    "murl": "https://m.dcinside.com/board/dcbest/494362",
-   "comments": 23,
+   "comments": 27,
    "cat": "챗갤",
-   "rank": 17,
+   "rank": 34,
    "first_seen": 1798090204
   },
   {
    "title": "속보) GPT 내부모델은 선협 백합충...jpg",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494361",
    "murl": "https://m.dcinside.com/board/dcbest/494361",
-   "comments": 68,
+   "comments": 74,
    "cat": "A갤",
-   "rank": 18,
+   "rank": 35,
    "first_seen": 1798090204
   },
   {
    "title": "속보) 오픈AI 내부모델 EIM1 흥미로운 내부 독백들...jpg",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494359",
    "murl": "https://m.dcinside.com/board/dcbest/494359",
-   "comments": 47,
+   "comments": 52,
    "cat": "특갤",
-   "rank": 19,
+   "rank": 36,
    "first_seen": 1798090204
   },
   {
    "title": "또 시작된 그 회사 폭탄 제조 ㄷㄷ.jpg",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494356",
    "murl": "https://m.dcinside.com/board/dcbest/494356",
-   "comments": 119,
+   "comments": 142,
    "cat": "스갤",
-   "rank": 20,
+   "rank": 37,
    "first_seen": 1798090204
   },
   {
    "title": "나 싱갤 7년차 선배인데",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494354",
    "murl": "https://m.dcinside.com/board/dcbest/494354",
-   "comments": 25,
+   "comments": 27,
    "cat": "싱갤",
-   "rank": 21,
+   "rank": 38,
    "first_seen": 1798090204
   },
   {
    "title": "여경 37퍼 채용으로 민심 폭발한 블라인드 근황..jpg",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494353",
    "murl": "https://m.dcinside.com/board/dcbest/494353",
-   "comments": 403,
+   "comments": 454,
    "cat": "주갤",
-   "rank": 22,
+   "rank": 39,
    "first_seen": 1798090204
   },
   {
    "title": "싱글벙글? 우크라이나군 한국인 인터뷰...",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494351",
    "murl": "https://m.dcinside.com/board/dcbest/494351",
-   "comments": 224,
+   "comments": 238,
    "cat": "싱갤",
-   "rank": 23,
+   "rank": 40,
    "first_seen": 1798090204
   },
   {
    "title": "하현승 1군 스캠 합류.gisa",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494349",
    "murl": "https://m.dcinside.com/board/dcbest/494349",
-   "comments": 17,
+   "comments": 19,
    "cat": "키갤",
-   "rank": 24,
+   "rank": 41,
    "first_seen": 1798090204
   },
   {
@@ -228,248 +381,75 @@
    "murl": "https://m.dcinside.com/board/dcbest/494347",
    "comments": 35,
    "cat": "S갤",
-   "rank": 25,
+   "rank": 42,
    "first_seen": 1798090204
   },
   {
    "title": "계좌정보통합관리서비스에 대해 알아보아요",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494345",
    "murl": "https://m.dcinside.com/board/dcbest/494345",
-   "comments": 24,
+   "comments": 28,
    "cat": "싱갤",
-   "rank": 26,
+   "rank": 43,
    "first_seen": 1798090204
   },
   {
    "title": "루이 루이잉 해도 너무 이쁘다",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494344",
    "murl": "https://m.dcinside.com/board/dcbest/494344",
-   "comments": 41,
+   "comments": 44,
    "cat": "바갤",
-   "rank": 27,
+   "rank": 44,
    "first_seen": 1798086755
   },
   {
    "title": "속보) 야쿱햄 GPT 백합결혼식 하객으로 참석",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494340",
    "murl": "https://m.dcinside.com/board/dcbest/494340",
-   "comments": 31,
+   "comments": 34,
    "cat": "특갤",
-   "rank": 28,
+   "rank": 45,
    "first_seen": 1798086755
   },
   {
    "title": "윤카 정치자금법 혐의 상고심 재판 선고 무죄떴다!",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494338",
    "murl": "https://m.dcinside.com/board/dcbest/494338",
-   "comments": 183,
+   "comments": 200,
    "cat": "미갤",
-   "rank": 29,
+   "rank": 46,
    "first_seen": 1798086755
   },
   {
    "title": "공정위, 넥슨 116억원 과징금 일부 감액…내년 2월 1심 선고",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494336",
    "murl": "https://m.dcinside.com/board/dcbest/494336",
-   "comments": 89,
+   "comments": 97,
    "cat": "메갤",
-   "rank": 30,
+   "rank": 47,
    "first_seen": 1798086755
   },
   {
    "title": "나도 어제 열탄피자 먹어봤음",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494334",
    "murl": "https://m.dcinside.com/board/dcbest/494334",
-   "comments": 80,
+   "comments": 85,
    "cat": "백갤",
-   "rank": 31,
+   "rank": 48,
    "first_seen": 1798086755
   },
   {
    "title": "원희가 소주를 싫어하는.. 이유 ..jpg",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494332",
    "murl": "https://m.dcinside.com/board/dcbest/494332",
-   "comments": 263,
+   "comments": 295,
    "cat": "걸갤",
-   "rank": 32,
-   "first_seen": 1798086755
-  },
-  {
-   "title": "싱글벙글 집게손 회사입장문 뜬 후 더쿠반응",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494330",
-   "murl": "https://m.dcinside.com/board/dcbest/494330",
-   "comments": 158,
-   "cat": "싱갤",
-   "rank": 33,
-   "first_seen": 1798086755
-  },
-  {
-   "title": "빽보이피자 신메뉴 후기",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494328",
-   "murl": "https://m.dcinside.com/board/dcbest/494328",
-   "comments": 191,
-   "cat": "백갤",
-   "rank": 34,
-   "first_seen": 1798086755
-  },
-  {
-   "title": "조희대 수호집회 세금리그랑 비비는거 뭔지 ㅋㅋㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494326",
-   "murl": "https://m.dcinside.com/board/dcbest/494326",
-   "comments": 64,
-   "cat": "해갤",
-   "rank": 35,
-   "first_seen": 1798086755
-  },
-  {
-   "title": "정치적 중립을 지키겠다는 대학생들 (보이는 데로 업데이트)",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494324",
-   "murl": "https://m.dcinside.com/board/dcbest/494324",
-   "comments": 157,
-   "cat": "미갤",
-   "rank": 36,
-   "first_seen": 1798086755
-  },
-  {
-   "title": "이 짹녀는 보는 내가 다 안타깝던데",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494322",
-   "murl": "https://m.dcinside.com/board/dcbest/494322",
-   "comments": 61,
-   "cat": "아갤",
-   "rank": 37,
-   "first_seen": 1798086755
-  },
-  {
-   "title": "X) 티보 리셋 예고 시간 x",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494320",
-   "murl": "https://m.dcinside.com/board/dcbest/494320",
-   "comments": 13,
-   "cat": "A갤",
-   "rank": 38,
-   "first_seen": 1798086755
-  },
-  {
-   "title": "[단독] SSG 박성한 김주원 규모의 비FA 계약 유력.gisa",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494318",
-   "murl": "https://m.dcinside.com/board/dcbest/494318",
-   "comments": 26,
-   "cat": "삼갤",
-   "rank": 39,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "신촌 대학생 시국선언 푸드트럭 ㄷㄷㄷ",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494316",
-   "murl": "https://m.dcinside.com/board/dcbest/494316",
-   "comments": 150,
-   "cat": "기갤",
-   "rank": 40,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "루소 이 인터뷰가 개좆같은 이유",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494313",
-   "murl": "https://m.dcinside.com/board/dcbest/494313",
-   "comments": 39,
-   "cat": "상갤",
-   "rank": 41,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "KC가 6천석 매진으로 벌 금액 가져와봄",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494311",
-   "murl": "https://m.dcinside.com/board/dcbest/494311",
-   "comments": 35,
-   "cat": "힙갤",
-   "rank": 42,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "흑백요리사3 나오는 식품위생법 위반 백팀 식당.jpg",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494309",
-   "murl": "https://m.dcinside.com/board/dcbest/494309",
-   "comments": 133,
-   "cat": "백갤",
-   "rank": 43,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "재건축과 아줌마 특공대와 동대표 이권전쟁에 대해서 알아보자",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494307",
-   "murl": "https://m.dcinside.com/board/dcbest/494307",
-   "comments": 40,
-   "cat": "싱갤",
-   "rank": 44,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "페북) 쌍문역에서 탄핵반대 1인 시위를 이어갔습니다.",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494306",
-   "murl": "https://m.dcinside.com/board/dcbest/494306",
-   "comments": 62,
-   "cat": "안갤",
-   "rank": 45,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "일상에서의 F6 테스트롤 (35pics)",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494304",
-   "murl": "https://m.dcinside.com/board/dcbest/494304",
-   "comments": 11,
-   "cat": "필갤",
-   "rank": 46,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "윤카 여론조사 건 무죄 확정",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494302",
-   "murl": "https://m.dcinside.com/board/dcbest/494302",
-   "comments": 212,
-   "cat": "미갤",
-   "rank": 47,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "2026년 일본여행 연말정산 (사진 50장)",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494300",
-   "murl": "https://m.dcinside.com/board/dcbest/494300",
-   "comments": 30,
-   "cat": "일갤",
-   "rank": 48,
-   "first_seen": 1798083014
-  },
-  {
-   "title": "오픈소스랑 불이랑 자꾸 비유하던데",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494299",
-   "murl": "https://m.dcinside.com/board/dcbest/494299",
-   "comments": 100,
-   "cat": "특갤",
    "rank": 49,
-   "first_seen": 1798083014
+   "first_seen": 1798086755
   }
  ],
- "checked": "2026-12-24T06:28:51Z",
+ "checked": "2026-12-24T07:48:46Z",
  "seen": {
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492596": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492595": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492593": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492591": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492589": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492588": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492586": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492584": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492582": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492580": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492578": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492576": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492573": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492571": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492569": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492567": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492566": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492564": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492562": 1797837515,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=492560": 1797837515,
   "https://gall.dcinside.com/board/view/?id=dcbest&no=492613": 1797839567,
   "https://gall.dcinside.com/board/view/?id=dcbest&no=492612": 1797839567,
   "https://gall.dcinside.com/board/view/?id=dcbest&no=492610": 1797839567,
@@ -1377,6 +1357,23 @@
   "https://gall.dcinside.com/board/view/?id=dcbest&no=494377": 1798093730,
   "https://gall.dcinside.com/board/view/?id=dcbest&no=494375": 1798093730,
   "https://gall.dcinside.com/board/view/?id=dcbest&no=494373": 1798093730,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=494372": 1798093730
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494372": 1798093730,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494434": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494432": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494430": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494426": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494425": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494423": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494420": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494418": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494415": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494413": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494410": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494408": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494406": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494404": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494402": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494400": 1798098525,
+  "https://gall.dcinside.com/board/view/?id=dcbest&no=494399": 1798098525
  }
 }
