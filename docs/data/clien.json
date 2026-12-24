@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T17:38:35Z",
+ "updated": "2026-12-24T18:18:25Z",
  "items": [
   {
    "title": "대학집회, 역대급 흑역사가 될거라고봅니다",
@@ -16,21 +16,12 @@
    "first_seen": 1798116665
   },
   {
-   "title": "김어준씨가 대학생 시위 정확히 파악했네요",
-   "url": "https://www.clien.net/service/board/park/19314420",
-   "murl": null,
-   "comments": 62,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798093728
-  },
-  {
    "title": "진짜 어지간히들 긁혔나봅니다",
    "url": "https://www.clien.net/service/board/park/19314664",
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798127068
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798105764
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 140,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798109432
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 65,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798102418
   },
   {
@@ -66,8 +57,17 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798102418
+  },
+  {
+   "title": "저도 주식으로 정부 비난 많이 했지만...",
+   "url": "https://www.clien.net/service/board/park/19314712",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798133914
   },
   {
    "title": "와 대법원, 윤석열 명씨 여론조사 대납의혹 무죄 ㅎㅎㅎㅎㅎㅎㅎ.txt",
@@ -91,7 +91,7 @@
    "title": "이번 대학생 시위로 알려지고 있는것",
    "url": "https://www.clien.net/service/board/park/19314608",
    "murl": null,
-   "comments": 21,
+   "comments": 22,
    "cat": "모공",
    "rank": 10,
    "first_seen": 1798120574
@@ -100,7 +100,7 @@
    "title": "광우병은 그때는 맞았고 지금은 환경이 달라졌을 뿐",
    "url": "https://www.clien.net/service/board/park/19314571",
    "murl": null,
-   "comments": 19,
+   "comments": 20,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1798116665
@@ -124,21 +124,12 @@
    "first_seen": 1798130662
   },
   {
-   "title": "저도 주식으로 정부 비난 많이 했지만...",
-   "url": "https://www.clien.net/service/board/park/19314712",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798133914
-  },
-  {
    "title": "핵심은 공소취소입니다",
    "url": "https://www.clien.net/service/board/park/19314490",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798105764
   },
   {
@@ -147,26 +138,26 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798102418
-  },
-  {
-   "title": "상식적인 국민이라면 마땅히 현재 사법부의 만행에 분노해야 합니다.",
-   "url": "https://www.clien.net/service/board/park/19314422",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798098523
   },
   {
    "title": "한국은행의 지방이전 관련 보고서도 결국 왜곡된 거네요.",
    "url": "https://www.clien.net/service/board/park/19314600",
    "murl": null,
-   "comments": 14,
+   "comments": 15,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798120574
+  },
+  {
+   "title": "헌법 전문가에게 조희대를 묻다",
+   "url": "https://www.clien.net/service/board/park/19314711",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1798136304
   },
   {
    "title": "대딩들에게 많이들 화가나셨군요",
@@ -174,8 +165,17 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798130662
+  },
+  {
+   "title": "이번 정부는 세금에 진심이네요 ㅎㅎㅎ",
+   "url": "https://www.clien.net/service/board/park/19314686",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1798133914
   },
   {
    "title": "중∙고생도 교복행진 예고…“교실서 배운 삼권분립, 말하겠다”",
@@ -250,21 +250,12 @@
    "first_seen": 1798127068
   },
   {
-   "title": "이번 정부는 세금에 진심이네요 ㅎㅎㅎ",
-   "url": "https://www.clien.net/service/board/park/19314686",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798133914
-  },
-  {
    "title": "한국사 황현필 : 삼권분립이 훼손되었다는 거짓말은 해서는 안된다",
    "url": "https://www.clien.net/service/board/park/19314665",
    "murl": null,
-   "comments": 21,
+   "comments": 22,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798133914
   },
   {
@@ -273,14 +264,21 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1798133914
+  },
+  {
+   "title": "정영진 송곳질문에 조희대탄핵반대 대답못하는 총학생회",
+   "url": "https://www.clien.net/service/board/park/19314529",
+   "murl": null,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798136304
   }
  ],
- "checked": "2026-12-24T17:38:35Z",
+ "checked": "2026-12-24T18:18:25Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19312450": 1797877073,
-  "https://www.clien.net/service/board/park/19312415": 1797877073,
   "https://www.clien.net/service/board/park/19312457": 1797880473,
   "https://www.clien.net/service/board/park/19312442": 1797880473,
   "https://www.clien.net/service/board/park/19312355": 1797880473,
@@ -515,6 +513,8 @@
   "https://www.clien.net/service/board/park/19314594": 1798133914,
   "https://www.clien.net/service/board/park/19314686": 1798133914,
   "https://www.clien.net/service/board/park/19314665": 1798133914,
-  "https://www.clien.net/service/board/park/19314604": 1798133914
+  "https://www.clien.net/service/board/park/19314604": 1798133914,
+  "https://www.clien.net/service/board/park/19314711": 1798136304,
+  "https://www.clien.net/service/board/park/19314529": 1798136304
  }
 }
