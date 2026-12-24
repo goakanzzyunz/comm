@@ -4,15 +4,78 @@
  "source": "https://www.ppomppu.co.kr/hot.php",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T01:39:09Z",
+ "updated": "2026-12-24T02:09:10Z",
  "items": [
   {
-   "title": "트럼프가 화난 이유 한국은 끝까지 버텼다. 44",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236417",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236417",
-   "comments": 44,
+   "title": "슈퍼주니어 최시원 근황 32",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236583",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236583",
+   "comments": 32,
    "cat": "자유게시판",
    "rank": 1,
+   "first_seen": 1798078150
+  },
+  {
+   "title": "신한슈퍼SOL 밸런스게임 2",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550927",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=money&no=550927",
+   "comments": 2,
+   "cat": "재테크포럼",
+   "rank": 2,
+   "first_seen": 1798078150
+  },
+  {
+   "title": "토스 40%(8000원) 쿠폰 쓰실때 경유 사이트 공유 21",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550911",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=money&no=550911",
+   "comments": 21,
+   "cat": "재테크포럼",
+   "rank": 3,
+   "first_seen": 1798078150
+  },
+  {
+   "title": "시위주도 수뇌부 대학생들 집회후 회식 70",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236556",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236556",
+   "comments": 70,
+   "cat": "자유게시판",
+   "rank": 4,
+   "first_seen": 1798076349
+  },
+  {
+   "title": "친구가 죽은지 한달쯤 됨 29",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239550",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=problem&no=239550",
+   "comments": 29,
+   "cat": "고민포럼",
+   "rank": 5,
+   "first_seen": 1798076349
+  },
+  {
+   "title": "아이유, 도 넘은 선결제 요구에 악플까지…SNS 댓글창 폐쇄 37",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440684",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=news_broadcast&no=440684",
+   "comments": 37,
+   "cat": "방송/연예뉴스",
+   "rank": 6,
+   "first_seen": 1798078150
+  },
+  {
+   "title": "[코인딜] 국내산 대성쎌틱 탄소 전기요(5.2만), 한일 카본 전기요(46,159원)/무료 2",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=109603",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=ppomppu8&no=109603",
+   "comments": 2,
+   "cat": "알리뽐뿌",
+   "rank": 7,
+   "first_seen": 1798078150
+  },
+  {
+   "title": "트럼프가 화난 이유 한국은 끝까지 버텼다. 55",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236417",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236417",
+   "comments": 55,
+   "cat": "자유게시판",
+   "rank": 8,
    "first_seen": 1798068755
   },
   {
@@ -21,61 +84,52 @@
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=coupon&no=122287",
    "comments": 12,
    "cat": "쿠폰게시판",
-   "rank": 2,
+   "rank": 9,
    "first_seen": 1798076349
   },
   {
-   "title": "한국인과 국제결혼 원하는 베트남 여자.jpg 68",
+   "title": "한국인과 국제결혼 원하는 베트남 여자.jpg 75",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10235706",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10235706",
-   "comments": 68,
+   "comments": 75,
    "cat": "자유게시판",
-   "rank": 3,
+   "rank": 10,
    "first_seen": 1798076349
   },
   {
-   "title": "고신대 의대 합격한거도 자랑거리임? 48",
+   "title": "AD [쿠팡] 쿠첸 전기압력밥솥 10인용 12/24 골드박스 227,050원",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket&no=304905",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=pmarket&no=304905",
+   "comments": null,
+   "cat": "쇼핑뽐뿌",
+   "rank": 11,
+   "first_seen": 1798078150
+  },
+  {
+   "title": "고신대 의대 합격한거도 자랑거리임? 92",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236579",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236579",
-   "comments": 48,
+   "comments": 92,
    "cat": "자유게시판",
-   "rank": 4,
+   "rank": 12,
    "first_seen": 1798076349
   },
   {
-   "title": "성균관대 학생총회 미친 발언 69",
+   "title": "성균관대 학생총회 미친 발언 85",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236536",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236536",
-   "comments": 69,
+   "comments": 85,
    "cat": "자유게시판",
-   "rank": 5,
+   "rank": 13,
    "first_seen": 1798074548
   },
   {
-   "title": "모친상 소식을 전해 들었을 때의 조의 표현 22",
+   "title": "모친상 소식을 전해 들었을 때의 조의 표현 27",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239552",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=problem&no=239552",
-   "comments": 22,
+   "comments": 27,
    "cat": "고민포럼",
-   "rank": 6,
-   "first_seen": 1798076349
-  },
-  {
-   "title": "친구가 죽은지 한달쯤 됨 21",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239550",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=problem&no=239550",
-   "comments": 21,
-   "cat": "고민포럼",
-   "rank": 7,
-   "first_seen": 1798076349
-  },
-  {
-   "title": "시위주도 수뇌부 대학생들 집회후 회식 32",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236556",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236556",
-   "comments": 32,
-   "cat": "자유게시판",
-   "rank": 8,
+   "rank": 14,
    "first_seen": 1798076349
   },
   {
@@ -84,128 +138,74 @@
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=ppomppu8&no=109629",
    "comments": 2,
    "cat": "알리뽐뿌",
-   "rank": 9,
+   "rank": 15,
    "first_seen": 1798076349
   },
   {
-   "title": "[Windows] 0.1초 만에 열리는 7MB 초경량 무료 PDF 뷰어 2.0 (+Pro 리딤 30개) 81",
+   "title": "[Windows] 0.1초 만에 열리는 7MB 초경량 무료 PDF 뷰어 2.0 (+Pro 리딤 30개) 152",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomapp&no=11630",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=ppomapp&no=11630",
-   "comments": 81,
+   "comments": 152,
    "cat": "앱정보",
-   "rank": 10,
+   "rank": 16,
    "first_seen": 1798072748
   },
   {
-   "title": "AD [타업체보다 더 주는곳] 52만원+@추가혜택 / 와이파이 0원 / 전액현금 / 즉시지급 / 21년업력 뽐뿌1등 / 안...",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket3&no=5197383",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=pmarket3&no=5197383",
-   "comments": null,
-   "cat": "인터넷가입업체",
-   "rank": 11,
-   "first_seen": 1798076349
-  },
-  {
-   "title": "ㅇㅂ충 논란있던 야구선수 근황 27",
+   "title": "ㅇㅂ충 논란있던 야구선수 근황 35",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baseball&no=702997",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=baseball&no=702997",
-   "comments": 27,
+   "comments": 35,
    "cat": "야구포럼",
-   "rank": 12,
-   "first_seen": 1798074548
-  },
-  {
-   "title": "아이 초중고를 마친 결과 입니다. 40",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baby&no=54611",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=baby&no=54611",
-   "comments": 40,
-   "cat": "육아포럼",
-   "rank": 13,
-   "first_seen": 1798074548
-  },
-  {
-   "title": "현실이 되어버린 나홀로 집에 근황 ㄷ 26",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92905",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=movie&no=92905",
-   "comments": 26,
-   "cat": "영화/OTT",
-   "rank": 14,
-   "first_seen": 1798068755
-  },
-  {
-   "title": "남동생 생식기 만지고 알몸으로 돌아다니는 누나 43",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=800603",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=humor&no=800603",
-   "comments": 43,
-   "cat": "유머/감동",
-   "rank": 15,
-   "first_seen": 1798070951
-  },
-  {
-   "title": "테토녀 플러팅 방법 ㄷ 26",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=800632",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=humor&no=800632",
-   "comments": 26,
-   "cat": "유머/감동",
-   "rank": 16,
-   "first_seen": 1798074548
-  },
-  {
-   "title": "Kgm phev 사양표 36",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985672",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=car&no=985672",
-   "comments": 36,
-   "cat": "자동차포럼",
    "rank": 17,
    "first_seen": 1798074548
   },
   {
-   "title": "알바에게 후드청소 시켰더니 ㄷㄷ 123",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236435",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236435",
-   "comments": 123,
-   "cat": "자유게시판",
+   "title": "아이 초중고를 마친 결과 입니다. 46",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baby&no=54611",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=baby&no=54611",
+   "comments": 46,
+   "cat": "육아포럼",
    "rank": 18,
-   "first_seen": 1798068755
-  },
-  {
-   "title": "렉스턴 계약하려다 멈칫하네요 45",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985681",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=car&no=985681",
-   "comments": 45,
-   "cat": "자동차포럼",
-   "rank": 19,
    "first_seen": 1798074548
   },
   {
-   "title": "속보, 서울중앙지법 판사 186명 \"대법원장 탄핵 깊은 우려와 유감\" 64",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10235700",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10235700",
-   "comments": 64,
-   "cat": "자유게시판",
-   "rank": 20,
-   "first_seen": 1798072748
+   "title": "현실이 되어버린 나홀로 집에 근황 ㄷ 29",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92905",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=movie&no=92905",
+   "comments": 29,
+   "cat": "영화/OTT",
+   "rank": 19,
+   "first_seen": 1798068755
   },
   {
-   "title": "그러니까 왜 개혁을 안하다 이꼴일까요? 76",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236426",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10236426",
-   "comments": 76,
-   "cat": "자유게시판",
-   "rank": 21,
+   "title": "남동생 생식기 만지고 알몸으로 돌아다니는 누나 44",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=800603",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=humor&no=800603",
+   "comments": 44,
+   "cat": "유머/감동",
+   "rank": 20,
    "first_seen": 1798070951
   },
   {
-   "title": "AD #최고혜택지원# 국내1위 본사직영 종합가전렌탈몰 비교불가 최대 #SK #코웨이 #LG #쿠쿠 #청호 #현대 #교원 #... 6998",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=sponsor&no=87169",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=sponsor&no=87169",
-   "comments": 6998,
+   "title": "테토녀 플러팅 방법 ㄷ 30",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=800632",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=humor&no=800632",
+   "comments": 30,
+   "cat": "유머/감동",
+   "rank": 21,
+   "first_seen": 1798074548
+  },
+  {
+   "title": "AD [판매 1위 본사직영] SK매직 얼음 직수 정수기렌탈 공기청정기 비데 전지역 빠른설치 설치당일지급 최대혜택 ... 1854",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=sponsor&no=87679",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=sponsor&no=87679",
+   "comments": 1854,
    "cat": "뽐뿌스폰서",
    "rank": 22,
-   "first_seen": 1797919747
+   "first_seen": 1798078150
   }
  ],
- "checked": "2026-12-24T01:39:09Z",
+ "checked": "2026-12-24T02:09:10Z",
  "seen": {
   "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10232517": 1797842202,
   "https://www.ppomppu.co.kr/zboard/view.php?id=wedding&no=27940": 1797842202,
@@ -594,6 +594,13 @@
   "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239550": 1798076349,
   "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236556": 1798076349,
   "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=109629": 1798076349,
-  "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket3&no=5197383": 1798076349
+  "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket3&no=5197383": 1798076349,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10236583": 1798078150,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550927": 1798078150,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=550911": 1798078150,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440684": 1798078150,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=109603": 1798078150,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket&no=304905": 1798078150,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=sponsor&no=87679": 1798078150
  }
 }
