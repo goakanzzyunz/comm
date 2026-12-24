@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-24T19:58:48Z",
+ "updated": "2026-12-24T20:41:08Z",
  "items": [
   {
    "title": "대학집회, 역대급 흑역사가 될거라고봅니다",
@@ -16,12 +16,21 @@
    "first_seen": 1798116665
   },
   {
+   "title": "저도 주식으로 정부 비난 많이 했지만...",
+   "url": "https://www.clien.net/service/board/park/19314712",
+   "murl": null,
+   "comments": 36,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1798133914
+  },
+  {
    "title": "진짜 어지간히들 긁혔나봅니다",
    "url": "https://www.clien.net/service/board/park/19314664",
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 2,
+   "rank": 3,
    "first_seen": 1798127068
   },
   {
@@ -30,17 +39,8 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798105764
-  },
-  {
-   "title": "저도 주식으로 정부 비난 많이 했지만...",
-   "url": "https://www.clien.net/service/board/park/19314712",
-   "murl": null,
-   "comments": 35,
-   "cat": "모공",
    "rank": 4,
-   "first_seen": 1798133914
+   "first_seen": 1798105764
   },
   {
    "title": "광우병이 선동이었다고요?",
@@ -97,22 +97,22 @@
    "first_seen": 1798130662
   },
   {
-   "title": "핵심은 공소취소입니다",
-   "url": "https://www.clien.net/service/board/park/19314490",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798105764
-  },
-  {
    "title": "대딩들에게 많이들 화가나셨군요",
    "url": "https://www.clien.net/service/board/park/19314696",
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798130662
+  },
+  {
+   "title": "이번 정부는 세금에 진심이네요 ㅎㅎㅎ",
+   "url": "https://www.clien.net/service/board/park/19314686",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798133914
   },
   {
    "title": "중∙고생도 교복행진 예고…“교실서 배운 삼권분립, 말하겠다”",
@@ -151,21 +151,12 @@
    "first_seen": 1798139659
   },
   {
-   "title": "이번 정부는 세금에 진심이네요 ㅎㅎㅎ",
-   "url": "https://www.clien.net/service/board/park/19314686",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798133914
-  },
-  {
    "title": "이재명 덕분에 학생운동도 다 봐보네요",
    "url": "https://www.clien.net/service/board/park/19314594",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798133914
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798120574
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798116665
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798123661
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798123661
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798133914
   },
   {
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798133914
   },
   {
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1798136304
   },
   {
@@ -237,7 +228,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1798139659
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1798139659
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1798142327
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798142327
   },
   {
@@ -273,11 +264,20 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1798142327
+  },
+  {
+   "title": "전남대학생 - 조희대 탄핵안에 거부권 써주십시오",
+   "url": "https://www.clien.net/service/board/park/19314631",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798144867
   }
  ],
- "checked": "2026-12-24T19:58:48Z",
+ "checked": "2026-12-24T20:41:08Z",
  "seen": {
   "https://www.clien.net/service/board/park/19312471": 1797888996,
   "https://www.clien.net/service/board/park/19312423": 1797888996,
@@ -518,6 +518,7 @@
   "https://www.clien.net/service/board/park/19314506": 1798139659,
   "https://www.clien.net/service/board/park/19314694": 1798142327,
   "https://www.clien.net/service/board/park/19314657": 1798142327,
-  "https://www.clien.net/service/board/park/19314655": 1798142327
+  "https://www.clien.net/service/board/park/19314655": 1798142327,
+  "https://www.clien.net/service/board/park/19314631": 1798144867
  }
 }
