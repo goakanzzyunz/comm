@@ -4,13 +4,13 @@
  "source": "https://www.bobaedream.co.kr/list?code=best",
  "ok": true,
  "error": null,
- "updated": "2026-12-25T21:15:57Z",
+ "updated": "2026-12-25T21:54:33Z",
  "items": [
   {
    "title": "윤어게인 톡방 이름바꿈",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058187",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058187",
-   "comments": 3,
+   "comments": 4,
    "cat": "유머게시판",
    "rank": 1,
    "first_seen": 1798221485
@@ -28,7 +28,7 @@
    "title": "[애국자] 한양대 법학대학원 대자보",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058179",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058179",
-   "comments": 7,
+   "comments": 9,
    "cat": "유머게시판",
    "rank": 3,
    "first_seen": 1798219220
@@ -37,7 +37,7 @@
    "title": "범죄자의 인권보다 선량한 시민의 안전이 우선이다.",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058200",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058200",
-   "comments": 2,
+   "comments": 3,
    "cat": "신유머/이..",
    "rank": 4,
    "first_seen": 1798230889
@@ -55,7 +55,7 @@
    "title": "남편이 이번에 지방이전 대상자인데...",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058168",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058168",
-   "comments": 9,
+   "comments": 10,
    "cat": "유머게시판",
    "rank": 6,
    "first_seen": 1798219220
@@ -73,7 +73,7 @@
    "title": "이ㅅㄲ가 찐수박이었네예",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058166",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058166",
-   "comments": 5,
+   "comments": 6,
    "cat": "유머게시판",
    "rank": 8,
    "first_seen": 1798219220
@@ -91,7 +91,7 @@
    "title": "조희대의 성명서를 찾습니다.",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058174",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058174",
-   "comments": null,
+   "comments": 1,
    "cat": "정치게시판",
    "rank": 10,
    "first_seen": 1798219220
@@ -136,7 +136,7 @@
    "title": "이 씨발새끼가 뭐래는거야?",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058162",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058162",
-   "comments": 5,
+   "comments": 6,
    "cat": "유머게시판",
    "rank": 15,
    "first_seen": 1798219220
@@ -145,7 +145,7 @@
    "title": "주택 15채 소유 비결",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058154",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058154",
-   "comments": 15,
+   "comments": 17,
    "cat": "신유머/이..",
    "rank": 16,
    "first_seen": 1798213131
@@ -181,7 +181,7 @@
    "title": "부갤에서 정리해준 갤주 부동산정책 정성글 펌",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058176",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058176",
-   "comments": 2,
+   "comments": 3,
    "cat": "정치게시판",
    "rank": 20,
    "first_seen": 1798219220
@@ -277,9 +277,8 @@
    "first_seen": 1798219220
   }
  ],
- "checked": "2026-12-25T21:15:57Z",
+ "checked": "2026-12-25T21:54:33Z",
  "seen": {
-  "https://www.bobaedream.co.kr/view?code=best&No=1057419": 1797974313,
   "https://www.bobaedream.co.kr/view?code=best&No=1057420": 1797976762,
   "https://www.bobaedream.co.kr/view?code=best&No=1057423": 1797979257,
   "https://www.bobaedream.co.kr/view?code=best&No=1057422": 1797979257,
