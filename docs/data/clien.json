@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-25T02:49:17Z",
+ "updated": "2026-12-25T03:48:09Z",
  "items": [
   {
    "title": "저도 주식으로 정부 비난 많이 했지만...",
@@ -16,46 +16,46 @@
    "first_seen": 1798133914
   },
   {
-   "title": "내란이 아직 끝나지 않았군요",
-   "url": "https://www.clien.net/service/board/park/19314788",
-   "murl": null,
-   "comments": 38,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798159952
-  },
-  {
    "title": "일베를 방치한 결과가 이렇게 나오는 거죠.",
    "url": "https://www.clien.net/service/board/park/19314732",
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798150668
   },
   {
-   "title": "수준이.... 조금 참담하네요.",
-   "url": "https://www.clien.net/service/board/park/19314687",
+   "title": "내란이 아직 끝나지 않았군요",
+   "url": "https://www.clien.net/service/board/park/19314788",
    "murl": null,
-   "comments": 19,
+   "comments": 38,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1798159952
+  },
+  {
+   "title": "제가 내란당을 안뽑는이유",
+   "url": "https://www.clien.net/service/board/park/19314840",
+   "murl": null,
+   "comments": 24,
    "cat": "모공",
    "rank": 4,
-   "first_seen": 1798130662
+   "first_seen": 1798170488
+  },
+  {
+   "title": "사자는 초원의 왕입니다.",
+   "url": "https://www.clien.net/service/board/park/19314789",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798159952
   },
   {
    "title": "국민이 옳았나?",
    "url": "https://www.clien.net/service/board/park/19314784",
    "murl": null,
    "comments": 49,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798159952
-  },
-  {
-   "title": "사자는 초원의 왕입니다.",
-   "url": "https://www.clien.net/service/board/park/19314789",
-   "murl": null,
-   "comments": 12,
    "cat": "모공",
    "rank": 6,
    "first_seen": 1798159952
@@ -70,13 +70,22 @@
    "first_seen": 1798139659
   },
   {
-   "title": "대딩들에게 많이들 화가나셨군요",
-   "url": "https://www.clien.net/service/board/park/19314696",
+   "title": "대학생들 집회 참 멋대가리 없다는 생각이 드네요.",
+   "url": "https://www.clien.net/service/board/park/19314857",
    "murl": null,
-   "comments": 29,
+   "comments": 28,
    "cat": "모공",
    "rank": 8,
-   "first_seen": 1798130662
+   "first_seen": 1798170488
+  },
+  {
+   "title": "이재명과 김민석이 민주당 망쳐놨지만",
+   "url": "https://www.clien.net/service/board/park/19314834",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798166956
   },
   {
    "title": "헌법 전문가에게 조희대를 묻다",
@@ -84,23 +93,14 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798136304
-  },
-  {
-   "title": "이번 정부는 세금에 진심이네요 ㅎㅎㅎ",
-   "url": "https://www.clien.net/service/board/park/19314686",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
    "rank": 10,
-   "first_seen": 1798133914
+   "first_seen": 1798136304
   },
   {
    "title": "삼권분립은 '균형'을 위한 견제 시스템입니다",
    "url": "https://www.clien.net/service/board/park/19314730",
    "murl": null,
-   "comments": 96,
+   "comments": 97,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1798150668
@@ -109,9 +109,18 @@
    "title": "2030 남성인 제가 민주당보다 국힘을 지지하는이유",
    "url": "https://www.clien.net/service/board/park/19314810",
    "murl": null,
-   "comments": 43,
+   "comments": 45,
    "cat": "모공",
    "rank": 12,
+   "first_seen": 1798166956
+  },
+  {
+   "title": "모공 글 며칠동안 쭉 보니",
+   "url": "https://www.clien.net/service/board/park/19314797",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 13,
    "first_seen": 1798166956
   },
   {
@@ -120,7 +129,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1798159952
   },
   {
@@ -129,7 +138,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1798150668
   },
   {
@@ -138,80 +147,17 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1798153272
   },
   {
-   "title": "이재명과 김민석이 민주당 망쳐놨지만",
-   "url": "https://www.clien.net/service/board/park/19314834",
+   "title": "주식창 보기 스트레스받아서 만든 '증권의 숲' (동물 사파리 시세 사이트)",
+   "url": "https://www.clien.net/service/board/park/19314829",
    "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798166956
-  },
-  {
-   "title": "조희대 탄핵이 사법 억압이라고요?",
-   "url": "https://www.clien.net/service/board/park/19314694",
-   "murl": null,
-   "comments": 4,
+   "comments": 3,
    "cat": "모공",
    "rank": 17,
-   "first_seen": 1798142327
-  },
-  {
-   "title": "모공 글 며칠동안 쭉 보니",
-   "url": "https://www.clien.net/service/board/park/19314797",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798166956
-  },
-  {
-   "title": "국힘지지를 부끄러워하는 그대에게",
-   "url": "https://www.clien.net/service/board/park/19314794",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798163810
-  },
-  {
-   "title": "친명 반명 난 모르겠고 모두 메리크리스마스",
-   "url": "https://www.clien.net/service/board/park/19314741",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798159952
-  },
-  {
-   "title": "[에픽게임즈] Sea of Stars: Sunset Edition 무료",
-   "url": "https://www.clien.net/service/board/jirum/19314707",
-   "murl": null,
-   "comments": 3,
-   "cat": "알구게",
-   "rank": 21,
-   "first_seen": 1798159952
-  },
-  {
-   "title": "문재인과 이재명",
-   "url": "https://www.clien.net/service/board/park/19314814",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798166956
-  },
-  {
-   "title": "특이점시대에 극우라 안타깝습니다.",
-   "url": "https://www.clien.net/service/board/park/19314783",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798166956
+   "first_seen": 1798170488
   },
   {
    "title": "다른건 몰라도 민주당은 지금 쫄았습니다.",
@@ -219,7 +165,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 24,
+   "rank": 18,
    "first_seen": 1798166956
   },
   {
@@ -228,16 +174,88 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 25,
+   "rank": 19,
    "first_seen": 1798163810
+  },
+  {
+   "title": "[에픽게임즈] Sea of Stars: Sunset Edition 무료",
+   "url": "https://www.clien.net/service/board/jirum/19314707",
+   "murl": null,
+   "comments": 4,
+   "cat": "알구게",
+   "rank": 20,
+   "first_seen": 1798159952
+  },
+  {
+   "title": "속이 상한 김어준 - 박종철, 이한열 언급 니들이 그냥 버릇 없는거야",
+   "url": "https://www.clien.net/service/board/park/19314843",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1798170488
+  },
+  {
+   "title": "국힘지지를 부끄러워하는 그대에게",
+   "url": "https://www.clien.net/service/board/park/19314794",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798163810
+  },
+  {
+   "title": "어쨌거나 국힘보다는 낫습니다",
+   "url": "https://www.clien.net/service/board/park/19314782",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1798170488
+  },
+  {
+   "title": "친명 반명 난 모르겠고 모두 메리크리스마스",
+   "url": "https://www.clien.net/service/board/park/19314741",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1798159952
+  },
+  {
+   "title": "문재인과 이재명",
+   "url": "https://www.clien.net/service/board/park/19314814",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798166956
+  },
+  {
+   "title": "민주당 의원의 비급여 진료비 통제법 = 의료 붕괴의 가속화",
+   "url": "https://www.clien.net/service/board/park/19314799",
+   "murl": null,
+   "comments": 205,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798170488
+  },
+  {
+   "title": "특이점시대에 극우라 안타깝습니다.",
+   "url": "https://www.clien.net/service/board/park/19314783",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798166956
   },
   {
    "title": "전세가도 꺽이는 것 같네요..",
    "url": "https://www.clien.net/service/board/park/19314754",
    "murl": null,
-   "comments": 28,
+   "comments": 32,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1798166956
   },
   {
@@ -246,43 +264,12 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798163810
-  },
-  {
-   "title": "탄핵에 대한 예리하고 명쾌한 명예교수의 발언",
-   "url": "https://www.clien.net/service/board/park/19314728",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798150668
-  },
-  {
-   "title": "황현필 선생님 일침하셨네요",
-   "url": "https://www.clien.net/service/board/park/19314727",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1798156453
-  },
-  {
-   "title": "대법원장 탄핵이 3권분립 훼손이면",
-   "url": "https://www.clien.net/service/board/park/19314691",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 30,
-   "first_seen": 1798150668
+   "first_seen": 1798163810
   }
  ],
- "checked": "2026-12-25T02:49:17Z",
+ "checked": "2026-12-25T03:48:09Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19312718": 1797910118,
-  "https://www.clien.net/service/board/park/19312692": 1797910118,
-  "https://www.clien.net/service/board/park/19312716": 1797910118,
-  "https://www.clien.net/service/board/park/19312687": 1797910118,
   "https://www.clien.net/service/board/park/19312738": 1797913822,
   "https://www.clien.net/service/board/park/19312719": 1797913822,
   "https://www.clien.net/service/board/park/19312769": 1797913822,
@@ -529,6 +516,12 @@
   "https://www.clien.net/service/board/park/19314814": 1798166956,
   "https://www.clien.net/service/board/park/19314783": 1798166956,
   "https://www.clien.net/service/board/park/19314776": 1798166956,
-  "https://www.clien.net/service/board/park/19314754": 1798166956
+  "https://www.clien.net/service/board/park/19314754": 1798166956,
+  "https://www.clien.net/service/board/park/19314840": 1798170488,
+  "https://www.clien.net/service/board/park/19314857": 1798170488,
+  "https://www.clien.net/service/board/park/19314829": 1798170488,
+  "https://www.clien.net/service/board/park/19314843": 1798170488,
+  "https://www.clien.net/service/board/park/19314782": 1798170488,
+  "https://www.clien.net/service/board/park/19314799": 1798170488
  }
 }
