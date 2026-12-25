@@ -2,8 +2,8 @@
  "key": "blind",
  "name": "블라인드",
  "source": "https://www.teamblind.com/kr/",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "HTTPSConnectionPool(host='www.teamblind.com', port=443): Read timed out. (read timeout=20)",
  "updated": "2026-12-25T16:24:12Z",
  "items": [
   {
@@ -97,9 +97,8 @@
    "first_seen": 1798105774
   }
  ],
- "checked": "2026-12-25T16:24:12Z",
+ "checked": "2026-12-25T17:20:52Z",
  "seen": {
-  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7759237933&itemId=427442563&vendorItemId=4053360246&traceid=V0-143-efdfc9dce1360e34&pt=0&slot=5": 1797957915,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=8549272685&itemId=29274029338&vendorItemId=83542711457&traceid=V0-143-2fa0668b9b90edb2&pt=0&slot=25": 1797961275,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=1248513919&itemId=2246804953&vendorItemId=5433878125&traceid=V0-143-d55cb9762d2b8545&pt=0&slot=3": 1797965085,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7310929139&itemId=25822417217&vendorItemId=88377301380&traceid=V0-143-3a54baae134bf519&pt=0&slot=2": 1797968813,
