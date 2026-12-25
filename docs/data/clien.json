@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-25T11:57:40Z",
+ "updated": "2026-12-25T12:50:17Z",
  "items": [
   {
    "title": "오냐 오냐 하면서 방치한 음지의 일베들이 사회로 나오기 시작한 것 뿐이죠.",
    "url": "https://www.clien.net/service/board/park/19314973",
    "murl": null,
-   "comments": 33,
+   "comments": 34,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1798186110
@@ -19,10 +19,19 @@
    "title": "조희대 같은 악질은 진작에 탄핵시켰어야 했는데.",
    "url": "https://www.clien.net/service/board/park/19315054",
    "murl": null,
-   "comments": 56,
+   "comments": 58,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798196541
+  },
+  {
+   "title": "올해는 저도 기부 자랑 한번 해봅니다.",
+   "url": "https://www.clien.net/service/board/park/19314991",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1798186110
   },
   {
    "title": "제가 내란당을 안뽑는이유",
@@ -30,17 +39,8 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798170488
-  },
-  {
-   "title": "올해는 저도 기부 자랑 한번 해봅니다.",
-   "url": "https://www.clien.net/service/board/park/19314991",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
    "rank": 4,
-   "first_seen": 1798186110
+   "first_seen": 1798170488
   },
   {
    "title": "대학생들 집회 참 멋대가리 없다는 생각이 드네요.",
@@ -52,13 +52,13 @@
    "first_seen": 1798170488
   },
   {
-   "title": "내란이 아직 끝나지 않았군요",
-   "url": "https://www.clien.net/service/board/park/19314788",
+   "title": "국힘 주진우는 정말 이시대의 해충이네요.",
+   "url": "https://www.clien.net/service/board/park/19315081",
    "murl": null,
-   "comments": 40,
+   "comments": 7,
    "cat": "모공",
    "rank": 6,
-   "first_seen": 1798159952
+   "first_seen": 1798199859
   },
   {
    "title": "민주당에서 작업계정 풀었네요 ㅎㅎ",
@@ -70,31 +70,31 @@
    "first_seen": 1798174330
   },
   {
-   "title": "파기환송으로민주당후보없는대선을치를뻔",
-   "url": "https://www.clien.net/service/board/park/19314956",
-   "murl": null,
-   "comments": 35,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798181902
-  },
-  {
-   "title": "국민이 옳았나?",
-   "url": "https://www.clien.net/service/board/park/19314784",
-   "murl": null,
-   "comments": 49,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798159952
-  },
-  {
    "title": "대학은 더 이상 진리의 전당이 아닙니다",
    "url": "https://www.clien.net/service/board/park/19315016",
    "murl": null,
    "comments": 104,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1798193205
+  },
+  {
+   "title": "파기환송으로민주당후보없는대선을치를뻔",
+   "url": "https://www.clien.net/service/board/park/19314956",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798181902
+  },
+  {
+   "title": "이재명 싫다고 조희대 응원하는 사람이 되진 맙시다",
+   "url": "https://www.clien.net/service/board/park/19315114",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1798203017
   },
   {
    "title": "이재명과 김민석이 민주당 망쳐놨지만",
@@ -106,31 +106,13 @@
    "first_seen": 1798166956
   },
   {
-   "title": "사자는 초원의 왕입니다.",
-   "url": "https://www.clien.net/service/board/park/19314789",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1798159952
-  },
-  {
    "title": "속이 상한 김어준 - 박종철, 이한열 언급 니들이 그냥 버릇 없는거야",
    "url": "https://www.clien.net/service/board/park/19314843",
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798170488
-  },
-  {
-   "title": "국힘 주진우는 정말 이시대의 해충이네요.",
-   "url": "https://www.clien.net/service/board/park/19315081",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798199859
   },
   {
    "title": "전국법관대표회의 드레스 코드 파장",
@@ -138,8 +120,17 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1798199859
+  },
+  {
+   "title": "모공 글 며칠동안 쭉 보니",
+   "url": "https://www.clien.net/service/board/park/19314797",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798166956
   },
   {
    "title": "민주당 규탄대회라는 본질을 알고 나니 별볼게 없어지네요.",
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798193205
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798181902
   },
   {
@@ -165,23 +156,32 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798177820
   },
   {
-   "title": "모공 글 며칠동안 쭉 보니",
-   "url": "https://www.clien.net/service/board/park/19314797",
+   "title": "대학생들 발언 쇼츠 보면...",
+   "url": "https://www.clien.net/service/board/park/19315109",
    "murl": null,
-   "comments": 4,
+   "comments": 38,
    "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798166956
+   "rank": 18,
+   "first_seen": 1798203017
   },
   {
    "title": "뭐 광우병 시위때는 논리적 근거가 명확했어요?",
    "url": "https://www.clien.net/service/board/park/19315015",
    "murl": null,
    "comments": 15,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1798193205
+  },
+  {
+   "title": "2년 전 탄핵 집회 나왔던 여성들은 어디에 왜 남학생이 많나",
+   "url": "https://www.clien.net/service/board/park/19315000",
+   "murl": null,
+   "comments": 16,
    "cat": "모공",
    "rank": 20,
    "first_seen": 1798193205
@@ -223,39 +223,12 @@
    "first_seen": 1798166956
   },
   {
-   "title": "2년 전 탄핵 집회 나왔던 여성들은 어디에 왜 남학생이 많나",
-   "url": "https://www.clien.net/service/board/park/19315000",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798193205
-  },
-  {
-   "title": "국힘지지를 부끄러워하는 그대에게",
-   "url": "https://www.clien.net/service/board/park/19314794",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798163810
-  },
-  {
-   "title": "다른건 몰라도 민주당은 지금 쫄았습니다.",
-   "url": "https://www.clien.net/service/board/park/19314776",
-   "murl": null,
-   "comments": 36,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798166956
-  },
-  {
    "title": "내란에 동조하고 가담해도 처벌 안 되는 나라",
    "url": "https://www.clien.net/service/board/park/19315051",
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798199859
   },
   {
@@ -264,16 +237,39 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1798196541
+  },
+  {
+   "title": "국힘지지를 부끄러워하는 그대에게",
+   "url": "https://www.clien.net/service/board/park/19314794",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798163810
+  },
+  {
+   "title": "이화여대 중앙대 전남대가 규탄한 것을 고민해야 합니다",
+   "url": "https://www.clien.net/service/board/park/19314964",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798189645
+  },
+  {
+   "title": "(지역민심) 공공기관 지방이전은 성공적 같네요 ㄷㄷㄷ.txt",
+   "url": "https://www.clien.net/service/board/park/19314942",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798189645
   }
  ],
- "checked": "2026-12-25T11:57:40Z",
+ "checked": "2026-12-25T12:50:17Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19313053": 1797942322,
-  "https://www.clien.net/service/board/park/19313048": 1797942322,
-  "https://www.clien.net/service/board/park/19313038": 1797942322,
-  "https://www.clien.net/service/board/park/19313030": 1797942322,
   "https://www.clien.net/service/board/park/19313083": 1797947008,
   "https://www.clien.net/service/board/park/19313049": 1797947008,
   "https://www.clien.net/service/board/park/19313114": 1797950826,
@@ -522,6 +518,8 @@
   "https://www.clien.net/service/board/park/19315035": 1798196541,
   "https://www.clien.net/service/board/park/19315081": 1798199859,
   "https://www.clien.net/service/board/park/19315049": 1798199859,
-  "https://www.clien.net/service/board/park/19315051": 1798199859
+  "https://www.clien.net/service/board/park/19315051": 1798199859,
+  "https://www.clien.net/service/board/park/19315114": 1798203017,
+  "https://www.clien.net/service/board/park/19315109": 1798203017
  }
 }
