@@ -4,13 +4,13 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-25T20:34:58Z",
+ "updated": "2026-12-25T21:16:03Z",
  "items": [
   {
    "title": "키작남 혐오를 멈춰야하는 이유",
    "url": "https://www.instiz.net/pt/7939878",
    "murl": null,
-   "comments": 72,
+   "comments": 76,
    "cat": null,
    "rank": 1,
    "first_seen": 1798189649
@@ -19,7 +19,7 @@
    "title": "🎗'성탄절 비극' 남매 어린이 3명 사망…화장실서 발견",
    "url": "https://www.instiz.net/pt/7939929",
    "murl": null,
-   "comments": 51,
+   "comments": 53,
    "cat": null,
    "rank": 2,
    "first_seen": 1798196545
@@ -28,7 +28,7 @@
    "title": "💥이상민 3차 입장문 전문",
    "url": "https://www.instiz.net/pt/7939851",
    "murl": null,
-   "comments": 58,
+   "comments": 59,
    "cat": null,
    "rank": 3,
    "first_seen": 1798186114
@@ -37,10 +37,19 @@
    "title": "친구네 집에서 잤는데 친구남편이 내 옷 벗겨놓음",
    "url": "https://www.instiz.net/pt/7940030",
    "murl": null,
-   "comments": 61,
+   "comments": 62,
    "cat": null,
    "rank": 4,
    "first_seen": 1798215846
+  },
+  {
+   "title": "100번이상 약혼자 찌른 30대 약사",
+   "url": "https://www.instiz.net/pt/7940021",
+   "murl": null,
+   "comments": 40,
+   "cat": null,
+   "rank": 5,
+   "first_seen": 1798213138
   },
   {
    "title": "서태지 이지아 이혼소식 터졌을 때 인터넷 반응",
@@ -48,23 +57,14 @@
    "murl": null,
    "comments": 37,
    "cat": null,
-   "rank": 5,
-   "first_seen": 1798189649
-  },
-  {
-   "title": "100번이상 약혼자 찌른 30대 약사",
-   "url": "https://www.instiz.net/pt/7940021",
-   "murl": null,
-   "comments": 38,
-   "cat": null,
    "rank": 6,
-   "first_seen": 1798213138
+   "first_seen": 1798189649
   },
   {
    "title": "뉴욕의 크리스마스 분위기",
    "url": "https://www.instiz.net/pt/7939987",
    "murl": null,
-   "comments": 50,
+   "comments": 52,
    "cat": null,
    "rank": 7,
    "first_seen": 1798209797
@@ -82,52 +82,52 @@
    "title": "문복희가 말하는 물가 상승률...............",
    "url": "https://www.instiz.net/pt/7940017",
    "murl": null,
-   "comments": 30,
+   "comments": 32,
    "cat": null,
    "rank": 9,
    "first_seen": 1798213138
   },
   {
-   "title": "수지 실장이 이용당하는 줄 알고 연민하다가 사랑에 빠지는 듯한 페이닥터 김강재ㅋㅋㅋ",
-   "url": "https://www.instiz.net/pt/7940015",
+   "title": "외국인이 생각하는 한국의 계층",
+   "url": "https://www.instiz.net/pt/7940019",
    "murl": null,
-   "comments": 23,
+   "comments": 26,
    "cat": null,
    "rank": 10,
    "first_seen": 1798224372
   },
   {
-   "title": "외국인이 생각하는 한국의 계층",
-   "url": "https://www.instiz.net/pt/7940019",
+   "title": "정말 당황스러운 아라시 마츠모토 준 근황",
+   "url": "https://www.instiz.net/pt/7940082",
    "murl": null,
-   "comments": 23,
+   "comments": 20,
    "cat": null,
    "rank": 11,
+   "first_seen": 1798230897
+  },
+  {
+   "title": "수지 실장이 이용당하는 줄 알고 연민하다가 사랑에 빠지는 듯한 페이닥터 김강재ㅋㅋㅋ",
+   "url": "https://www.instiz.net/pt/7940015",
+   "murl": null,
+   "comments": 24,
+   "cat": null,
+   "rank": 12,
    "first_seen": 1798224372
+  },
+  {
+   "title": "김민경 편집자가 이미지 때문에 읽었다고 말 못한다는 책.jpg",
+   "url": "https://www.instiz.net/pt/7940037",
+   "murl": null,
+   "comments": 34,
+   "cat": null,
+   "rank": 13,
+   "first_seen": 1798230897
   },
   {
    "title": "크리스마스에 커플들이 헤어지는이유",
    "url": "https://www.instiz.net/pt/7940049",
    "murl": null,
    "comments": 21,
-   "cat": null,
-   "rank": 12,
-   "first_seen": 1798230897
-  },
-  {
-   "title": "김민경 편집자가 이미지 때문에 읽었다고 말 못한다는 책.jpg",
-   "url": "https://www.instiz.net/pt/7940037",
-   "murl": null,
-   "comments": 33,
-   "cat": null,
-   "rank": 13,
-   "first_seen": 1798230897
-  },
-  {
-   "title": "정말 당황스러운 아라시 마츠모토 준 근황",
-   "url": "https://www.instiz.net/pt/7940082",
-   "murl": null,
-   "comments": 16,
    "cat": null,
    "rank": 14,
    "first_seen": 1798230897
@@ -151,7 +151,7 @@
    "first_seen": 1797992888
   },
   {
-   "title": "40대 싱글은 진짜 없어 보인다 12.19 23:51 l 조회 92619",
+   "title": "40대 싱글은 진짜 없어 보인다 12.19 23:51 l 조회 92620",
    "url": "https://www.instiz.net/pt/7937942",
    "murl": null,
    "comments": 244,
@@ -169,7 +169,7 @@
    "first_seen": 1797992888
   },
   {
-   "title": "아이유, '대학생 간식 선결제 요구' 쇄도에 SNS 댓글창 결국 폐쇄 12.24 15:40 l 조회 90791",
+   "title": "아이유, '대학생 간식 선결제 요구' 쇄도에 SNS 댓글창 결국 폐쇄 12.24 15:40 l 조회 90792",
    "url": "https://www.instiz.net/pt/7939539",
    "murl": null,
    "comments": 242,
@@ -178,7 +178,7 @@
    "first_seen": 1798098528
   },
   {
-   "title": "베스티한테 무례하다고 말나오는 투어스 도훈 12.23 23:46 l 조회 128814 l 좋아요 1",
+   "title": "베스티한테 무례하다고 말나오는 투어스 도훈 12.23 23:46 l 조회 128815 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7939330",
    "murl": null,
    "comments": 216,
@@ -214,7 +214,7 @@
    "first_seen": 1798105769
   },
   {
-   "title": "빠와 까 모두를 미치게 하는 한식 원탑.JPG 12.22 23:10 l 조회 92572 l 좋아요 1",
+   "title": "빠와 까 모두를 미치게 하는 한식 원탑.JPG 12.22 23:10 l 조회 92573 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7938966",
    "murl": null,
    "comments": 176,
@@ -223,7 +223,7 @@
    "first_seen": 1797992888
   },
   {
-   "title": "💥현재 난리난 동생 성심당 전부 친구들 준 엄마..JPG 12.19 23:00 l 조회 97201 l 좋아요 1",
+   "title": "💥현재 난리난 동생 성심당 전부 친구들 준 엄마..JPG 12.19 23:00 l 조회 97438 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7937922",
    "murl": null,
    "comments": 190,
@@ -232,7 +232,7 @@
    "first_seen": 1797992888
   },
   {
-   "title": "내년에 1993년생~2008년생까지 돈준단다 12.24 05:56 l 조회 115954 l 좋아요 8",
+   "title": "내년에 1993년생~2008년생까지 돈준단다 12.24 05:56 l 조회 115956 l 좋아요 8",
    "url": "https://www.instiz.net/pt/7939416",
    "murl": null,
    "comments": 293,
@@ -241,7 +241,7 @@
    "first_seen": 1798068848
   },
   {
-   "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지 12.24 17:00 l 조회 90530",
+   "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지 12.24 17:00 l 조회 90531",
    "url": "https://www.instiz.net/pt/7939562",
    "murl": null,
    "comments": 216,
@@ -259,7 +259,7 @@
    "first_seen": 1798166961
   },
   {
-   "title": "\"요즘 Z세대 연애 안하고 엄마랑 다닌다\" 엄미새 열풍 12.20 11:44 l 조회 91564 l 좋아요 8",
+   "title": "\"요즘 Z세대 연애 안하고 엄마랑 다닌다\" 엄미새 열풍 12.20 11:44 l 조회 91566 l 좋아요 8",
    "url": "https://www.instiz.net/pt/7938072",
    "murl": null,
    "comments": 200,
@@ -268,7 +268,7 @@
    "first_seen": 1798007344
   },
   {
-   "title": "리스 이혼 3년 후 12.22 21:49 l 조회 110149",
+   "title": "리스 이혼 3년 후 12.22 21:49 l 조회 110150",
    "url": "https://www.instiz.net/pt/7938933",
    "murl": null,
    "comments": 176,
@@ -286,7 +286,7 @@
    "first_seen": 1797992888
   },
   {
-   "title": "전라도가 뒤집어졌다...\"아버지, 제가 부끄럽습니까!\" 전남대 학생의 울림 12.23 23:26 l 조회 94334 l 좋아요 13",
+   "title": "전라도가 뒤집어졌다...\"아버지, 제가 부끄럽습니까!\" 전남대 학생의 울림 12.23 23:26 l 조회 94336 l 좋아요 13",
    "url": "https://www.instiz.net/pt/7939323",
    "murl": null,
    "comments": 243,
@@ -313,7 +313,7 @@
    "first_seen": 1798051509
   },
   {
-   "title": "요즘 mz들은 안먹는 과자 리스트 12.20 23:36 l 조회 91385",
+   "title": "요즘 mz들은 안먹는 과자 리스트 12.20 23:36 l 조회 91386",
    "url": "https://www.instiz.net/pt/7938270",
    "murl": null,
    "comments": 130,
@@ -322,7 +322,7 @@
    "first_seen": 1798227645
   }
  ],
- "checked": "2026-12-25T20:34:58Z",
+ "checked": "2026-12-25T21:16:03Z",
  "seen": {
   "https://www.instiz.net/pt/7938933": 1797992888,
   "https://www.instiz.net/pt/7938867": 1797992888,
