@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-25T05:50:21Z",
+ "updated": "2026-12-25T06:58:23Z",
  "items": [
   {
    "title": "제가 내란당을 안뽑는이유",
@@ -37,7 +37,7 @@
    "title": "민주당에서 작업계정 풀었네요 ㅎㅎ",
    "url": "https://www.clien.net/service/board/park/19314888",
    "murl": null,
-   "comments": 14,
+   "comments": 16,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1798174330
@@ -61,31 +61,49 @@
    "first_seen": 1798159952
   },
   {
-   "title": "사자는 초원의 왕입니다.",
-   "url": "https://www.clien.net/service/board/park/19314789",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798159952
-  },
-  {
    "title": "이재명과 김민석이 민주당 망쳐놨지만",
    "url": "https://www.clien.net/service/board/park/19314834",
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798166956
+  },
+  {
+   "title": "사자는 초원의 왕입니다.",
+   "url": "https://www.clien.net/service/board/park/19314789",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798159952
+  },
+  {
+   "title": "파기환송으로민주당후보없는대선을치를뻔",
+   "url": "https://www.clien.net/service/board/park/19314956",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798181902
   },
   {
    "title": "속이 상한 김어준 - 박종철, 이한열 언급 니들이 그냥 버릇 없는거야",
    "url": "https://www.clien.net/service/board/park/19314843",
    "murl": null,
-   "comments": 27,
+   "comments": 28,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1798170488
+  },
+  {
+   "title": "모공 글 며칠동안 쭉 보니",
+   "url": "https://www.clien.net/service/board/park/19314797",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798166956
   },
   {
    "title": "삼권분립은 '균형'을 위한 견제 시스템입니다",
@@ -93,7 +111,7 @@
    "murl": null,
    "comments": 97,
    "cat": "모공",
-   "rank": 10,
+   "rank": 12,
    "first_seen": 1798150668
   },
   {
@@ -102,7 +120,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 11,
+   "rank": 13,
    "first_seen": 1798170488
   },
   {
@@ -111,16 +129,7 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1798166956
-  },
-  {
-   "title": "모공 글 며칠동안 쭉 보니",
-   "url": "https://www.clien.net/service/board/park/19314797",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1798166956
   },
   {
@@ -129,7 +138,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1798159952
   },
   {
@@ -138,7 +147,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1798150668
   },
   {
@@ -147,7 +156,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 16,
+   "rank": 17,
    "first_seen": 1798153272
   },
   {
@@ -156,7 +165,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1798166956
   },
   {
@@ -165,16 +174,43 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1798163810
+  },
+  {
+   "title": "대학생 극우내란 학생총회에 일침..jpg",
+   "url": "https://www.clien.net/service/board/park/19314959",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798181902
+  },
+  {
+   "title": "개혁에 반대하는 세력이 많네요",
+   "url": "https://www.clien.net/service/board/park/19314928",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1798181902
+  },
+  {
+   "title": "여기 의견들 보면서 현실이랑 너무….",
+   "url": "https://www.clien.net/service/board/park/19314927",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798177820
   },
   {
    "title": "박순천 화백의 장도리입니다.",
    "url": "https://www.clien.net/service/board/park/19314912",
    "murl": null,
-   "comments": 6,
+   "comments": 7,
    "cat": "모공",
-   "rank": 19,
+   "rank": 23,
    "first_seen": 1798177820
   },
   {
@@ -183,7 +219,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 20,
+   "rank": 24,
    "first_seen": 1798166956
   },
   {
@@ -192,7 +228,7 @@
    "murl": null,
    "comments": 228,
    "cat": "모공",
-   "rank": 21,
+   "rank": 25,
    "first_seen": 1798170488
   },
   {
@@ -201,7 +237,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 22,
+   "rank": 26,
    "first_seen": 1798163810
   },
   {
@@ -210,7 +246,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 23,
+   "rank": 27,
    "first_seen": 1798170488
   },
   {
@@ -219,7 +255,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 24,
+   "rank": 28,
    "first_seen": 1798159952
   },
   {
@@ -228,50 +264,12 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798156453
-  },
-  {
-   "title": "여기 의견들 보면서 현실이랑 너무….",
-   "url": "https://www.clien.net/service/board/park/19314927",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798177820
-  },
-  {
-   "title": "그래도 다들 윤석열이 내란범이라고는 생각하시죠?",
-   "url": "https://www.clien.net/service/board/park/19314880",
-   "murl": null,
-   "comments": 44,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798174330
-  },
-  {
-   "title": "특이점시대에 극우라 안타깝습니다.",
-   "url": "https://www.clien.net/service/board/park/19314783",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798166956
-  },
-  {
-   "title": "전세가도 꺽이는 것 같네요..",
-   "url": "https://www.clien.net/service/board/park/19314754",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1798166956
+   "first_seen": 1798156453
   }
  ],
- "checked": "2026-12-25T05:50:21Z",
+ "checked": "2026-12-25T06:58:23Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19312822": 1797920846,
-  "https://www.clien.net/service/board/park/19312863": 1797920846,
   "https://www.clien.net/service/board/park/19312936": 1797929461,
   "https://www.clien.net/service/board/park/19312899": 1797929461,
   "https://www.clien.net/service/board/park/19312908": 1797929461,
@@ -516,6 +514,9 @@
   "https://www.clien.net/service/board/park/19314888": 1798174330,
   "https://www.clien.net/service/board/park/19314880": 1798174330,
   "https://www.clien.net/service/board/park/19314912": 1798177820,
-  "https://www.clien.net/service/board/park/19314927": 1798177820
+  "https://www.clien.net/service/board/park/19314927": 1798177820,
+  "https://www.clien.net/service/board/park/19314956": 1798181902,
+  "https://www.clien.net/service/board/park/19314959": 1798181902,
+  "https://www.clien.net/service/board/park/19314928": 1798181902
  }
 }
