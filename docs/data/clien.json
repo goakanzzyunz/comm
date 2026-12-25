@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-25T06:58:23Z",
+ "updated": "2026-12-25T08:08:30Z",
  "items": [
   {
    "title": "제가 내란당을 안뽑는이유",
@@ -16,13 +16,31 @@
    "first_seen": 1798170488
   },
   {
+   "title": "대학생들 집회 참 멋대가리 없다는 생각이 드네요.",
+   "url": "https://www.clien.net/service/board/park/19314857",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1798170488
+  },
+  {
    "title": "일베를 방치한 결과가 이렇게 나오는 거죠.",
    "url": "https://www.clien.net/service/board/park/19314732",
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 2,
+   "rank": 3,
    "first_seen": 1798150668
+  },
+  {
+   "title": "오냐 오냐 하면서 방치한 음지의 일베들이 사회로 나오기 시작한 것 뿐이죠.",
+   "url": "https://www.clien.net/service/board/park/19314973",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1798186110
   },
   {
    "title": "내란이 아직 끝나지 않았군요",
@@ -30,7 +48,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 3,
+   "rank": 5,
    "first_seen": 1798159952
   },
   {
@@ -39,17 +57,8 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 4,
+   "rank": 6,
    "first_seen": 1798174330
-  },
-  {
-   "title": "대학생들 집회 참 멋대가리 없다는 생각이 드네요.",
-   "url": "https://www.clien.net/service/board/park/19314857",
-   "murl": null,
-   "comments": 35,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798170488
   },
   {
    "title": "국민이 옳았나?",
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 49,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1798159952
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1798166956
   },
   {
@@ -75,17 +84,26 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1798159952
   },
   {
    "title": "파기환송으로민주당후보없는대선을치를뻔",
    "url": "https://www.clien.net/service/board/park/19314956",
    "murl": null,
-   "comments": 26,
+   "comments": 28,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1798181902
+  },
+  {
+   "title": "올해는 저도 기부 자랑 한번 해봅니다.",
+   "url": "https://www.clien.net/service/board/park/19314991",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798186110
   },
   {
    "title": "속이 상한 김어준 - 박종철, 이한열 언급 니들이 그냥 버릇 없는거야",
@@ -93,7 +111,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 10,
+   "rank": 12,
    "first_seen": 1798170488
   },
   {
@@ -102,7 +120,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 11,
+   "rank": 13,
    "first_seen": 1798166956
   },
   {
@@ -111,16 +129,25 @@
    "murl": null,
    "comments": 97,
    "cat": "모공",
-   "rank": 12,
+   "rank": 14,
    "first_seen": 1798150668
+  },
+  {
+   "title": "대학생 극우내란 학생총회에 일침..jpg",
+   "url": "https://www.clien.net/service/board/park/19314959",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798181902
   },
   {
    "title": "주식창 보기 스트레스받아서 만든 '증권의 숲' (동물 사파리 시세 사이트)",
    "url": "https://www.clien.net/service/board/park/19314829",
    "murl": null,
-   "comments": 3,
+   "comments": 4,
    "cat": "모공",
-   "rank": 13,
+   "rank": 16,
    "first_seen": 1798170488
   },
   {
@@ -129,7 +156,7 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 14,
+   "rank": 17,
    "first_seen": 1798166956
   },
   {
@@ -138,7 +165,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 15,
+   "rank": 18,
    "first_seen": 1798159952
   },
   {
@@ -147,17 +174,17 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 16,
+   "rank": 19,
    "first_seen": 1798150668
   },
   {
-   "title": "잡담) 대학생들 시위를 보는 어떤 쓰레드..",
-   "url": "https://www.clien.net/service/board/park/19314726",
+   "title": "박순천 화백의 장도리입니다.",
+   "url": "https://www.clien.net/service/board/park/19314912",
    "murl": null,
-   "comments": 12,
+   "comments": 7,
    "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798153272
+   "rank": 20,
+   "first_seen": 1798177820
   },
   {
    "title": "다른건 몰라도 민주당은 지금 쫄았습니다.",
@@ -165,7 +192,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 18,
+   "rank": 21,
    "first_seen": 1798166956
   },
   {
@@ -174,17 +201,8 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 19,
+   "rank": 22,
    "first_seen": 1798163810
-  },
-  {
-   "title": "대학생 극우내란 학생총회에 일침..jpg",
-   "url": "https://www.clien.net/service/board/park/19314959",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798181902
   },
   {
    "title": "개혁에 반대하는 세력이 많네요",
@@ -192,7 +210,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 21,
+   "rank": 23,
    "first_seen": 1798181902
   },
   {
@@ -201,16 +219,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798177820
-  },
-  {
-   "title": "박순천 화백의 장도리입니다.",
-   "url": "https://www.clien.net/service/board/park/19314912",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1798177820
   },
   {
@@ -219,7 +228,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1798166956
   },
   {
@@ -228,7 +237,7 @@
    "murl": null,
    "comments": 228,
    "cat": "모공",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1798170488
   },
   {
@@ -237,7 +246,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1798163810
   },
   {
@@ -246,7 +255,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1798170488
   },
   {
@@ -255,20 +264,11 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798159952
-  },
-  {
-   "title": "황현필 선생님 일침하셨네요",
-   "url": "https://www.clien.net/service/board/park/19314727",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1798156453
+   "first_seen": 1798159952
   }
  ],
- "checked": "2026-12-25T06:58:23Z",
+ "checked": "2026-12-25T08:08:30Z",
  "seen": {
   "https://www.clien.net/service/board/park/19312936": 1797929461,
   "https://www.clien.net/service/board/park/19312899": 1797929461,
@@ -517,6 +517,8 @@
   "https://www.clien.net/service/board/park/19314927": 1798177820,
   "https://www.clien.net/service/board/park/19314956": 1798181902,
   "https://www.clien.net/service/board/park/19314959": 1798181902,
-  "https://www.clien.net/service/board/park/19314928": 1798181902
+  "https://www.clien.net/service/board/park/19314928": 1798181902,
+  "https://www.clien.net/service/board/park/19314973": 1798186110,
+  "https://www.clien.net/service/board/park/19314991": 1798186110
  }
 }
