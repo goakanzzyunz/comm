@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-25T19:40:42Z",
+ "updated": "2026-12-25T20:34:53Z",
  "items": [
   {
    "title": "조희대 같은 악질은 진작에 탄핵시켰어야 했는데.",
@@ -64,7 +64,7 @@
    "title": "내란 직후 대선도 김문수 지지해 놓고",
    "url": "https://www.clien.net/service/board/park/19315216",
    "murl": null,
-   "comments": 62,
+   "comments": 64,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1798224368
@@ -97,13 +97,13 @@
    "first_seen": 1798193205
   },
   {
-   "title": "2년 전 탄핵 집회 나왔던 여성들은 어디에 왜 남학생이 많나",
-   "url": "https://www.clien.net/service/board/park/19315000",
+   "title": "탄핵반대하는 이들에게 , 남기는 글 (황치연 전 헌법재판소 연구관)",
+   "url": "https://www.clien.net/service/board/park/19315195",
    "murl": null,
-   "comments": 16,
+   "comments": 10,
    "cat": "모공",
    "rank": 11,
-   "first_seen": 1798193205
+   "first_seen": 1798215841
   },
   {
    "title": "내란에 동조하고 가담해도 처벌 안 되는 나라",
@@ -133,21 +133,12 @@
    "first_seen": 1798193205
   },
   {
-   "title": "탄핵반대하는 이들에게 , 남기는 글 (황치연 전 헌법재판소 연구관)",
-   "url": "https://www.clien.net/service/board/park/19315195",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798215841
-  },
-  {
    "title": "대법원장 탄핵시도는 국민의 힘이 먼저 시도했었네요",
    "url": "https://www.clien.net/service/board/park/19315177",
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798219223
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798213134
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798209792
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798206690
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 175,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798209792
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798224368
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798206690
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798209792
   },
   {
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798224368
   },
   {
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 2,
    "cat": "강좌",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1798219223
   },
   {
@@ -237,16 +228,16 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1798206690
   },
   {
    "title": "한국은행 지방이전은 안될 일이라 봅니다",
    "url": "https://www.clien.net/service/board/park/19315214",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1798227641
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1798227641
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798227641
   },
   {
@@ -273,16 +264,21 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1798227641
+  },
+  {
+   "title": "청년 시위의 민낯 (장인수)",
+   "url": "https://www.clien.net/service/board/park/19315011",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798230892
   }
  ],
- "checked": "2026-12-25T19:40:42Z",
+ "checked": "2026-12-25T20:34:53Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19313199": 1797968804,
-  "https://www.clien.net/service/board/park/19313203": 1797968804,
-  "https://www.clien.net/service/board/park/19313196": 1797968804,
-  "https://www.clien.net/service/board/park/19313188": 1797968804,
   "https://www.clien.net/service/board/park/19313205": 1797971961,
   "https://www.clien.net/service/board/park/19313220": 1797974317,
   "https://www.clien.net/service/board/park/19313239": 1797979260,
@@ -531,6 +527,7 @@
   "https://www.clien.net/service/board/park/19315214": 1798227641,
   "https://www.clien.net/service/board/park/19315062": 1798227641,
   "https://www.clien.net/service/board/park/19315055": 1798227641,
-  "https://www.clien.net/service/board/park/19315047": 1798227641
+  "https://www.clien.net/service/board/park/19315047": 1798227641,
+  "https://www.clien.net/service/board/park/19315011": 1798230892
  }
 }
