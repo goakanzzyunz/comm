@@ -4,24 +4,15 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-26T11:53:27Z",
+ "updated": "2026-12-26T12:42:01Z",
  "items": [
-  {
-   "title": "한양대 법학대학원 대자보 '조희대 파면 촉구'",
-   "url": "https://www.clien.net/service/board/park/19315258",
-   "murl": null,
-   "comments": 47,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798246244
-  },
   {
    "title": "삼권분립을 훼손한 사람은 과연 누구인가?",
    "url": "https://www.clien.net/service/board/park/19315358",
    "murl": null,
    "comments": 95,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798260208
   },
   {
@@ -30,7 +21,7 @@
    "murl": null,
    "comments": 52,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798256481
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798279022
   },
   {
@@ -48,14 +39,23 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798256481
+  },
+  {
+   "title": "[속보] '조희대 취임 후 업추비 30배 급증…음식값 감추려 참석자 부풀려'",
+   "url": "https://www.clien.net/service/board/park/19315514",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798286006
   },
   {
    "title": "이재명은 그 자신의 기준으로 보면 이미 독재자입니다.",
    "url": "https://www.clien.net/service/board/park/19315459",
    "murl": null,
-   "comments": 13,
+   "comments": 14,
    "cat": "모공",
    "rank": 6,
    "first_seen": 1798279022
@@ -70,21 +70,12 @@
    "first_seen": 1798252975
   },
   {
-   "title": "[속보] '조희대 취임 후 업추비 30배 급증…음식값 감추려 참석자 부풀려'",
-   "url": "https://www.clien.net/service/board/park/19315514",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798286006
-  },
-  {
    "title": "2030은 진영논리에 매몰되어 있지 않아요",
    "url": "https://www.clien.net/service/board/park/19315286",
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798249972
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798273345
   },
   {
@@ -102,8 +93,17 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798260208
+  },
+  {
+   "title": "대통령 하난 진짜 잘 뽑았네요 일 잘하네요",
+   "url": "https://www.clien.net/service/board/park/19315447",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798276574
   },
   {
    "title": "한준호 장관 강행이 민주당 지지율 폭락 이유죠",
@@ -151,30 +151,21 @@
    "first_seen": 1798279022
   },
   {
-   "title": "대통령 하난 진짜 잘 뽑았네요 일 잘하네요",
-   "url": "https://www.clien.net/service/board/park/19315447",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798276574
-  },
-  {
    "title": "지방에도 인구 절반이 삽니다 ㄷㄷㄷ.txt",
    "url": "https://www.clien.net/service/board/park/19315434",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798276574
   },
   {
    "title": "한국은행 이전 반대 삭발 외국인반응",
    "url": "https://www.clien.net/service/board/park/19315420",
    "murl": null,
-   "comments": 22,
+   "comments": 23,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798273345
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798263488
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798273345
   },
   {
@@ -201,17 +192,17 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798270054
   },
   {
-   "title": "요새 대학생들은 집회도 선택적으로 하네요.",
-   "url": "https://www.clien.net/service/board/park/19315261",
+   "title": "혹시 당을 계속 지지하는게 멋진 일이라고 생각하세요?",
+   "url": "https://www.clien.net/service/board/park/19315504",
    "murl": null,
-   "comments": 27,
+   "comments": 2,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798246244
+   "rank": 22,
+   "first_seen": 1798283516
   },
   {
    "title": "국민의힘이 청년들을 죽이기 들어갔습니다 대통령님이 철회 요청했습니다",
@@ -219,17 +210,8 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798260208
-  },
-  {
-   "title": "혹시 당을 계속 지지하는게 멋진 일이라고 생각하세요?",
-   "url": "https://www.clien.net/service/board/park/19315504",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798283516
   },
   {
    "title": "사실 조희대 탄핵은 그냥 트리거입니다",
@@ -237,16 +219,25 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1798252975
+  },
+  {
+   "title": "지방 이전하면 이렇게 되나보네요.",
+   "url": "https://www.clien.net/service/board/park/19315542",
+   "murl": null,
+   "comments": 59,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798288921
   },
   {
    "title": "빨리 총선 왔으면 좋겠네요.",
    "url": "https://www.clien.net/service/board/park/19315455",
    "murl": null,
-   "comments": 33,
+   "comments": 40,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1798281258
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1798281258
   },
   {
@@ -264,24 +255,30 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798263488
   },
   {
    "title": "현기차의 보타(?)에 관하여...",
    "url": "https://www.clien.net/service/board/cm_car/19315364",
    "murl": null,
-   "comments": 40,
+   "comments": 41,
+   "cat": "굴당",
+   "rank": 29,
+   "first_seen": 1798265912
+  },
+  {
+   "title": "스타쉽 캐치 보려 스타베이스까지 로드트립다녀왔습니다",
+   "url": "https://www.clien.net/service/board/cm_car/19315347",
+   "murl": null,
+   "comments": 4,
    "cat": "굴당",
    "rank": 30,
    "first_seen": 1798265912
   }
  ],
- "checked": "2026-12-26T11:53:27Z",
+ "checked": "2026-12-26T12:42:01Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19313814": 1798028693,
-  "https://www.clien.net/service/board/park/19313819": 1798028693,
-  "https://www.clien.net/service/board/park/19313720": 1798028693,
   "https://www.clien.net/service/board/park/19313874": 1798033287,
   "https://www.clien.net/service/board/park/19313852": 1798033287,
   "https://www.clien.net/service/board/park/19313870": 1798033287,
@@ -547,6 +544,7 @@
   "https://www.clien.net/service/board/park/19315430": 1798281258,
   "https://www.clien.net/service/board/park/19315504": 1798283516,
   "https://www.clien.net/service/board/park/19315448": 1798283516,
-  "https://www.clien.net/service/board/park/19315514": 1798286006
+  "https://www.clien.net/service/board/park/19315514": 1798286006,
+  "https://www.clien.net/service/board/park/19315542": 1798288921
  }
 }
