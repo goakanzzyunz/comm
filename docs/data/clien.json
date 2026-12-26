@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-26T17:51:01Z",
+ "updated": "2026-12-26T18:36:28Z",
  "items": [
   {
    "title": "[속보] '조희대 취임 후 업추비 30배 급증…음식값 감추려 참석자 부풀려'",
@@ -37,7 +37,7 @@
    "title": "한국은행 이전",
    "url": "https://www.clien.net/service/board/park/19315545",
    "murl": null,
-   "comments": 66,
+   "comments": 67,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1798292488
@@ -70,12 +70,21 @@
    "first_seen": 1798295414
   },
   {
+   "title": "이것을 본 사람은",
+   "url": "https://www.clien.net/service/board/park/19315634",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798300416
+  },
+  {
    "title": "탈원전 할때도 여긴 이런 반응이었는데",
    "url": "https://www.clien.net/service/board/park/19315611",
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1798297980
   },
   {
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1798279022
   },
   {
@@ -93,7 +102,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1798276574
   },
   {
@@ -102,7 +111,7 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1798273345
   },
   {
@@ -111,17 +120,8 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1798273345
-  },
-  {
-   "title": "이것을 본 사람은",
-   "url": "https://www.clien.net/service/board/park/19315634",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
    "rank": 13,
-   "first_seen": 1798300416
+   "first_seen": 1798273345
   },
   {
    "title": "수도권 민주당 몰아준 결과 돌아온건",
@@ -178,30 +178,39 @@
    "first_seen": 1798297980
   },
   {
+   "title": "차라리 그냥 민주당이 싫고 대통령이 밉다고 했다면...",
+   "url": "https://www.clien.net/service/board/park/19315587",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798300416
+  },
+  {
    "title": "대통령님 국힘 저격 국민의힘에 드리는 공개질의",
    "url": "https://www.clien.net/service/board/park/19315426",
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798273345
   },
   {
-   "title": "밤새 눈폭풍이 지나간 후..너무 속이상하네요.",
-   "url": "https://www.clien.net/service/board/park/19315402",
+   "title": "공기업 공공기관 지방이전은 배급주의적 성격이 강하죠",
+   "url": "https://www.clien.net/service/board/park/19315638",
    "murl": null,
-   "comments": 11,
+   "comments": 34,
    "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798270054
+   "rank": 22,
+   "first_seen": 1798302684
   },
   {
    "title": "이잼은 진짜진짜로 sns때려치세요 제발좀",
    "url": "https://www.clien.net/service/board/park/19315612",
    "murl": null,
-   "comments": 48,
+   "comments": 49,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1798300416
   },
   {
@@ -210,17 +219,8 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798297980
-  },
-  {
-   "title": "차라리 그냥 민주당이 싫고 대통령이 밉다고 했다면...",
-   "url": "https://www.clien.net/service/board/park/19315587",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
    "rank": 24,
-   "first_seen": 1798300416
+   "first_seen": 1798297980
   },
   {
    "title": "국짐당 본색 드러내네요 청년고용법 반대 이유 나왔군요",
@@ -232,28 +232,28 @@
    "first_seen": 1798295414
   },
   {
-   "title": "공기업 공공기관 지방이전은 배급주의적 성격이 강하죠",
-   "url": "https://www.clien.net/service/board/park/19315638",
-   "murl": null,
-   "comments": 34,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798302684
-  },
-  {
    "title": "이재명이 국민 의사에 반하는 일들을 마음껏 하겠다고 선전포고 했네요",
    "url": "https://www.clien.net/service/board/park/19315645",
    "murl": null,
-   "comments": 30,
+   "comments": 36,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798305121
+  },
+  {
+   "title": "[단독] 청소년 교복 행진, 극우 단체 대표가 주도한다",
+   "url": "https://www.clien.net/service/board/park/19315649",
+   "murl": null,
+   "comments": 3,
    "cat": "모공",
    "rank": 27,
-   "first_seen": 1798305121
+   "first_seen": 1798310187
   },
   {
    "title": "지방이전 반대하는 사람들이 과연 우리나라사람이 맞을까요?",
    "url": "https://www.clien.net/service/board/park/19315644",
    "murl": null,
-   "comments": 28,
+   "comments": 29,
    "cat": "모공",
    "rank": 28,
    "first_seen": 1798307461
@@ -277,7 +277,7 @@
    "first_seen": 1798292488
   }
  ],
- "checked": "2026-12-26T17:51:01Z",
+ "checked": "2026-12-26T18:36:28Z",
  "seen": {
   "https://www.clien.net/service/board/park/19313934": 1798055035,
   "https://www.clien.net/service/board/park/19313913": 1798058220,
@@ -540,6 +540,7 @@
   "https://www.clien.net/service/board/park/19315602": 1798300416,
   "https://www.clien.net/service/board/park/19315638": 1798302684,
   "https://www.clien.net/service/board/park/19315645": 1798305121,
-  "https://www.clien.net/service/board/park/19315644": 1798307461
+  "https://www.clien.net/service/board/park/19315644": 1798307461,
+  "https://www.clien.net/service/board/park/19315649": 1798310187
  }
 }
