@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-25T23:52:08Z",
+ "updated": "2026-12-26T00:50:45Z",
  "items": [
   {
    "title": "대학 인원의 10%라 소수라 하는게 말이됩니까",
@@ -16,13 +16,31 @@
    "first_seen": 1798206690
   },
   {
+   "title": "한양대 법학대학원 대자보 '조희대 파면 촉구'",
+   "url": "https://www.clien.net/service/board/park/19315258",
+   "murl": null,
+   "comments": 38,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1798246244
+  },
+  {
    "title": "총학이 왔다_김주대",
    "url": "https://www.clien.net/service/board/park/19315213",
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 2,
+   "rank": 3,
    "first_seen": 1798221489
+  },
+  {
+   "title": "일베는 악마입니다. 악마를 악마라 부르는걸 악마화라고 하지 않습니다.",
+   "url": "https://www.clien.net/service/board/park/19315224",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1798233358
   },
   {
    "title": "내란 직후 대선도 김문수 지지해 놓고",
@@ -30,26 +48,8 @@
    "murl": null,
    "comments": 71,
    "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798224368
-  },
-  {
-   "title": "일베는 악마입니다. 악마를 악마라 부르는걸 악마화라고 하지 않습니다.",
-   "url": "https://www.clien.net/service/board/park/19315224",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798233358
-  },
-  {
-   "title": "대학생들 발언 쇼츠 보면...",
-   "url": "https://www.clien.net/service/board/park/19315109",
-   "murl": null,
-   "comments": 69,
-   "cat": "모공",
    "rank": 5,
-   "first_seen": 1798203017
+   "first_seen": 1798224368
   },
   {
    "title": "탄핵반대하는 이들에게 , 남기는 글 (황치연 전 헌법재판소 연구관)",
@@ -64,7 +64,7 @@
    "title": "내란 직후 이대남들이 김문수를 지지한 건 사실인데",
    "url": "https://www.clien.net/service/board/park/19315222",
    "murl": null,
-   "comments": 32,
+   "comments": 33,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1798233358
@@ -97,84 +97,66 @@
    "first_seen": 1798219223
   },
   {
-   "title": "구성원의 10% 이상이 오프라인 한 자리에 모여서 의결한다는게 무슨 의미인지 모르시는",
-   "url": "https://www.clien.net/service/board/park/19315121",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798209792
-  },
-  {
    "title": "한국은행 지방이전은 안될 일이라 봅니다",
    "url": "https://www.clien.net/service/board/park/19315214",
    "murl": null,
-   "comments": 26,
+   "comments": 27,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798227641
-  },
-  {
-   "title": "연성지지층 이탈로 민주당은 미래가 없다고봅니다",
-   "url": "https://www.clien.net/service/board/park/19315123",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798224368
-  },
-  {
-   "title": "SBS에 올라온 뉴스 내용이네여",
-   "url": "https://www.clien.net/service/board/park/19315143",
-   "murl": null,
-   "comments": 177,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798209792
-  },
-  {
-   "title": "대학생들 탄핵반대 투표 % 넘 웃기네요 ㅎㅎㅎㅎㅎ.txt",
-   "url": "https://www.clien.net/service/board/park/19315113",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798206690
-  },
-  {
-   "title": "안타까운 크리스마스의 비극..장흥 민가 화재로 어린이 3명 숨져..",
-   "url": "https://www.clien.net/service/board/park/19315112",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798235675
-  },
-  {
-   "title": "독재 -> 민주화 -> 대환장 극우화",
-   "url": "https://www.clien.net/service/board/park/19315108",
-   "murl": null,
-   "comments": null,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798233358
   },
   {
    "title": "이재명 재판받아도 벌금형 아닌가요?",
    "url": "https://www.clien.net/service/board/park/19315240",
    "murl": null,
-   "comments": 22,
+   "comments": 26,
    "cat": "모공",
-   "rank": 18,
+   "rank": 12,
    "first_seen": 1798240555
+  },
+  {
+   "title": "SBS에 올라온 뉴스 내용이네여",
+   "url": "https://www.clien.net/service/board/park/19315143",
+   "murl": null,
+   "comments": 178,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1798209792
+  },
+  {
+   "title": "클리앙에서 국민의 힘 안찍는다고 백날 말해바야 의미없습니다",
+   "url": "https://www.clien.net/service/board/park/19315210",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798238245
+  },
+  {
+   "title": "[12하편]유비로 천하통일하려다 공손찬이 되버렸다.",
+   "url": "https://www.clien.net/service/board/park/19315132",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798240555
+  },
+  {
+   "title": "요새 대학생들은 집회도 선택적으로 하네요.",
+   "url": "https://www.clien.net/service/board/park/19315261",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798246244
   },
   {
    "title": "대통령, 신년기자회견때 지지율 100% 회복할 치트키",
    "url": "https://www.clien.net/service/board/park/19315234",
    "murl": null,
-   "comments": 27,
+   "comments": 36,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1798242727
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1798238245
   },
   {
@@ -192,44 +174,17 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1798233358
-  },
-  {
-   "title": "[12하편]유비로 천하통일하려다 공손찬이 되버렸다.",
-   "url": "https://www.clien.net/service/board/park/19315132",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798240555
-  },
-  {
-   "title": "음주운전은 1아웃으로 해야되지 않을까요?",
-   "url": "https://www.clien.net/service/board/park/19315128",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798235675
   },
   {
    "title": "전남대 필두로 호남도 둑 터진듯 하네요",
    "url": "https://www.clien.net/service/board/park/19315219",
    "murl": null,
-   "comments": 13,
+   "comments": 14,
    "cat": "모공",
-   "rank": 24,
+   "rank": 20,
    "first_seen": 1798242727
-  },
-  {
-   "title": "클리앙에서 국민의 힘 안찍는다고 백날 말해바야 의미없습니다",
-   "url": "https://www.clien.net/service/board/park/19315210",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798238245
   },
   {
    "title": "한국은행 지방 이전 여론조사 결과",
@@ -237,7 +192,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 26,
+   "rank": 21,
    "first_seen": 1798238245
   },
   {
@@ -246,7 +201,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 27,
+   "rank": 22,
    "first_seen": 1798238245
   },
   {
@@ -255,7 +210,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 28,
+   "rank": 23,
    "first_seen": 1798238245
   },
   {
@@ -264,25 +219,66 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 29,
+   "rank": 24,
    "first_seen": 1798240555
   },
   {
    "title": "'제자와 함께 돌 맞을 것' … 진보 교수들도 탄핵 규탄 나섰다",
    "url": "https://www.clien.net/service/board/park/19315162",
    "murl": null,
-   "comments": 33,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798242727
+  },
+  {
+   "title": "28년부터 토지 중과세율 20%로 상향",
+   "url": "https://www.clien.net/service/board/park/19315160",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798240555
+  },
+  {
+   "title": "탄핵을 자제해야 하는 이유가 도대체 뭔지 알려주실 분??",
+   "url": "https://www.clien.net/service/board/park/19315157",
+   "murl": null,
+   "comments": 44,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798246244
+  },
+  {
+   "title": "AI Blue.. ai 로 인해 미래가 걱정이네요.",
+   "url": "https://www.clien.net/service/board/park/19315131",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798246244
+  },
+  {
+   "title": "저도 빨갱이 소리 들었습니다",
+   "url": "https://www.clien.net/service/board/park/19315249",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798246244
+  },
+  {
+   "title": "진짜, 대학생들이 반발하는 이유",
+   "url": "https://www.clien.net/service/board/park/19315237",
+   "murl": null,
+   "comments": 41,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798242727
+   "first_seen": 1798246244
   }
  ],
- "checked": "2026-12-25T23:52:08Z",
+ "checked": "2026-12-26T00:50:45Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19313305": 1797984768,
-  "https://www.clien.net/service/board/park/19313297": 1797984768,
-  "https://www.clien.net/service/board/park/19313288": 1797984768,
-  "https://www.clien.net/service/board/park/19313255": 1797984768,
   "https://www.clien.net/service/board/park/19313343": 1797989416,
   "https://www.clien.net/service/board/park/19313319": 1797989416,
   "https://www.clien.net/service/board/park/19313366": 1797989416,
@@ -539,6 +535,12 @@
   "https://www.clien.net/service/board/park/19315160": 1798240555,
   "https://www.clien.net/service/board/park/19315234": 1798242727,
   "https://www.clien.net/service/board/park/19315219": 1798242727,
-  "https://www.clien.net/service/board/park/19315162": 1798242727
+  "https://www.clien.net/service/board/park/19315162": 1798242727,
+  "https://www.clien.net/service/board/park/19315258": 1798246244,
+  "https://www.clien.net/service/board/park/19315261": 1798246244,
+  "https://www.clien.net/service/board/park/19315157": 1798246244,
+  "https://www.clien.net/service/board/park/19315131": 1798246244,
+  "https://www.clien.net/service/board/park/19315249": 1798246244,
+  "https://www.clien.net/service/board/park/19315237": 1798246244
  }
 }
