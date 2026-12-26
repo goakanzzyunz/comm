@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-26T20:32:05Z",
+ "updated": "2026-12-26T21:12:17Z",
  "items": [
   {
    "title": "[속보] '조희대 취임 후 업추비 30배 급증…음식값 감추려 참석자 부풀려'",
@@ -79,13 +79,13 @@
    "first_seen": 1798300416
   },
   {
-   "title": "계속되는 '선택적 침묵'‥지지율은 또 하락",
-   "url": "https://www.clien.net/service/board/park/19315449",
+   "title": "이재명이 국민 의사에 반하는 일들을 마음껏 하겠다고 선전포고 했네요",
+   "url": "https://www.clien.net/service/board/park/19315645",
    "murl": null,
-   "comments": 11,
+   "comments": 39,
    "cat": "모공",
    "rank": 9,
-   "first_seen": 1798279022
+   "first_seen": 1798305121
   },
   {
    "title": "혹시 당을 계속 지지하는게 멋진 일이라고 생각하세요?",
@@ -97,30 +97,12 @@
    "first_seen": 1798283516
   },
   {
-   "title": "대통령 하난 진짜 잘 뽑았네요 일 잘하네요",
-   "url": "https://www.clien.net/service/board/park/19315447",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798276574
-  },
-  {
-   "title": "이재명이 국민 의사에 반하는 일들을 마음껏 하겠다고 선전포고 했네요",
-   "url": "https://www.clien.net/service/board/park/19315645",
-   "murl": null,
-   "comments": 39,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1798305121
-  },
-  {
    "title": "수도권 민주당 몰아준 결과 돌아온건",
    "url": "https://www.clien.net/service/board/park/19315563",
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1798292488
   },
   {
@@ -129,17 +111,8 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1798295414
-  },
-  {
-   "title": "빨리 총선 왔으면 좋겠네요.",
-   "url": "https://www.clien.net/service/board/park/19315455",
-   "murl": null,
-   "comments": 40,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798281258
   },
   {
    "title": "공기업 공공기관 지방이전은 배급주의적 성격이 강하죠",
@@ -147,7 +120,7 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 16,
+   "rank": 13,
    "first_seen": 1798302684
   },
   {
@@ -156,7 +129,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 17,
+   "rank": 14,
    "first_seen": 1798297980
   },
   {
@@ -165,7 +138,7 @@
    "murl": null,
    "comments": 49,
    "cat": "모공",
-   "rank": 18,
+   "rank": 15,
    "first_seen": 1798300416
   },
   {
@@ -174,7 +147,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 19,
+   "rank": 16,
    "first_seen": 1798297980
   },
   {
@@ -183,7 +156,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 20,
+   "rank": 17,
    "first_seen": 1798300416
   },
   {
@@ -192,7 +165,7 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1798307461
   },
   {
@@ -201,7 +174,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1798295414
   },
   {
@@ -210,7 +183,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1798310187
   },
   {
@@ -219,8 +192,17 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1798315014
+  },
+  {
+   "title": "박시영TV라는 채널에서 시국에 대해 논하는 걸 들었는데 참 한심하네요",
+   "url": "https://www.clien.net/service/board/park/19315655",
+   "murl": null,
+   "comments": 31,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798319536
   },
   {
    "title": "이재명대통령은 왜 국힘에 필버 철회하라고 요청한거에요?",
@@ -228,7 +210,7 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1798300416
   },
   {
@@ -237,7 +219,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1798292488
   },
   {
@@ -246,7 +228,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 27,
+   "rank": 25,
    "first_seen": 1798315014
   },
   {
@@ -255,7 +237,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1798315014
   },
   {
@@ -264,7 +246,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 29,
+   "rank": 27,
    "first_seen": 1798317124
   },
   {
@@ -273,14 +255,30 @@
    "murl": null,
    "comments": 13,
    "cat": "강좌",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1798317124
+  },
+  {
+   "title": "이재명정부는 뭐 식물정권인가요",
+   "url": "https://www.clien.net/service/board/park/19315531",
+   "murl": null,
+   "comments": 75,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798319536
+  },
+  {
+   "title": "‘탄핵 역풍’ 탈출구 찾는 민주당… “한준호가 나쁜 민심 더 악영향”",
+   "url": "https://www.clien.net/service/board/park/19315509",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798319536
   }
  ],
- "checked": "2026-12-26T20:32:05Z",
+ "checked": "2026-12-26T21:12:17Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19313913": 1798058220,
-  "https://www.clien.net/service/board/park/19313881": 1798058220,
   "https://www.clien.net/service/board/park/19314005": 1798060664,
   "https://www.clien.net/service/board/park/19314008": 1798063124,
   "https://www.clien.net/service/board/park/19313906": 1798063124,
@@ -545,6 +543,9 @@
   "https://www.clien.net/service/board/park/19315620": 1798315014,
   "https://www.clien.net/service/board/park/19315607": 1798315014,
   "https://www.clien.net/service/board/park/19315581": 1798317124,
-  "https://www.clien.net/service/board/lecture/19315575": 1798317124
+  "https://www.clien.net/service/board/lecture/19315575": 1798317124,
+  "https://www.clien.net/service/board/park/19315655": 1798319536,
+  "https://www.clien.net/service/board/park/19315531": 1798319536,
+  "https://www.clien.net/service/board/park/19315509": 1798319536
  }
 }
