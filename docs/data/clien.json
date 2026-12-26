@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-26T09:16:15Z",
+ "updated": "2026-12-26T09:57:03Z",
  "items": [
   {
    "title": "한양대 법학대학원 대자보 '조희대 파면 촉구'",
@@ -100,7 +100,7 @@
    "title": "한국은행 현직자 이야기",
    "url": "https://www.clien.net/service/board/park/19315418",
    "murl": null,
-   "comments": 27,
+   "comments": 30,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1798273345
@@ -115,12 +115,39 @@
    "first_seen": 1798263488
   },
   {
+   "title": "대통령님 국힘 저격 국민의힘에 드리는 공개질의",
+   "url": "https://www.clien.net/service/board/park/19315426",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1798273345
+  },
+  {
+   "title": "한국은행 이전 반대 삭발 외국인반응",
+   "url": "https://www.clien.net/service/board/park/19315420",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798273345
+  },
+  {
+   "title": "밤새 눈폭풍이 지나간 후..너무 속이상하네요.",
+   "url": "https://www.clien.net/service/board/park/19315402",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798270054
+  },
+  {
    "title": "요새 대학생들은 집회도 선택적으로 하네요.",
    "url": "https://www.clien.net/service/board/park/19315261",
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 13,
+   "rank": 16,
    "first_seen": 1798246244
   },
   {
@@ -129,8 +156,17 @@
    "murl": null,
    "comments": 43,
    "cat": "모공",
-   "rank": 14,
+   "rank": 17,
    "first_seen": 1798240555
+  },
+  {
+   "title": "이재명은 그 자신의 기준으로 보면 이미 독재자입니다.",
+   "url": "https://www.clien.net/service/board/park/19315459",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798279022
   },
   {
    "title": "지방에도 인구 절반이 삽니다 ㄷㄷㄷ.txt",
@@ -138,44 +174,35 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 15,
+   "rank": 19,
    "first_seen": 1798276574
-  },
-  {
-   "title": "대통령님 국힘 저격 국민의힘에 드리는 공개질의",
-   "url": "https://www.clien.net/service/board/park/19315426",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798273345
   },
   {
    "title": "한준호 장관 강행이 민주당 지지율 폭락 이유죠",
    "url": "https://www.clien.net/service/board/park/19315412",
    "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798273345
-  },
-  {
-   "title": "밤새 눈폭풍이 지나간 후..너무 속이상하네요.",
-   "url": "https://www.clien.net/service/board/park/19315402",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798270054
-  },
-  {
-   "title": "한국은행 이전 반대 삭발 외국인반응",
-   "url": "https://www.clien.net/service/board/park/19315420",
-   "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1798273345
+  },
+  {
+   "title": "계속되는 '선택적 침묵'‥지지율은 또 하락",
+   "url": "https://www.clien.net/service/board/park/19315449",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1798279022
+  },
+  {
+   "title": "대통령 하난 진짜 잘 뽑았네요 일 잘하네요",
+   "url": "https://www.clien.net/service/board/park/19315447",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798276574
   },
   {
    "title": "국민의힘이 청년들을 죽이기 들어갔습니다 대통령님이 철회 요청했습니다",
@@ -183,7 +210,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 20,
+   "rank": 23,
    "first_seen": 1798260208
   },
   {
@@ -192,7 +219,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 21,
+   "rank": 24,
    "first_seen": 1798252975
   },
   {
@@ -201,8 +228,17 @@
    "murl": null,
    "comments": 45,
    "cat": "모공",
-   "rank": 22,
+   "rank": 25,
    "first_seen": 1798242727
+  },
+  {
+   "title": "균형발전이라는 포장지를 씌운 매표행위",
+   "url": "https://www.clien.net/service/board/park/19315467",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798279022
   },
   {
    "title": "진짜 뉴재명은 노답이네요 ㅋㅋㅋ",
@@ -210,7 +246,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 23,
+   "rank": 27,
    "first_seen": 1798263488
   },
   {
@@ -219,7 +255,7 @@
    "murl": null,
    "comments": 4,
    "cat": "굴당",
-   "rank": 24,
+   "rank": 28,
    "first_seen": 1798265912
   },
   {
@@ -228,17 +264,8 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 25,
+   "rank": 29,
    "first_seen": 1798252975
-  },
-  {
-   "title": "대통령 하난 진짜 잘 뽑았네요 일 잘하네요",
-   "url": "https://www.clien.net/service/board/park/19315447",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798276574
   },
   {
    "title": "지지율 하락이나 이번 대학생 반응은 꾸준히 쌓인 실책이 누적되다가 터진거에요.",
@@ -246,42 +273,12 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798273345
-  },
-  {
-   "title": "진중권 되고 싶은 헬마",
-   "url": "https://www.clien.net/service/board/park/19315399",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798276574
-  },
-  {
-   "title": "현기차의 보타(?)에 관하여...",
-   "url": "https://www.clien.net/service/board/cm_car/19315364",
-   "murl": null,
-   "comments": 34,
-   "cat": "굴당",
-   "rank": 29,
-   "first_seen": 1798265912
-  },
-  {
-   "title": "대학생을 까는게 이득일까요?",
-   "url": "https://www.clien.net/service/board/park/19315346",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1798256481
+   "first_seen": 1798273345
   }
  ],
- "checked": "2026-12-26T09:16:15Z",
+ "checked": "2026-12-26T09:57:03Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19313693": 1798019308,
-  "https://www.clien.net/service/board/park/19313688": 1798019308,
-  "https://www.clien.net/service/board/park/19313664": 1798019308,
   "https://www.clien.net/service/board/park/19313696": 1798022758,
   "https://www.clien.net/service/board/park/19313676": 1798022758,
   "https://www.clien.net/service/board/park/19313747": 1798025981,
@@ -547,6 +544,9 @@
   "https://www.clien.net/service/board/park/19315431": 1798273345,
   "https://www.clien.net/service/board/park/19315434": 1798276574,
   "https://www.clien.net/service/board/park/19315447": 1798276574,
-  "https://www.clien.net/service/board/park/19315399": 1798276574
+  "https://www.clien.net/service/board/park/19315399": 1798276574,
+  "https://www.clien.net/service/board/park/19315459": 1798279022,
+  "https://www.clien.net/service/board/park/19315449": 1798279022,
+  "https://www.clien.net/service/board/park/19315467": 1798279022
  }
 }
