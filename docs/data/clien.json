@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-26T21:53:57Z",
+ "updated": "2026-12-26T22:30:06Z",
  "items": [
   {
    "title": "[속보] '조희대 취임 후 업추비 30배 급증…음식값 감추려 참석자 부풀려'",
@@ -46,7 +46,7 @@
    "title": "한국은행 이전 찬성하는분들이요",
    "url": "https://www.clien.net/service/board/park/19315593",
    "murl": null,
-   "comments": 34,
+   "comments": 35,
    "cat": "모공",
    "rank": 5,
    "first_seen": 1798295414
@@ -64,10 +64,19 @@
    "title": "이재명이 국민 의사에 반하는 일들을 마음껏 하겠다고 선전포고 했네요",
    "url": "https://www.clien.net/service/board/park/19315645",
    "murl": null,
-   "comments": 41,
+   "comments": 44,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1798305121
+  },
+  {
+   "title": "공기업 공공기관 지방이전은 배급주의적 성격이 강하죠",
+   "url": "https://www.clien.net/service/board/park/19315638",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798302684
   },
   {
    "title": "혹시 당을 계속 지지하는게 멋진 일이라고 생각하세요?",
@@ -75,7 +84,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1798283516
   },
   {
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1798297980
   },
   {
@@ -93,7 +102,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1798292488
   },
   {
@@ -102,17 +111,8 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798295414
-  },
-  {
-   "title": "공기업 공공기관 지방이전은 배급주의적 성격이 강하죠",
-   "url": "https://www.clien.net/service/board/park/19315638",
-   "murl": null,
-   "comments": 34,
-   "cat": "모공",
    "rank": 12,
-   "first_seen": 1798302684
+   "first_seen": 1798295414
   },
   {
    "title": "이잼은 진짜진짜로 sns때려치세요 제발좀",
@@ -169,21 +169,30 @@
    "first_seen": 1798295414
   },
   {
+   "title": "2찍은 이익집단화 된겁니다.",
+   "url": "https://www.clien.net/service/board/park/19315656",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1798322036
+  },
+  {
    "title": "광주 콘서트 끝나자마자 초고속 퇴근한 악뮤의 정체",
    "url": "https://www.clien.net/service/board/park/19315620",
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1798315014
   },
   {
    "title": "박시영TV라는 채널에서 시국에 대해 논하는 걸 들었는데 참 한심하네요",
    "url": "https://www.clien.net/service/board/park/19315655",
    "murl": null,
-   "comments": 35,
+   "comments": 39,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798319536
   },
   {
@@ -192,8 +201,17 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1798300416
+  },
+  {
+   "title": "동네가 없어진다고 해서 동네를 아카이브 떠 버렸습니다.",
+   "url": "https://www.clien.net/service/board/lecture/19315575",
+   "murl": null,
+   "comments": 13,
+   "cat": "강좌",
+   "rank": 23,
+   "first_seen": 1798317124
   },
   {
    "title": "'Vincent'를 불렀던 Don McLean이 이번 달에 세상을 떠났군요.",
@@ -201,7 +219,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 22,
+   "rank": 24,
    "first_seen": 1798292488
   },
   {
@@ -210,7 +228,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 23,
+   "rank": 25,
    "first_seen": 1798315014
   },
   {
@@ -219,7 +237,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1798315014
   },
   {
@@ -228,16 +246,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798317124
-  },
-  {
-   "title": "동네가 없어진다고 해서 동네를 아카이브 떠 버렸습니다.",
-   "url": "https://www.clien.net/service/board/lecture/19315575",
-   "murl": null,
-   "comments": 13,
-   "cat": "강좌",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1798317124
   },
   {
@@ -246,7 +255,7 @@
    "murl": null,
    "comments": 75,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1798319536
   },
   {
@@ -255,32 +264,21 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1798319536
   },
   {
    "title": "김진태 한국은행 이전 발언 관련해서..",
    "url": "https://www.clien.net/service/board/park/19315661",
    "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798322036
-  },
-  {
-   "title": "2찍은 이익집단화 된겁니다.",
-   "url": "https://www.clien.net/service/board/park/19315656",
-   "murl": null,
-   "comments": 17,
+   "comments": 11,
    "cat": "모공",
    "rank": 30,
    "first_seen": 1798322036
   }
  ],
- "checked": "2026-12-26T21:53:57Z",
+ "checked": "2026-12-26T22:30:06Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314008": 1798063124,
-  "https://www.clien.net/service/board/park/19313906": 1798063124,
   "https://www.clien.net/service/board/park/19314037": 1798065641,
   "https://www.clien.net/service/board/park/19314066": 1798068843,
   "https://www.clien.net/service/board/park/19314112": 1798071149,
