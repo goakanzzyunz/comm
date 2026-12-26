@@ -4,7 +4,7 @@
  "source": "https://www.bobaedream.co.kr/list?code=best",
  "ok": true,
  "error": null,
- "updated": "2026-12-26T19:20:30Z",
+ "updated": "2026-12-26T19:56:53Z",
  "items": [
   {
    "title": "헌법전문가",
@@ -19,7 +19,7 @@
    "title": "이재명식 대왕고래시추",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058377",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058377",
-   "comments": 3,
+   "comments": 6,
    "cat": "유머게시판",
    "rank": 2,
    "first_seen": 1798307457
@@ -28,7 +28,7 @@
    "title": "교수님 큰일났어요",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058378",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058378",
-   "comments": 3,
+   "comments": 4,
    "cat": "유머게시판",
    "rank": 3,
    "first_seen": 1798307457
@@ -46,7 +46,7 @@
    "title": "[팩트] 뉴86의 정체",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058372",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058372",
-   "comments": 2,
+   "comments": 3,
    "cat": "유머게시판",
    "rank": 5,
    "first_seen": 1798307457
@@ -64,7 +64,7 @@
    "title": "고대 법학교수님의 일침",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058379",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058379",
-   "comments": 6,
+   "comments": 7,
    "cat": "유머게시판",
    "rank": 7,
    "first_seen": 1798307457
@@ -73,7 +73,7 @@
    "title": "병신들아 너네 좆됐어",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058375",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058375",
-   "comments": 3,
+   "comments": 4,
    "cat": "유머게시판",
    "rank": 8,
    "first_seen": 1798307457
@@ -100,7 +100,7 @@
    "title": "탄핵 소추안을 직접 읽어본 고대생 소감",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058373",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058373",
-   "comments": 1,
+   "comments": 3,
    "cat": "유머게시판",
    "rank": 11,
    "first_seen": 1798307457
@@ -136,7 +136,7 @@
    "title": "이재명은 합니다",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058374",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058374",
-   "comments": 2,
+   "comments": 3,
    "cat": "유머게시판",
    "rank": 15,
    "first_seen": 1798307457
@@ -145,7 +145,7 @@
    "title": "찹쌀 탕수육 리뷰에 달린 사장님 답글",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058367",
    "murl": "https://m.bobaedream.co.kr/board/bbs_view/best/1058367",
-   "comments": 13,
+   "comments": 14,
    "cat": "신유머/이..",
    "rank": 16,
    "first_seen": 1798300412
@@ -277,10 +277,8 @@
    "first_seen": 1798300412
   }
  ],
- "checked": "2026-12-26T19:20:30Z",
+ "checked": "2026-12-26T19:56:53Z",
  "seen": {
-  "https://www.bobaedream.co.kr/view?code=best&No=1057732": 1798055031,
-  "https://www.bobaedream.co.kr/view?code=best&No=1057733": 1798055031,
   "https://www.bobaedream.co.kr/view?code=best&No=1057734": 1798060660,
   "https://www.bobaedream.co.kr/view?code=best&No=1057738": 1798060660,
   "https://www.bobaedream.co.kr/view?code=best&No=1057739": 1798060660,
