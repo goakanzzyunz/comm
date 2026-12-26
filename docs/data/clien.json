@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-26T17:12:01Z",
+ "updated": "2026-12-26T17:51:01Z",
  "items": [
   {
    "title": "[속보] '조희대 취임 후 업추비 30배 급증…음식값 감추려 참석자 부풀려'",
@@ -37,7 +37,7 @@
    "title": "한국은행 이전",
    "url": "https://www.clien.net/service/board/park/19315545",
    "murl": null,
-   "comments": 64,
+   "comments": 66,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1798292488
@@ -64,7 +64,7 @@
    "title": "한국은행 이전 찬성하는분들이요",
    "url": "https://www.clien.net/service/board/park/19315593",
    "murl": null,
-   "comments": 32,
+   "comments": 34,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1798295414
@@ -136,7 +136,7 @@
    "title": "금융의 중심지가 되어야할 서울에 한국은행 옮기는게",
    "url": "https://www.clien.net/service/board/park/19315554",
    "murl": null,
-   "comments": 8,
+   "comments": 9,
    "cat": "모공",
    "rank": 15,
    "first_seen": 1798295414
@@ -217,7 +217,7 @@
    "title": "차라리 그냥 민주당이 싫고 대통령이 밉다고 했다면...",
    "url": "https://www.clien.net/service/board/park/19315587",
    "murl": null,
-   "comments": 20,
+   "comments": 22,
    "cat": "모공",
    "rank": 24,
    "first_seen": 1798300416
@@ -241,12 +241,30 @@
    "first_seen": 1798302684
   },
   {
+   "title": "이재명이 국민 의사에 반하는 일들을 마음껏 하겠다고 선전포고 했네요",
+   "url": "https://www.clien.net/service/board/park/19315645",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798305121
+  },
+  {
+   "title": "지방이전 반대하는 사람들이 과연 우리나라사람이 맞을까요?",
+   "url": "https://www.clien.net/service/board/park/19315644",
+   "murl": null,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798307461
+  },
+  {
    "title": "이재명대통령은 왜 국힘에 필버 철회하라고 요청한거에요?",
    "url": "https://www.clien.net/service/board/park/19315602",
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1798300416
   },
   {
@@ -255,33 +273,12 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798292488
-  },
-  {
-   "title": "1/1부터 우유팩 분리배출 의무.gisa",
-   "url": "https://www.clien.net/service/board/park/19315430",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798281258
-  },
-  {
-   "title": "이재명이 국민 의사에 반하는 일들을 마음껏 하겠다고 선전포고 했네요",
-   "url": "https://www.clien.net/service/board/park/19315645",
-   "murl": null,
-   "comments": 29,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1798305121
+   "first_seen": 1798292488
   }
  ],
- "checked": "2026-12-26T17:12:01Z",
+ "checked": "2026-12-26T17:51:01Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314018": 1798047725,
-  "https://www.clien.net/service/board/park/19314013": 1798047725,
-  "https://www.clien.net/service/board/park/19313994": 1798047725,
   "https://www.clien.net/service/board/park/19313934": 1798055035,
   "https://www.clien.net/service/board/park/19313913": 1798058220,
   "https://www.clien.net/service/board/park/19313881": 1798058220,
@@ -542,6 +539,7 @@
   "https://www.clien.net/service/board/park/19315612": 1798300416,
   "https://www.clien.net/service/board/park/19315602": 1798300416,
   "https://www.clien.net/service/board/park/19315638": 1798302684,
-  "https://www.clien.net/service/board/park/19315645": 1798305121
+  "https://www.clien.net/service/board/park/19315645": 1798305121,
+  "https://www.clien.net/service/board/park/19315644": 1798307461
  }
 }
