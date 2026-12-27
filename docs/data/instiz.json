@@ -4,24 +4,15 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T20:10:15Z",
+ "updated": "2026-12-27T20:56:02Z",
  "items": [
-  {
-   "title": "우리나라 김치를 먹지 않는 사람 조사결과",
-   "url": "https://www.instiz.net/pt/7940515",
-   "murl": null,
-   "comments": 152,
-   "cat": null,
-   "rank": 1,
-   "first_seen": 1798346802
-  },
   {
    "title": "💥현재 심각하다는 800억 대작 천천히 강렬하게 성적..JPG",
    "url": "https://www.instiz.net/pt/7940630",
    "murl": null,
-   "comments": 108,
+   "comments": 112,
    "cat": null,
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798370425
   },
   {
@@ -30,7 +21,7 @@
    "murl": null,
    "comments": 142,
    "cat": null,
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798367850
   },
   {
@@ -39,26 +30,35 @@
    "murl": null,
    "comments": 106,
    "cat": null,
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798363065
   },
   {
    "title": "공공기관 이전 관련 제일 이해 안가는점",
    "url": "https://www.instiz.net/pt/7940535",
    "murl": null,
-   "comments": 142,
+   "comments": 143,
    "cat": null,
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798350035
   },
   {
    "title": "요즘 외국인들 사이에서 엄청 인기 많은 성수동 테이크아웃 커피",
    "url": "https://www.instiz.net/pt/7940725",
    "murl": null,
-   "comments": 89,
+   "comments": 90,
+   "cat": null,
+   "rank": 5,
+   "first_seen": 1798386883
+  },
+  {
+   "title": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말.jpg",
+   "url": "https://www.instiz.net/pt/7940644",
+   "murl": null,
+   "comments": 68,
    "cat": null,
    "rank": 6,
-   "first_seen": 1798386883
+   "first_seen": 1798375686
   },
   {
    "title": "한국인들이 작년에 산 패딩으로 버텨서 심상찮다는 곳",
@@ -70,21 +70,12 @@
    "first_seen": 1798352491
   },
   {
-   "title": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말.jpg",
-   "url": "https://www.instiz.net/pt/7940644",
-   "murl": null,
-   "comments": 65,
-   "cat": null,
-   "rank": 8,
-   "first_seen": 1798375686
-  },
-  {
    "title": "딸이 첫생리를 시작했는데.jpg",
    "url": "https://www.instiz.net/pt/7940690",
    "murl": null,
    "comments": 64,
    "cat": null,
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798384411
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 67,
    "cat": null,
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798357058
   },
   {
@@ -102,26 +93,26 @@
    "murl": null,
    "comments": 52,
    "cat": null,
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798389119
-  },
-  {
-   "title": "엄마가 나 중국인 아기 임신한 줄 알고 있었대",
-   "url": "https://www.instiz.net/pt/7940514",
-   "murl": null,
-   "comments": 50,
-   "cat": null,
-   "rank": 12,
-   "first_seen": 1798346802
   },
   {
    "title": "하츠투하츠 이안 과거사진",
    "url": "https://www.instiz.net/pt/7940517",
    "murl": null,
-   "comments": 58,
+   "comments": 59,
    "cat": null,
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1798350035
+  },
+  {
+   "title": "이순채 근황",
+   "url": "https://www.instiz.net/pt/7940631",
+   "murl": null,
+   "comments": 62,
+   "cat": null,
+   "rank": 12,
+   "first_seen": 1798370425
   },
   {
    "title": "한국은행장이 금리결정하는건 독재다",
@@ -129,17 +120,26 @@
    "murl": null,
    "comments": 48,
    "cat": null,
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798359949
   },
   {
-   "title": "이순채 근황",
-   "url": "https://www.instiz.net/pt/7940631",
+   "title": "일본인들이 한국 오면 사간다는 음식들",
+   "url": "https://www.instiz.net/pt/7940680",
    "murl": null,
-   "comments": 60,
+   "comments": 48,
+   "cat": null,
+   "rank": 14,
+   "first_seen": 1798404962
+  },
+  {
+   "title": "어린시절 성평등하게 키우겠다고 사주신 선물들",
+   "url": "https://www.instiz.net/pt/7940779",
+   "murl": null,
+   "comments": 37,
    "cat": null,
    "rank": 15,
-   "first_seen": 1798370425
+   "first_seen": 1798404962
   },
   {
    "title": "나 펜팔친구랑 거의 10년동안 연락했었는데.jpg 12.22 13:46 l 조회 115951 l 좋아요 195",
@@ -241,7 +241,7 @@
    "first_seen": 1798256484
   },
   {
-   "title": "우리나라 김치를 먹지 않는 사람 조사결과 12.27 11:39 l 조회 91880 l 좋아요 1",
+   "title": "우리나라 김치를 먹지 않는 사람 조사결과 12.27 11:39 l 조회 92851 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7940515",
    "murl": null,
    "comments": 152,
@@ -259,7 +259,7 @@
    "first_seen": 1798307465
   },
   {
-   "title": "💥현재 중1한테 댓달았다가 난리난 현우진 인스타..JPG 12.26 12:05 l 조회 109502",
+   "title": "💥현재 중1한테 댓달았다가 난리난 현우진 인스타..JPG 12.26 12:05 l 조회 109504",
    "url": "https://www.instiz.net/pt/7940163",
    "murl": null,
    "comments": 163,
@@ -286,7 +286,7 @@
    "first_seen": 1798315018
   },
   {
-   "title": "이지영 이투스 강의 중단 발표에서 이 부분 충격.twt 12.25 01:29 l 조회 104035 l 좋아요 65",
+   "title": "이지영 이투스 강의 중단 발표에서 이 부분 충격.twt 12.25 01:29 l 조회 104036 l 좋아요 65",
    "url": "https://www.instiz.net/pt/7939738",
    "murl": null,
    "comments": 253,
@@ -295,7 +295,7 @@
    "first_seen": 1798144872
   },
   {
-   "title": "절친들에게 손절당한 예비신부와 파혼 고민 12.21 20:51 l 조회 110786 l 좋아요 1",
+   "title": "절친들에게 손절당한 예비신부와 파혼 고민 12.21 20:51 l 조회 110787 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7938570",
    "murl": null,
    "comments": 150,
@@ -322,11 +322,8 @@
    "first_seen": 1798396653
   }
  ],
- "checked": "2026-12-27T20:10:15Z",
+ "checked": "2026-12-27T20:56:02Z",
  "seen": {
-  "https://www.instiz.net/pt/7939738": 1798144872,
-  "https://www.instiz.net/pt/7937395": 1798144872,
-  "https://www.instiz.net/pt/7937329": 1798144872,
   "https://www.instiz.net/pt/7939585": 1798147978,
   "https://www.instiz.net/pt/7939545": 1798147978,
   "https://www.instiz.net/pt/7939739": 1798153276,
@@ -447,6 +444,8 @@
   "https://www.instiz.net/pt/7940690": 1798384411,
   "https://www.instiz.net/pt/7940725": 1798386883,
   "https://www.instiz.net/pt/7940719": 1798389119,
-  "https://www.instiz.net/pt/7938439": 1798396653
+  "https://www.instiz.net/pt/7938439": 1798396653,
+  "https://www.instiz.net/pt/7940680": 1798404962,
+  "https://www.instiz.net/pt/7940779": 1798404962
  }
 }
