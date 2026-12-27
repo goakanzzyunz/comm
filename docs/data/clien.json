@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T09:17:41Z",
+ "updated": "2026-12-27T09:59:39Z",
  "items": [
   {
    "title": "이재명 대통령께서는 권한과 권력을 구별 못하시는 것 같습니다.",
@@ -19,10 +19,19 @@
    "title": "선동과 날조가 없으면 민주당이 아닙니다",
    "url": "https://www.clien.net/service/board/park/19315913",
    "murl": null,
-   "comments": 54,
+   "comments": 55,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798359945
+  },
+  {
+   "title": "꼰대들 때문에 민주당 반감만 늘어나요",
+   "url": "https://www.clien.net/service/board/park/19315945",
+   "murl": null,
+   "comments": 45,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1798363061
   },
   {
    "title": "'조희대 파면' 촉구 확산",
@@ -30,8 +39,17 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 3,
+   "rank": 4,
    "first_seen": 1798346798
+  },
+  {
+   "title": "내란 척결이라구요?",
+   "url": "https://www.clien.net/service/board/park/19315808",
+   "murl": null,
+   "comments": 61,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798350030
   },
   {
    "title": "고대 헌법학교수 - 법관 탄핵은 사법권 독립을 지키는 제도",
@@ -39,25 +57,16 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 4,
+   "rank": 6,
    "first_seen": 1798343182
   },
   {
-   "title": "꼰대들 때문에 민주당 반감만 늘어나요",
-   "url": "https://www.clien.net/service/board/park/19315945",
+   "title": "10대들이 mbc를 극혐하는 이유.jpg",
+   "url": "https://www.clien.net/service/board/park/19315807",
    "murl": null,
-   "comments": 39,
+   "comments": 27,
    "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798363061
-  },
-  {
-   "title": "내란 척결이라구요?",
-   "url": "https://www.clien.net/service/board/park/19315808",
-   "murl": null,
-   "comments": 60,
-   "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1798350030
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 37,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1798343182
   },
   {
@@ -75,17 +84,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798339490
-  },
-  {
-   "title": "10대들이 mbc를 극혐하는 이유.jpg",
-   "url": "https://www.clien.net/service/board/park/19315807",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
    "rank": 9,
-   "first_seen": 1798350030
+   "first_seen": 1798339490
   },
   {
    "title": "장인수 기자 '총학들의 극한의 비겁함'",
@@ -106,13 +106,40 @@
    "first_seen": 1798329064
   },
   {
-   "title": "진짜 애잔하네요",
-   "url": "https://www.clien.net/service/board/park/19315936",
+   "title": "1020의 극우화는 리박 일베 때문이다!",
+   "url": "https://www.clien.net/service/board/park/19315949",
    "murl": null,
-   "comments": 15,
+   "comments": 18,
    "cat": "모공",
    "rank": 12,
    "first_seen": 1798363061
+  },
+  {
+   "title": "50대에 새로운 꿈에 도전했습니다.",
+   "url": "https://www.clien.net/service/board/park/19315937",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1798363061
+  },
+  {
+   "title": "진짜 애잔하네요",
+   "url": "https://www.clien.net/service/board/park/19315936",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798363061
+  },
+  {
+   "title": "10대들이 기득권이라고 하는게 억울합니까?",
+   "url": "https://www.clien.net/service/board/park/19315848",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798357054
   },
   {
    "title": "눈팅하면 확실히 많이 몰려온 느낌이 들때죠!",
@@ -120,16 +147,16 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 13,
+   "rank": 16,
    "first_seen": 1798350030
   },
   {
    "title": "<먼저 듣겠습니다. 그리고 소상히 설명드리겠습니다.>",
    "url": "https://www.clien.net/service/board/park/19315757",
    "murl": null,
-   "comments": 27,
+   "comments": 35,
    "cat": "모공",
-   "rank": 14,
+   "rank": 17,
    "first_seen": 1798343182
   },
   {
@@ -138,7 +165,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 15,
+   "rank": 18,
    "first_seen": 1798343182
   },
   {
@@ -147,7 +174,7 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 16,
+   "rank": 19,
    "first_seen": 1798332537
   },
   {
@@ -156,17 +183,8 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 17,
+   "rank": 20,
    "first_seen": 1798336363
-  },
-  {
-   "title": "50대에 새로운 꿈에 도전했습니다.",
-   "url": "https://www.clien.net/service/board/park/19315937",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798363061
   },
   {
    "title": "이제 당신들이 80년대시위 학생들 보고 니들이 뭘알어 하는 세대라는건 인정하세요",
@@ -174,16 +192,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798357054
-  },
-  {
-   "title": "10대들이 기득권이라고 하는게 억울합니까?",
-   "url": "https://www.clien.net/service/board/park/19315848",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798357054
   },
   {
@@ -192,26 +201,17 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1798352487
   },
   {
    "title": "동국대 학생총회 대단하네요",
    "url": "https://www.clien.net/service/board/park/19315690",
    "murl": null,
-   "comments": 29,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798332537
-  },
-  {
-   "title": "1020의 극우화는 리박 일베 때문이다!",
-   "url": "https://www.clien.net/service/board/park/19315949",
-   "murl": null,
-   "comments": 11,
+   "comments": 30,
    "cat": "모공",
    "rank": 23,
-   "first_seen": 1798363061
+   "first_seen": 1798332537
   },
   {
    "title": "중고등학생 20대 욕하지 말아주세요",
@@ -250,12 +250,21 @@
    "first_seen": 1798359945
   },
   {
+   "title": "10대는 기성세대 자식들로 극우화 된거라구요?",
+   "url": "https://www.clien.net/service/board/park/19315881",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798365579
+  },
+  {
    "title": "입법부는 행정부나 제대로 견제하세요",
    "url": "https://www.clien.net/service/board/park/19315873",
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1798357054
   },
   {
@@ -264,23 +273,12 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798357054
-  },
-  {
-   "title": "이재명이 지금 현실부정하면서 딴소리하는게 딱 윤석열이 부산엑스포 유치하려고 용쓰",
-   "url": "https://www.clien.net/service/board/park/19315803",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
    "rank": 30,
    "first_seen": 1798357054
   }
  ],
- "checked": "2026-12-27T09:17:41Z",
+ "checked": "2026-12-27T09:59:39Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314499": 1798105764,
-  "https://www.clien.net/service/board/park/19314490": 1798105764,
   "https://www.clien.net/service/board/park/19314527": 1798109432,
   "https://www.clien.net/service/board/park/19314579": 1798112617,
   "https://www.clien.net/service/board/park/19314576": 1798116665,
@@ -547,6 +545,7 @@
   "https://www.clien.net/service/board/park/19315936": 1798363061,
   "https://www.clien.net/service/board/park/19315937": 1798363061,
   "https://www.clien.net/service/board/park/19315949": 1798363061,
-  "https://www.clien.net/service/board/park/19315895": 1798363061
+  "https://www.clien.net/service/board/park/19315895": 1798363061,
+  "https://www.clien.net/service/board/park/19315881": 1798365579
  }
 }
