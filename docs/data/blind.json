@@ -4,70 +4,34 @@
  "source": "https://www.teamblind.com/kr/",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T15:13:36Z",
+ "updated": "2026-12-27T15:54:49Z",
  "items": [
-  {
-   "title": "나 노처녀인데, 결혼장점이 뭐야??",
-   "url": "https://www.teamblind.com/kr/post/%EB%82%98-%EB%85%B8%EC%B2%98%EB%85%80%EC%9D%B8%EB%8D%B0-%EA%B2%B0%ED%98%BC%EC%9E%A5%EC%A0%90%EC%9D%B4-%EB%AD%90%EC%95%BC-jkrt7wto",
-   "murl": null,
-   "comments": 149,
-   "cat": "예신예랑 결혼준비",
-   "rank": 1,
-   "first_seen": 1798324215
-  },
-  {
-   "title": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=8687771994&itemId=25222807980&vendorItemId=92219139301&traceid=V0-143-d66fe0e72ec57049&pt=0&slot=9",
-   "murl": null,
-   "comments": null,
-   "cat": "광고",
-   "rank": 2,
-   "first_seen": 1798381823
-  },
   {
    "title": "지금 생각해도 황당한거ㅋㅋㅋㅋ",
    "url": "https://www.teamblind.com/kr/post/%EC%A7%80%EA%B8%88-%EC%83%9D%EA%B0%81%ED%95%B4%EB%8F%84-%ED%99%A9%EB%8B%B9%ED%95%9C%EA%B1%B0%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-w7eerynz",
    "murl": null,
    "comments": 66,
    "cat": "부동산",
+   "rank": 1,
+   "first_seen": 1798352496
+  },
+  {
+   "title": "지방 소멸은 확정임. 이제 수도권 집중을 다시 이야기할때.",
+   "url": "https://www.teamblind.com/kr/post/%EC%A7%80%EB%B0%A9-%EC%86%8C%EB%A9%B8%EC%9D%80-%ED%99%95%EC%A0%95%EC%9E%84-%EC%9D%B4%EC%A0%9C-%EC%88%98%EB%8F%84%EA%B6%8C-%EC%A7%91%EC%A4%91%EC%9D%84-%EB%8B%A4%EC%8B%9C-%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%A0%EB%95%8C-64wwkx86",
+   "murl": null,
+   "comments": 217,
+   "cat": "부동산",
+   "rank": 2,
+   "first_seen": 1798265921
+  },
+  {
+   "title": "데이트비용 반반하는 남자는",
+   "url": "https://www.teamblind.com/kr/post/%EB%8D%B0%EC%9D%B4%ED%8A%B8%EB%B9%84%EC%9A%A9-%EB%B0%98%EB%B0%98%ED%95%98%EB%8A%94-%EB%82%A8%EC%9E%90%EB%8A%94-zck6x0gz",
+   "murl": null,
+   "comments": 219,
+   "cat": "썸·연애",
    "rank": 3,
-   "first_seen": 1798352496
-  },
-  {
-   "title": "햐 진짜 나 몸조은 넘 한 번은 만나보고싶다 진짜 햐",
-   "url": "https://www.teamblind.com/kr/post/%ED%96%90-%EC%A7%84%EC%A7%9C-%EB%82%98-%EB%AA%B8%EC%A1%B0%EC%9D%80-%EB%84%98-%ED%95%9C-%EB%B2%88%EC%9D%80-%EB%A7%8C%EB%82%98%EB%B3%B4%EA%B3%A0%EC%8B%B6%EB%8B%A4-%EC%A7%84%EC%A7%9C-%ED%96%90-otqy2hqg",
-   "murl": null,
-   "comments": 139,
-   "cat": "블라블라",
-   "rank": 4,
-   "first_seen": 1798307470
-  },
-  {
-   "title": "근데 12억짜리 집살바에 월세 100만내고 100년사는게 이득아님?",
-   "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-12%EC%96%B5%EC%A7%9C%EB%A6%AC-%EC%A7%91%EC%82%B4%EB%B0%94%EC%97%90-%EC%9B%94%EC%84%B8-100%EB%A7%8C%EB%82%B4%EA%B3%A0-100%EB%85%84%EC%82%AC%EB%8A%94%EA%B2%8C-%EC%9D%B4%EB%93%9D%EC%95%84%EB%8B%98-kaqvuwyc",
-   "murl": null,
-   "comments": 95,
-   "cat": "부동산",
-   "rank": 5,
-   "first_seen": 1798352496
-  },
-  {
-   "title": "우리나라는 이미 너무 늦었을지도 모름…중국은 10년 전부터 준비해온 미래라",
-   "url": "https://www.teamblind.com/kr/post/%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC%EB%8A%94-%EC%9D%B4%EB%AF%B8-%EB%84%88%EB%AC%B4-%EB%8A%A6%EC%97%88%EC%9D%84%EC%A7%80%EB%8F%84-%EB%AA%A8%EB%A6%84%E2%80%A6%EC%A4%91%EA%B5%AD%EC%9D%80-10%EB%85%84-%EC%A0%84%EB%B6%80%ED%84%B0-%EC%A4%80%EB%B9%84%ED%95%B4%EC%98%A8-%EB%AF%B8%EB%9E%98%EB%9D%BC-toscwkvo",
-   "murl": null,
-   "comments": 108,
-   "cat": "부동산",
-   "rank": 6,
-   "first_seen": 1798384416
-  },
-  {
-   "title": "공무원 힘들다는 사람들 사기업안다녀봄 사람들임",
-   "url": "https://www.teamblind.com/kr/post/%EA%B3%B5%EB%AC%B4%EC%9B%90-%ED%9E%98%EB%93%A4%EB%8B%A4%EB%8A%94-%EC%82%AC%EB%9E%8C%EB%93%A4-%EC%82%AC%EA%B8%B0%EC%97%85%EC%95%88%EB%8B%A4%EB%85%80%EB%B4%84-%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9E%84-rcllf6qh",
-   "murl": null,
-   "comments": 118,
-   "cat": "블라블라",
-   "rank": 7,
-   "first_seen": 1798332546
+   "first_seen": 1798263496
   },
   {
    "title": "등어깨완",
@@ -75,31 +39,66 @@
    "murl": null,
    "comments": 189,
    "cat": "헬스·다이어트",
-   "rank": 8,
+   "rank": 4,
    "first_seen": 1798367855
   },
   {
-   "title": "한은 혼자 내려가는게 문제면",
-   "url": "https://www.teamblind.com/kr/post/%ED%95%9C%EC%9D%80-%ED%98%BC%EC%9E%90-%EB%82%B4%EB%A0%A4%EA%B0%80%EB%8A%94%EA%B2%8C-%EB%AC%B8%EC%A0%9C%EB%A9%B4-tg3d18ha",
+   "title": "근데 12억짜리 집살바에 월세 100만내고 100년사는게 이득아님?",
+   "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-12%EC%96%B5%EC%A7%9C%EB%A6%AC-%EC%A7%91%EC%82%B4%EB%B0%94%EC%97%90-%EC%9B%94%EC%84%B8-100%EB%A7%8C%EB%82%B4%EA%B3%A0-100%EB%85%84%EC%82%AC%EB%8A%94%EA%B2%8C-%EC%9D%B4%EB%93%9D%EC%95%84%EB%8B%98-kaqvuwyc",
    "murl": null,
-   "comments": 226,
+   "comments": 97,
    "cat": "부동산",
-   "rank": 9,
-   "first_seen": 1798292497
+   "rank": 5,
+   "first_seen": 1798352496
   },
   {
-   "title": "이.상태로 헬스장 가는건 무리죠?",
-   "url": "https://www.teamblind.com/kr/post/%EC%9D%B4%EC%83%81%ED%83%9C%EB%A1%9C-%ED%97%AC%EC%8A%A4%EC%9E%A5-%EA%B0%80%EB%8A%94%EA%B1%B4-%EB%AC%B4%EB%A6%AC%EC%A3%A0-gg25pgvm",
+   "title": "고학벌 은행원 아내 결국 일반퇴직",
+   "url": "https://www.teamblind.com/kr/post/%EA%B3%A0%ED%95%99%EB%B2%8C-%EC%9D%80%ED%96%89%EC%9B%90-%EC%95%84%EB%82%B4-%EA%B2%B0%EA%B5%AD-%EC%9D%BC%EB%B0%98%ED%87%B4%EC%A7%81-gia1703w",
    "murl": null,
-   "comments": 56,
-   "cat": "블라블라",
+   "comments": 305,
+   "cat": "결혼생활",
+   "rank": 6,
+   "first_seen": 1798242736
+  },
+  {
+   "title": "과천에서 광명시(광명역)으로 이사가는거 미친짓인가요? 공공기관 지방이전으로 출퇴근 선택지가 답이 없습니다",
+   "url": "https://www.teamblind.com/kr/post/%EA%B3%BC%EC%B2%9C%EC%97%90%EC%84%9C-%EA%B4%91%EB%AA%85%EC%8B%9C%EA%B4%91%EB%AA%85%EC%97%AD%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EC%82%AC%EA%B0%80%EB%8A%94%EA%B1%B0-%EB%AF%B8%EC%B9%9C%EC%A7%93%EC%9D%B8%EA%B0%80%EC%9A%94-%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%EC%9C%BC%EB%A1%9C-%EC%B6%9C%ED%87%B4%EA%B7%BC-%EC%84%A0%ED%83%9D%EC%A7%80%EA%B0%80-%EB%8B%B5%EC%9D%B4-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4-zqpis3ly",
+   "murl": null,
+   "comments": 606,
+   "cat": "부동산",
+   "rank": 7,
+   "first_seen": 1798170499
+  },
+  {
+   "title": "(골드박스)3인 종일권 3인권",
+   "url": "https://link.coupang.com/re/AFFTDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=10000011603601&vendorItemId=70000323596410&itemId=20002268183660&traceid=V0-143-d7c98a97c03baab2&pt=0&slot=18",
+   "murl": null,
+   "comments": null,
+   "cat": "광고",
+   "rank": 8,
+   "first_seen": 1798386889
+  },
+  {
+   "title": "우리나라는 이미 너무 늦었을지도 모름…중국은 10년 전부터 준비해온 미래라",
+   "url": "https://www.teamblind.com/kr/post/%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC%EB%8A%94-%EC%9D%B4%EB%AF%B8-%EB%84%88%EB%AC%B4-%EB%8A%A6%EC%97%88%EC%9D%84%EC%A7%80%EB%8F%84-%EB%AA%A8%EB%A6%84%E2%80%A6%EC%A4%91%EA%B5%AD%EC%9D%80-10%EB%85%84-%EC%A0%84%EB%B6%80%ED%84%B0-%EC%A4%80%EB%B9%84%ED%95%B4%EC%98%A8-%EB%AF%B8%EB%9E%98%EB%9D%BC-toscwkvo",
+   "murl": null,
+   "comments": 118,
+   "cat": "부동산",
+   "rank": 9,
+   "first_seen": 1798384416
+  },
+  {
+   "title": "공기업 지방이전 출퇴근 가능 지역",
+   "url": "https://www.teamblind.com/kr/post/%EA%B3%B5%EA%B8%B0%EC%97%85-%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84-%EC%B6%9C%ED%87%B4%EA%B7%BC-%EA%B0%80%EB%8A%A5-%EC%A7%80%EC%97%AD-hvzu4dis",
+   "murl": null,
+   "comments": 78,
+   "cat": "부동산",
    "rank": 10,
    "first_seen": 1798372668
   }
  ],
- "checked": "2026-12-27T15:13:36Z",
+ "checked": "2026-12-27T15:54:49Z",
  "seen": {
-  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7360003427&itemId=18960159796&vendorItemId=3066534715&traceid=V0-143-20ca6499aa62cc0a&pt=0&slot=5": 1798127077,
   "https://www.teamblind.com/kr/post/%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84-%ED%9A%A8%EA%B3%BC%EB%8A%94-%EC%9E%88%EB%8A%94%EA%B1%B4%EA%B0%80-6ddbikih": 1798130670,
   "https://link.coupang.com/re/AFFTDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=10000011606708&vendorItemId=70000323718166&itemId=20002268306090&traceid=V0-143-6adbfca91cb481e7&pt=0&slot=13": 1798130670,
   "https://www.teamblind.com/kr/post/%EA%B3%B5%EC%A0%9C%ED%9A%8C-%EB%86%8D%ED%98%91-%EC%88%98%ED%98%91-%EB%93%B1-%EB%B9%84%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%EC%9D%80-%EB%8B%A4-%ED%9E%98%EC%9D%84-%ED%95%A9%EC%B3%90%EC%95%BC%ED%95%A0%EB%93%AF-vd7d038z": 1798130670,
@@ -285,6 +284,7 @@
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=6513619561&itemId=15166191369&vendorItemId=82387578196&traceid=V0-143-0b13e0292947e5e2&pt=0&slot=23": 1798379024,
   "https://www.teamblind.com/kr/post/%ED%98%84%EC%A7%81%EC%9E%90%EB%93%A4-%EB%B0%98%EB%8C%80%EB%A1%9C%EB%A7%8C-%ED%88%AC%EC%9E%90%ED%95%98%EB%A9%B4-%EA%B8%B0%EB%B3%B8-%EC%9D%B4%EC%83%81%EC%9D%80-%ED%95%A8-8s8zmffk": 1798379024,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=8687771994&itemId=25222807980&vendorItemId=92219139301&traceid=V0-143-d66fe0e72ec57049&pt=0&slot=9": 1798381823,
-  "https://www.teamblind.com/kr/post/%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC%EB%8A%94-%EC%9D%B4%EB%AF%B8-%EB%84%88%EB%AC%B4-%EB%8A%A6%EC%97%88%EC%9D%84%EC%A7%80%EB%8F%84-%EB%AA%A8%EB%A6%84%E2%80%A6%EC%A4%91%EA%B5%AD%EC%9D%80-10%EB%85%84-%EC%A0%84%EB%B6%80%ED%84%B0-%EC%A4%80%EB%B9%84%ED%95%B4%EC%98%A8-%EB%AF%B8%EB%9E%98%EB%9D%BC-toscwkvo": 1798384416
+  "https://www.teamblind.com/kr/post/%EC%9A%B0%EB%A6%AC%EB%82%98%EB%9D%BC%EB%8A%94-%EC%9D%B4%EB%AF%B8-%EB%84%88%EB%AC%B4-%EB%8A%A6%EC%97%88%EC%9D%84%EC%A7%80%EB%8F%84-%EB%AA%A8%EB%A6%84%E2%80%A6%EC%A4%91%EA%B5%AD%EC%9D%80-10%EB%85%84-%EC%A0%84%EB%B6%80%ED%84%B0-%EC%A4%80%EB%B9%84%ED%95%B4%EC%98%A8-%EB%AF%B8%EB%9E%98%EB%9D%BC-toscwkvo": 1798384416,
+  "https://link.coupang.com/re/AFFTDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=10000011603601&vendorItemId=70000323596410&itemId=20002268183660&traceid=V0-143-d7c98a97c03baab2&pt=0&slot=18": 1798386889
  }
 }

@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T15:13:27Z",
+ "updated": "2026-12-27T15:54:40Z",
  "items": [
   {
    "title": "꼰대들 때문에 민주당 반감만 늘어나요",
@@ -52,21 +52,12 @@
    "first_seen": 1798381814
   },
   {
-   "title": "'조희대 파면' 촉구 확산",
-   "url": "https://www.clien.net/service/board/park/19315794",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798346798
-  },
-  {
    "title": "1020의 극우화는 리박 일베 때문이다!",
    "url": "https://www.clien.net/service/board/park/19315949",
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798363061
   },
   {
@@ -75,8 +66,17 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798363061
+  },
+  {
+   "title": "'조희대 파면' 촉구 확산",
+   "url": "https://www.clien.net/service/board/park/19315794",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798346798
   },
   {
    "title": "내란 척결이라구요?",
@@ -97,22 +97,22 @@
    "first_seen": 1798350030
   },
   {
+   "title": "이재명 대통령 트위터 좀 위험한데요..?",
+   "url": "https://www.clien.net/service/board/park/19316043",
+   "murl": null,
+   "comments": 47,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798379013
+  },
+  {
    "title": "진짜 김민석도 대단합니다. 이 정권을 이렇게 말아먹는것도",
    "url": "https://www.clien.net/service/board/park/19315958",
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798367846
-  },
-  {
-   "title": "이재명 대통령 트위터 좀 위험한데요..?",
-   "url": "https://www.clien.net/service/board/park/19316043",
-   "murl": null,
-   "comments": 45,
-   "cat": "모공",
    "rank": 12,
-   "first_seen": 1798379013
+   "first_seen": 1798367846
   },
   {
    "title": "이재명대통령의 흔들림 없는 지방이전 응원합니다",
@@ -124,12 +124,21 @@
    "first_seen": 1798379013
   },
   {
+   "title": "2030 욕할거면 한가지만 해야죠",
+   "url": "https://www.clien.net/service/board/park/19315998",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798370421
+  },
+  {
    "title": "50대에 새로운 꿈에 도전했습니다.",
    "url": "https://www.clien.net/service/board/park/19315937",
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1798363061
   },
   {
@@ -138,17 +147,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798384406
-  },
-  {
-   "title": "2030 욕할거면 한가지만 해야죠",
-   "url": "https://www.clien.net/service/board/park/19315998",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
    "rank": 16,
-   "first_seen": 1798370421
+   "first_seen": 1798384406
   },
   {
    "title": "10대들이 기득권이라고 하는게 억울합니까?",
@@ -178,12 +178,21 @@
    "first_seen": 1798363061
   },
   {
+   "title": "젊은 세대 극우화 된거는 리박,일베 문제가 아니고요",
+   "url": "https://www.clien.net/service/board/park/19315884",
+   "murl": null,
+   "comments": 46,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798359945
+  },
+  {
    "title": "이제 당신들이 80년대시위 학생들 보고 니들이 뭘알어 하는 세대라는건 인정하세요",
    "url": "https://www.clien.net/service/board/park/19315867",
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798357054
   },
   {
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1798352487
   },
   {
@@ -201,8 +210,17 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1798379013
+  },
+  {
+   "title": "4050민주당 지지자들은 젊은남자들 신경 안쓰잖아요?",
+   "url": "https://www.clien.net/service/board/park/19315977",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1798386879
   },
   {
    "title": "요즘 10대들이 시위 나가는 이유",
@@ -210,7 +228,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 23,
+   "rank": 25,
    "first_seen": 1798367846
   },
   {
@@ -219,7 +237,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1798370421
   },
   {
@@ -228,17 +246,17 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 25,
+   "rank": 27,
    "first_seen": 1798370421
   },
   {
-   "title": "젊은 세대 극우화 된거는 리박,일베 문제가 아니고요",
-   "url": "https://www.clien.net/service/board/park/19315884",
+   "title": "10대는 기성세대 자식들로 극우화 된거라구요?",
+   "url": "https://www.clien.net/service/board/park/19315881",
    "murl": null,
-   "comments": 46,
+   "comments": 21,
    "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798359945
+   "rank": 28,
+   "first_seen": 1798365579
   },
   {
    "title": "입법부는 행정부나 제대로 견제하세요",
@@ -246,32 +264,12 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798357054
-  },
-  {
-   "title": "중고등학생 20대 욕하지 말아주세요",
-   "url": "https://www.clien.net/service/board/park/19315817",
-   "murl": null,
-   "comments": 31,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798352487
-  },
-  {
-   "title": "이런 사기꾼들은 안잡아가고 뭐하는지",
-   "url": "https://www.clien.net/service/board/park/19315788",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1798346798
+   "first_seen": 1798357054
   }
  ],
- "checked": "2026-12-27T15:13:27Z",
+ "checked": "2026-12-27T15:54:40Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314664": 1798127068,
-  "https://www.clien.net/service/board/park/19314425": 1798127068,
   "https://www.clien.net/service/board/park/19314687": 1798130662,
   "https://www.clien.net/service/board/cm_car/19314353": 1798130662,
   "https://www.clien.net/service/board/park/19314696": 1798130662,
@@ -537,6 +535,7 @@
   "https://www.clien.net/service/board/park/19316043": 1798379013,
   "https://www.clien.net/service/board/park/19316058": 1798379013,
   "https://www.clien.net/service/board/park/19316086": 1798381814,
-  "https://www.clien.net/service/board/park/19316101": 1798384406
+  "https://www.clien.net/service/board/park/19316101": 1798384406,
+  "https://www.clien.net/service/board/park/19315977": 1798386879
  }
 }
