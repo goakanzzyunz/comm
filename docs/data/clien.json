@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T02:44:50Z",
+ "updated": "2026-12-27T03:46:22Z",
  "items": [
   {
    "title": "이재명이 국민 의사에 반하는 일들을 마음껏 하겠다고 선전포고 했네요",
@@ -16,30 +16,12 @@
    "first_seen": 1798305121
   },
   {
-   "title": "이것을 본 사람은",
-   "url": "https://www.clien.net/service/board/park/19315634",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798300416
-  },
-  {
-   "title": "학생들한테 민주당이 싫고, 이재명이 싫다고 하라고 역정내는 거 웃기네요",
-   "url": "https://www.clien.net/service/board/park/19315677",
-   "murl": null,
-   "comments": 77,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798329064
-  },
-  {
    "title": "지방이전 반대하는 사람들이 과연 우리나라사람이 맞을까요?",
    "url": "https://www.clien.net/service/board/park/19315644",
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 4,
+   "rank": 2,
    "first_seen": 1798307461
   },
   {
@@ -48,16 +30,25 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 5,
+   "rank": 3,
    "first_seen": 1798302684
+  },
+  {
+   "title": "학생들한테 민주당이 싫고, 이재명이 싫다고 하라고 역정내는 거 웃기네요",
+   "url": "https://www.clien.net/service/board/park/19315677",
+   "murl": null,
+   "comments": 77,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1798329064
   },
   {
    "title": "2찍은 이익집단화 된겁니다.",
    "url": "https://www.clien.net/service/board/park/19315656",
    "murl": null,
-   "comments": 27,
+   "comments": 29,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798322036
   },
   {
@@ -66,35 +57,44 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798310187
   },
   {
    "title": "뉴재명들 진절머리 나네요.",
    "url": "https://www.clien.net/service/board/park/19315728",
    "murl": null,
-   "comments": 4,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798339490
+  },
+  {
+   "title": "조희대는 사법부가 아닙니다.",
+   "url": "https://www.clien.net/service/board/park/19315766",
+   "murl": null,
+   "comments": 18,
    "cat": "모공",
    "rank": 8,
-   "first_seen": 1798339490
+   "first_seen": 1798343182
   },
   {
    "title": "지방 균형발전이라는게 참 듣기는 좋은 말이죠 ㅋ",
    "url": "https://www.clien.net/service/board/park/19315703",
    "murl": null,
-   "comments": 31,
+   "comments": 32,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1798332537
   },
   {
-   "title": "장인수 기자 '총학들의 극한의 비겁함'",
-   "url": "https://www.clien.net/service/board/park/19315688",
+   "title": "한은은 솔직히 보복성 이전이 맞는듯요..",
+   "url": "https://www.clien.net/service/board/park/19315701",
    "murl": null,
-   "comments": 13,
+   "comments": 38,
    "cat": "모공",
    "rank": 10,
-   "first_seen": 1798332537
+   "first_seen": 1798336363
   },
   {
    "title": "동국대 학생총회 대단하네요",
@@ -106,30 +106,66 @@
    "first_seen": 1798332537
   },
   {
-   "title": "아직도 광우병 선동이라고 주장하는 사람이 있네요",
-   "url": "https://www.clien.net/service/board/park/19315678",
+   "title": "장인수 기자 '총학들의 극한의 비겁함'",
+   "url": "https://www.clien.net/service/board/park/19315688",
    "murl": null,
-   "comments": 47,
+   "comments": 13,
    "cat": "모공",
    "rank": 12,
    "first_seen": 1798332537
   },
   {
+   "title": "고대 헌법학교수 - 법관 탄핵은 사법권 독립을 지키는 제도",
+   "url": "https://www.clien.net/service/board/park/19315754",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1798343182
+  },
+  {
+   "title": "아직도 광우병 선동이라고 주장하는 사람이 있네요",
+   "url": "https://www.clien.net/service/board/park/19315678",
+   "murl": null,
+   "comments": 47,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798332537
+  },
+  {
+   "title": "공공기관 이전 효과는 분명 있다고 봅니다.",
+   "url": "https://www.clien.net/service/board/park/19315650",
+   "murl": null,
+   "comments": 39,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798329064
+  },
+  {
+   "title": "<먼저 듣겠습니다. 그리고 소상히 설명드리겠습니다.>",
+   "url": "https://www.clien.net/service/board/park/19315757",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798343182
+  },
+  {
    "title": "누구라도 갑자기 지역을 옮기라고하면 반발할수밖에 없죠",
    "url": "https://www.clien.net/service/board/park/19315704",
    "murl": null,
-   "comments": 40,
+   "comments": 41,
    "cat": "모공",
-   "rank": 13,
+   "rank": 17,
    "first_seen": 1798336363
   },
   {
-   "title": "한은은 솔직히 보복성 이전이 맞는듯요..",
-   "url": "https://www.clien.net/service/board/park/19315701",
+   "title": "클리앙은 악마란 표현을 참 쉽게 사용하는것같습니다",
+   "url": "https://www.clien.net/service/board/park/19315697",
    "murl": null,
-   "comments": 37,
+   "comments": 16,
    "cat": "모공",
-   "rank": 14,
+   "rank": 18,
    "first_seen": 1798336363
   },
   {
@@ -138,44 +174,44 @@
    "murl": null,
    "comments": 49,
    "cat": "모공",
-   "rank": 15,
+   "rank": 19,
    "first_seen": 1798319536
   },
   {
-   "title": "공공기관 이전 효과는 분명 있다고 봅니다.",
-   "url": "https://www.clien.net/service/board/park/19315650",
+   "title": "국힘으로 정권넘어가서 똑같이 당하면 어쩔거냐는분들...",
+   "url": "https://www.clien.net/service/board/park/19315768",
    "murl": null,
    "comments": 39,
    "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798329064
+   "rank": 20,
+   "first_seen": 1798343182
   },
   {
-   "title": "클리앙은 악마란 표현을 참 쉽게 사용하는것같습니다",
-   "url": "https://www.clien.net/service/board/park/19315697",
+   "title": "민주당은 정권이 바뀌어도 감당할 자신이 있는 걸까요?",
+   "url": "https://www.clien.net/service/board/park/19315749",
    "murl": null,
-   "comments": 16,
+   "comments": 18,
    "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798336363
+   "rank": 21,
+   "first_seen": 1798343182
+  },
+  {
+   "title": "공기관 지방 나눠주기 = 민주당 DNA",
+   "url": "https://www.clien.net/service/board/park/19315715",
+   "murl": null,
+   "comments": 50,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798339490
   },
   {
    "title": "광우병부터 후쿠시마까지, 우리는 왜 이렇게 쉽게 선동에 빠질까?",
    "url": "https://www.clien.net/service/board/park/19315668",
    "murl": null,
-   "comments": 45,
+   "comments": 48,
    "cat": "모공",
-   "rank": 18,
+   "rank": 23,
    "first_seen": 1798326607
-  },
-  {
-   "title": "광주 콘서트 끝나자마자 초고속 퇴근한 악뮤의 정체",
-   "url": "https://www.clien.net/service/board/park/19315620",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798315014
   },
   {
    "title": "이슈를 이슈로 덮는 이재명식 정치",
@@ -183,34 +219,25 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 20,
+   "rank": 24,
    "first_seen": 1798339490
   },
   {
    "title": "5.18을 혐오하며 임을 위한 행진곡을 부른다.jpg",
    "url": "https://www.clien.net/service/board/park/19315724",
    "murl": null,
-   "comments": 6,
+   "comments": 8,
    "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798339490
-  },
-  {
-   "title": "공기관 지방 나눠주기 = 민주당 DNA",
-   "url": "https://www.clien.net/service/board/park/19315715",
-   "murl": null,
-   "comments": 48,
-   "cat": "모공",
-   "rank": 22,
+   "rank": 25,
    "first_seen": 1798339490
   },
   {
    "title": "조희대탄핵규탄 서울대생 주장 박살내는 장인수",
    "url": "https://www.clien.net/service/board/park/19315706",
    "murl": null,
-   "comments": 20,
+   "comments": 21,
    "cat": "모공",
-   "rank": 23,
+   "rank": 26,
    "first_seen": 1798339490
   },
   {
@@ -219,7 +246,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 24,
+   "rank": 27,
    "first_seen": 1798329064
   },
   {
@@ -228,7 +255,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 25,
+   "rank": 28,
    "first_seen": 1798326607
   },
   {
@@ -237,7 +264,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 26,
+   "rank": 29,
    "first_seen": 1798339490
   },
   {
@@ -246,43 +273,12 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798336363
-  },
-  {
-   "title": "2차 공공기관 이전 지역수가 너무 많은거 아닌가요?",
-   "url": "https://www.clien.net/service/board/park/19315686",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798336363
-  },
-  {
-   "title": "김진태 한국은행 이전 발언 관련해서..",
-   "url": "https://www.clien.net/service/board/park/19315661",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798322036
-  },
-  {
-   "title": "사기업도 많은 부분은 공공기관의 업무에 기인해서 매출이 발생합니다.",
-   "url": "https://www.clien.net/service/board/park/19315636",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1798315014
+   "first_seen": 1798336363
   }
  ],
- "checked": "2026-12-27T02:44:50Z",
+ "checked": "2026-12-27T03:46:22Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314258": 1798083012,
-  "https://www.clien.net/service/board/park/19314261": 1798083012,
-  "https://www.clien.net/service/board/park/19314175": 1798083012,
-  "https://www.clien.net/service/board/park/19314059": 1798083012,
   "https://www.clien.net/service/board/park/19314295": 1798086752,
   "https://www.clien.net/service/board/park/19314307": 1798086752,
   "https://www.clien.net/service/board/park/19314325": 1798086752,
@@ -542,6 +538,11 @@
   "https://www.clien.net/service/board/park/19315724": 1798339490,
   "https://www.clien.net/service/board/park/19315715": 1798339490,
   "https://www.clien.net/service/board/park/19315706": 1798339490,
-  "https://www.clien.net/service/board/park/19315705": 1798339490
+  "https://www.clien.net/service/board/park/19315705": 1798339490,
+  "https://www.clien.net/service/board/park/19315766": 1798343182,
+  "https://www.clien.net/service/board/park/19315754": 1798343182,
+  "https://www.clien.net/service/board/park/19315757": 1798343182,
+  "https://www.clien.net/service/board/park/19315768": 1798343182,
+  "https://www.clien.net/service/board/park/19315749": 1798343182
  }
 }
