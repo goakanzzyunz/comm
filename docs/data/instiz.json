@@ -4,13 +4,13 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T11:57:44Z",
+ "updated": "2026-12-27T12:48:07Z",
  "items": [
   {
    "title": "우리나라 김치를 먹지 않는 사람 조사결과",
    "url": "https://www.instiz.net/pt/7940515",
    "murl": null,
-   "comments": 100,
+   "comments": 114,
    "cat": null,
    "rank": 1,
    "first_seen": 1798346802
@@ -19,7 +19,7 @@
    "title": "구미 바게트가게 주문누락 리뷰",
    "url": "https://www.instiz.net/pt/7940463",
    "murl": null,
-   "comments": 92,
+   "comments": 95,
    "cat": null,
    "rank": 2,
    "first_seen": 1798329069
@@ -28,7 +28,7 @@
    "title": "뜌레쥬르 크리스마스 케이크 싯가논란",
    "url": "https://www.instiz.net/pt/7940507",
    "murl": null,
-   "comments": 85,
+   "comments": 92,
    "cat": null,
    "rank": 3,
    "first_seen": 1798343186
@@ -37,7 +37,7 @@
    "title": "공공기관 이전 관련 제일 이해 안가는점",
    "url": "https://www.instiz.net/pt/7940535",
    "murl": null,
-   "comments": 129,
+   "comments": 131,
    "cat": null,
    "rank": 4,
    "first_seen": 1798350035
@@ -46,7 +46,7 @@
    "title": "나라 망한 것 같음 개충격인 이번주 PD수첩 청소년 도박..jpg",
    "url": "https://www.instiz.net/pt/7940600",
    "murl": null,
-   "comments": 58,
+   "comments": 74,
    "cat": null,
    "rank": 5,
    "first_seen": 1798367850
@@ -55,94 +55,94 @@
    "title": "💥현재 심각하다는 800억 대작 천천히 강렬하게 성적..JPG",
    "url": "https://www.instiz.net/pt/7940630",
    "murl": null,
-   "comments": 45,
+   "comments": 54,
    "cat": null,
    "rank": 6,
    "first_seen": 1798370425
   },
   {
-   "title": "엄마가 나 중국인 아기 임신한 줄 알고 있었대",
-   "url": "https://www.instiz.net/pt/7940514",
-   "murl": null,
-   "comments": 46,
-   "cat": null,
-   "rank": 7,
-   "first_seen": 1798346802
-  },
-  {
    "title": "ㄹㅇ 한국 이러다가 쌍둥이 자폐아 저능아만 가득해질듯",
    "url": "https://www.instiz.net/pt/7940575",
    "murl": null,
-   "comments": 58,
+   "comments": 65,
    "cat": null,
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798363065
-  },
-  {
-   "title": "강풍으로 눈이 옆으로 내렸다는 제주",
-   "url": "https://www.instiz.net/pt/7940494",
-   "murl": null,
-   "comments": 46,
-   "cat": null,
-   "rank": 9,
-   "first_seen": 1798343186
-  },
-  {
-   "title": "한국어 '사이시옷' 폐지한다는 말에 반대하는 사람들.twt",
-   "url": "https://www.instiz.net/pt/7940554",
-   "murl": null,
-   "comments": 48,
-   "cat": null,
-   "rank": 10,
-   "first_seen": 1798357058
   },
   {
    "title": "한국인들이 작년에 산 패딩으로 버텨서 심상찮다는 곳",
    "url": "https://www.instiz.net/pt/7940534",
    "murl": null,
-   "comments": 44,
+   "comments": 52,
    "cat": null,
-   "rank": 11,
+   "rank": 8,
    "first_seen": 1798352491
   },
   {
-   "title": "하츠투하츠 이안 과거사진",
-   "url": "https://www.instiz.net/pt/7940517",
+   "title": "강풍으로 눈이 옆으로 내렸다는 제주",
+   "url": "https://www.instiz.net/pt/7940494",
    "murl": null,
-   "comments": 38,
+   "comments": 49,
    "cat": null,
-   "rank": 12,
-   "first_seen": 1798350035
+   "rank": 9,
+   "first_seen": 1798343186
+  },
+  {
+   "title": "엄마가 나 중국인 아기 임신한 줄 알고 있었대",
+   "url": "https://www.instiz.net/pt/7940514",
+   "murl": null,
+   "comments": 48,
+   "cat": null,
+   "rank": 10,
+   "first_seen": 1798346802
+  },
+  {
+   "title": "한국어 '사이시옷' 폐지한다는 말에 반대하는 사람들.twt",
+   "url": "https://www.instiz.net/pt/7940554",
+   "murl": null,
+   "comments": 50,
+   "cat": null,
+   "rank": 11,
+   "first_seen": 1798357058
   },
   {
    "title": "한국은행장이 금리결정하는건 독재다",
    "url": "https://www.instiz.net/pt/7940555",
    "murl": null,
+   "comments": 44,
+   "cat": null,
+   "rank": 12,
+   "first_seen": 1798359949
+  },
+  {
+   "title": "하츠투하츠 이안 과거사진",
+   "url": "https://www.instiz.net/pt/7940517",
+   "murl": null,
    "comments": 42,
    "cat": null,
    "rank": 13,
-   "first_seen": 1798359949
+   "first_seen": 1798350035
   },
   {
    "title": "이순채 근황",
    "url": "https://www.instiz.net/pt/7940631",
    "murl": null,
-   "comments": 44,
+   "comments": 51,
    "cat": null,
    "rank": 14,
    "first_seen": 1798370425
   },
   {
-   "title": "전현무 연예대상 발언 논란.jpg",
-   "url": "https://www.instiz.net/pt/7940546",
+   "title": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말.jpg",
+   "url": "https://www.instiz.net/pt/7940644",
    "murl": null,
-   "comments": 28,
+   "comments": 34,
    "cat": null,
    "rank": 15,
-   "first_seen": 1798359949
+   "first_seen": 1798375686
   },
   {
-   "title": "나 펜팔친구랑 거의 10년동안 연락했었는데.jpg 12.22 13:46 l 조회 115835 l 좋아요 194",
+   "title": "나 펜팔친구랑 거의 10년동안 연락했었는데.jpg 12.22 13:46 l 조회 115836 l 좋아요 194",
    "url": "https://www.instiz.net/pt/7938789",
    "murl": null,
    "comments": 841,
@@ -160,7 +160,7 @@
    "first_seen": 1798363065
   },
   {
-   "title": "베스티한테 무례하다고 말나오는 투어스 도훈 12.23 23:46 l 조회 129150 l 좋아요 1",
+   "title": "베스티한테 무례하다고 말나오는 투어스 도훈 12.23 23:46 l 조회 129153 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7939330",
    "murl": null,
    "comments": 216,
@@ -178,7 +178,7 @@
    "first_seen": 1798281262
   },
   {
-   "title": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ 12.24 11:51 l 조회 95140",
+   "title": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ 12.24 11:51 l 조회 95141",
    "url": "https://www.instiz.net/pt/7939495",
    "murl": null,
    "comments": 331,
@@ -196,7 +196,7 @@
    "first_seen": 1798367850
   },
   {
-   "title": "빠와 까 모두를 미치게 하는 한식 원탑.JPG 12.22 23:10 l 조회 92611 l 좋아요 1",
+   "title": "빠와 까 모두를 미치게 하는 한식 원탑.JPG 12.22 23:10 l 조회 92612 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7938966",
    "murl": null,
    "comments": 177,
@@ -205,7 +205,7 @@
    "first_seen": 1798256484
   },
   {
-   "title": "내년에 1993년생~2008년생까지 돈준단다 12.24 05:56 l 조회 116199 l 좋아요 8",
+   "title": "내년에 1993년생~2008년생까지 돈준단다 12.24 05:56 l 조회 116200 l 좋아요 8",
    "url": "https://www.instiz.net/pt/7939416",
    "murl": null,
    "comments": 294,
@@ -214,7 +214,7 @@
    "first_seen": 1798332541
   },
   {
-   "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지 12.24 17:00 l 조회 90948",
+   "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지 12.24 17:00 l 조회 90951",
    "url": "https://www.instiz.net/pt/7939562",
    "murl": null,
    "comments": 217,
@@ -241,7 +241,7 @@
    "first_seen": 1798273350
   },
   {
-   "title": "리스 이혼 3년 후 12.22 21:49 l 조회 110261",
+   "title": "리스 이혼 3년 후 12.22 21:49 l 조회 110262",
    "url": "https://www.instiz.net/pt/7938933",
    "murl": null,
    "comments": 176,
@@ -250,7 +250,7 @@
    "first_seen": 1798256484
   },
   {
-   "title": "💥현재 중1한테 댓달았다가 난리난 현우진 인스타..JPG 12.26 12:05 l 조회 108742",
+   "title": "💥현재 중1한테 댓달았다가 난리난 현우진 인스타..JPG 12.26 12:05 l 조회 108827",
    "url": "https://www.instiz.net/pt/7940163",
    "murl": null,
    "comments": 163,
@@ -259,7 +259,7 @@
    "first_seen": 1798256484
   },
   {
-   "title": "전라도가 뒤집어졌다...\"아버지, 제가 부끄럽습니까!\" 전남대 학생의 울림 12.23 23:26 l 조회 94410 l 좋아요 14",
+   "title": "전라도가 뒤집어졌다...\"아버지, 제가 부끄럽습니까!\" 전남대 학생의 울림 12.23 23:26 l 조회 94411 l 좋아요 14",
    "url": "https://www.instiz.net/pt/7939323",
    "murl": null,
    "comments": 247,
@@ -277,7 +277,7 @@
    "first_seen": 1798174334
   },
   {
-   "title": "3년된 패딩 올해 한 번만 더 입자 12.22 14:15 l 조회 102827 l 좋아요 2",
+   "title": "3년된 패딩 올해 한 번만 더 입자 12.22 14:15 l 조회 102828 l 좋아요 2",
    "url": "https://www.instiz.net/pt/7938796",
    "murl": null,
    "comments": 139,
@@ -295,7 +295,7 @@
    "first_seen": 1798227645
   },
   {
-   "title": "이지영 이투스 강의 중단 발표에서 이 부분 충격.twt 12.25 01:29 l 조회 104015 l 좋아요 65",
+   "title": "이지영 이투스 강의 중단 발표에서 이 부분 충격.twt 12.25 01:29 l 조회 104016 l 좋아요 65",
    "url": "https://www.instiz.net/pt/7939738",
    "murl": null,
    "comments": 253,
@@ -304,7 +304,7 @@
    "first_seen": 1798144872
   },
   {
-   "title": "절친들에게 손절당한 예비신부와 파혼 고민 12.21 20:51 l 조회 110781 l 좋아요 1",
+   "title": "절친들에게 손절당한 예비신부와 파혼 고민 12.21 20:51 l 조회 110782 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7938570",
    "murl": null,
    "comments": 150,
@@ -322,7 +322,7 @@
    "first_seen": 1798310192
   }
  ],
- "checked": "2026-12-27T11:57:44Z",
+ "checked": "2026-12-27T12:48:07Z",
  "seen": {
   "https://www.instiz.net/pt/7939599": 1798127072,
   "https://www.instiz.net/pt/7939673": 1798133918,
@@ -446,6 +446,7 @@
   "https://www.instiz.net/pt/7938452": 1798367850,
   "https://www.instiz.net/pt/7939562": 1798367850,
   "https://www.instiz.net/pt/7940630": 1798370425,
-  "https://www.instiz.net/pt/7940631": 1798370425
+  "https://www.instiz.net/pt/7940631": 1798370425,
+  "https://www.instiz.net/pt/7940644": 1798375686
  }
 }
