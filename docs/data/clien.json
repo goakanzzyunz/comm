@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T22:55:21Z",
+ "updated": "2026-12-27T23:29:26Z",
  "items": [
   {
    "title": "대통령께서 지금도 많이 절제하고 계십니다.",
@@ -19,7 +19,7 @@
    "title": "지방 좋아하시는 분이 부산대 병원 왜 안 가셨을까요?",
    "url": "https://www.clien.net/service/board/park/19316126",
    "murl": null,
-   "comments": 57,
+   "comments": 58,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798389115
@@ -61,13 +61,31 @@
    "first_seen": 1798379013
   },
   {
+   "title": "천하제일 비꼬기 대회가 열렸다고 한탄하는 분들께",
+   "url": "https://www.clien.net/service/board/park/19316154",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798402210
+  },
+  {
    "title": "내일 41개의 대학교에서 학생총회 개최예정입니다",
    "url": "https://www.clien.net/service/board/park/19316113",
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1798389115
+  },
+  {
+   "title": "이재명은 윤석열과 똑같은 몰락의 과정을 거치고 있죠",
+   "url": "https://www.clien.net/service/board/park/19316144",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798404958
   },
   {
    "title": "요즈음 클리앙을 보면",
@@ -75,7 +93,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 8,
+   "rank": 10,
    "first_seen": 1798391566
   },
   {
@@ -84,17 +102,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 9,
+   "rank": 11,
    "first_seen": 1798384406
-  },
-  {
-   "title": "이재명씨는 부부가 쌍으로 욕실금이 있는 듯합니다",
-   "url": "https://www.clien.net/service/board/park/19316058",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1798379013
   },
   {
    "title": "세대 갈라치기 글들 알바이고 인지전입니다.",
@@ -102,7 +111,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1798404958
   },
   {
@@ -111,35 +120,44 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1798393887
   },
   {
-   "title": "클리앙 활동 많이하면 정의로운건가요?",
-   "url": "https://www.clien.net/service/board/park/19316028",
+   "title": "이재명씨는 부부가 쌍으로 욕실금이 있는 듯합니다",
+   "url": "https://www.clien.net/service/board/park/19316058",
    "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798396649
-  },
-  {
-   "title": "천하제일 비꼬기 대회가 열렸다고 한탄하는 분들께",
-   "url": "https://www.clien.net/service/board/park/19316154",
-   "murl": null,
-   "comments": 7,
+   "comments": 25,
    "cat": "모공",
    "rank": 14,
-   "first_seen": 1798402210
+   "first_seen": 1798379013
   },
   {
-   "title": "이재명은 윤석열과 똑같은 몰락의 과정을 거치고 있죠",
-   "url": "https://www.clien.net/service/board/park/19316144",
+   "title": "희대는 덕수를 봐줄 수 밖에 없었나보네요.",
+   "url": "https://www.clien.net/service/board/park/19316174",
    "murl": null,
-   "comments": 24,
+   "comments": 13,
    "cat": "모공",
    "rank": 15,
-   "first_seen": 1798404958
+   "first_seen": 1798414165
+  },
+  {
+   "title": "이재명 대통령님 자기 자신에게 일침.jpg",
+   "url": "https://www.clien.net/service/board/park/19316160",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798412120
+  },
+  {
+   "title": "힘든 청년을 살린 택시 기사님",
+   "url": "https://www.clien.net/service/board/park/19316159",
+   "murl": null,
+   "comments": null,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1798409589
   },
   {
    "title": "대통령님 본인 공소취소만 안하면 됩니다.",
@@ -147,7 +165,7 @@
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 16,
+   "rank": 18,
    "first_seen": 1798402210
   },
   {
@@ -156,17 +174,8 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1798399331
-  },
-  {
-   "title": "이재명 대통령님 자기 자신에게 일침.jpg",
-   "url": "https://www.clien.net/service/board/park/19316160",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798412120
   },
   {
    "title": "성별도 바꿔가며 조작질 중인 SNS",
@@ -174,7 +183,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1798402210
   },
   {
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798402210
   },
   {
@@ -192,17 +201,8 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798406996
-  },
-  {
-   "title": "힘든 청년을 살린 택시 기사님",
-   "url": "https://www.clien.net/service/board/park/19316159",
-   "murl": null,
-   "comments": null,
-   "cat": "모공",
    "rank": 22,
-   "first_seen": 1798409589
+   "first_seen": 1798406996
   },
   {
    "title": "이재명 대통령님 국짐당에게 일침.jpg",
@@ -259,19 +259,26 @@
    "first_seen": 1798404958
   },
   {
-   "title": "그러니까 광우병떄 이 아기들이요",
-   "url": "https://www.clien.net/service/board/park/19316030",
+   "title": "(14화)(상)유비로 천하통일하려다 공손찬이 되버렸다",
+   "url": "https://www.clien.net/service/board/park/19316152",
    "murl": null,
-   "comments": 6,
+   "comments": 1,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1798406996
+   "first_seen": 1798414165
+  },
+  {
+   "title": "교복행진의 '익명의 후원사' <청라온>",
+   "url": "https://www.clien.net/service/board/park/19316087",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798414165
   }
  ],
- "checked": "2026-12-27T22:55:21Z",
+ "checked": "2026-12-27T23:29:26Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314726": 1798153272,
-  "https://www.clien.net/service/board/park/19314682": 1798153272,
   "https://www.clien.net/service/board/park/19314727": 1798156453,
   "https://www.clien.net/service/board/park/19314784": 1798159952,
   "https://www.clien.net/service/board/park/19314761": 1798159952,
@@ -537,6 +544,9 @@
   "https://www.clien.net/service/board/park/19316159": 1798409589,
   "https://www.clien.net/service/board/park/19316160": 1798412120,
   "https://www.clien.net/service/board/park/19316096": 1798412120,
-  "https://www.clien.net/service/board/park/19316092": 1798412120
+  "https://www.clien.net/service/board/park/19316092": 1798412120,
+  "https://www.clien.net/service/board/park/19316174": 1798414165,
+  "https://www.clien.net/service/board/park/19316152": 1798414165,
+  "https://www.clien.net/service/board/park/19316087": 1798414165
  }
 }
