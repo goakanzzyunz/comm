@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T13:43:34Z",
+ "updated": "2026-12-27T14:30:14Z",
  "items": [
   {
    "title": "꼰대들 때문에 민주당 반감만 늘어나요",
    "url": "https://www.clien.net/service/board/park/19315945",
    "murl": null,
-   "comments": 49,
+   "comments": 50,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1798363061
@@ -106,22 +106,31 @@
    "first_seen": 1798350030
   },
   {
+   "title": "다시 보는 12.3 비상계엄 포고령",
+   "url": "https://www.clien.net/service/board/park/19316086",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798381814
+  },
+  {
    "title": "진짜 김민석도 대단합니다. 이 정권을 이렇게 말아먹는것도",
    "url": "https://www.clien.net/service/board/park/19315958",
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1798367846
   },
   {
-   "title": "뉴재명들 진절머리 나네요.",
-   "url": "https://www.clien.net/service/board/park/19315728",
+   "title": "이재명 대통령 트위터 좀 위험한데요..?",
+   "url": "https://www.clien.net/service/board/park/19316043",
    "murl": null,
-   "comments": 8,
+   "comments": 45,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798339490
+   "rank": 14,
+   "first_seen": 1798379013
   },
   {
    "title": "50대에 새로운 꿈에 도전했습니다.",
@@ -129,26 +138,17 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1798363061
   },
   {
    "title": "이재명대통령의 흔들림 없는 지방이전 응원합니다",
    "url": "https://www.clien.net/service/board/park/19316059",
    "murl": null,
-   "comments": 53,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798379013
-  },
-  {
-   "title": "4050이 정의가 아니라니까요",
-   "url": "https://www.clien.net/service/board/park/19316019",
-   "murl": null,
-   "comments": 44,
+   "comments": 54,
    "cat": "모공",
    "rank": 16,
-   "first_seen": 1798372658
+   "first_seen": 1798379013
   },
   {
    "title": "2030 욕할거면 한가지만 해야죠",
@@ -196,21 +196,12 @@
    "first_seen": 1798343182
   },
   {
-   "title": "이재명 대통령 트위터 좀 위험한데요..?",
-   "url": "https://www.clien.net/service/board/park/19316043",
-   "murl": null,
-   "comments": 42,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798379013
-  },
-  {
    "title": "여러분 헷갈리시면 안됩니다.",
    "url": "https://www.clien.net/service/board/park/19315895",
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798363061
   },
   {
@@ -219,7 +210,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798357054
   },
   {
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1798352487
   },
   {
@@ -237,7 +228,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1798379013
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1798367846
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1798370421
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798370421
   },
   {
@@ -273,15 +264,12 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1798359945
   }
  ],
- "checked": "2026-12-27T13:43:34Z",
+ "checked": "2026-12-27T14:30:14Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314608": 1798120574,
-  "https://www.clien.net/service/board/park/19314600": 1798120574,
-  "https://www.clien.net/service/board/park/19314540": 1798120574,
   "https://www.clien.net/service/board/park/19314648": 1798123661,
   "https://www.clien.net/service/board/park/19314517": 1798123661,
   "https://www.clien.net/service/board/park/19314503": 1798123661,
@@ -550,6 +538,7 @@
   "https://www.clien.net/service/board/park/19316054": 1798375682,
   "https://www.clien.net/service/board/park/19316059": 1798379013,
   "https://www.clien.net/service/board/park/19316043": 1798379013,
-  "https://www.clien.net/service/board/park/19316058": 1798379013
+  "https://www.clien.net/service/board/park/19316058": 1798379013,
+  "https://www.clien.net/service/board/park/19316086": 1798381814
  }
 }
