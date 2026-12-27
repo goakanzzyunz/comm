@@ -3,7 +3,7 @@
  "name": "루리웹",
  "source": "https://bbs.ruliweb.com/best/all/now",
  "ok": false,
- "error": "HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /best/all/now (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7f90c5caf170>",
+ "error": "HTTPSConnectionPool(host='bbs.ruliweb.com', port=443): Max retries exceeded with url: /best/all/now (Caused by ConnectTimeoutError(<HTTPSConnection(host='bbs.ruliweb.com', port=443) at 0x7fda922abf80>",
  "updated": "2026-12-24T01:30:08Z",
  "items": [
   {
@@ -286,35 +286,6 @@
    "first_seen": 1798075804
   }
  ],
- "checked": "2026-12-27T00:48:52Z",
- "seen": {
-  "https://bbs.ruliweb.com/best/board/300143/read/77842970": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842977": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842829": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842919": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842849": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300007/read/2361740": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842932": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300082/read/30615633": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842940": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842924": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300277/read/2447429": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842791": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842749": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842941": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842273": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77825833": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77834688": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842898": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842738": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842907": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842925": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842651": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77837475": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77796952": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842852": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842816": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842669": 1798075804,
-  "https://bbs.ruliweb.com/best/board/300143/read/77842742": 1798075804
- }
+ "checked": "2026-12-27T01:52:38Z",
+ "seen": {}
 }
