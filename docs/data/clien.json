@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T17:51:28Z",
+ "updated": "2026-12-27T18:37:29Z",
  "items": [
   {
    "title": "꼰대들 때문에 민주당 반감만 늘어나요",
@@ -151,21 +151,12 @@
    "first_seen": 1798359945
   },
   {
-   "title": "10대들이 기득권이라고 하는게 억울합니까?",
-   "url": "https://www.clien.net/service/board/park/19315848",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798357054
-  },
-  {
    "title": "4050민주당 지지자들은 젊은남자들 신경 안쓰잖아요?",
    "url": "https://www.clien.net/service/board/park/19315977",
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798386879
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798363061
   },
   {
@@ -183,17 +174,8 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798357054
-  },
-  {
-   "title": "국민들 70%가 극우라면?",
-   "url": "https://www.clien.net/service/board/park/19315835",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798352487
   },
   {
    "title": "이재명씨는 부부가 쌍으로 욕실금이 있는 듯합니다",
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1798379013
   },
   {
@@ -210,7 +192,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1798367846
   },
   {
@@ -219,7 +201,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1798370421
   },
   {
@@ -228,7 +210,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1798370421
   },
   {
@@ -237,7 +219,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1798365579
   },
   {
@@ -246,32 +228,48 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 27,
+   "rank": 25,
    "first_seen": 1798357054
   },
   {
    "title": "요즈음 클리앙을 보면",
    "url": "https://www.clien.net/service/board/park/19316132",
    "murl": null,
-   "comments": 20,
+   "comments": 21,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1798391566
   },
   {
    "title": "이재명 대통령 실언한 것 같은데요",
    "url": "https://www.clien.net/service/board/park/19316093",
    "murl": null,
-   "comments": 21,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798393887
+  },
+  {
+   "title": "클리앙 활동 많이하면 정의로운건가요?",
+   "url": "https://www.clien.net/service/board/park/19316028",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798396649
+  },
+  {
+   "title": "고등학생의 행진을 보며..",
+   "url": "https://www.clien.net/service/board/park/19315943",
+   "murl": null,
+   "comments": 11,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1798393887
+   "first_seen": 1798396649
   }
  ],
- "checked": "2026-12-27T17:51:28Z",
+ "checked": "2026-12-27T18:37:29Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314711": 1798136304,
-  "https://www.clien.net/service/board/park/19314529": 1798136304,
   "https://www.clien.net/service/board/park/19314698": 1798139659,
   "https://www.clien.net/service/board/park/19314516": 1798139659,
   "https://www.clien.net/service/board/park/19314506": 1798139659,
@@ -531,6 +529,8 @@
   "https://www.clien.net/service/board/park/19316126": 1798389115,
   "https://www.clien.net/service/board/park/19316113": 1798389115,
   "https://www.clien.net/service/board/park/19316132": 1798391566,
-  "https://www.clien.net/service/board/park/19316093": 1798393887
+  "https://www.clien.net/service/board/park/19316093": 1798393887,
+  "https://www.clien.net/service/board/park/19316028": 1798396649,
+  "https://www.clien.net/service/board/park/19315943": 1798396649
  }
 }
