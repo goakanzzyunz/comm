@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T18:37:29Z",
+ "updated": "2026-12-27T19:22:11Z",
  "items": [
   {
    "title": "꼰대들 때문에 민주당 반감만 늘어나요",
@@ -34,21 +34,12 @@
    "first_seen": 1798375682
   },
   {
-   "title": "이재명 대통령께서는 권한과 권력을 구별 못하시는 것 같습니다.",
-   "url": "https://www.clien.net/service/board/park/19315871",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798357054
-  },
-  {
    "title": "진짜 애잔하네요",
    "url": "https://www.clien.net/service/board/park/19315936",
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798363061
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798381814
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798363061
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798367846
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 48,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798379013
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 50,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798389115
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 55,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798379013
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798370421
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798363061
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798389115
   },
   {
@@ -138,17 +129,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798384406
-  },
-  {
-   "title": "젊은 세대 극우화 된거는 리박,일베 문제가 아니고요",
-   "url": "https://www.clien.net/service/board/park/19315884",
-   "murl": null,
-   "comments": 46,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798359945
   },
   {
    "title": "4050민주당 지지자들은 젊은남자들 신경 안쓰잖아요?",
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1798386879
   },
   {
@@ -165,17 +147,8 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798363061
-  },
-  {
-   "title": "이제 당신들이 80년대시위 학생들 보고 니들이 뭘알어 하는 세대라는건 인정하세요",
-   "url": "https://www.clien.net/service/board/park/19315867",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798357054
   },
   {
    "title": "이재명씨는 부부가 쌍으로 욕실금이 있는 듯합니다",
@@ -183,7 +156,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 20,
+   "rank": 17,
    "first_seen": 1798379013
   },
   {
@@ -192,7 +165,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1798367846
   },
   {
@@ -201,7 +174,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1798370421
   },
   {
@@ -210,26 +183,17 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1798370421
   },
   {
-   "title": "10대는 기성세대 자식들로 극우화 된거라구요?",
-   "url": "https://www.clien.net/service/board/park/19315881",
+   "title": "왜 대통령님은 계속 전선을 넓혀 가시는 건가요",
+   "url": "https://www.clien.net/service/board/park/19316141",
    "murl": null,
-   "comments": 21,
+   "comments": 9,
    "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798365579
-  },
-  {
-   "title": "입법부는 행정부나 제대로 견제하세요",
-   "url": "https://www.clien.net/service/board/park/19315873",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798357054
+   "rank": 21,
+   "first_seen": 1798399331
   },
   {
    "title": "요즈음 클리앙을 보면",
@@ -237,7 +201,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 26,
+   "rank": 22,
    "first_seen": 1798391566
   },
   {
@@ -246,7 +210,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 27,
+   "rank": 23,
    "first_seen": 1798393887
   },
   {
@@ -255,7 +219,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 28,
+   "rank": 24,
    "first_seen": 1798396649
   },
   {
@@ -264,15 +228,48 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 29,
+   "rank": 25,
    "first_seen": 1798396649
+  },
+  {
+   "title": "민주당 지지 안하지만 냉정히 이러면 지지율 돌아올겁니다",
+   "url": "https://www.clien.net/service/board/park/19316106",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798399331
+  },
+  {
+   "title": "정필승 변호사 - 사법부 독립이 무책임의 면허인가?",
+   "url": "https://www.clien.net/service/board/park/19316002",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798399331
+  },
+  {
+   "title": "한국은행의 이전에 관하여",
+   "url": "https://www.clien.net/service/board/park/19315951",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798399331
+  },
+  {
+   "title": "억지로 특정성별 채용을 강제하는건 정말 안좋은 정책 같은데 말이죠.",
+   "url": "https://www.clien.net/service/board/park/19315894",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798399331
   }
  ],
- "checked": "2026-12-27T18:37:29Z",
+ "checked": "2026-12-27T19:22:11Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314698": 1798139659,
-  "https://www.clien.net/service/board/park/19314516": 1798139659,
-  "https://www.clien.net/service/board/park/19314506": 1798139659,
   "https://www.clien.net/service/board/park/19314694": 1798142327,
   "https://www.clien.net/service/board/park/19314657": 1798142327,
   "https://www.clien.net/service/board/park/19314655": 1798142327,
@@ -531,6 +528,11 @@
   "https://www.clien.net/service/board/park/19316132": 1798391566,
   "https://www.clien.net/service/board/park/19316093": 1798393887,
   "https://www.clien.net/service/board/park/19316028": 1798396649,
-  "https://www.clien.net/service/board/park/19315943": 1798396649
+  "https://www.clien.net/service/board/park/19315943": 1798396649,
+  "https://www.clien.net/service/board/park/19316141": 1798399331,
+  "https://www.clien.net/service/board/park/19316106": 1798399331,
+  "https://www.clien.net/service/board/park/19316002": 1798399331,
+  "https://www.clien.net/service/board/park/19315951": 1798399331,
+  "https://www.clien.net/service/board/park/19315894": 1798399331
  }
 }

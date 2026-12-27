@@ -4,34 +4,34 @@
  "source": "https://www.instiz.net/pt?srt=3",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T18:37:33Z",
+ "updated": "2026-12-27T19:22:16Z",
  "items": [
   {
    "title": "우리나라 김치를 먹지 않는 사람 조사결과",
    "url": "https://www.instiz.net/pt/7940515",
    "murl": null,
-   "comments": 149,
+   "comments": 151,
    "cat": null,
    "rank": 1,
    "first_seen": 1798346802
   },
   {
-   "title": "나라 망한 것 같음 개충격인 이번주 PD수첩 청소년 도박..jpg",
-   "url": "https://www.instiz.net/pt/7940600",
-   "murl": null,
-   "comments": 135,
-   "cat": null,
-   "rank": 2,
-   "first_seen": 1798367850
-  },
-  {
    "title": "💥현재 심각하다는 800억 대작 천천히 강렬하게 성적..JPG",
    "url": "https://www.instiz.net/pt/7940630",
    "murl": null,
-   "comments": 97,
+   "comments": 106,
+   "cat": null,
+   "rank": 2,
+   "first_seen": 1798370425
+  },
+  {
+   "title": "나라 망한 것 같음 개충격인 이번주 PD수첩 청소년 도박..jpg",
+   "url": "https://www.instiz.net/pt/7940600",
+   "murl": null,
+   "comments": 140,
    "cat": null,
    "rank": 3,
-   "first_seen": 1798370425
+   "first_seen": 1798367850
   },
   {
    "title": "뜌레쥬르 크리스마스 케이크 싯가논란",
@@ -46,7 +46,7 @@
    "title": "ㄹㅇ 한국 이러다가 쌍둥이 자폐아 저능아만 가득해질듯",
    "url": "https://www.instiz.net/pt/7940575",
    "murl": null,
-   "comments": 102,
+   "comments": 104,
    "cat": null,
    "rank": 5,
    "first_seen": 1798363065
@@ -55,10 +55,19 @@
    "title": "공공기관 이전 관련 제일 이해 안가는점",
    "url": "https://www.instiz.net/pt/7940535",
    "murl": null,
-   "comments": 141,
+   "comments": 142,
    "cat": null,
    "rank": 6,
    "first_seen": 1798350035
+  },
+  {
+   "title": "요즘 외국인들 사이에서 엄청 인기 많은 성수동 테이크아웃 커피",
+   "url": "https://www.instiz.net/pt/7940725",
+   "murl": null,
+   "comments": 86,
+   "cat": null,
+   "rank": 7,
+   "first_seen": 1798386883
   },
   {
    "title": "한국인들이 작년에 산 패딩으로 버텨서 심상찮다는 곳",
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 69,
    "cat": null,
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1798352491
   },
   {
@@ -75,43 +84,25 @@
    "murl": null,
    "comments": 65,
    "cat": null,
-   "rank": 8,
-   "first_seen": 1798375686
-  },
-  {
-   "title": "요즘 외국인들 사이에서 엄청 인기 많은 성수동 테이크아웃 커피",
-   "url": "https://www.instiz.net/pt/7940725",
-   "murl": null,
-   "comments": 80,
-   "cat": null,
    "rank": 9,
-   "first_seen": 1798386883
-  },
-  {
-   "title": "강풍으로 눈이 옆으로 내렸다는 제주",
-   "url": "https://www.instiz.net/pt/7940494",
-   "murl": null,
-   "comments": 68,
-   "cat": null,
-   "rank": 10,
-   "first_seen": 1798343186
+   "first_seen": 1798375686
   },
   {
    "title": "딸이 첫생리를 시작했는데.jpg",
    "url": "https://www.instiz.net/pt/7940690",
    "murl": null,
-   "comments": 59,
+   "comments": 64,
    "cat": null,
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798384411
   },
   {
    "title": "한국어 '사이시옷' 폐지한다는 말에 반대하는 사람들.twt",
    "url": "https://www.instiz.net/pt/7940554",
    "murl": null,
-   "comments": 66,
+   "comments": 67,
    "cat": null,
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798357058
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 50,
    "cat": null,
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798389119
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 50,
    "cat": null,
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798346802
   },
   {
@@ -138,20 +129,29 @@
    "murl": null,
    "comments": 57,
    "cat": null,
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798350035
   },
   {
-   "title": "나 펜팔친구랑 거의 10년동안 연락했었는데.jpg 12.22 13:46 l 조회 115949 l 좋아요 194",
+   "title": "한국은행장이 금리결정하는건 독재다",
+   "url": "https://www.instiz.net/pt/7940555",
+   "murl": null,
+   "comments": 48,
+   "cat": null,
+   "rank": 15,
+   "first_seen": 1798359949
+  },
+  {
+   "title": "나 펜팔친구랑 거의 10년동안 연락했었는데.jpg 12.22 13:46 l 조회 115949 l 좋아요 195",
    "url": "https://www.instiz.net/pt/7938789",
    "murl": null,
-   "comments": 841,
+   "comments": 848,
    "cat": null,
    "rank": 16,
    "first_seen": 1798256484
   },
   {
-   "title": "아이유, '대학생 간식 선결제 요구' 쇄도에 SNS 댓글창 결국 폐쇄 12.24 15:40 l 조회 91065",
+   "title": "아이유, '대학생 간식 선결제 요구' 쇄도에 SNS 댓글창 결국 폐쇄 12.24 15:40 l 조회 91066",
    "url": "https://www.instiz.net/pt/7939539",
    "murl": null,
    "comments": 242,
@@ -160,7 +160,7 @@
    "first_seen": 1798363065
   },
   {
-   "title": "베스티한테 무례하다고 말나오는 투어스 도훈 12.23 23:46 l 조회 129235 l 좋아요 1",
+   "title": "베스티한테 무례하다고 말나오는 투어스 도훈 12.23 23:46 l 조회 129236 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7939330",
    "murl": null,
    "comments": 216,
@@ -169,7 +169,7 @@
    "first_seen": 1798307465
   },
   {
-   "title": "난임 시술 오억번 시도하는 기혼들..진실의입 열림 12.23 17:00 l 조회 123842 l 좋아요 3",
+   "title": "난임 시술 오억번 시도하는 기혼들..진실의입 열림 12.23 17:00 l 조회 123843 l 좋아요 3",
    "url": "https://www.instiz.net/pt/7939179",
    "murl": null,
    "comments": 276,
@@ -187,7 +187,7 @@
    "first_seen": 1798350035
   },
   {
-   "title": "성관계 안 하는 부부는 표정만 봐도 알아.jpg 12.21 15:31 l 조회 128102 l 좋아요 14",
+   "title": "성관계 안 하는 부부는 표정만 봐도 알아.jpg 12.21 15:31 l 조회 128103 l 좋아요 14",
    "url": "https://www.instiz.net/pt/7938452",
    "murl": null,
    "comments": 275,
@@ -205,7 +205,7 @@
    "first_seen": 1798256484
   },
   {
-   "title": "내년에 1993년생~2008년생까지 돈준단다 12.24 05:56 l 조회 116302 l 좋아요 8",
+   "title": "내년에 1993년생~2008년생까지 돈준단다 12.24 05:56 l 조회 116303 l 좋아요 8",
    "url": "https://www.instiz.net/pt/7939416",
    "murl": null,
    "comments": 294,
@@ -214,7 +214,7 @@
    "first_seen": 1798332541
   },
   {
-   "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지 12.24 17:00 l 조회 90970",
+   "title": "적령기 되니까 보이는 비혼 쉽게 생각하면 안 되는 이유 7가지 12.24 17:00 l 조회 90971",
    "url": "https://www.instiz.net/pt/7939562",
    "murl": null,
    "comments": 218,
@@ -223,7 +223,7 @@
    "first_seen": 1798367850
   },
   {
-   "title": "에일리, '솔로지옥' 최시훈과 2년여 만에 이혼 \"합의하에 마무리\" 12.22 08:22 l 조회 148165",
+   "title": "에일리, '솔로지옥' 최시훈과 2년여 만에 이혼 \"합의하에 마무리\" 12.22 08:22 l 조회 148167",
    "url": "https://www.instiz.net/pt/7938729",
    "murl": null,
    "comments": 170,
@@ -241,10 +241,10 @@
    "first_seen": 1798256484
   },
   {
-   "title": "우리나라 김치를 먹지 않는 사람 조사결과 12.27 11:39 l 조회 88604",
+   "title": "우리나라 김치를 먹지 않는 사람 조사결과 12.27 11:39 l 조회 90294 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7940515",
    "murl": null,
-   "comments": 150,
+   "comments": 152,
    "cat": null,
    "rank": 27,
    "first_seen": 1798346802
@@ -259,7 +259,7 @@
    "first_seen": 1798307465
   },
   {
-   "title": "💥현재 중1한테 댓달았다가 난리난 현우진 인스타..JPG 12.26 12:05 l 조회 109498",
+   "title": "💥현재 중1한테 댓달았다가 난리난 현우진 인스타..JPG 12.26 12:05 l 조회 109500",
    "url": "https://www.instiz.net/pt/7940163",
    "murl": null,
    "comments": 163,
@@ -286,7 +286,7 @@
    "first_seen": 1798315018
   },
   {
-   "title": "이지영 이투스 강의 중단 발표에서 이 부분 충격.twt 12.25 01:29 l 조회 104033 l 좋아요 65",
+   "title": "이지영 이투스 강의 중단 발표에서 이 부분 충격.twt 12.25 01:29 l 조회 104034 l 좋아요 65",
    "url": "https://www.instiz.net/pt/7939738",
    "murl": null,
    "comments": 253,
@@ -313,7 +313,7 @@
    "first_seen": 1798317129
   },
   {
-   "title": "허각이 말하는 뮤비 찍을 때 제일 어이없었다는 씬.jpg 12.21 14:31 l 조회 95838 l 좋아요 1",
+   "title": "허각이 말하는 뮤비 찍을 때 제일 어이없었다는 씬.jpg 12.21 14:31 l 조회 95839 l 좋아요 1",
    "url": "https://www.instiz.net/pt/7938439",
    "murl": null,
    "comments": 136,
@@ -322,9 +322,8 @@
    "first_seen": 1798396653
   }
  ],
- "checked": "2026-12-27T18:37:33Z",
+ "checked": "2026-12-27T19:22:16Z",
  "seen": {
-  "https://www.instiz.net/pt/7939634": 1798139664,
   "https://www.instiz.net/pt/7939738": 1798144872,
   "https://www.instiz.net/pt/7937395": 1798144872,
   "https://www.instiz.net/pt/7937329": 1798144872,
