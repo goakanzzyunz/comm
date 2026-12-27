@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T16:31:56Z",
+ "updated": "2026-12-27T17:12:47Z",
  "items": [
   {
    "title": "꼰대들 때문에 민주당 반감만 늘어나요",
@@ -43,12 +43,21 @@
    "first_seen": 1798357054
   },
   {
+   "title": "진짜 애잔하네요",
+   "url": "https://www.clien.net/service/board/park/19315936",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798363061
+  },
+  {
    "title": "다시 보는 12.3 비상계엄 포고령",
    "url": "https://www.clien.net/service/board/park/19316086",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1798381814
   },
   {
@@ -57,35 +66,8 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798363061
-  },
-  {
-   "title": "진짜 애잔하네요",
-   "url": "https://www.clien.net/service/board/park/19315936",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
    "rank": 7,
    "first_seen": 1798363061
-  },
-  {
-   "title": "내란 척결이라구요?",
-   "url": "https://www.clien.net/service/board/park/19315808",
-   "murl": null,
-   "comments": 64,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798350030
-  },
-  {
-   "title": "이재명 대통령 트위터 좀 위험한데요..?",
-   "url": "https://www.clien.net/service/board/park/19316043",
-   "murl": null,
-   "comments": 47,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798379013
   },
   {
    "title": "진짜 김민석도 대단합니다. 이 정권을 이렇게 말아먹는것도",
@@ -93,26 +75,35 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1798367846
   },
   {
-   "title": "10대들이 mbc를 극혐하는 이유.jpg",
-   "url": "https://www.clien.net/service/board/park/19315807",
+   "title": "이재명 대통령 트위터 좀 위험한데요..?",
+   "url": "https://www.clien.net/service/board/park/19316043",
    "murl": null,
-   "comments": 27,
+   "comments": 48,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798350030
+   "rank": 9,
+   "first_seen": 1798379013
   },
   {
    "title": "이재명대통령의 흔들림 없는 지방이전 응원합니다",
    "url": "https://www.clien.net/service/board/park/19316059",
    "murl": null,
-   "comments": 54,
+   "comments": 55,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798379013
+  },
+  {
+   "title": "지방 좋아하시는 분이 부산대 병원 왜 안 가셨을까요?",
+   "url": "https://www.clien.net/service/board/park/19316126",
+   "murl": null,
+   "comments": 50,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798389115
   },
   {
    "title": "2030 욕할거면 한가지만 해야죠",
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798370421
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798363061
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798384406
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 46,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798359945
   },
   {
@@ -156,25 +147,16 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798357054
   },
   {
-   "title": "눈팅하면 확실히 많이 몰려온 느낌이 들때죠!",
-   "url": "https://www.clien.net/service/board/park/19315806",
+   "title": "내일 41개의 대학교에서 학생총회 개최예정입니다",
+   "url": "https://www.clien.net/service/board/park/19316113",
    "murl": null,
-   "comments": 17,
+   "comments": 21,
    "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798350030
-  },
-  {
-   "title": "지방 좋아하시는 분이 부산대 병원 왜 안 가셨을까요?",
-   "url": "https://www.clien.net/service/board/park/19316126",
-   "murl": null,
-   "comments": 47,
-   "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1798389115
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1798386879
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1798363061
   },
   {
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1798357054
   },
   {
@@ -210,17 +192,8 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1798352487
-  },
-  {
-   "title": "내일 41개의 대학교에서 학생총회 개최예정입니다",
-   "url": "https://www.clien.net/service/board/park/19316113",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798389115
   },
   {
    "title": "이재명씨는 부부가 쌍으로 욕실금이 있는 듯합니다",
@@ -228,7 +201,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1798379013
   },
   {
@@ -237,7 +210,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798367846
   },
   {
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798370421
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798370421
   },
   {
@@ -264,15 +237,39 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1798365579
+  },
+  {
+   "title": "입법부는 행정부나 제대로 견제하세요",
+   "url": "https://www.clien.net/service/board/park/19315873",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798357054
+  },
+  {
+   "title": "중고등학생 20대 욕하지 말아주세요",
+   "url": "https://www.clien.net/service/board/park/19315817",
+   "murl": null,
+   "comments": 31,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798352487
+  },
+  {
+   "title": "요즈음 클리앙을 보면",
+   "url": "https://www.clien.net/service/board/park/19316132",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798391566
   }
  ],
- "checked": "2026-12-27T16:31:56Z",
+ "checked": "2026-12-27T17:12:47Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314687": 1798130662,
-  "https://www.clien.net/service/board/cm_car/19314353": 1798130662,
-  "https://www.clien.net/service/board/park/19314696": 1798130662,
   "https://www.clien.net/service/board/park/19314712": 1798133914,
   "https://www.clien.net/service/board/park/19314625": 1798133914,
   "https://www.clien.net/service/board/park/19314594": 1798133914,
@@ -538,6 +535,7 @@
   "https://www.clien.net/service/board/park/19316101": 1798384406,
   "https://www.clien.net/service/board/park/19315977": 1798386879,
   "https://www.clien.net/service/board/park/19316126": 1798389115,
-  "https://www.clien.net/service/board/park/19316113": 1798389115
+  "https://www.clien.net/service/board/park/19316113": 1798389115,
+  "https://www.clien.net/service/board/park/19316132": 1798391566
  }
 }
