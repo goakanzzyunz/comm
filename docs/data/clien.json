@@ -4,15 +4,24 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T06:21:28Z",
+ "updated": "2026-12-27T07:37:34Z",
  "items": [
+  {
+   "title": "이재명 대통령께서는 권한과 권력을 구별 못하시는 것 같습니다.",
+   "url": "https://www.clien.net/service/board/park/19315871",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 1,
+   "first_seen": 1798357054
+  },
   {
    "title": "'조희대 파면' 촉구 확산",
    "url": "https://www.clien.net/service/board/park/19315794",
    "murl": null,
-   "comments": 10,
+   "comments": 11,
    "cat": "모공",
-   "rank": 1,
+   "rank": 2,
    "first_seen": 1798346798
   },
   {
@@ -21,7 +30,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 2,
+   "rank": 3,
    "first_seen": 1798343182
   },
   {
@@ -30,8 +39,17 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 3,
+   "rank": 4,
    "first_seen": 1798343182
+  },
+  {
+   "title": "내란 척결이라구요?",
+   "url": "https://www.clien.net/service/board/park/19315808",
+   "murl": null,
+   "comments": 59,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798350030
   },
   {
    "title": "뉴재명들 진절머리 나네요.",
@@ -39,26 +57,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798339490
-  },
-  {
-   "title": "내란 척결이라구요?",
-   "url": "https://www.clien.net/service/board/park/19315808",
-   "murl": null,
-   "comments": 53,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798350030
-  },
-  {
-   "title": "학생들한테 민주당이 싫고, 이재명이 싫다고 하라고 역정내는 거 웃기네요",
-   "url": "https://www.clien.net/service/board/park/19315677",
-   "murl": null,
-   "comments": 77,
-   "cat": "모공",
    "rank": 6,
-   "first_seen": 1798329064
+   "first_seen": 1798339490
   },
   {
    "title": "장인수 기자 '총학들의 극한의 비겁함'",
@@ -70,19 +70,19 @@
    "first_seen": 1798332537
   },
   {
-   "title": "<먼저 듣겠습니다. 그리고 소상히 설명드리겠습니다.>",
-   "url": "https://www.clien.net/service/board/park/19315757",
+   "title": "학생들한테 민주당이 싫고, 이재명이 싫다고 하라고 역정내는 거 웃기네요",
+   "url": "https://www.clien.net/service/board/park/19315677",
    "murl": null,
-   "comments": 27,
+   "comments": 77,
    "cat": "모공",
    "rank": 8,
-   "first_seen": 1798343182
+   "first_seen": 1798329064
   },
   {
    "title": "10대들이 mbc를 극혐하는 이유.jpg",
    "url": "https://www.clien.net/service/board/park/19315807",
    "murl": null,
-   "comments": 25,
+   "comments": 26,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1798350030
@@ -97,12 +97,30 @@
    "first_seen": 1798350030
   },
   {
+   "title": "<먼저 듣겠습니다. 그리고 소상히 설명드리겠습니다.>",
+   "url": "https://www.clien.net/service/board/park/19315757",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798343182
+  },
+  {
+   "title": "민주당은 정권이 바뀌어도 감당할 자신이 있는 걸까요?",
+   "url": "https://www.clien.net/service/board/park/19315749",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798343182
+  },
+  {
    "title": "지방 균형발전이라는게 참 듣기는 좋은 말이죠 ㅋ",
    "url": "https://www.clien.net/service/board/park/19315703",
    "murl": null,
-   "comments": 33,
+   "comments": 34,
    "cat": "모공",
-   "rank": 11,
+   "rank": 13,
    "first_seen": 1798332537
   },
   {
@@ -111,8 +129,17 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 12,
+   "rank": 14,
    "first_seen": 1798336363
+  },
+  {
+   "title": "10대들이 기득권이라고 하는게 억울합니까?",
+   "url": "https://www.clien.net/service/board/park/19315848",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798357054
   },
   {
    "title": "동국대 학생총회 대단하네요",
@@ -120,26 +147,17 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 13,
+   "rank": 16,
    "first_seen": 1798332537
   },
   {
-   "title": "민주당은 정권이 바뀌어도 감당할 자신이 있는 걸까요?",
-   "url": "https://www.clien.net/service/board/park/19315749",
+   "title": "이제 당신들이 80년대시위 학생들 보고 니들이 뭘알어 하는 세대라는건 인정하세요",
+   "url": "https://www.clien.net/service/board/park/19315867",
    "murl": null,
-   "comments": 22,
+   "comments": 12,
    "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798343182
-  },
-  {
-   "title": "아직도 광우병 선동이라고 주장하는 사람이 있네요",
-   "url": "https://www.clien.net/service/board/park/19315678",
-   "murl": null,
-   "comments": 47,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798332537
+   "rank": 17,
+   "first_seen": 1798357054
   },
   {
    "title": "중고등학생 20대 욕하지 말아주세요",
@@ -147,8 +165,62 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 16,
+   "rank": 18,
    "first_seen": 1798352487
+  },
+  {
+   "title": "아직도 광우병 선동이라고 주장하는 사람이 있네요",
+   "url": "https://www.clien.net/service/board/park/19315678",
+   "murl": null,
+   "comments": 47,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1798332537
+  },
+  {
+   "title": "입법부는 행정부나 제대로 견제하세요",
+   "url": "https://www.clien.net/service/board/park/19315873",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798357054
+  },
+  {
+   "title": "청소년 기득권이 뭔말입니까 ㅋㅋㅋㅋ",
+   "url": "https://www.clien.net/service/board/park/19315843",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1798357054
+  },
+  {
+   "title": "국민들 70%가 극우라면?",
+   "url": "https://www.clien.net/service/board/park/19315835",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798352487
+  },
+  {
+   "title": "이재명이 지금 현실부정하면서 딴소리하는게 딱 윤석열이 부산엑스포 유치하려고 용쓰",
+   "url": "https://www.clien.net/service/board/park/19315803",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1798357054
+  },
+  {
+   "title": "지금 기득권 중고생들의 집회가 벌어지고 있네요",
+   "url": "https://www.clien.net/service/board/park/19315792",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1798346798
   },
   {
    "title": "일부 대학생들 결국 태극기부대처럼 퇴락할 듯 ...",
@@ -156,7 +228,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 17,
+   "rank": 25,
    "first_seen": 1798346798
   },
   {
@@ -165,7 +237,7 @@
    "murl": null,
    "comments": 68,
    "cat": "모공",
-   "rank": 18,
+   "rank": 26,
    "first_seen": 1798343182
   },
   {
@@ -174,7 +246,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 19,
+   "rank": 27,
    "first_seen": 1798336363
   },
   {
@@ -183,17 +255,17 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 20,
+   "rank": 28,
    "first_seen": 1798336363
   },
   {
-   "title": "지금 기득권 중고생들의 집회가 벌어지고 있네요",
-   "url": "https://www.clien.net/service/board/park/19315792",
+   "title": "'이재명 대통령님 X 글'",
+   "url": "https://www.clien.net/service/board/park/19315846",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798346798
+   "rank": 29,
+   "first_seen": 1798357054
   },
   {
    "title": "이런 사기꾼들은 안잡아가고 뭐하는지",
@@ -201,89 +273,12 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798346798
-  },
-  {
-   "title": "이명박 때 20대 였고 이제 막 40되는 사람으로서",
-   "url": "https://www.clien.net/service/board/park/19315784",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798350030
-  },
-  {
-   "title": "[속보] 李 대통령 “권한은 의사에 반해 강제할 수 있는 힘, 힘들어도 해내야”",
-   "url": "https://www.clien.net/service/board/park/19315770",
-   "murl": null,
-   "comments": 43,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798346798
-  },
-  {
-   "title": "이슈를 이슈로 덮는 이재명식 정치",
-   "url": "https://www.clien.net/service/board/park/19315726",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798339490
-  },
-  {
-   "title": "5.18을 혐오하며 임을 위한 행진곡을 부른다.jpg",
-   "url": "https://www.clien.net/service/board/park/19315724",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798339490
-  },
-  {
-   "title": "공기관 지방 나눠주기 = 민주당 DNA",
-   "url": "https://www.clien.net/service/board/park/19315715",
-   "murl": null,
-   "comments": 53,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798339490
-  },
-  {
-   "title": "조희대탄핵규탄 서울대생 주장 박살내는 장인수",
-   "url": "https://www.clien.net/service/board/park/19315706",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798339490
-  },
-  {
-   "title": "광우병부터 후쿠시마까지, 우리는 왜 이렇게 쉽게 선동에 빠질까?",
-   "url": "https://www.clien.net/service/board/park/19315668",
-   "murl": null,
-   "comments": 48,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798326607
-  },
-  {
-   "title": "국민들 70%가 극우라면?",
-   "url": "https://www.clien.net/service/board/park/19315835",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1798352487
+   "first_seen": 1798346798
   }
  ],
- "checked": "2026-12-27T06:21:28Z",
+ "checked": "2026-12-27T07:37:34Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314388": 1798093728,
-  "https://www.clien.net/service/board/park/19314420": 1798093728,
-  "https://www.clien.net/service/board/park/19314385": 1798093728,
-  "https://www.clien.net/service/board/park/19314382": 1798093728,
-  "https://www.clien.net/service/board/park/19314362": 1798093728,
   "https://www.clien.net/service/board/park/19314449": 1798098523,
   "https://www.clien.net/service/board/park/19314422": 1798098523,
   "https://www.clien.net/service/board/park/19314466": 1798102418,
@@ -543,6 +538,13 @@
   "https://www.clien.net/service/board/park/19315784": 1798350030,
   "https://www.clien.net/service/board/park/19315780": 1798350030,
   "https://www.clien.net/service/board/park/19315817": 1798352487,
-  "https://www.clien.net/service/board/park/19315835": 1798352487
+  "https://www.clien.net/service/board/park/19315835": 1798352487,
+  "https://www.clien.net/service/board/park/19315871": 1798357054,
+  "https://www.clien.net/service/board/park/19315848": 1798357054,
+  "https://www.clien.net/service/board/park/19315867": 1798357054,
+  "https://www.clien.net/service/board/park/19315873": 1798357054,
+  "https://www.clien.net/service/board/park/19315843": 1798357054,
+  "https://www.clien.net/service/board/park/19315803": 1798357054,
+  "https://www.clien.net/service/board/park/19315846": 1798357054
  }
 }
