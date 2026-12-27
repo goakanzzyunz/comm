@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T11:20:21Z",
+ "updated": "2026-12-27T11:57:39Z",
  "items": [
   {
    "title": "꼰대들 때문에 민주당 반감만 늘어나요",
    "url": "https://www.clien.net/service/board/park/19315945",
    "murl": null,
-   "comments": 48,
+   "comments": 49,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1798363061
@@ -19,7 +19,7 @@
    "title": "선동과 날조가 없으면 민주당이 아닙니다",
    "url": "https://www.clien.net/service/board/park/19315913",
    "murl": null,
-   "comments": 56,
+   "comments": 57,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798359945
@@ -106,21 +106,12 @@
    "first_seen": 1798339490
   },
   {
-   "title": "장인수 기자 '총학들의 극한의 비겁함'",
-   "url": "https://www.clien.net/service/board/park/19315688",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 12,
-   "first_seen": 1798332537
-  },
-  {
    "title": "진짜 김민석도 대단합니다. 이 정권을 이렇게 말아먹는것도",
    "url": "https://www.clien.net/service/board/park/19315958",
    "murl": null,
-   "comments": 14,
+   "comments": 15,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798367846
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798363061
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798357054
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798350030
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 52,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798343182
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798343182
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798332537
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798336363
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 41,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798363061
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798357054
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798352487
   },
   {
@@ -219,14 +210,23 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798332537
+  },
+  {
+   "title": "4050이 정의가 아니라니까요",
+   "url": "https://www.clien.net/service/board/park/19316019",
+   "murl": null,
+   "comments": 39,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1798372658
   },
   {
    "title": "2030 욕할거면 한가지만 해야죠",
    "url": "https://www.clien.net/service/board/park/19315998",
    "murl": null,
-   "comments": 12,
+   "comments": 13,
    "cat": "모공",
    "rank": 25,
    "first_seen": 1798370421
@@ -277,9 +277,8 @@
    "first_seen": 1798357054
   }
  ],
- "checked": "2026-12-27T11:20:21Z",
+ "checked": "2026-12-27T11:57:39Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314579": 1798112617,
   "https://www.clien.net/service/board/park/19314576": 1798116665,
   "https://www.clien.net/service/board/park/19314571": 1798116665,
   "https://www.clien.net/service/board/park/19314531": 1798116665,
@@ -550,6 +549,7 @@
   "https://www.clien.net/service/board/park/19315938": 1798367846,
   "https://www.clien.net/service/board/park/19315998": 1798370421,
   "https://www.clien.net/service/board/park/19315908": 1798370421,
-  "https://www.clien.net/service/board/park/19315893": 1798370421
+  "https://www.clien.net/service/board/park/19315893": 1798370421,
+  "https://www.clien.net/service/board/park/19316019": 1798372658
  }
 }
