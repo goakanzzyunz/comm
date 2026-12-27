@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T19:22:11Z",
+ "updated": "2026-12-27T20:10:11Z",
  "items": [
   {
    "title": "꼰대들 때문에 민주당 반감만 늘어나요",
@@ -16,21 +16,12 @@
    "first_seen": 1798363061
   },
   {
-   "title": "선동과 날조가 없으면 민주당이 아닙니다",
-   "url": "https://www.clien.net/service/board/park/19315913",
-   "murl": null,
-   "comments": 58,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798359945
-  },
-  {
    "title": "대통령께서 지금도 많이 절제하고 계십니다.",
    "url": "https://www.clien.net/service/board/park/19316054",
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798375682
   },
   {
@@ -39,7 +30,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798363061
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798381814
   },
   {
@@ -57,8 +48,17 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798363061
+  },
+  {
+   "title": "지방 좋아하시는 분이 부산대 병원 왜 안 가셨을까요?",
+   "url": "https://www.clien.net/service/board/park/19316126",
+   "murl": null,
+   "comments": 50,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1798389115
   },
   {
    "title": "진짜 김민석도 대단합니다. 이 정권을 이렇게 말아먹는것도",
@@ -79,21 +79,12 @@
    "first_seen": 1798379013
   },
   {
-   "title": "지방 좋아하시는 분이 부산대 병원 왜 안 가셨을까요?",
-   "url": "https://www.clien.net/service/board/park/19316126",
-   "murl": null,
-   "comments": 50,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798389115
-  },
-  {
    "title": "이재명대통령의 흔들림 없는 지방이전 응원합니다",
    "url": "https://www.clien.net/service/board/park/19316059",
    "murl": null,
    "comments": 55,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798379013
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798370421
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798363061
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798389115
   },
   {
@@ -129,62 +120,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798384406
-  },
-  {
-   "title": "4050민주당 지지자들은 젊은남자들 신경 안쓰잖아요?",
-   "url": "https://www.clien.net/service/board/park/19315977",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798386879
-  },
-  {
-   "title": "여러분 헷갈리시면 안됩니다.",
-   "url": "https://www.clien.net/service/board/park/19315895",
-   "murl": null,
-   "comments": 41,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798363061
-  },
-  {
-   "title": "이재명씨는 부부가 쌍으로 욕실금이 있는 듯합니다",
-   "url": "https://www.clien.net/service/board/park/19316058",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798379013
-  },
-  {
-   "title": "요즘 10대들이 시위 나가는 이유",
-   "url": "https://www.clien.net/service/board/park/19315938",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798367846
-  },
-  {
-   "title": "오늘 조희대 탄핵 찬성집회도 했군요.jpg",
-   "url": "https://www.clien.net/service/board/park/19315908",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798370421
-  },
-  {
-   "title": "조희대 탄핵 찬성 집회에 관심을 가져주세요",
-   "url": "https://www.clien.net/service/board/park/19315893",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798370421
   },
   {
    "title": "왜 대통령님은 계속 전선을 넓혀 가시는 건가요",
@@ -192,17 +129,26 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 21,
+   "rank": 14,
    "first_seen": 1798399331
   },
   {
-   "title": "요즈음 클리앙을 보면",
-   "url": "https://www.clien.net/service/board/park/19316132",
+   "title": "이재명씨는 부부가 쌍으로 욕실금이 있는 듯합니다",
+   "url": "https://www.clien.net/service/board/park/19316058",
    "murl": null,
-   "comments": 21,
+   "comments": 24,
    "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798391566
+   "rank": 15,
+   "first_seen": 1798379013
+  },
+  {
+   "title": "4050민주당 지지자들은 젊은남자들 신경 안쓰잖아요?",
+   "url": "https://www.clien.net/service/board/park/19315977",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798386879
   },
   {
    "title": "이재명 대통령 실언한 것 같은데요",
@@ -210,7 +156,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 23,
+   "rank": 17,
    "first_seen": 1798393887
   },
   {
@@ -219,8 +165,26 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 24,
+   "rank": 18,
    "first_seen": 1798396649
+  },
+  {
+   "title": "요즘 10대들이 시위 나가는 이유",
+   "url": "https://www.clien.net/service/board/park/19315938",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1798367846
+  },
+  {
+   "title": "요즈음 클리앙을 보면",
+   "url": "https://www.clien.net/service/board/park/19316132",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798391566
   },
   {
    "title": "고등학생의 행진을 보며..",
@@ -228,7 +192,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 25,
+   "rank": 21,
    "first_seen": 1798396649
   },
   {
@@ -237,8 +201,17 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 26,
+   "rank": 22,
    "first_seen": 1798399331
+  },
+  {
+   "title": "대통령님 본인 공소취소만 안하면 됩니다.",
+   "url": "https://www.clien.net/service/board/park/19316060",
+   "murl": null,
+   "comments": 34,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1798402210
   },
   {
    "title": "정필승 변호사 - 사법부 독립이 무책임의 면허인가?",
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798399331
   },
   {
@@ -255,24 +228,48 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798399331
   },
   {
-   "title": "억지로 특정성별 채용을 강제하는건 정말 안좋은 정책 같은데 말이죠.",
-   "url": "https://www.clien.net/service/board/park/19315894",
+   "title": "천하제일 비꼬기 대회가 열렸다고 한탄하는 분들께",
+   "url": "https://www.clien.net/service/board/park/19316154",
    "murl": null,
-   "comments": 14,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798402210
+  },
+  {
+   "title": "성별도 바꿔가며 조작질 중인 SNS",
+   "url": "https://www.clien.net/service/board/park/19316091",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798402210
+  },
+  {
+   "title": "이재명이 맞았네요. 지금이랑 똑같아서 소름",
+   "url": "https://www.clien.net/service/board/park/19316066",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798402210
+  },
+  {
+   "title": "우익 독재세력 추종하는걸 극우라고 하는겁니다.",
+   "url": "https://www.clien.net/service/board/park/19315990",
+   "murl": null,
+   "comments": 36,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1798399331
+   "first_seen": 1798402210
   }
  ],
- "checked": "2026-12-27T19:22:11Z",
+ "checked": "2026-12-27T20:10:11Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314694": 1798142327,
-  "https://www.clien.net/service/board/park/19314657": 1798142327,
-  "https://www.clien.net/service/board/park/19314655": 1798142327,
   "https://www.clien.net/service/board/park/19314631": 1798144867,
   "https://www.clien.net/service/board/park/19314627": 1798147973,
   "https://www.clien.net/service/board/park/19314616": 1798147973,
@@ -533,6 +530,11 @@
   "https://www.clien.net/service/board/park/19316106": 1798399331,
   "https://www.clien.net/service/board/park/19316002": 1798399331,
   "https://www.clien.net/service/board/park/19315951": 1798399331,
-  "https://www.clien.net/service/board/park/19315894": 1798399331
+  "https://www.clien.net/service/board/park/19315894": 1798399331,
+  "https://www.clien.net/service/board/park/19316060": 1798402210,
+  "https://www.clien.net/service/board/park/19316154": 1798402210,
+  "https://www.clien.net/service/board/park/19316091": 1798402210,
+  "https://www.clien.net/service/board/park/19316066": 1798402210,
+  "https://www.clien.net/service/board/park/19315990": 1798402210
  }
 }
