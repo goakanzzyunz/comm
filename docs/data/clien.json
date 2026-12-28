@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-28T07:21:58Z",
+ "updated": "2026-12-28T08:48:48Z",
  "items": [
   {
    "title": "한은 관련 대통령 X 발언이 너무 충격이네요...",
@@ -25,13 +25,13 @@
    "first_seen": 1798421854
   },
   {
-   "title": "김어준 파리 식당 세무 조사 결과",
-   "url": "https://www.clien.net/service/board/park/19316240",
+   "title": "대법원장은 누가 견제를 하는가? 법원행정처장에게 묻다",
+   "url": "https://www.clien.net/service/board/park/19316342",
    "murl": null,
-   "comments": 21,
+   "comments": 14,
    "cat": "모공",
    "rank": 3,
-   "first_seen": 1798421854
+   "first_seen": 1798433215
   },
   {
    "title": "희대는 덕수를 봐줄 수 밖에 없었나보네요.",
@@ -43,21 +43,12 @@
    "first_seen": 1798414165
   },
   {
-   "title": "대법원장은 누가 견제를 하는가? 법원행정처장에게 묻다",
-   "url": "https://www.clien.net/service/board/park/19316342",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798433215
-  },
-  {
    "title": "토끼풀이 취재했네요 교복행진에 대해서",
    "url": "https://www.clien.net/service/board/park/19316385",
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798442517
   },
   {
@@ -66,17 +57,26 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798428791
   },
   {
    "title": "조희대탄핵 엉터리 질문에 박살나는 YTN기자",
    "url": "https://www.clien.net/service/board/park/19316255",
    "murl": null,
-   "comments": 21,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798425130
+  },
+  {
+   "title": "앞으로 이재명 대통령 독한마음 먹을것 같습니다",
+   "url": "https://www.clien.net/service/board/park/19316373",
+   "murl": null,
+   "comments": 17,
    "cat": "모공",
    "rank": 8,
-   "first_seen": 1798425130
+   "first_seen": 1798442517
   },
   {
    "title": "빈댓글을 다는 이유",
@@ -88,10 +88,10 @@
    "first_seen": 1798428791
   },
   {
-   "title": "앞으로 이재명 대통령 독한마음 먹을것 같습니다",
-   "url": "https://www.clien.net/service/board/park/19316373",
+   "title": "주변에 탄핵찬성하는분들이 많이 보입니다",
+   "url": "https://www.clien.net/service/board/park/19316389",
    "murl": null,
-   "comments": 17,
+   "comments": 30,
    "cat": "모공",
    "rank": 10,
    "first_seen": 1798442517
@@ -115,49 +115,13 @@
    "first_seen": 1798416735
   },
   {
-   "title": "이재명 대통령님 자기 자신에게 일침.jpg",
-   "url": "https://www.clien.net/service/board/park/19316160",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798412120
-  },
-  {
-   "title": "힘든 청년을 살린 택시 기사님",
-   "url": "https://www.clien.net/service/board/park/19316159",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798409589
-  },
-  {
-   "title": "주변에 탄핵찬성하는분들이 많이 보입니다",
-   "url": "https://www.clien.net/service/board/park/19316389",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798442517
-  },
-  {
    "title": "국짐당 정권때도 해내지 못한 업적들.jpg",
    "url": "https://www.clien.net/service/board/park/19316364",
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 16,
+   "rank": 13,
    "first_seen": 1798437443
-  },
-  {
-   "title": "입당합니당",
-   "url": "https://www.clien.net/service/board/cm_car/19316253",
-   "murl": null,
-   "comments": 10,
-   "cat": "굴당",
-   "rank": 17,
-   "first_seen": 1798425130
   },
   {
    "title": "이재명대통령 한준호 논란 정면돌파!!",
@@ -165,8 +129,17 @@
    "murl": null,
    "comments": 43,
    "cat": "모공",
-   "rank": 18,
+   "rank": 14,
    "first_seen": 1798433215
+  },
+  {
+   "title": "입당합니당",
+   "url": "https://www.clien.net/service/board/cm_car/19316253",
+   "murl": null,
+   "comments": 11,
+   "cat": "굴당",
+   "rank": 15,
+   "first_seen": 1798425130
   },
   {
    "title": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
@@ -174,7 +147,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 19,
+   "rank": 16,
    "first_seen": 1798433215
   },
   {
@@ -183,8 +156,17 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 20,
+   "rank": 17,
    "first_seen": 1798425130
+  },
+  {
+   "title": "아직도 정신을 못차리신 분들이 너무 많네요.",
+   "url": "https://www.clien.net/service/board/park/19316386",
+   "murl": null,
+   "comments": 31,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798442517
   },
   {
    "title": "마침 20대 청년과 이야기할 기회가 생겨서...",
@@ -192,8 +174,17 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1798437443
+  },
+  {
+   "title": "순경 공채 여성 합격자 70% 넘자...'통합채용 재검토해야'",
+   "url": "https://www.clien.net/service/board/park/19316328",
+   "murl": null,
+   "comments": 54,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798433215
   },
   {
    "title": "헌법전문가에게 조희대를 묻다 - 한덕수 재판관련-",
@@ -201,25 +192,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798433215
-  },
-  {
-   "title": "아직도 정신을 못차리신 분들이 너무 많네요.",
-   "url": "https://www.clien.net/service/board/park/19316386",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798442517
-  },
-  {
-   "title": "순경 공채 여성 합격자 70% 넘자...'통합채용 재검토해야'",
-   "url": "https://www.clien.net/service/board/park/19316328",
-   "murl": null,
-   "comments": 52,
-   "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1798433215
   },
   {
@@ -228,7 +201,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1798428791
   },
   {
@@ -237,7 +210,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798421854
   },
   {
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798421854
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798421854
   },
   {
@@ -264,23 +237,39 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1798421854
+  },
+  {
+   "title": "시위하고 지지율 폭락하면 반응은 3가지로 나눌수 있는데요",
+   "url": "https://www.clien.net/service/board/park/19316399",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798447727
   },
   {
    "title": "김대호기자 뉴이재명 패널 박살 근황",
    "url": "https://www.clien.net/service/board/park/19316370",
    "murl": null,
-   "comments": 11,
+   "comments": 12,
    "cat": "모공",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1798437443
+  },
+  {
+   "title": "119 출동비 받는다는 일본 근황.jpg",
+   "url": "https://www.clien.net/service/board/park/19316288",
+   "murl": null,
+   "comments": 36,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798428791
   }
  ],
- "checked": "2026-12-28T07:21:58Z",
+ "checked": "2026-12-28T08:48:48Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314973": 1798186110,
-  "https://www.clien.net/service/board/park/19314991": 1798186110,
   "https://www.clien.net/service/board/park/19314986": 1798189645,
   "https://www.clien.net/service/board/park/19314964": 1798189645,
   "https://www.clien.net/service/board/park/19314942": 1798189645,
@@ -554,6 +543,7 @@
   "https://www.clien.net/service/board/park/19316385": 1798442517,
   "https://www.clien.net/service/board/park/19316373": 1798442517,
   "https://www.clien.net/service/board/park/19316389": 1798442517,
-  "https://www.clien.net/service/board/park/19316386": 1798442517
+  "https://www.clien.net/service/board/park/19316386": 1798442517,
+  "https://www.clien.net/service/board/park/19316399": 1798447727
  }
 }
