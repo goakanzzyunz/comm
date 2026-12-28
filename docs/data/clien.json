@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-27T23:29:26Z",
+ "updated": "2026-12-28T00:12:16Z",
  "items": [
   {
    "title": "대통령께서 지금도 많이 절제하고 계십니다.",
@@ -19,7 +19,7 @@
    "title": "지방 좋아하시는 분이 부산대 병원 왜 안 가셨을까요?",
    "url": "https://www.clien.net/service/board/park/19316126",
    "murl": null,
-   "comments": 58,
+   "comments": 60,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798389115
@@ -34,49 +34,22 @@
    "first_seen": 1798381814
   },
   {
+   "title": "천하제일 비꼬기 대회가 열렸다고 한탄하는 분들께",
+   "url": "https://www.clien.net/service/board/park/19316154",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1798402210
+  },
+  {
    "title": "왜 대통령님은 계속 전선을 넓혀 가시는 건가요",
    "url": "https://www.clien.net/service/board/park/19316141",
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798399331
-  },
-  {
-   "title": "이재명 대통령 트위터 좀 위험한데요..?",
-   "url": "https://www.clien.net/service/board/park/19316043",
-   "murl": null,
-   "comments": 49,
-   "cat": "모공",
    "rank": 5,
-   "first_seen": 1798379013
-  },
-  {
-   "title": "이재명대통령의 흔들림 없는 지방이전 응원합니다",
-   "url": "https://www.clien.net/service/board/park/19316059",
-   "murl": null,
-   "comments": 55,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798379013
-  },
-  {
-   "title": "천하제일 비꼬기 대회가 열렸다고 한탄하는 분들께",
-   "url": "https://www.clien.net/service/board/park/19316154",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798402210
-  },
-  {
-   "title": "내일 41개의 대학교에서 학생총회 개최예정입니다",
-   "url": "https://www.clien.net/service/board/park/19316113",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798389115
+   "first_seen": 1798399331
   },
   {
    "title": "이재명은 윤석열과 똑같은 몰락의 과정을 거치고 있죠",
@@ -84,8 +57,35 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 9,
+   "rank": 6,
    "first_seen": 1798404958
+  },
+  {
+   "title": "내일 41개의 대학교에서 학생총회 개최예정입니다",
+   "url": "https://www.clien.net/service/board/park/19316113",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798389115
+  },
+  {
+   "title": "이재명대통령의 흔들림 없는 지방이전 응원합니다",
+   "url": "https://www.clien.net/service/board/park/19316059",
+   "murl": null,
+   "comments": 55,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798379013
+  },
+  {
+   "title": "희대는 덕수를 봐줄 수 밖에 없었나보네요.",
+   "url": "https://www.clien.net/service/board/park/19316174",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798414165
   },
   {
    "title": "요즈음 클리앙을 보면",
@@ -106,12 +106,21 @@
    "first_seen": 1798384406
   },
   {
+   "title": "이재명 대통령님 자기 자신에게 일침.jpg",
+   "url": "https://www.clien.net/service/board/park/19316160",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798412120
+  },
+  {
    "title": "세대 갈라치기 글들 알바이고 인지전입니다.",
    "url": "https://www.clien.net/service/board/park/19316151",
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1798404958
   },
   {
@@ -120,7 +129,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1798393887
   },
   {
@@ -129,26 +138,17 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1798379013
   },
   {
-   "title": "희대는 덕수를 봐줄 수 밖에 없었나보네요.",
-   "url": "https://www.clien.net/service/board/park/19316174",
+   "title": "한은 관련 대통령 X 발언이 너무 충격이네요...",
+   "url": "https://www.clien.net/service/board/park/19316191",
    "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798414165
-  },
-  {
-   "title": "이재명 대통령님 자기 자신에게 일침.jpg",
-   "url": "https://www.clien.net/service/board/park/19316160",
-   "murl": null,
-   "comments": 6,
+   "comments": 44,
    "cat": "모공",
    "rank": 16,
-   "first_seen": 1798412120
+   "first_seen": 1798416735
   },
   {
    "title": "힘든 청년을 살린 택시 기사님",
@@ -178,12 +178,30 @@
    "first_seen": 1798399331
   },
   {
+   "title": "망국적 부동산투기공화국은 반드시 바로잡아야 하고 또 반드시 바로잡을 것",
+   "url": "https://www.clien.net/service/board/park/19316096",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798412120
+  },
+  {
+   "title": "'극우 프레임 멈추라'던 교복행진서 'X재명', '멸공' 외침 나와",
+   "url": "https://www.clien.net/service/board/park/19316092",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1798412120
+  },
+  {
    "title": "성별도 바꿔가며 조작질 중인 SNS",
    "url": "https://www.clien.net/service/board/park/19316091",
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 20,
+   "rank": 22,
    "first_seen": 1798402210
   },
   {
@@ -192,17 +210,8 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 21,
+   "rank": 23,
    "first_seen": 1798402210
-  },
-  {
-   "title": "이렇게 정치혐오가 강한 적이 있었는지..",
-   "url": "https://www.clien.net/service/board/park/19316031",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798406996
   },
   {
    "title": "이재명 대통령님 국짐당에게 일침.jpg",
@@ -210,17 +219,8 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798404958
-  },
-  {
-   "title": "망국적 부동산투기공화국은 반드시 바로잡아야 하고 또 반드시 바로잡을 것",
-   "url": "https://www.clien.net/service/board/park/19316096",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
    "rank": 24,
-   "first_seen": 1798412120
+   "first_seen": 1798404958
   },
   {
    "title": "조국은 이재명보다 한 술 더 뜨는군요.",
@@ -232,13 +232,13 @@
    "first_seen": 1798404958
   },
   {
-   "title": "'극우 프레임 멈추라'던 교복행진서 'X재명', '멸공' 외침 나와",
-   "url": "https://www.clien.net/service/board/park/19316092",
+   "title": "교복행진의 '익명의 후원사' <청라온>",
+   "url": "https://www.clien.net/service/board/park/19316087",
    "murl": null,
-   "comments": 20,
+   "comments": 1,
    "cat": "모공",
    "rank": 26,
-   "first_seen": 1798412120
+   "first_seen": 1798414165
   },
   {
    "title": "이재명이 공소취소를 왜 총선전에 해야할까요??",
@@ -250,13 +250,22 @@
    "first_seen": 1798404958
   },
   {
-   "title": "10대 시위보고 욕하는건",
-   "url": "https://www.clien.net/service/board/park/19316050",
+   "title": "한은 총재가 확실히 밉보이긴 했나보네요.",
+   "url": "https://www.clien.net/service/board/park/19316180",
    "murl": null,
-   "comments": 12,
+   "comments": 23,
    "cat": "모공",
    "rank": 28,
-   "first_seen": 1798404958
+   "first_seen": 1798416735
+  },
+  {
+   "title": "조희대 탄핵 찬성 vs 반대",
+   "url": "https://www.clien.net/service/board/park/19316179",
+   "murl": null,
+   "comments": 35,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798416735
   },
   {
    "title": "(14화)(상)유비로 천하통일하려다 공손찬이 되버렸다",
@@ -264,22 +273,12 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798414165
-  },
-  {
-   "title": "교복행진의 '익명의 후원사' <청라온>",
-   "url": "https://www.clien.net/service/board/park/19316087",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
    "rank": 30,
    "first_seen": 1798414165
   }
  ],
- "checked": "2026-12-27T23:29:26Z",
+ "checked": "2026-12-28T00:12:16Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19314727": 1798156453,
   "https://www.clien.net/service/board/park/19314784": 1798159952,
   "https://www.clien.net/service/board/park/19314761": 1798159952,
   "https://www.clien.net/service/board/park/19314789": 1798159952,
@@ -547,6 +546,9 @@
   "https://www.clien.net/service/board/park/19316092": 1798412120,
   "https://www.clien.net/service/board/park/19316174": 1798414165,
   "https://www.clien.net/service/board/park/19316152": 1798414165,
-  "https://www.clien.net/service/board/park/19316087": 1798414165
+  "https://www.clien.net/service/board/park/19316087": 1798414165,
+  "https://www.clien.net/service/board/park/19316191": 1798416735,
+  "https://www.clien.net/service/board/park/19316180": 1798416735,
+  "https://www.clien.net/service/board/park/19316179": 1798416735
  }
 }
