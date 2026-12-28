@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-28T21:59:44Z",
+ "updated": "2026-12-28T22:44:41Z",
  "items": [
   {
    "title": "한국은행이 그렇게나 중요한 기관이라면...",
@@ -37,10 +37,19 @@
    "title": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
    "url": "https://www.clien.net/service/board/park/19316701",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1798476526
+  },
+  {
+   "title": "대법 '5년간 '35일 미만' 사건 1822건 중 파기환송은 李 대통령이 유일'",
+   "url": "https://www.clien.net/service/board/park/19316713",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798490256
   },
   {
    "title": "[속보] 與 윤리심판원, 김민석 징계 청원 '기각'",
@@ -48,17 +57,8 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798462381
-  },
-  {
-   "title": "한장으로 긁히게만드는..",
-   "url": "https://www.clien.net/service/board/park/19316514",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
    "rank": 6,
-   "first_seen": 1798458350
+   "first_seen": 1798462381
   },
   {
    "title": "주어가 없다는거군요 ㅎㅎ 참 개가 웃겠네요",
@@ -70,30 +70,12 @@
    "first_seen": 1798466411
   },
   {
-   "title": "민주당이 대학생들을 못이기는 이유",
-   "url": "https://www.clien.net/service/board/park/19316503",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798455016
-  },
-  {
-   "title": "대법 '5년간 '35일 미만' 사건 1822건 중 파기환송은 李 대통령이 유일'",
-   "url": "https://www.clien.net/service/board/park/19316713",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798490256
-  },
-  {
    "title": "조희대 측 떨고 있다",
    "url": "https://www.clien.net/service/board/park/19316620",
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1798469744
   },
   {
@@ -102,7 +84,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1798466411
   },
   {
@@ -111,8 +93,17 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798483508
+  },
+  {
+   "title": "이재명, 김민석 강점기 1년 3개월 남았네요.",
+   "url": "https://www.clien.net/service/board/park/19316643",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798476526
   },
   {
    "title": "(15화)유비로 천하통일하려다 공손찬이 되버렸다",
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798469744
   },
   {
@@ -129,52 +120,52 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798462381
-  },
-  {
-   "title": "조희대 대법원 계엄사 내통 .... 증거 공개",
-   "url": "https://www.clien.net/service/board/park/19316658",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798476526
-  },
-  {
-   "title": "이재명, 김민석 강점기 1년 3개월 남았네요.",
-   "url": "https://www.clien.net/service/board/park/19316643",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798476526
-  },
-  {
-   "title": "김민석 징계 5시간째 마라톤 심의중",
-   "url": "https://www.clien.net/service/board/park/19316523",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798458350
-  },
-  {
-   "title": "경북대 보니까 대단하네요",
-   "url": "https://www.clien.net/service/board/park/19316687",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798476526
   },
   {
    "title": "김민석: 탄핵 기각되어도 당론이라 나는 책임없다",
    "url": "https://www.clien.net/service/board/park/19316683",
    "murl": null,
-   "comments": 24,
+   "comments": 25,
    "cat": "모공",
-   "rank": 19,
+   "rank": 14,
+   "first_seen": 1798476526
+  },
+  {
+   "title": "조희대 대법원 계엄사 내통 .... 증거 공개",
+   "url": "https://www.clien.net/service/board/park/19316658",
+   "murl": null,
+   "comments": 20,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798476526
+  },
+  {
+   "title": "탄핵이 인용되지 않으면 민주당이 책임져야할까요?",
+   "url": "https://www.clien.net/service/board/park/19316720",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798495184
+  },
+  {
+   "title": "어디까지 가야 인정하실 건가요?",
+   "url": "https://www.clien.net/service/board/park/19316706",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1798495184
+  },
+  {
+   "title": "경북대 보니까 대단하네요",
+   "url": "https://www.clien.net/service/board/park/19316687",
+   "murl": null,
+   "comments": 32,
+   "cat": "모공",
+   "rank": 18,
    "first_seen": 1798476526
   },
   {
@@ -183,8 +174,17 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798469744
+  },
+  {
+   "title": "이언주 반명짓 신났네요",
+   "url": "https://www.clien.net/service/board/park/19316526",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798479863
   },
   {
    "title": "어디 성남시에서 피습당해 서울병원 간것도 아니고요",
@@ -223,40 +223,31 @@
    "first_seen": 1798469744
   },
   {
-   "title": "이언주 반명짓 신났네요",
-   "url": "https://www.clien.net/service/board/park/19316526",
+   "title": "경찰청, 교차로 횡단보도 이격 집중 추진",
+   "url": "https://www.clien.net/service/board/park/19316740",
    "murl": null,
-   "comments": 14,
+   "comments": 8,
    "cat": "모공",
    "rank": 25,
-   "first_seen": 1798479863
+   "first_seen": 1798497880
   },
   {
-   "title": "약스) 호갱 잡다 나락행 보일러 기사",
-   "url": "https://www.clien.net/service/board/park/19316522",
+   "title": "이재명은 우리편 아니면 모두적이라생각하는듯",
+   "url": "https://www.clien.net/service/board/park/19316726",
    "murl": null,
-   "comments": 13,
+   "comments": 10,
    "cat": "모공",
    "rank": 26,
-   "first_seen": 1798479863
+   "first_seen": 1798497880
   },
   {
-   "title": "탄핵이 인용되지 않으면 민주당이 책임져야할까요?",
-   "url": "https://www.clien.net/service/board/park/19316720",
+   "title": "[단독] 국회 측 “조희대, 계엄 때 대법관회의 소집 의무 외면”",
+   "url": "https://www.clien.net/service/board/park/19316724",
    "murl": null,
-   "comments": 4,
+   "comments": 1,
    "cat": "모공",
    "rank": 27,
-   "first_seen": 1798495184
-  },
-  {
-   "title": "어디까지 가야 인정하실 건가요?",
-   "url": "https://www.clien.net/service/board/park/19316706",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798495184
+   "first_seen": 1798497880
   },
   {
    "title": "학생총회서 “나는 윤어게인” “내란죄 동의 안 해”…",
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798495184
   },
   {
@@ -273,18 +264,21 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798483508
+  },
+  {
+   "title": "전북대 학생총회 어른들이 학생들을 보고 부끄럽게 만드네요",
+   "url": "https://www.clien.net/service/board/park/19316661",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
    "rank": 30,
    "first_seen": 1798483508
   }
  ],
- "checked": "2026-12-28T21:59:44Z",
+ "checked": "2026-12-28T22:44:41Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315082": 1798238245,
-  "https://www.clien.net/service/board/park/19315210": 1798238245,
-  "https://www.clien.net/service/board/park/19315209": 1798238245,
-  "https://www.clien.net/service/board/park/19315203": 1798238245,
-  "https://www.clien.net/service/board/park/19315201": 1798238245,
-  "https://www.clien.net/service/board/park/19315197": 1798238245,
   "https://www.clien.net/service/board/park/19315132": 1798240555,
   "https://www.clien.net/service/board/park/19315240": 1798240555,
   "https://www.clien.net/service/board/park/19315164": 1798240555,
@@ -546,6 +540,9 @@
   "https://www.clien.net/service/board/park/19316713": 1798490256,
   "https://www.clien.net/service/board/park/19316720": 1798495184,
   "https://www.clien.net/service/board/park/19316706": 1798495184,
-  "https://www.clien.net/service/board/park/19316693": 1798495184
+  "https://www.clien.net/service/board/park/19316693": 1798495184,
+  "https://www.clien.net/service/board/park/19316740": 1798497880,
+  "https://www.clien.net/service/board/park/19316726": 1798497880,
+  "https://www.clien.net/service/board/park/19316724": 1798497880
  }
 }
