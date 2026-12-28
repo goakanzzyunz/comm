@@ -4,24 +4,15 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-28T12:53:02Z",
+ "updated": "2026-12-28T14:00:12Z",
  "items": [
-  {
-   "title": "한국은행이 아니라 그 누구도 가기 싫습니다",
-   "url": "https://www.clien.net/service/board/park/19316233",
-   "murl": null,
-   "comments": 53,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798421854
-  },
   {
    "title": "대법원장은 누가 견제를 하는가? 법원행정처장에게 묻다",
    "url": "https://www.clien.net/service/board/park/19316342",
    "murl": null,
-   "comments": 15,
+   "comments": 16,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798433215
   },
   {
@@ -30,16 +21,16 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798442517
   },
   {
    "title": "요즘 클리앙에 날선 분들이 많군요",
    "url": "https://www.clien.net/service/board/park/19316571",
    "murl": null,
-   "comments": 14,
+   "comments": 17,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798462381
   },
   {
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798442517
   },
   {
@@ -57,17 +48,8 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798428791
-  },
-  {
-   "title": "조희대탄핵 엉터리 질문에 박살나는 YTN기자",
-   "url": "https://www.clien.net/service/board/park/19316255",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798425130
   },
   {
    "title": "주변에 탄핵찬성하는분들이 많이 보입니다",
@@ -75,14 +57,32 @@
    "murl": null,
    "comments": 31,
    "cat": "모공",
-   "rank": 8,
+   "rank": 6,
    "first_seen": 1798442517
+  },
+  {
+   "title": "이재명 대통령 독재 애기하는 국짐당에게 일침.jpg",
+   "url": "https://www.clien.net/service/board/park/19316327",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798433215
+  },
+  {
+   "title": "[속보] 與 윤리심판원, 김민석 징계 청원 '기각'",
+   "url": "https://www.clien.net/service/board/park/19316592",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798462381
   },
   {
    "title": "한장으로 긁히게만드는..",
    "url": "https://www.clien.net/service/board/park/19316514",
    "murl": null,
-   "comments": 3,
+   "comments": 11,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1798458350
@@ -97,10 +97,10 @@
    "first_seen": 1798455016
   },
   {
-   "title": "이재명 대통령 독재 애기하는 국짐당에게 일침.jpg",
-   "url": "https://www.clien.net/service/board/park/19316327",
+   "title": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
+   "url": "https://www.clien.net/service/board/park/19316322",
    "murl": null,
-   "comments": 9,
+   "comments": 17,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1798433215
@@ -124,22 +124,13 @@
    "first_seen": 1798433215
   },
   {
-   "title": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
-   "url": "https://www.clien.net/service/board/park/19316322",
+   "title": "민주당 먼길 가는군요 ㅎㅎㅎ 이제 구라쳐도 되는군요 ㅎㅎ",
+   "url": "https://www.clien.net/service/board/park/19316596",
    "murl": null,
-   "comments": 17,
+   "comments": 4,
    "cat": "모공",
    "rank": 14,
-   "first_seen": 1798433215
-  },
-  {
-   "title": "입당합니당",
-   "url": "https://www.clien.net/service/board/cm_car/19316253",
-   "murl": null,
-   "comments": 11,
-   "cat": "굴당",
-   "rank": 15,
-   "first_seen": 1798425130
+   "first_seen": 1798466411
   },
   {
    "title": "마침 20대 청년과 이야기할 기회가 생겨서...",
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798437443
   },
   {
@@ -156,8 +147,17 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798425130
+  },
+  {
+   "title": "와 전북대, 조선대 학생들 발언 살벌합니다.",
+   "url": "https://www.clien.net/service/board/park/19316573",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1798462381
   },
   {
    "title": "김민석 징계 5시간째 마라톤 심의중",
@@ -205,30 +205,12 @@
    "first_seen": 1798433215
   },
   {
-   "title": "[속보] 與 윤리심판원, 김민석 징계 청원 '기각'",
-   "url": "https://www.clien.net/service/board/park/19316592",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798462381
-  },
-  {
-   "title": "와 전북대, 조선대 학생들 발언 살벌합니다.",
-   "url": "https://www.clien.net/service/board/park/19316573",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798462381
-  },
-  {
    "title": "어디 성남시에서 피습당해 서울병원 간것도 아니고요",
    "url": "https://www.clien.net/service/board/park/19316525",
    "murl": null,
-   "comments": 18,
+   "comments": 19,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1798458350
   },
   {
@@ -237,8 +219,26 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1798462381
+  },
+  {
+   "title": "한국은행 노조위원장의 이재명 대통령의 X글에 대한 반박문",
+   "url": "https://www.clien.net/service/board/park/19316470",
+   "murl": null,
+   "comments": 55,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798466411
+  },
+  {
+   "title": "엔진 소리 직접 만들다가 인스타 500만 뷰를 넘겼습니다",
+   "url": "https://www.clien.net/service/board/cm_car/19316403",
+   "murl": null,
+   "comments": 3,
+   "cat": "굴당",
+   "rank": 26,
+   "first_seen": 1798451720
   },
   {
    "title": "극우의 sns/커뮤 조작질은 결국 잡힐겁니다.",
@@ -248,15 +248,19 @@
    "cat": "모공",
    "rank": 27,
    "first_seen": 1798428791
+  },
+  {
+   "title": "주어가 없다는거군요 ㅎㅎ 참 개가 웃겠네요",
+   "url": "https://www.clien.net/service/board/park/19316639",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798466411
   }
  ],
- "checked": "2026-12-28T12:53:02Z",
+ "checked": "2026-12-28T14:00:12Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315146": 1798206690,
-  "https://www.clien.net/service/board/park/19315024": 1798206690,
-  "https://www.clien.net/service/board/park/19315113": 1798206690,
-  "https://www.clien.net/service/board/park/19315036": 1798206690,
-  "https://www.clien.net/service/board/park/19314992": 1798206690,
   "https://www.clien.net/service/board/park/19315121": 1798209792,
   "https://www.clien.net/service/board/park/19315143": 1798209792,
   "https://www.clien.net/service/board/park/19315080": 1798209792,
@@ -522,6 +526,9 @@
   "https://www.clien.net/service/board/park/19316571": 1798462381,
   "https://www.clien.net/service/board/park/19316592": 1798462381,
   "https://www.clien.net/service/board/park/19316573": 1798462381,
-  "https://www.clien.net/service/board/park/19316495": 1798462381
+  "https://www.clien.net/service/board/park/19316495": 1798462381,
+  "https://www.clien.net/service/board/park/19316596": 1798466411,
+  "https://www.clien.net/service/board/park/19316470": 1798466411,
+  "https://www.clien.net/service/board/park/19316639": 1798466411
  }
 }
