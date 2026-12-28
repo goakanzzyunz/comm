@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-28T20:37:37Z",
+ "updated": "2026-12-28T21:19:07Z",
  "items": [
   {
    "title": "한국은행이 그렇게나 중요한 기관이라면...",
@@ -25,22 +25,22 @@
    "first_seen": 1798462381
   },
   {
-   "title": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
-   "url": "https://www.clien.net/service/board/park/19316701",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798476526
-  },
-  {
    "title": "28총선은 이재명, 김민석 심판 선거겠네요.",
    "url": "https://www.clien.net/service/board/park/19316657",
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798472813
+  },
+  {
+   "title": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
+   "url": "https://www.clien.net/service/board/park/19316701",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1798476526
   },
   {
    "title": "[속보] 與 윤리심판원, 김민석 징계 청원 '기각'",
@@ -97,66 +97,21 @@
    "first_seen": 1798466411
   },
   {
-   "title": "와 전북대, 조선대 학생들 발언 살벌합니다.",
-   "url": "https://www.clien.net/service/board/park/19316573",
-   "murl": null,
-   "comments": 34,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798462381
-  },
-  {
    "title": "대법 '5년간 '35일 미만' 사건 1822건 중 파기환송은 李 대통령이 유일'",
    "url": "https://www.clien.net/service/board/park/19316713",
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798490256
   },
   {
-   "title": "조희대 대법원 계엄사 내통 .... 증거 공개",
-   "url": "https://www.clien.net/service/board/park/19316658",
+   "title": "와 전북대, 조선대 학생들 발언 살벌합니다.",
+   "url": "https://www.clien.net/service/board/park/19316573",
    "murl": null,
-   "comments": 19,
+   "comments": 34,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798476526
-  },
-  {
-   "title": "이재명, 김민석 강점기 1년 3개월 남았네요.",
-   "url": "https://www.clien.net/service/board/park/19316643",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798476526
-  },
-  {
-   "title": "(15화)유비로 천하통일하려다 공손찬이 되버렸다",
-   "url": "https://www.clien.net/service/board/park/19316579",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798469744
-  },
-  {
-   "title": "김민석 징계 5시간째 마라톤 심의중",
-   "url": "https://www.clien.net/service/board/park/19316523",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798458350
-  },
-  {
-   "title": "리박스쿨 교과서를 찾았습니다",
-   "url": "https://www.clien.net/service/board/park/19316495",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 17,
+   "rank": 12,
    "first_seen": 1798462381
   },
   {
@@ -165,8 +120,53 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 18,
+   "rank": 13,
    "first_seen": 1798483508
+  },
+  {
+   "title": "조희대 대법원 계엄사 내통 .... 증거 공개",
+   "url": "https://www.clien.net/service/board/park/19316658",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798476526
+  },
+  {
+   "title": "이재명, 김민석 강점기 1년 3개월 남았네요.",
+   "url": "https://www.clien.net/service/board/park/19316643",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798476526
+  },
+  {
+   "title": "(15화)유비로 천하통일하려다 공손찬이 되버렸다",
+   "url": "https://www.clien.net/service/board/park/19316579",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798469744
+  },
+  {
+   "title": "김민석 징계 5시간째 마라톤 심의중",
+   "url": "https://www.clien.net/service/board/park/19316523",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1798458350
+  },
+  {
+   "title": "리박스쿨 교과서를 찾았습니다",
+   "url": "https://www.clien.net/service/board/park/19316495",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798462381
   },
   {
    "title": "경북대 보니까 대단하네요",
@@ -205,21 +205,12 @@
    "first_seen": 1798458350
   },
   {
-   "title": "한국은행 노조위원장의 이재명 대통령의 X글에 대한 반박문",
-   "url": "https://www.clien.net/service/board/park/19316470",
-   "murl": null,
-   "comments": 55,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798466411
-  },
-  {
    "title": "인천대 학생총회, 유담 교수 임용 규탄 결의안 가결",
    "url": "https://www.clien.net/service/board/park/19316614",
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798476526
   },
   {
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1798469744
   },
   {
@@ -237,7 +228,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1798479863
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1798479863
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1798487157
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798483508
   },
   {
@@ -273,16 +264,21 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798483508
+  },
+  {
+   "title": "제 느낌상 클리앙 분위기가 많이 달리진건 주식사태 이후 같습니다",
+   "url": "https://www.clien.net/service/board/park/19316618",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
    "rank": 30,
    "first_seen": 1798483508
   }
  ],
- "checked": "2026-12-28T20:37:37Z",
+ "checked": "2026-12-28T21:19:07Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315224": 1798233358,
-  "https://www.clien.net/service/board/park/19315222": 1798233358,
-  "https://www.clien.net/service/board/park/19315108": 1798233358,
-  "https://www.clien.net/service/board/park/19315165": 1798233358,
   "https://www.clien.net/service/board/park/19315128": 1798235675,
   "https://www.clien.net/service/board/park/19315112": 1798235675,
   "https://www.clien.net/service/board/park/19315105": 1798235675,
