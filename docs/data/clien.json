@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-28T19:45:58Z",
+ "updated": "2026-12-28T20:37:37Z",
  "items": [
   {
    "title": "한국은행이 그렇게나 중요한 기관이라면...",
@@ -25,21 +25,12 @@
    "first_seen": 1798462381
   },
   {
-   "title": "[속보] 與 윤리심판원, 김민석 징계 청원 '기각'",
-   "url": "https://www.clien.net/service/board/park/19316592",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798462381
-  },
-  {
    "title": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
    "url": "https://www.clien.net/service/board/park/19316701",
    "murl": null,
-   "comments": 5,
+   "comments": 6,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798476526
   },
   {
@@ -48,17 +39,17 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798472813
   },
   {
-   "title": "주어가 없다는거군요 ㅎㅎ 참 개가 웃겠네요",
-   "url": "https://www.clien.net/service/board/park/19316639",
+   "title": "[속보] 與 윤리심판원, 김민석 징계 청원 '기각'",
+   "url": "https://www.clien.net/service/board/park/19316592",
    "murl": null,
-   "comments": 11,
+   "comments": 10,
    "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798466411
+   "rank": 5,
+   "first_seen": 1798462381
   },
   {
    "title": "한장으로 긁히게만드는..",
@@ -66,8 +57,17 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798458350
+  },
+  {
+   "title": "주어가 없다는거군요 ㅎㅎ 참 개가 웃겠네요",
+   "url": "https://www.clien.net/service/board/park/19316639",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798466411
   },
   {
    "title": "민주당이 대학생들을 못이기는 이유",
@@ -79,22 +79,40 @@
    "first_seen": 1798455016
   },
   {
-   "title": "민주당 먼길 가는군요 ㅎㅎㅎ 이제 구라쳐도 되는군요 ㅎㅎ",
-   "url": "https://www.clien.net/service/board/park/19316596",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798466411
-  },
-  {
    "title": "조희대 측 떨고 있다",
    "url": "https://www.clien.net/service/board/park/19316620",
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798469744
+  },
+  {
+   "title": "민주당 먼길 가는군요 ㅎㅎㅎ 이제 구라쳐도 되는군요 ㅎㅎ",
+   "url": "https://www.clien.net/service/board/park/19316596",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1798466411
+  },
+  {
+   "title": "와 전북대, 조선대 학생들 발언 살벌합니다.",
+   "url": "https://www.clien.net/service/board/park/19316573",
+   "murl": null,
+   "comments": 34,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798462381
+  },
+  {
+   "title": "대법 '5년간 '35일 미만' 사건 1822건 중 파기환송은 李 대통령이 유일'",
+   "url": "https://www.clien.net/service/board/park/19316713",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798490256
   },
   {
    "title": "조희대 대법원 계엄사 내통 .... 증거 공개",
@@ -102,7 +120,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 11,
+   "rank": 13,
    "first_seen": 1798476526
   },
   {
@@ -111,7 +129,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 12,
+   "rank": 14,
    "first_seen": 1798476526
   },
   {
@@ -120,17 +138,8 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 13,
+   "rank": 15,
    "first_seen": 1798469744
-  },
-  {
-   "title": "와 전북대, 조선대 학생들 발언 살벌합니다.",
-   "url": "https://www.clien.net/service/board/park/19316573",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798462381
   },
   {
    "title": "김민석 징계 5시간째 마라톤 심의중",
@@ -138,7 +147,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1798458350
   },
   {
@@ -147,8 +156,17 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 16,
+   "rank": 17,
    "first_seen": 1798462381
+  },
+  {
+   "title": "잠이 안 와서 12년전에 썼던 글을 읽어봤습니다.",
+   "url": "https://www.clien.net/service/board/park/19316709",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798483508
   },
   {
    "title": "경북대 보니까 대단하네요",
@@ -156,7 +174,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 17,
+   "rank": 19,
    "first_seen": 1798476526
   },
   {
@@ -165,7 +183,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 18,
+   "rank": 20,
    "first_seen": 1798476526
   },
   {
@@ -174,7 +192,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 19,
+   "rank": 21,
    "first_seen": 1798469744
   },
   {
@@ -183,7 +201,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 20,
+   "rank": 22,
    "first_seen": 1798458350
   },
   {
@@ -192,17 +210,8 @@
    "murl": null,
    "comments": 55,
    "cat": "모공",
-   "rank": 21,
+   "rank": 23,
    "first_seen": 1798466411
-  },
-  {
-   "title": "잠이 안 와서 12년전에 썼던 글을 읽어봤습니다.",
-   "url": "https://www.clien.net/service/board/park/19316709",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798483508
   },
   {
    "title": "인천대 학생총회, 유담 교수 임용 규탄 결의안 가결",
@@ -210,7 +219,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1798476526
   },
   {
@@ -219,7 +228,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 24,
+   "rank": 25,
    "first_seen": 1798469744
   },
   {
@@ -228,7 +237,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1798479863
   },
   {
@@ -237,7 +246,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 26,
+   "rank": 27,
    "first_seen": 1798479863
   },
   {
@@ -246,7 +255,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 27,
+   "rank": 28,
    "first_seen": 1798487157
   },
   {
@@ -255,7 +264,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 28,
+   "rank": 29,
    "first_seen": 1798483508
   },
   {
@@ -264,22 +273,12 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798483508
-  },
-  {
-   "title": "제 느낌상 클리앙 분위기가 많이 달리진건 주식사태 이후 같습니다",
-   "url": "https://www.clien.net/service/board/park/19316618",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
    "rank": 30,
    "first_seen": 1798483508
   }
  ],
- "checked": "2026-12-28T19:45:58Z",
+ "checked": "2026-12-28T20:37:37Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315011": 1798230892,
   "https://www.clien.net/service/board/park/19315224": 1798233358,
   "https://www.clien.net/service/board/park/19315222": 1798233358,
   "https://www.clien.net/service/board/park/19315108": 1798233358,
@@ -550,6 +549,7 @@
   "https://www.clien.net/service/board/park/19316661": 1798483508,
   "https://www.clien.net/service/board/park/19316618": 1798483508,
   "https://www.clien.net/service/board/park/19316553": 1798483508,
-  "https://www.clien.net/service/board/park/19316711": 1798487157
+  "https://www.clien.net/service/board/park/19316711": 1798487157,
+  "https://www.clien.net/service/board/park/19316713": 1798490256
  }
 }
