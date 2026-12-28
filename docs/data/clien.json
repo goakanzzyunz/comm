@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-28T09:55:21Z",
+ "updated": "2026-12-28T10:50:16Z",
  "items": [
   {
    "title": "한은 관련 대통령 X 발언이 너무 충격이네요...",
@@ -19,7 +19,7 @@
    "title": "한국은행이 아니라 그 누구도 가기 싫습니다",
    "url": "https://www.clien.net/service/board/park/19316233",
    "murl": null,
-   "comments": 52,
+   "comments": 53,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798421854
@@ -34,21 +34,12 @@
    "first_seen": 1798433215
   },
   {
-   "title": "희대는 덕수를 봐줄 수 밖에 없었나보네요.",
-   "url": "https://www.clien.net/service/board/park/19316174",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798414165
-  },
-  {
    "title": "토끼풀이 취재했네요 교복행진에 대해서",
    "url": "https://www.clien.net/service/board/park/19316385",
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798442517
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798442517
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798428791
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798425130
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798442517
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798433215
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798416735
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798437443
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 43,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798433215
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798433215
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 11,
    "cat": "굴당",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798425130
   },
   {
@@ -147,8 +138,17 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798425130
+  },
+  {
+   "title": "민주당이 대학생들을 못이기는 이유",
+   "url": "https://www.clien.net/service/board/park/19316503",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798455016
   },
   {
    "title": "마침 20대 청년과 이야기할 기회가 생겨서...",
@@ -235,7 +235,7 @@
    "title": "ai발전으로 다가올 미래에대해 얘기하는 엔트로픽 직원",
    "url": "https://www.clien.net/service/board/park/19316407",
    "murl": null,
-   "comments": 21,
+   "comments": 22,
    "cat": "모공",
    "rank": 26,
    "first_seen": 1798451720
@@ -250,12 +250,8 @@
    "first_seen": 1798451720
   }
  ],
- "checked": "2026-12-28T09:55:21Z",
+ "checked": "2026-12-28T10:50:16Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315016": 1798193205,
-  "https://www.clien.net/service/board/park/19315043": 1798193205,
-  "https://www.clien.net/service/board/park/19315015": 1798193205,
-  "https://www.clien.net/service/board/park/19315000": 1798193205,
   "https://www.clien.net/service/board/park/19315054": 1798196541,
   "https://www.clien.net/service/board/park/19315035": 1798196541,
   "https://www.clien.net/service/board/park/19315081": 1798199859,
@@ -525,6 +521,7 @@
   "https://www.clien.net/service/board/park/19316386": 1798442517,
   "https://www.clien.net/service/board/park/19316399": 1798447727,
   "https://www.clien.net/service/board/park/19316407": 1798451720,
-  "https://www.clien.net/service/board/cm_car/19316403": 1798451720
+  "https://www.clien.net/service/board/cm_car/19316403": 1798451720,
+  "https://www.clien.net/service/board/park/19316503": 1798455016
  }
 }
