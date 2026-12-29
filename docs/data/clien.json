@@ -4,15 +4,24 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T16:45:53Z",
+ "updated": "2026-12-29T17:41:34Z",
  "items": [
   {
    "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
    "url": "https://www.clien.net/service/board/park/19317170",
    "murl": null,
-   "comments": 92,
+   "comments": 94,
    "cat": "모공",
    "rank": 1,
+   "first_seen": 1798552595
+  },
+  {
+   "title": "자꾸 감세를 하면 안됩니다",
+   "url": "https://www.clien.net/service/board/park/19317187",
+   "murl": null,
+   "comments": 53,
+   "cat": "모공",
+   "rank": 2,
    "first_seen": 1798552595
   },
   {
@@ -21,26 +30,8 @@
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798534454
-  },
-  {
-   "title": "자꾸 감세를 하면 안됩니다",
-   "url": "https://www.clien.net/service/board/park/19317187",
-   "murl": null,
-   "comments": 53,
-   "cat": "모공",
    "rank": 3,
-   "first_seen": 1798552595
-  },
-  {
-   "title": "경북대 시국선언에 등장한 '빨갱이는 죽여도 돼'",
-   "url": "https://www.clien.net/service/board/park/19316945",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798525610
+   "first_seen": 1798534454
   },
   {
    "title": "충격받았다는 어느교사의 글",
@@ -48,7 +39,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798544568
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798534454
   },
   {
@@ -66,26 +57,8 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798534454
-  },
-  {
-   "title": "‘사법부 독립’ 구호 뒤에 숨은 특권 수호자들 [왜냐면]",
-   "url": "https://www.clien.net/service/board/park/19316937",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798525610
-  },
-  {
-   "title": "공공기관 지방이전은 대국민 사기극이죠.",
-   "url": "https://www.clien.net/service/board/park/19316934",
-   "murl": null,
-   "comments": 64,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798525610
   },
   {
    "title": "와 밑에 건보공단 임금문제 생각보다 더 심각한거였네요...",
@@ -93,7 +66,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 10,
+   "rank": 7,
    "first_seen": 1798537785
   },
   {
@@ -102,7 +75,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 11,
+   "rank": 8,
    "first_seen": 1798541327
   },
   {
@@ -111,7 +84,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 12,
+   "rank": 9,
    "first_seen": 1798525610
   },
   {
@@ -120,7 +93,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 13,
+   "rank": 10,
    "first_seen": 1798552595
   },
   {
@@ -129,7 +102,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1798548681
   },
   {
@@ -138,16 +111,16 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 15,
+   "rank": 12,
    "first_seen": 1798537785
   },
   {
    "title": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
    "url": "https://www.clien.net/service/board/park/19317160",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 16,
+   "rank": 13,
    "first_seen": 1798552595
   },
   {
@@ -156,7 +129,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 17,
+   "rank": 14,
    "first_seen": 1798544568
   },
   {
@@ -165,7 +138,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 18,
+   "rank": 15,
    "first_seen": 1798552595
   },
   {
@@ -174,17 +147,17 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 19,
+   "rank": 16,
    "first_seen": 1798548681
   },
   {
-   "title": "윤석열보다 낫지않냐는 욕아닌가요?",
-   "url": "https://www.clien.net/service/board/park/19316935",
+   "title": "국내 최대 진보 커뮤인 보배는 이재명 압도적 지지하네요",
+   "url": "https://www.clien.net/service/board/park/19317195",
    "murl": null,
-   "comments": 28,
+   "comments": 17,
    "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798525610
+   "rank": 17,
+   "first_seen": 1798562752
   },
   {
    "title": "불신 쌓고 독립타령 조희대사법부를 한방 먹인 문형배 전 헌법재판관",
@@ -192,7 +165,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1798555663
   },
   {
@@ -201,7 +174,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1798555663
   },
   {
@@ -210,7 +183,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1798559109
   },
   {
@@ -219,7 +192,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1798559109
   },
   {
@@ -228,7 +201,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1798559109
   },
   {
@@ -237,17 +210,8 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798562752
-  },
-  {
-   "title": "집회 참여자 뒷조사 하는 교육청 근황",
-   "url": "https://www.clien.net/service/board/park/19316933",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798525610
   },
   {
    "title": "1월 5일 유시민 출격",
@@ -255,7 +219,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 28,
+   "rank": 24,
    "first_seen": 1798562752
   },
   {
@@ -264,22 +228,57 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 29,
+   "rank": 25,
    "first_seen": 1798562752
   },
   {
-   "title": "국내 최대 진보 커뮤인 보배는 이재명 압도적 지지하네요",
-   "url": "https://www.clien.net/service/board/park/19317195",
+   "title": "대법원장 격려금이 탄핵 사유가 되었다는거 자체가 웃기는 일입니다.",
+   "url": "https://www.clien.net/service/board/park/19317178",
    "murl": null,
-   "comments": 17,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798566094
+  },
+  {
+   "title": "서용주 헛소리에 팩폭하는 박규환",
+   "url": "https://www.clien.net/service/board/park/19317158",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798566094
+  },
+  {
+   "title": "“한국, 2026년 해외 입양 0명”…70년 만에 처음",
+   "url": "https://www.clien.net/service/board/park/19317093",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798566094
+  },
+  {
+   "title": "BYD 돌핀 기본형 시승기",
+   "url": "https://www.clien.net/service/board/cm_car/19317068",
+   "murl": null,
+   "comments": 9,
+   "cat": "굴당",
+   "rank": 29,
+   "first_seen": 1798566094
+  },
+  {
+   "title": "미제사건 3배 증가",
+   "url": "https://www.clien.net/service/board/park/19317027",
+   "murl": null,
+   "comments": 26,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798562752
+   "first_seen": 1798566094
   }
  ],
- "checked": "2026-12-29T16:45:53Z",
+ "checked": "2026-12-29T17:41:34Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315645": 1798305121,
   "https://www.clien.net/service/board/park/19315644": 1798307461,
   "https://www.clien.net/service/board/park/19315649": 1798310187,
   "https://www.clien.net/service/board/park/19315636": 1798315014,
@@ -532,6 +531,11 @@
   "https://www.clien.net/service/board/park/19317034": 1798562752,
   "https://www.clien.net/service/board/park/19317228": 1798562752,
   "https://www.clien.net/service/board/park/19317226": 1798562752,
-  "https://www.clien.net/service/board/park/19317195": 1798562752
+  "https://www.clien.net/service/board/park/19317195": 1798562752,
+  "https://www.clien.net/service/board/park/19317178": 1798566094,
+  "https://www.clien.net/service/board/park/19317158": 1798566094,
+  "https://www.clien.net/service/board/park/19317093": 1798566094,
+  "https://www.clien.net/service/board/cm_car/19317068": 1798566094,
+  "https://www.clien.net/service/board/park/19317027": 1798566094
  }
 }
