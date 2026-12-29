@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T17:41:34Z",
+ "updated": "2026-12-29T18:46:43Z",
  "items": [
   {
    "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
@@ -79,21 +79,12 @@
    "first_seen": 1798541327
   },
   {
-   "title": "부산 전현직 교수·시민단체 등 242명 '대법원장 파면 촉구'",
-   "url": "https://www.clien.net/service/board/park/19316970",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798525610
-  },
-  {
    "title": "민주당의 이런 모습때문에 실망하고 있는거죠...",
    "url": "https://www.clien.net/service/board/park/19317157",
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798552595
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798548681
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798537785
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798552595
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798544568
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798552595
   },
   {
@@ -147,8 +138,17 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798548681
+  },
+  {
+   "title": "이게 말이 되는 소리인가요?",
+   "url": "https://www.clien.net/service/board/park/19317226",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798562752
   },
   {
    "title": "국내 최대 진보 커뮤인 보배는 이재명 압도적 지지하네요",
@@ -217,18 +217,9 @@
    "title": "1월 5일 유시민 출격",
    "url": "https://www.clien.net/service/board/park/19317228",
    "murl": null,
-   "comments": 7,
+   "comments": 8,
    "cat": "모공",
    "rank": 24,
-   "first_seen": 1798562752
-  },
-  {
-   "title": "이게 말이 되는 소리인가요?",
-   "url": "https://www.clien.net/service/board/park/19317226",
-   "murl": null,
-   "comments": 16,
-   "cat": "모공",
-   "rank": 25,
    "first_seen": 1798562752
   },
   {
@@ -237,7 +228,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1798566094
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1798566094
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1798566094
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 9,
    "cat": "굴당",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798566094
   },
   {
@@ -273,14 +264,21 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1798566094
+  },
+  {
+   "title": "윤석열때가 그립다",
+   "url": "https://www.clien.net/service/board/park/19317018",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798570003
   }
  ],
- "checked": "2026-12-29T17:41:34Z",
+ "checked": "2026-12-29T18:46:43Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315644": 1798307461,
-  "https://www.clien.net/service/board/park/19315649": 1798310187,
   "https://www.clien.net/service/board/park/19315636": 1798315014,
   "https://www.clien.net/service/board/park/19315620": 1798315014,
   "https://www.clien.net/service/board/park/19315607": 1798315014,
@@ -536,6 +534,7 @@
   "https://www.clien.net/service/board/park/19317158": 1798566094,
   "https://www.clien.net/service/board/park/19317093": 1798566094,
   "https://www.clien.net/service/board/cm_car/19317068": 1798566094,
-  "https://www.clien.net/service/board/park/19317027": 1798566094
+  "https://www.clien.net/service/board/park/19317027": 1798566094,
+  "https://www.clien.net/service/board/park/19317018": 1798570003
  }
 }
