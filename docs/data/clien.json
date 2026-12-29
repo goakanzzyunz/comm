@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T13:56:35Z",
+ "updated": "2026-12-29T14:47:43Z",
  "items": [
   {
    "title": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
@@ -16,21 +16,12 @@
    "first_seen": 1798520385
   },
   {
-   "title": "김민석 징계 청원 ‘기각 결정'한 윤리심판원 전원 고발 결정 안내",
-   "url": "https://www.clien.net/service/board/park/19316837",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798513012
-  },
-  {
    "title": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
    "url": "https://www.clien.net/service/board/park/19317035",
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798534454
   },
   {
@@ -39,8 +30,26 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798525610
+  },
+  {
+   "title": "자꾸 감세를 하면 안됩니다",
+   "url": "https://www.clien.net/service/board/park/19317187",
+   "murl": null,
+   "comments": 49,
+   "cat": "모공",
+   "rank": 4,
+   "first_seen": 1798552595
+  },
+  {
+   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
+   "url": "https://www.clien.net/service/board/park/19317170",
+   "murl": null,
+   "comments": 84,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798552595
   },
   {
    "title": "충격받았다는 어느교사의 글",
@@ -48,7 +57,7 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1798544568
   },
   {
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1798520385
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1798534454
   },
   {
@@ -75,7 +84,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1798534454
   },
   {
@@ -84,7 +93,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1798525610
   },
   {
@@ -93,7 +102,7 @@
    "murl": null,
    "comments": 64,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1798525610
   },
   {
@@ -102,17 +111,8 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798537785
-  },
-  {
-   "title": "중년남의 2026년 지름결산",
-   "url": "https://www.clien.net/service/board/use/19316853",
-   "murl": null,
-   "comments": 12,
-   "cat": "사용기",
    "rank": 12,
-   "first_seen": 1798525610
+   "first_seen": 1798537785
   },
   {
    "title": "헌재, 조희대 측에 '이재명 대통령 공직선거법 사건 예외적 신속 기일지정 이유 밝혀달",
@@ -133,48 +133,30 @@
    "first_seen": 1798525610
   },
   {
-   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
-   "url": "https://www.clien.net/service/board/park/19317170",
-   "murl": null,
-   "comments": 79,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798552595
-  },
-  {
    "title": "계엄전 석열이랑은 비슷하다고 생각합니다",
    "url": "https://www.clien.net/service/board/park/19316911",
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798520385
-  },
-  {
-   "title": "자꾸 감세를 하면 안됩니다",
-   "url": "https://www.clien.net/service/board/park/19317187",
-   "murl": null,
-   "comments": 31,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798552595
   },
   {
    "title": "민주당의 이런 모습때문에 실망하고 있는거죠...",
    "url": "https://www.clien.net/service/board/park/19317157",
    "murl": null,
-   "comments": 17,
+   "comments": 20,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798552595
   },
   {
    "title": "이재명 파기환송이 빠른거 아니라는 분들",
    "url": "https://www.clien.net/service/board/park/19317090",
    "murl": null,
-   "comments": 25,
+   "comments": 28,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1798548681
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1798537785
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1798520385
   },
   {
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1798520385
   },
   {
@@ -210,17 +192,8 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1798520385
-  },
-  {
-   "title": "李 지지율 63.4%→28.1%..호남마저 부정 51.4%",
-   "url": "https://www.clien.net/service/board/park/19316852",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798513012
   },
   {
    "title": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
@@ -228,7 +201,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1798552595
   },
   {
@@ -237,7 +210,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798544568
   },
   {
@@ -246,33 +219,66 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798525610
   },
   {
    "title": "학생들한테 눈물나게 고맙네요",
    "url": "https://www.clien.net/service/board/park/19317154",
    "murl": null,
-   "comments": 7,
+   "comments": 8,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798552595
   },
   {
    "title": "조희대 파기환송심이 정치적 고려가 없다고 볼 수는 없죠",
    "url": "https://www.clien.net/service/board/park/19317071",
    "murl": null,
-   "comments": 26,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798548681
+  },
+  {
+   "title": "윤석열보다 낫지않냐는 욕아닌가요?",
+   "url": "https://www.clien.net/service/board/park/19316935",
+   "murl": null,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798525610
+  },
+  {
+   "title": "근데 계엄썩열이랑 비교한다는거부터가",
+   "url": "https://www.clien.net/service/board/park/19316908",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798520385
+  },
+  {
+   "title": "불신 쌓고 독립타령 조희대사법부를 한방 먹인 문형배 전 헌법재판관",
+   "url": "https://www.clien.net/service/board/park/19317188",
+   "murl": null,
+   "comments": 9,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1798548681
+   "first_seen": 1798555663
+  },
+  {
+   "title": "대통령 지지율이 급등햇군요.",
+   "url": "https://www.clien.net/service/board/park/19317094",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798555663
   }
  ],
- "checked": "2026-12-29T13:56:35Z",
+ "checked": "2026-12-29T14:47:43Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315593": 1798295414,
-  "https://www.clien.net/service/board/park/19315554": 1798295414,
-  "https://www.clien.net/service/board/park/19315555": 1798295414,
   "https://www.clien.net/service/board/park/19315611": 1798297980,
   "https://www.clien.net/service/board/park/19315615": 1798297980,
   "https://www.clien.net/service/board/park/19315604": 1798297980,
@@ -525,6 +531,8 @@
   "https://www.clien.net/service/board/park/19317187": 1798552595,
   "https://www.clien.net/service/board/park/19317157": 1798552595,
   "https://www.clien.net/service/board/park/19317160": 1798552595,
-  "https://www.clien.net/service/board/park/19317154": 1798552595
+  "https://www.clien.net/service/board/park/19317154": 1798552595,
+  "https://www.clien.net/service/board/park/19317188": 1798555663,
+  "https://www.clien.net/service/board/park/19317094": 1798555663
  }
 }
