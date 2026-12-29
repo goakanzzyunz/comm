@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T18:46:43Z",
+ "updated": "2026-12-29T19:47:58Z",
  "items": [
   {
    "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
@@ -259,25 +259,25 @@
    "first_seen": 1798566094
   },
   {
-   "title": "미제사건 3배 증가",
-   "url": "https://www.clien.net/service/board/park/19317027",
+   "title": "지극히 상식적인 얘기를 하고 있는 대학생...",
+   "url": "https://www.clien.net/service/board/park/19317240",
    "murl": null,
-   "comments": 26,
+   "comments": null,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1798566094
+   "first_seen": 1798573678
   },
   {
-   "title": "윤석열때가 그립다",
-   "url": "https://www.clien.net/service/board/park/19317018",
+   "title": "(16화)유비로 천하통일하려다 공손찬이 되버렸다",
+   "url": "https://www.clien.net/service/board/park/19317234",
    "murl": null,
-   "comments": 17,
+   "comments": 1,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798570003
+   "first_seen": 1798573678
   }
  ],
- "checked": "2026-12-29T18:46:43Z",
+ "checked": "2026-12-29T19:47:58Z",
  "seen": {
   "https://www.clien.net/service/board/park/19315636": 1798315014,
   "https://www.clien.net/service/board/park/19315620": 1798315014,
@@ -535,6 +535,8 @@
   "https://www.clien.net/service/board/park/19317093": 1798566094,
   "https://www.clien.net/service/board/cm_car/19317068": 1798566094,
   "https://www.clien.net/service/board/park/19317027": 1798566094,
-  "https://www.clien.net/service/board/park/19317018": 1798570003
+  "https://www.clien.net/service/board/park/19317018": 1798570003,
+  "https://www.clien.net/service/board/park/19317240": 1798573678,
+  "https://www.clien.net/service/board/park/19317234": 1798573678
  }
 }
