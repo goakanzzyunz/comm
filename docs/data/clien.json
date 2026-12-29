@@ -4,31 +4,31 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T15:45:10Z",
+ "updated": "2026-12-29T16:45:53Z",
  "items": [
+  {
+   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
+   "url": "https://www.clien.net/service/board/park/19317170",
+   "murl": null,
+   "comments": 92,
+   "cat": "모공",
+   "rank": 1,
+   "first_seen": 1798552595
+  },
   {
    "title": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
    "url": "https://www.clien.net/service/board/park/19317035",
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 1,
+   "rank": 2,
    "first_seen": 1798534454
   },
   {
    "title": "자꾸 감세를 하면 안됩니다",
    "url": "https://www.clien.net/service/board/park/19317187",
    "murl": null,
-   "comments": 52,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798552595
-  },
-  {
-   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
-   "url": "https://www.clien.net/service/board/park/19317170",
-   "murl": null,
-   "comments": 91,
+   "comments": 53,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1798552595
@@ -115,21 +115,12 @@
    "first_seen": 1798525610
   },
   {
-   "title": "계엄전 석열이랑은 비슷하다고 생각합니다",
-   "url": "https://www.clien.net/service/board/park/19316911",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798520385
-  },
-  {
    "title": "민주당의 이런 모습때문에 실망하고 있는거죠...",
    "url": "https://www.clien.net/service/board/park/19317157",
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798552595
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798548681
   },
   {
@@ -147,26 +138,8 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798537785
-  },
-  {
-   "title": "조국 근황........결국 그릇의 크기는 이거였네요.",
-   "url": "https://www.clien.net/service/board/park/19316918",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798520385
-  },
-  {
-   "title": "긍정효과만 있는 이삭토스트 이순채트렌드",
-   "url": "https://www.clien.net/service/board/park/19316905",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798520385
   },
   {
    "title": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
@@ -174,7 +147,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 19,
+   "rank": 16,
    "first_seen": 1798552595
   },
   {
@@ -183,17 +156,8 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 20,
+   "rank": 17,
    "first_seen": 1798544568
-  },
-  {
-   "title": "李대통령 '한준호 장관이 챙겨보시라'…가짜뉴스 대응 주문",
-   "url": "https://www.clien.net/service/board/park/19316917",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798525610
   },
   {
    "title": "학생들한테 눈물나게 고맙네요",
@@ -201,7 +165,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 22,
+   "rank": 18,
    "first_seen": 1798552595
   },
   {
@@ -210,7 +174,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 23,
+   "rank": 19,
    "first_seen": 1798548681
   },
   {
@@ -219,17 +183,8 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 24,
+   "rank": 20,
    "first_seen": 1798525610
-  },
-  {
-   "title": "근데 계엄썩열이랑 비교한다는거부터가",
-   "url": "https://www.clien.net/service/board/park/19316908",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798520385
   },
   {
    "title": "불신 쌓고 독립타령 조희대사법부를 한방 먹인 문형배 전 헌법재판관",
@@ -237,7 +192,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 26,
+   "rank": 21,
    "first_seen": 1798555663
   },
   {
@@ -246,7 +201,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 27,
+   "rank": 22,
    "first_seen": 1798555663
   },
   {
@@ -255,7 +210,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 28,
+   "rank": 23,
    "first_seen": 1798559109
   },
   {
@@ -264,7 +219,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 29,
+   "rank": 24,
    "first_seen": 1798559109
   },
   {
@@ -273,17 +228,57 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 30,
+   "rank": 25,
    "first_seen": 1798559109
+  },
+  {
+   "title": "신발끈 묶는방법 충격이네요.. 평생 잘못묶고 살았습니다",
+   "url": "https://www.clien.net/service/board/park/19317034",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798562752
+  },
+  {
+   "title": "집회 참여자 뒷조사 하는 교육청 근황",
+   "url": "https://www.clien.net/service/board/park/19316933",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798525610
+  },
+  {
+   "title": "1월 5일 유시민 출격",
+   "url": "https://www.clien.net/service/board/park/19317228",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798562752
+  },
+  {
+   "title": "이게 말이 되는 소리인가요?",
+   "url": "https://www.clien.net/service/board/park/19317226",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798562752
+  },
+  {
+   "title": "국내 최대 진보 커뮤인 보배는 이재명 압도적 지지하네요",
+   "url": "https://www.clien.net/service/board/park/19317195",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798562752
   }
  ],
- "checked": "2026-12-29T15:45:10Z",
+ "checked": "2026-12-29T16:45:53Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315634": 1798300416,
-  "https://www.clien.net/service/board/park/19315587": 1798300416,
-  "https://www.clien.net/service/board/park/19315612": 1798300416,
-  "https://www.clien.net/service/board/park/19315602": 1798300416,
-  "https://www.clien.net/service/board/park/19315638": 1798302684,
   "https://www.clien.net/service/board/park/19315645": 1798305121,
   "https://www.clien.net/service/board/park/19315644": 1798307461,
   "https://www.clien.net/service/board/park/19315649": 1798310187,
@@ -533,6 +528,10 @@
   "https://www.clien.net/service/board/park/19317094": 1798555663,
   "https://www.clien.net/service/board/park/19317049": 1798559109,
   "https://www.clien.net/service/board/park/19317044": 1798559109,
-  "https://www.clien.net/service/board/park/19317040": 1798559109
+  "https://www.clien.net/service/board/park/19317040": 1798559109,
+  "https://www.clien.net/service/board/park/19317034": 1798562752,
+  "https://www.clien.net/service/board/park/19317228": 1798562752,
+  "https://www.clien.net/service/board/park/19317226": 1798562752,
+  "https://www.clien.net/service/board/park/19317195": 1798562752
  }
 }
