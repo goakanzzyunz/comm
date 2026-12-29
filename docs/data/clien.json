@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T12:51:22Z",
+ "updated": "2026-12-29T13:56:35Z",
  "items": [
   {
    "title": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
@@ -28,7 +28,7 @@
    "title": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
    "url": "https://www.clien.net/service/board/park/19317035",
    "murl": null,
-   "comments": 46,
+   "comments": 47,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1798534454
@@ -43,22 +43,13 @@
    "first_seen": 1798525610
   },
   {
-   "title": "이재명이 돌멩이까지 부르는거보니",
-   "url": "https://www.clien.net/service/board/park/19316834",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798513012
-  },
-  {
-   "title": "대통령은 대중을 방해물로 보는군요",
-   "url": "https://www.clien.net/service/board/park/19316830",
+   "title": "충격받았다는 어느교사의 글",
+   "url": "https://www.clien.net/service/board/park/19317135",
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798513012
+   "rank": 5,
+   "first_seen": 1798544568
   },
   {
    "title": "뉴재명님들 어디 계세요?",
@@ -66,34 +57,25 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798520385
-  },
-  {
-   "title": "이잼이 지방이전 논리적으로 설명해주셨네요~",
-   "url": "https://www.clien.net/service/board/park/19316819",
-   "murl": null,
-   "comments": 32,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798513012
-  },
-  {
-   "title": "충격받았다는 어느교사의 글",
-   "url": "https://www.clien.net/service/board/park/19317135",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798544568
   },
   {
    "title": "헌재가 조희대 측한테는 이재명 재판 건 이유 밝히라고 했군요",
    "url": "https://www.clien.net/service/board/park/19317058",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 10,
+   "rank": 7,
+   "first_seen": 1798534454
+  },
+  {
+   "title": "김민석 징계 청원 기각한 윤리심판원 전원 경찰청 국가수사본부 고발 완료",
+   "url": "https://www.clien.net/service/board/park/19317039",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 8,
    "first_seen": 1798534454
   },
   {
@@ -102,7 +84,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1798525610
   },
   {
@@ -111,17 +93,8 @@
    "murl": null,
    "comments": 64,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798525610
-  },
-  {
-   "title": "김민석 징계 청원 기각한 윤리심판원 전원 경찰청 국가수사본부 고발 완료",
-   "url": "https://www.clien.net/service/board/park/19317039",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798534454
   },
   {
    "title": "와 밑에 건보공단 임금문제 생각보다 더 심각한거였네요...",
@@ -129,26 +102,17 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1798537785
   },
   {
-   "title": "부산 전현직 교수·시민단체 등 242명 '대법원장 파면 촉구'",
-   "url": "https://www.clien.net/service/board/park/19316970",
+   "title": "중년남의 2026년 지름결산",
+   "url": "https://www.clien.net/service/board/use/19316853",
    "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 15,
+   "comments": 12,
+   "cat": "사용기",
+   "rank": 12,
    "first_seen": 1798525610
-  },
-  {
-   "title": "왜이리 몸이 쑤시고 아픈가했더니..",
-   "url": "https://www.clien.net/service/board/park/19316811",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798513012
   },
   {
    "title": "헌재, 조희대 측에 '이재명 대통령 공직선거법 사건 예외적 신속 기일지정 이유 밝혀달",
@@ -156,8 +120,26 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 17,
+   "rank": 13,
    "first_seen": 1798541327
+  },
+  {
+   "title": "부산 전현직 교수·시민단체 등 242명 '대법원장 파면 촉구'",
+   "url": "https://www.clien.net/service/board/park/19316970",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798525610
+  },
+  {
+   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
+   "url": "https://www.clien.net/service/board/park/19317170",
+   "murl": null,
+   "comments": 79,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798552595
   },
   {
    "title": "계엄전 석열이랑은 비슷하다고 생각합니다",
@@ -165,23 +147,41 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798520385
   },
   {
-   "title": "중년남의 2026년 지름결산",
-   "url": "https://www.clien.net/service/board/use/19316853",
+   "title": "자꾸 감세를 하면 안됩니다",
+   "url": "https://www.clien.net/service/board/park/19317187",
    "murl": null,
-   "comments": 11,
-   "cat": "사용기",
+   "comments": 31,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1798552595
+  },
+  {
+   "title": "민주당의 이런 모습때문에 실망하고 있는거죠...",
+   "url": "https://www.clien.net/service/board/park/19317157",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798552595
+  },
+  {
+   "title": "이재명 파기환송이 빠른거 아니라는 분들",
+   "url": "https://www.clien.net/service/board/park/19317090",
+   "murl": null,
+   "comments": 25,
+   "cat": "모공",
    "rank": 19,
-   "first_seen": 1798525610
+   "first_seen": 1798548681
   },
   {
    "title": "파기환송이 왜 선거개입인지 정말 모르겠습니다",
    "url": "https://www.clien.net/service/board/park/19317064",
    "murl": null,
-   "comments": 52,
+   "comments": 53,
    "cat": "모공",
    "rank": 20,
    "first_seen": 1798537785
@@ -223,31 +223,13 @@
    "first_seen": 1798513012
   },
   {
-   "title": "B당 m340i로 입당합니다",
-   "url": "https://www.clien.net/service/board/cm_car/19316816",
+   "title": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
+   "url": "https://www.clien.net/service/board/park/19317160",
    "murl": null,
-   "comments": 25,
-   "cat": "굴당",
+   "comments": 14,
+   "cat": "모공",
    "rank": 25,
-   "first_seen": 1798520385
-  },
-  {
-   "title": "李대통령 '한준호 장관이 챙겨보시라'…가짜뉴스 대응 주문",
-   "url": "https://www.clien.net/service/board/park/19316917",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798525610
-  },
-  {
-   "title": "이재명 파기환송이 빠른거 아니라는 분들",
-   "url": "https://www.clien.net/service/board/park/19317090",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798548681
+   "first_seen": 1798552595
   },
   {
    "title": "유승민 딸에게 분노 폭발한 인천대생 (유승민은 반박)",
@@ -255,8 +237,26 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1798544568
+  },
+  {
+   "title": "李대통령 '한준호 장관이 챙겨보시라'…가짜뉴스 대응 주문",
+   "url": "https://www.clien.net/service/board/park/19316917",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798525610
+  },
+  {
+   "title": "학생들한테 눈물나게 고맙네요",
+   "url": "https://www.clien.net/service/board/park/19317154",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798552595
   },
   {
    "title": "조희대 파기환송심이 정치적 고려가 없다고 볼 수는 없죠",
@@ -268,11 +268,8 @@
    "first_seen": 1798548681
   }
  ],
- "checked": "2026-12-29T12:51:22Z",
+ "checked": "2026-12-29T13:56:35Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315545": 1798292488,
-  "https://www.clien.net/service/board/park/19315566": 1798292488,
-  "https://www.clien.net/service/board/park/19315563": 1798292488,
   "https://www.clien.net/service/board/park/19315593": 1798295414,
   "https://www.clien.net/service/board/park/19315554": 1798295414,
   "https://www.clien.net/service/board/park/19315555": 1798295414,
@@ -523,6 +520,11 @@
   "https://www.clien.net/service/board/park/19317135": 1798544568,
   "https://www.clien.net/service/board/park/19317080": 1798544568,
   "https://www.clien.net/service/board/park/19317090": 1798548681,
-  "https://www.clien.net/service/board/park/19317071": 1798548681
+  "https://www.clien.net/service/board/park/19317071": 1798548681,
+  "https://www.clien.net/service/board/park/19317170": 1798552595,
+  "https://www.clien.net/service/board/park/19317187": 1798552595,
+  "https://www.clien.net/service/board/park/19317157": 1798552595,
+  "https://www.clien.net/service/board/park/19317160": 1798552595,
+  "https://www.clien.net/service/board/park/19317154": 1798552595
  }
 }
