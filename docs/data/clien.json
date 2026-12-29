@@ -4,25 +4,34 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T14:47:43Z",
+ "updated": "2026-12-29T15:45:10Z",
  "items": [
-  {
-   "title": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
-   "url": "https://www.clien.net/service/board/park/19316870",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798520385
-  },
   {
    "title": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
    "url": "https://www.clien.net/service/board/park/19317035",
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798534454
+  },
+  {
+   "title": "자꾸 감세를 하면 안됩니다",
+   "url": "https://www.clien.net/service/board/park/19317187",
+   "murl": null,
+   "comments": 52,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1798552595
+  },
+  {
+   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
+   "url": "https://www.clien.net/service/board/park/19317170",
+   "murl": null,
+   "comments": 91,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1798552595
   },
   {
    "title": "경북대 시국선언에 등장한 '빨갱이는 죽여도 돼'",
@@ -30,26 +39,8 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798525610
-  },
-  {
-   "title": "자꾸 감세를 하면 안됩니다",
-   "url": "https://www.clien.net/service/board/park/19317187",
-   "murl": null,
-   "comments": 49,
-   "cat": "모공",
    "rank": 4,
-   "first_seen": 1798552595
-  },
-  {
-   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
-   "url": "https://www.clien.net/service/board/park/19317170",
-   "murl": null,
-   "comments": 84,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798552595
+   "first_seen": 1798525610
   },
   {
    "title": "충격받았다는 어느교사의 글",
@@ -57,17 +48,8 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798544568
-  },
-  {
-   "title": "뉴재명님들 어디 계세요?",
-   "url": "https://www.clien.net/service/board/park/19316884",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798520385
   },
   {
    "title": "헌재가 조희대 측한테는 이재명 재판 건 이유 밝히라고 했군요",
@@ -75,7 +57,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 8,
+   "rank": 6,
    "first_seen": 1798534454
   },
   {
@@ -84,7 +66,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 9,
+   "rank": 7,
    "first_seen": 1798534454
   },
   {
@@ -93,7 +75,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1798525610
   },
   {
@@ -102,16 +84,16 @@
    "murl": null,
    "comments": 64,
    "cat": "모공",
-   "rank": 11,
+   "rank": 9,
    "first_seen": 1798525610
   },
   {
    "title": "와 밑에 건보공단 임금문제 생각보다 더 심각한거였네요...",
    "url": "https://www.clien.net/service/board/park/19317048",
    "murl": null,
-   "comments": 26,
+   "comments": 27,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798537785
   },
   {
@@ -120,7 +102,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1798541327
   },
   {
@@ -129,7 +111,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1798525610
   },
   {
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1798520385
   },
   {
@@ -147,7 +129,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1798552595
   },
   {
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1798548681
   },
   {
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798537785
   },
   {
@@ -174,7 +156,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1798520385
   },
   {
@@ -183,25 +165,16 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798520385
-  },
-  {
-   "title": "교복 행진 공보팀장, 주진우 지역구 직책 맡았다",
-   "url": "https://www.clien.net/service/board/park/19316878",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1798520385
   },
   {
    "title": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
    "url": "https://www.clien.net/service/board/park/19317160",
    "murl": null,
-   "comments": 14,
+   "comments": 16,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1798552595
   },
   {
@@ -210,7 +183,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1798544568
   },
   {
@@ -219,7 +192,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1798525610
   },
   {
@@ -228,16 +201,16 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1798552595
   },
   {
    "title": "조희대 파기환송심이 정치적 고려가 없다고 볼 수는 없죠",
    "url": "https://www.clien.net/service/board/park/19317071",
    "murl": null,
-   "comments": 28,
+   "comments": 29,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798548681
   },
   {
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798525610
   },
   {
@@ -255,16 +228,16 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798520385
   },
   {
    "title": "불신 쌓고 독립타령 조희대사법부를 한방 먹인 문형배 전 헌법재판관",
    "url": "https://www.clien.net/service/board/park/19317188",
    "murl": null,
-   "comments": 9,
+   "comments": 11,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1798555663
   },
   {
@@ -273,15 +246,39 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 30,
+   "rank": 27,
    "first_seen": 1798555663
+  },
+  {
+   "title": "카이스트 입틀막’ 신민기, 모교 학생총회 비판…“윤어게인이 음모론 설파”",
+   "url": "https://www.clien.net/service/board/park/19317049",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798559109
+  },
+  {
+   "title": "돌아온 임종석 근황",
+   "url": "https://www.clien.net/service/board/park/19317044",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798559109
+  },
+  {
+   "title": "역시 목적이 직무정지였군요",
+   "url": "https://www.clien.net/service/board/park/19317040",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798559109
   }
  ],
- "checked": "2026-12-29T14:47:43Z",
+ "checked": "2026-12-29T15:45:10Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315611": 1798297980,
-  "https://www.clien.net/service/board/park/19315615": 1798297980,
-  "https://www.clien.net/service/board/park/19315604": 1798297980,
   "https://www.clien.net/service/board/park/19315634": 1798300416,
   "https://www.clien.net/service/board/park/19315587": 1798300416,
   "https://www.clien.net/service/board/park/19315612": 1798300416,
@@ -533,6 +530,9 @@
   "https://www.clien.net/service/board/park/19317160": 1798552595,
   "https://www.clien.net/service/board/park/19317154": 1798552595,
   "https://www.clien.net/service/board/park/19317188": 1798555663,
-  "https://www.clien.net/service/board/park/19317094": 1798555663
+  "https://www.clien.net/service/board/park/19317094": 1798555663,
+  "https://www.clien.net/service/board/park/19317049": 1798559109,
+  "https://www.clien.net/service/board/park/19317044": 1798559109,
+  "https://www.clien.net/service/board/park/19317040": 1798559109
  }
 }
