@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T20:40:23Z",
+ "updated": "2026-12-29T21:24:29Z",
  "items": [
   {
    "title": "자꾸 감세를 하면 안됩니다",
@@ -61,13 +61,13 @@
    "first_seen": 1798548681
   },
   {
-   "title": "파기환송이 왜 선거개입인지 정말 모르겠습니다",
-   "url": "https://www.clien.net/service/board/park/19317064",
+   "title": "불공정의 대명사",
+   "url": "https://www.clien.net/service/board/park/19317254",
    "murl": null,
-   "comments": 53,
+   "comments": 10,
    "cat": "모공",
    "rank": 7,
-   "first_seen": 1798537785
+   "first_seen": 1798576823
   },
   {
    "title": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
@@ -88,22 +88,22 @@
    "first_seen": 1798544568
   },
   {
+   "title": "국내 최대 진보 커뮤인 보배는 이재명 압도적 지지하네요",
+   "url": "https://www.clien.net/service/board/park/19317195",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1798562752
+  },
+  {
    "title": "학생들한테 눈물나게 고맙네요",
    "url": "https://www.clien.net/service/board/park/19317154",
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 10,
-   "first_seen": 1798552595
-  },
-  {
-   "title": "조희대 파기환송심이 정치적 고려가 없다고 볼 수는 없죠",
-   "url": "https://www.clien.net/service/board/park/19317071",
-   "murl": null,
-   "comments": 29,
-   "cat": "모공",
    "rank": 11,
-   "first_seen": 1798548681
+   "first_seen": 1798552595
   },
   {
    "title": "(16화)유비로 천하통일하려다 공손찬이 되버렸다",
@@ -133,21 +133,12 @@
    "first_seen": 1798562752
   },
   {
-   "title": "국내 최대 진보 커뮤인 보배는 이재명 압도적 지지하네요",
-   "url": "https://www.clien.net/service/board/park/19317195",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798562752
-  },
-  {
    "title": "불신 쌓고 독립타령 조희대사법부를 한방 먹인 문형배 전 헌법재판관",
    "url": "https://www.clien.net/service/board/park/19317188",
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798555663
   },
   {
@@ -156,8 +147,17 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798555663
+  },
+  {
+   "title": "헌재 정계선의 질문은 대법원 조희대를 향했다.",
+   "url": "https://www.clien.net/service/board/park/19317242",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1798576823
   },
   {
    "title": "지극히 상식적인 얘기를 하고 있는 대학생...",
@@ -181,7 +181,7 @@
    "title": "대법원장 격려금이 탄핵 사유가 되었다는거 자체가 웃기는 일입니다.",
    "url": "https://www.clien.net/service/board/park/19317178",
    "murl": null,
-   "comments": 29,
+   "comments": 30,
    "cat": "모공",
    "rank": 20,
    "first_seen": 1798566094
@@ -205,39 +205,12 @@
    "first_seen": 1798566094
   },
   {
-   "title": "BYD 돌핀 기본형 시승기",
-   "url": "https://www.clien.net/service/board/cm_car/19317068",
-   "murl": null,
-   "comments": 9,
-   "cat": "굴당",
-   "rank": 23,
-   "first_seen": 1798566094
-  },
-  {
-   "title": "불공정의 대명사",
-   "url": "https://www.clien.net/service/board/park/19317254",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798576823
-  },
-  {
-   "title": "헌재 정계선의 질문은 대법원 조희대를 향했다.",
-   "url": "https://www.clien.net/service/board/park/19317242",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798576823
-  },
-  {
    "title": "(19화)유비로 천하통일하려다 공손찬이 되버렸다",
    "url": "https://www.clien.net/service/board/park/19317237",
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798576823
   },
   {
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798576823
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798576823
   },
   {
@@ -264,7 +237,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1798576823
   },
   {
@@ -273,15 +246,39 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 30,
+   "rank": 27,
    "first_seen": 1798576823
+  },
+  {
+   "title": "‘이재명 아들 비방 혐의’로 항소심 유죄, 이수정 경기대 교수 해임",
+   "url": "https://www.clien.net/service/board/park/19317142",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798579469
+  },
+  {
+   "title": "[속보]선거법 사건 기록 검토 지시 여부 묻자…曺 측 '재판 사항' 답변 거부",
+   "url": "https://www.clien.net/service/board/park/19317141",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798579469
+  },
+  {
+   "title": "이재명은 합니다",
+   "url": "https://www.clien.net/service/board/park/19317138",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798579469
   }
  ],
- "checked": "2026-12-29T20:40:23Z",
+ "checked": "2026-12-29T21:24:29Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315655": 1798319536,
-  "https://www.clien.net/service/board/park/19315531": 1798319536,
-  "https://www.clien.net/service/board/park/19315509": 1798319536,
   "https://www.clien.net/service/board/park/19315661": 1798322036,
   "https://www.clien.net/service/board/park/19315656": 1798322036,
   "https://www.clien.net/service/board/park/19315668": 1798326607,
@@ -540,6 +537,9 @@
   "https://www.clien.net/service/board/park/19317235": 1798576823,
   "https://www.clien.net/service/board/park/19317192": 1798576823,
   "https://www.clien.net/service/board/park/19317180": 1798576823,
-  "https://www.clien.net/service/board/park/19317176": 1798576823
+  "https://www.clien.net/service/board/park/19317176": 1798576823,
+  "https://www.clien.net/service/board/park/19317142": 1798579469,
+  "https://www.clien.net/service/board/park/19317141": 1798579469,
+  "https://www.clien.net/service/board/park/19317138": 1798579469
  }
 }
