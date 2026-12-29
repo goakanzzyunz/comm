@@ -4,34 +4,25 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T19:47:58Z",
+ "updated": "2026-12-29T20:40:23Z",
  "items": [
-  {
-   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
-   "url": "https://www.clien.net/service/board/park/19317170",
-   "murl": null,
-   "comments": 94,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798552595
-  },
   {
    "title": "자꾸 감세를 하면 안됩니다",
    "url": "https://www.clien.net/service/board/park/19317187",
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798552595
   },
   {
-   "title": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
-   "url": "https://www.clien.net/service/board/park/19317035",
+   "title": "이재명은 윤석열보다도 실패한 대통령입니다.",
+   "url": "https://www.clien.net/service/board/park/19317170",
    "murl": null,
-   "comments": 47,
+   "comments": 95,
    "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798534454
+   "rank": 2,
+   "first_seen": 1798552595
   },
   {
    "title": "충격받았다는 어느교사의 글",
@@ -39,35 +30,8 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798544568
-  },
-  {
-   "title": "헌재가 조희대 측한테는 이재명 재판 건 이유 밝히라고 했군요",
-   "url": "https://www.clien.net/service/board/park/19317058",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798534454
-  },
-  {
-   "title": "김민석 징계 청원 기각한 윤리심판원 전원 경찰청 국가수사본부 고발 완료",
-   "url": "https://www.clien.net/service/board/park/19317039",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798534454
-  },
-  {
-   "title": "와 밑에 건보공단 임금문제 생각보다 더 심각한거였네요...",
-   "url": "https://www.clien.net/service/board/park/19317048",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798537785
   },
   {
    "title": "헌재, 조희대 측에 '이재명 대통령 공직선거법 사건 예외적 신속 기일지정 이유 밝혀달",
@@ -75,7 +39,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 8,
+   "rank": 4,
    "first_seen": 1798541327
   },
   {
@@ -84,7 +48,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 9,
+   "rank": 5,
    "first_seen": 1798552595
   },
   {
@@ -93,7 +57,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 10,
+   "rank": 6,
    "first_seen": 1798548681
   },
   {
@@ -102,7 +66,7 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 11,
+   "rank": 7,
    "first_seen": 1798537785
   },
   {
@@ -111,7 +75,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 12,
+   "rank": 8,
    "first_seen": 1798552595
   },
   {
@@ -120,7 +84,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 13,
+   "rank": 9,
    "first_seen": 1798544568
   },
   {
@@ -129,7 +93,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 14,
+   "rank": 10,
    "first_seen": 1798552595
   },
   {
@@ -138,16 +102,34 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 15,
+   "rank": 11,
    "first_seen": 1798548681
+  },
+  {
+   "title": "(16화)유비로 천하통일하려다 공손찬이 되버렸다",
+   "url": "https://www.clien.net/service/board/park/19317234",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798573678
+  },
+  {
+   "title": "1월 5일 유시민 출격",
+   "url": "https://www.clien.net/service/board/park/19317228",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1798562752
   },
   {
    "title": "이게 말이 되는 소리인가요?",
    "url": "https://www.clien.net/service/board/park/19317226",
    "murl": null,
-   "comments": 16,
+   "comments": 18,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1798562752
   },
   {
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1798562752
   },
   {
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798555663
   },
   {
@@ -174,53 +156,26 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1798555663
   },
   {
-   "title": "카이스트 입틀막’ 신민기, 모교 학생총회 비판…“윤어게인이 음모론 설파”",
-   "url": "https://www.clien.net/service/board/park/19317049",
+   "title": "지극히 상식적인 얘기를 하고 있는 대학생...",
+   "url": "https://www.clien.net/service/board/park/19317240",
    "murl": null,
-   "comments": 1,
+   "comments": null,
    "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798559109
+   "rank": 18,
+   "first_seen": 1798573678
   },
   {
-   "title": "돌아온 임종석 근황",
-   "url": "https://www.clien.net/service/board/park/19317044",
+   "title": "친명들은 결국 중이 절이싫으면 떠나라는 뜻인가보네요.",
+   "url": "https://www.clien.net/service/board/park/19317223",
    "murl": null,
-   "comments": 5,
+   "comments": 23,
    "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798559109
-  },
-  {
-   "title": "역시 목적이 직무정지였군요",
-   "url": "https://www.clien.net/service/board/park/19317040",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798559109
-  },
-  {
-   "title": "신발끈 묶는방법 충격이네요.. 평생 잘못묶고 살았습니다",
-   "url": "https://www.clien.net/service/board/park/19317034",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798562752
-  },
-  {
-   "title": "1월 5일 유시민 출격",
-   "url": "https://www.clien.net/service/board/park/19317228",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798562752
+   "rank": 19,
+   "first_seen": 1798576823
   },
   {
    "title": "대법원장 격려금이 탄핵 사유가 되었다는거 자체가 웃기는 일입니다.",
@@ -228,7 +183,7 @@
    "murl": null,
    "comments": 29,
    "cat": "모공",
-   "rank": 25,
+   "rank": 20,
    "first_seen": 1798566094
   },
   {
@@ -237,7 +192,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 26,
+   "rank": 21,
    "first_seen": 1798566094
   },
   {
@@ -246,7 +201,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 27,
+   "rank": 22,
    "first_seen": 1798566094
   },
   {
@@ -255,35 +210,75 @@
    "murl": null,
    "comments": 9,
    "cat": "굴당",
-   "rank": 28,
+   "rank": 23,
    "first_seen": 1798566094
   },
   {
-   "title": "지극히 상식적인 얘기를 하고 있는 대학생...",
-   "url": "https://www.clien.net/service/board/park/19317240",
+   "title": "불공정의 대명사",
+   "url": "https://www.clien.net/service/board/park/19317254",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1798576823
+  },
+  {
+   "title": "헌재 정계선의 질문은 대법원 조희대를 향했다.",
+   "url": "https://www.clien.net/service/board/park/19317242",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798576823
+  },
+  {
+   "title": "(19화)유비로 천하통일하려다 공손찬이 되버렸다",
+   "url": "https://www.clien.net/service/board/park/19317237",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 26,
+   "first_seen": 1798576823
+  },
+  {
+   "title": "(17화)유비로 천하통일하려다 공손찬이 되버렸다",
+   "url": "https://www.clien.net/service/board/park/19317235",
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798573678
+   "rank": 27,
+   "first_seen": 1798576823
   },
   {
-   "title": "(16화)유비로 천하통일하려다 공손찬이 되버렸다",
-   "url": "https://www.clien.net/service/board/park/19317234",
+   "title": "빈댓글을 다는 것은 종교가 외부와 소통을 차단하는 전략과 같습니다.",
+   "url": "https://www.clien.net/service/board/park/19317192",
    "murl": null,
-   "comments": 1,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798576823
+  },
+  {
+   "title": "다음 민주당 전당대회 필승 전략 공개합니다.",
+   "url": "https://www.clien.net/service/board/park/19317180",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798576823
+  },
+  {
+   "title": "저희들이 소명이 필요없을정도로 유투브 동영상만 봐도 .....",
+   "url": "https://www.clien.net/service/board/park/19317176",
+   "murl": null,
+   "comments": 5,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798573678
+   "first_seen": 1798576823
   }
  ],
- "checked": "2026-12-29T19:47:58Z",
+ "checked": "2026-12-29T20:40:23Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315636": 1798315014,
-  "https://www.clien.net/service/board/park/19315620": 1798315014,
-  "https://www.clien.net/service/board/park/19315607": 1798315014,
-  "https://www.clien.net/service/board/park/19315581": 1798317124,
-  "https://www.clien.net/service/board/lecture/19315575": 1798317124,
   "https://www.clien.net/service/board/park/19315655": 1798319536,
   "https://www.clien.net/service/board/park/19315531": 1798319536,
   "https://www.clien.net/service/board/park/19315509": 1798319536,
@@ -537,6 +532,14 @@
   "https://www.clien.net/service/board/park/19317027": 1798566094,
   "https://www.clien.net/service/board/park/19317018": 1798570003,
   "https://www.clien.net/service/board/park/19317240": 1798573678,
-  "https://www.clien.net/service/board/park/19317234": 1798573678
+  "https://www.clien.net/service/board/park/19317234": 1798573678,
+  "https://www.clien.net/service/board/park/19317223": 1798576823,
+  "https://www.clien.net/service/board/park/19317254": 1798576823,
+  "https://www.clien.net/service/board/park/19317242": 1798576823,
+  "https://www.clien.net/service/board/park/19317237": 1798576823,
+  "https://www.clien.net/service/board/park/19317235": 1798576823,
+  "https://www.clien.net/service/board/park/19317192": 1798576823,
+  "https://www.clien.net/service/board/park/19317180": 1798576823,
+  "https://www.clien.net/service/board/park/19317176": 1798576823
  }
 }
