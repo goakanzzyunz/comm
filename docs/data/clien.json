@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-29T09:49:45Z",
+ "updated": "2026-12-29T10:48:48Z",
  "items": [
   {
    "title": "그냥 냉정히 탄핵 두번해서 성공을 맛보고 폭주한겁니다.",
@@ -25,12 +25,21 @@
    "first_seen": 1798520385
   },
   {
+   "title": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
+   "url": "https://www.clien.net/service/board/park/19317035",
+   "murl": null,
+   "comments": 46,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1798534454
+  },
+  {
    "title": "김민석 징계 청원 ‘기각 결정'한 윤리심판원 전원 고발 결정 안내",
    "url": "https://www.clien.net/service/board/park/19316837",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 3,
+   "rank": 4,
    "first_seen": 1798513012
   },
   {
@@ -39,7 +48,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 4,
+   "rank": 5,
    "first_seen": 1798513012
   },
   {
@@ -48,17 +57,8 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798513012
-  },
-  {
-   "title": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
-   "url": "https://www.clien.net/service/board/park/19317035",
-   "murl": null,
-   "comments": 41,
-   "cat": "모공",
    "rank": 6,
-   "first_seen": 1798534454
+   "first_seen": 1798513012
   },
   {
    "title": "경북대 시국선언에 등장한 '빨갱이는 죽여도 돼'",
@@ -88,13 +88,13 @@
    "first_seen": 1798513012
   },
   {
-   "title": "공공기관 지방이전은 대국민 사기극이죠.",
-   "url": "https://www.clien.net/service/board/park/19316934",
+   "title": "헌재가 조희대 측한테는 이재명 재판 건 이유 밝히라고 했군요",
+   "url": "https://www.clien.net/service/board/park/19317058",
    "murl": null,
-   "comments": 59,
+   "comments": 15,
    "cat": "모공",
    "rank": 10,
-   "first_seen": 1798525610
+   "first_seen": 1798534454
   },
   {
    "title": "‘사법부 독립’ 구호 뒤에 숨은 특권 수호자들 [왜냐면]",
@@ -106,13 +106,22 @@
    "first_seen": 1798525610
   },
   {
-   "title": "탄핵의 착시",
-   "url": "https://www.clien.net/service/board/park/19316742",
+   "title": "공공기관 지방이전은 대국민 사기극이죠.",
+   "url": "https://www.clien.net/service/board/park/19316934",
    "murl": null,
-   "comments": 12,
+   "comments": 60,
    "cat": "모공",
    "rank": 12,
-   "first_seen": 1798501042
+   "first_seen": 1798525610
+  },
+  {
+   "title": "김민석 징계 청원 기각한 윤리심판원 전원 경찰청 국가수사본부 고발 완료",
+   "url": "https://www.clien.net/service/board/park/19317039",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1798534454
   },
   {
    "title": "부산 전현직 교수·시민단체 등 242명 '대법원장 파면 촉구'",
@@ -120,17 +129,17 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1798525610
   },
   {
-   "title": "헌재가 조희대 측한테는 이재명 재판 건 이유 밝히라고 했군요",
-   "url": "https://www.clien.net/service/board/park/19317058",
+   "title": "왜이리 몸이 쑤시고 아픈가했더니..",
+   "url": "https://www.clien.net/service/board/park/19316811",
    "murl": null,
-   "comments": 15,
+   "comments": 5,
    "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798534454
+   "rank": 15,
+   "first_seen": 1798513012
   },
   {
    "title": "와 밑에 건보공단 임금문제 생각보다 더 심각한거였네요...",
@@ -138,17 +147,8 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798537785
-  },
-  {
-   "title": "김민석 징계 청원 기각한 윤리심판원 전원 경찰청 국가수사본부 고발 완료",
-   "url": "https://www.clien.net/service/board/park/19317039",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
    "rank": 16,
-   "first_seen": 1798534454
+   "first_seen": 1798537785
   },
   {
    "title": "계엄전 석열이랑은 비슷하다고 생각합니다",
@@ -160,13 +160,13 @@
    "first_seen": 1798520385
   },
   {
-   "title": "왜이리 몸이 쑤시고 아픈가했더니..",
-   "url": "https://www.clien.net/service/board/park/19316811",
+   "title": "중년남의 2026년 지름결산",
+   "url": "https://www.clien.net/service/board/use/19316853",
    "murl": null,
-   "comments": 5,
-   "cat": "모공",
+   "comments": 9,
+   "cat": "사용기",
    "rank": 18,
-   "first_seen": 1798513012
+   "first_seen": 1798525610
   },
   {
    "title": "李 지지율 63.4%→28.1%..호남마저 부정 51.4%",
@@ -187,12 +187,30 @@
    "first_seen": 1798520385
   },
   {
+   "title": "헌재, 조희대 측에 '이재명 대통령 공직선거법 사건 예외적 신속 기일지정 이유 밝혀달",
+   "url": "https://www.clien.net/service/board/park/19317099",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1798541327
+  },
+  {
+   "title": "파기환송이 왜 선거개입인지 정말 모르겠습니다",
+   "url": "https://www.clien.net/service/board/park/19317064",
+   "murl": null,
+   "comments": 46,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798537785
+  },
+  {
    "title": "조국 근황........결국 그릇의 크기는 이거였네요.",
    "url": "https://www.clien.net/service/board/park/19316918",
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 21,
+   "rank": 23,
    "first_seen": 1798520385
   },
   {
@@ -201,7 +219,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 22,
+   "rank": 24,
    "first_seen": 1798525610
   },
   {
@@ -210,7 +228,7 @@
    "murl": null,
    "comments": 23,
    "cat": "모공",
-   "rank": 23,
+   "rank": 25,
    "first_seen": 1798520385
   },
   {
@@ -219,26 +237,8 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798520385
-  },
-  {
-   "title": "중년남의 2026년 지름결산",
-   "url": "https://www.clien.net/service/board/use/19316853",
-   "murl": null,
-   "comments": 9,
-   "cat": "사용기",
-   "rank": 25,
-   "first_seen": 1798525610
-  },
-  {
-   "title": "파기환송이 왜 선거개입인지 정말 모르겠습니다",
-   "url": "https://www.clien.net/service/board/park/19317064",
-   "murl": null,
-   "comments": 42,
-   "cat": "모공",
    "rank": 26,
-   "first_seen": 1798537785
+   "first_seen": 1798520385
   },
   {
    "title": "윤석열보다 낫지않냐는 욕아닌가요?",
@@ -268,13 +268,8 @@
    "first_seen": 1798513012
   }
  ],
- "checked": "2026-12-29T09:49:45Z",
+ "checked": "2026-12-29T10:48:48Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315459": 1798279022,
-  "https://www.clien.net/service/board/park/19315449": 1798279022,
-  "https://www.clien.net/service/board/park/19315467": 1798279022,
-  "https://www.clien.net/service/board/park/19315455": 1798281258,
-  "https://www.clien.net/service/board/park/19315430": 1798281258,
   "https://www.clien.net/service/board/park/19315504": 1798283516,
   "https://www.clien.net/service/board/park/19315448": 1798283516,
   "https://www.clien.net/service/board/park/19315514": 1798286006,
@@ -527,6 +522,7 @@
   "https://www.clien.net/service/board/park/19317039": 1798534454,
   "https://www.clien.net/service/board/park/19317058": 1798534454,
   "https://www.clien.net/service/board/park/19317048": 1798537785,
-  "https://www.clien.net/service/board/park/19317064": 1798537785
+  "https://www.clien.net/service/board/park/19317064": 1798537785,
+  "https://www.clien.net/service/board/park/19317099": 1798541327
  }
 }
