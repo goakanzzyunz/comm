@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-30T15:28:41Z",
+ "updated": "2026-12-30T16:27:51Z",
  "items": [
   {
    "title": "조희대는 떡잎때부터 정치판사 였네요.",
@@ -16,40 +16,13 @@
    "first_seen": 1798616970
   },
   {
-   "title": "근데 돌이켜보면 유시민작가 말이다맞았네 ㅎㅎ",
-   "url": "https://www.clien.net/service/board/park/19317408",
-   "murl": null,
-   "comments": 42,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798608892
-  },
-  {
    "title": "이재명 대통령이 왜이리 욕먹는지",
    "url": "https://www.clien.net/service/board/park/19317567",
    "murl": null,
    "comments": 45,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798630774
-  },
-  {
-   "title": "뉴재명들은 참 대단하다 싶습니다",
-   "url": "https://www.clien.net/service/board/park/19317382",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798605386
-  },
-  {
-   "title": "[속보] 방미통위, '2인 체제에서의 YTN 민영화' 취소",
-   "url": "https://www.clien.net/service/board/park/19317535",
-   "murl": null,
-   "comments": 8,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798624027
   },
   {
    "title": "또 국민연금 쉴드 치시는분들 있으시네요",
@@ -57,26 +30,17 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 6,
+   "rank": 3,
    "first_seen": 1798624027
   },
   {
-   "title": "이수정 '교수직 해임' 통보, '내일까지만 근무'",
-   "url": "https://www.clien.net/service/board/park/19317397",
+   "title": "[속보] 방미통위, '2인 체제에서의 YTN 민영화' 취소",
+   "url": "https://www.clien.net/service/board/park/19317535",
    "murl": null,
-   "comments": 23,
+   "comments": 8,
    "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798605386
-  },
-  {
-   "title": "민족문제연구소의 손글씨 감사인사장에 감동...ㅜㅜ",
-   "url": "https://www.clien.net/service/board/park/19317457",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798616970
+   "rank": 4,
+   "first_seen": 1798624027
   },
   {
    "title": "'건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행'",
@@ -84,7 +48,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 9,
+   "rank": 5,
    "first_seen": 1798630774
   },
   {
@@ -93,8 +57,17 @@
    "murl": null,
    "comments": 53,
    "cat": "모공",
-   "rank": 10,
+   "rank": 6,
    "first_seen": 1798620695
+  },
+  {
+   "title": "민족문제연구소의 손글씨 감사인사장에 감동...ㅜㅜ",
+   "url": "https://www.clien.net/service/board/park/19317457",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798616970
   },
   {
    "title": "썩은 사법부를 반드시 개혁해야 합니다.",
@@ -102,8 +75,44 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 11,
+   "rank": 8,
    "first_seen": 1798630774
+  },
+  {
+   "title": "강원도교육청 학생사찰 생각보다 심각한데요?",
+   "url": "https://www.clien.net/service/board/park/19317637",
+   "murl": null,
+   "comments": 24,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798644520
+  },
+  {
+   "title": "극우가 위험한 이유.",
+   "url": "https://www.clien.net/service/board/park/19317658",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1798644520
+  },
+  {
+   "title": "펌) 매달 남편과 소개팅 하는 아내",
+   "url": "https://www.clien.net/service/board/park/19317651",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798641335
+  },
+  {
+   "title": "조희대, 사법부는 자신에게도 같은 잣대를 적용해야 합니다.",
+   "url": "https://www.clien.net/service/board/park/19317647",
+   "murl": null,
+   "comments": 23,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798644520
   },
   {
    "title": "최민희 '당원권 정지 2년' 불복, 가처분 신청",
@@ -111,7 +120,16 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
+   "first_seen": 1798624027
+  },
+  {
+   "title": "(20화)유비로 천하통일하려다 공손찬이 되버렸다",
+   "url": "https://www.clien.net/service/board/park/19317525",
+   "murl": null,
+   "comments": 7,
+   "cat": "모공",
+   "rank": 14,
    "first_seen": 1798624027
   },
   {
@@ -120,7 +138,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 13,
+   "rank": 15,
    "first_seen": 1798638048
   },
   {
@@ -129,17 +147,8 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 14,
+   "rank": 16,
    "first_seen": 1798627449
-  },
-  {
-   "title": "(20화)유비로 천하통일하려다 공손찬이 되버렸다",
-   "url": "https://www.clien.net/service/board/park/19317525",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798624027
   },
   {
    "title": "부산 기장군수 칭찬한 이재명 대통령",
@@ -147,7 +156,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 16,
+   "rank": 17,
    "first_seen": 1798616970
   },
   {
@@ -156,7 +165,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1798616970
   },
   {
@@ -165,43 +174,16 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798612301
-  },
-  {
-   "title": "솔직히 MBC 이미지 좋지 않은건 사실입니다",
-   "url": "https://www.clien.net/service/board/park/19317402",
-   "murl": null,
-   "comments": 78,
-   "cat": "모공",
    "rank": 19,
-   "first_seen": 1798605386
-  },
-  {
-   "title": "이제 빈댓글이 95% 사라진 수준을 넘어 100% 사라진거같네요",
-   "url": "https://www.clien.net/service/board/park/19317393",
-   "murl": null,
-   "comments": 55,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798605386
-  },
-  {
-   "title": "펌) 매달 남편과 소개팅 하는 아내",
-   "url": "https://www.clien.net/service/board/park/19317651",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798641335
+   "first_seen": 1798612301
   },
   {
    "title": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
    "url": "https://www.clien.net/service/board/park/19317546",
    "murl": null,
-   "comments": 50,
+   "comments": 51,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1798630774
   },
   {
@@ -210,26 +192,17 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1798608892
   },
   {
-   "title": "조희대, 사법부는 자신에게도 같은 잣대를 적용해야 합니다.",
-   "url": "https://www.clien.net/service/board/park/19317647",
+   "title": "민주당 지지율 떨어지니, 아주 고소해죽겠네요",
+   "url": "https://www.clien.net/service/board/park/19317668",
    "murl": null,
-   "comments": 23,
+   "comments": 33,
    "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798644520
-  },
-  {
-   "title": "강원도교육청 학생사찰 생각보다 심각한데요?",
-   "url": "https://www.clien.net/service/board/park/19317637",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798644520
+   "rank": 22,
+   "first_seen": 1798648070
   },
   {
    "title": "한국 반도체 기술이 중국으로 유출되는 정황을 국정원에 제보한 사건 기억하시나요?",
@@ -237,7 +210,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798641335
   },
   {
@@ -246,8 +219,17 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798638048
+  },
+  {
+   "title": "김민석, 정청래 겨냥 “‘단합용 탄핵’ 발언 문제될 수 있어 적정한 조치 취할 것”",
+   "url": "https://www.clien.net/service/board/park/19317540",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798627449
   },
   {
    "title": "우리나라 사법부의 신뢰도",
@@ -255,7 +237,16 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
+   "first_seen": 1798627449
+  },
+  {
+   "title": "건보노조, 감사원 인건비 감사결과 반발 “가혹한 이중잣대, 강압·표적감사”",
+   "url": "https://www.clien.net/service/board/park/19317515",
+   "murl": null,
+   "comments": 10,
+   "cat": "모공",
+   "rank": 27,
    "first_seen": 1798627449
   },
   {
@@ -264,22 +255,30 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798620695
+  },
+  {
+   "title": "김어준 '대학생들, 美 쿠바 침공엔 조용⋯중고생 집회엔 극우 배후'",
+   "url": "https://www.clien.net/service/board/park/19317479",
+   "murl": null,
+   "comments": 58,
+   "cat": "모공",
    "rank": 29,
    "first_seen": 1798620695
   },
   {
-   "title": "극우가 위험한 이유.",
-   "url": "https://www.clien.net/service/board/park/19317658",
+   "title": "전직 판사의 공개 증언이 하나 나왔네요",
+   "url": "https://www.clien.net/service/board/park/19317589",
    "murl": null,
-   "comments": 21,
+   "comments": 39,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798644520
+   "first_seen": 1798633458
   }
  ],
- "checked": "2026-12-30T15:28:41Z",
+ "checked": "2026-12-30T16:27:51Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315977": 1798386879,
   "https://www.clien.net/service/board/park/19316126": 1798389115,
   "https://www.clien.net/service/board/park/19316113": 1798389115,
   "https://www.clien.net/service/board/park/19316132": 1798391566,
@@ -557,6 +556,7 @@
   "https://www.clien.net/service/board/park/19317607": 1798641335,
   "https://www.clien.net/service/board/park/19317647": 1798644520,
   "https://www.clien.net/service/board/park/19317637": 1798644520,
-  "https://www.clien.net/service/board/park/19317658": 1798644520
+  "https://www.clien.net/service/board/park/19317658": 1798644520,
+  "https://www.clien.net/service/board/park/19317668": 1798648070
  }
 }
