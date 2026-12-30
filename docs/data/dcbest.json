@@ -2,8 +2,8 @@
  "key": "dcbest",
  "name": "디시 실베",
  "source": "https://gall.dcinside.com/board/lists/?id=dcbest",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "403 Client Error: Forbidden for url: https://gall.dcinside.com/board/lists/?id=dcbest",
  "updated": "2026-12-29T23:32:05Z",
  "items": [
   {
@@ -448,17 +448,8 @@
    "first_seen": 1798573680
   }
  ],
- "checked": "2026-12-29T23:32:05Z",
+ "checked": "2026-12-30T00:13:32Z",
  "seen": {
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495997": 1798329067,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495995": 1798329067,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495993": 1798329067,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495991": 1798329067,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495989": 1798329067,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495987": 1798329067,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495985": 1798329067,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495983": 1798329067,
-  "https://gall.dcinside.com/board/view/?id=dcbest&no=495981": 1798329067,
   "https://gall.dcinside.com/board/view/?id=dcbest&no=496019": 1798332539,
   "https://gall.dcinside.com/board/view/?id=dcbest&no=496017": 1798332539,
   "https://gall.dcinside.com/board/view/?id=dcbest&no=496015": 1798332539,
