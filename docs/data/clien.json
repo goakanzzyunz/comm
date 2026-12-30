@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-30T02:29:36Z",
+ "updated": "2026-12-30T03:33:06Z",
  "items": [
   {
    "title": "불공정의 대명사",
@@ -19,10 +19,19 @@
    "title": "조희대의 업무추진비 사용을 옹호하는 이들에게",
    "url": "https://www.clien.net/service/board/park/19317261",
    "murl": null,
-   "comments": 81,
+   "comments": 83,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798584914
+  },
+  {
+   "title": "이재명 정신상태를 의심케 한 어제 국무회의",
+   "url": "https://www.clien.net/service/board/park/19317307",
+   "murl": null,
+   "comments": 37,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1798594140
   },
   {
    "title": "헌재 정계선의 질문은 대법원 조희대를 향했다.",
@@ -30,26 +39,8 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798576823
-  },
-  {
-   "title": "1월 5일 유시민 출격",
-   "url": "https://www.clien.net/service/board/park/19317228",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
    "rank": 4,
-   "first_seen": 1798562752
-  },
-  {
-   "title": "이재명 정신상태를 의심케 한 어제 국무회의",
-   "url": "https://www.clien.net/service/board/park/19317307",
-   "murl": null,
-   "comments": 34,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798594140
+   "first_seen": 1798576823
   },
   {
    "title": "지극히 상식적인 얘기를 하고 있는 대학생...",
@@ -57,16 +48,16 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798573678
   },
   {
    "title": "'온 세계가 난린데!! 기름값 잡은 이재명대통령'입니다.",
    "url": "https://www.clien.net/service/board/park/19317328",
    "murl": null,
-   "comments": 22,
+   "comments": 24,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798597775
   },
   {
@@ -75,17 +66,8 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798573678
-  },
-  {
-   "title": "친명들은 결국 중이 절이싫으면 떠나라는 뜻인가보네요.",
-   "url": "https://www.clien.net/service/board/park/19317223",
-   "murl": null,
-   "comments": 25,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798576823
   },
   {
    "title": "(19화)유비로 천하통일하려다 공손찬이 되버렸다",
@@ -93,17 +75,17 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 10,
+   "rank": 8,
    "first_seen": 1798576823
   },
   {
-   "title": "이게 말이 되는 소리인가요?",
-   "url": "https://www.clien.net/service/board/park/19317226",
+   "title": "지하주차장 바로 이어진 아파트가 삶의 질 수직상승이네요",
+   "url": "https://www.clien.net/service/board/cm_car/19317258",
    "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798562752
+   "comments": 28,
+   "cat": "굴당",
+   "rank": 9,
+   "first_seen": 1798589609
   },
   {
    "title": "(17화)유비로 천하통일하려다 공손찬이 되버렸다",
@@ -111,8 +93,17 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798576823
+  },
+  {
+   "title": "'민주 파출소장 왈:대통령 발언을 왜곡·조작한 게시물: '엄중하게 대응할 예정입니다'",
+   "url": "https://www.clien.net/service/board/park/19317318",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798594140
   },
   {
    "title": "부산이 진짜 미친 동네인 이유(1).JPG",
@@ -120,17 +111,8 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798594140
-  },
-  {
-   "title": "지하주차장 바로 이어진 아파트가 삶의 질 수직상승이네요",
-   "url": "https://www.clien.net/service/board/cm_car/19317258",
-   "murl": null,
-   "comments": 27,
-   "cat": "굴당",
-   "rank": 14,
-   "first_seen": 1798589609
   },
   {
    "title": "“지방 소멸되느니 교도소 유치”... 의성·보은·제천·정선에 짓는다",
@@ -138,7 +120,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1798587122
   },
   {
@@ -147,35 +129,62 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1798582550
   },
   {
-   "title": "'민주 파출소장 왈:대통령 발언을 왜곡·조작한 게시물: '엄중하게 대응할 예정입니다'",
-   "url": "https://www.clien.net/service/board/park/19317318",
+   "title": "헌재 : 다른 선거법관련 사건도 이사건과 같이 예외조항을 적용한사례가 있나요??",
+   "url": "https://www.clien.net/service/board/park/19317368",
    "murl": null,
-   "comments": 21,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798601585
+  },
+  {
+   "title": "[속보] 공소청, '군복무 병가 특혜 의혹' 추미애 아들 무혐의 처분",
+   "url": "https://www.clien.net/service/board/park/19317375",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798601585
+  },
+  {
+   "title": "2026 살짝 결이 다른? 지름 결산",
+   "url": "https://www.clien.net/service/board/park/19317362",
+   "murl": null,
+   "comments": 5,
    "cat": "모공",
    "rank": 17,
-   "first_seen": 1798594140
-  },
-  {
-   "title": "대법원장 격려금 받은 사람이 헌재소장입니다.",
-   "url": "https://www.clien.net/service/board/park/19317212",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798582550
+   "first_seen": 1798601585
   },
   {
    "title": "교복행진 참여 학생있나요'…강원교육청, 사찰 의혹에 즉각 반박",
    "url": "https://www.clien.net/service/board/park/19317333",
    "murl": null,
-   "comments": 30,
+   "comments": 31,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798597775
+  },
+  {
+   "title": "부모님과 본인의 간병보험 들어두세요.",
+   "url": "https://www.clien.net/service/board/park/19317321",
+   "murl": null,
+   "comments": 22,
    "cat": "모공",
    "rank": 19,
    "first_seen": 1798597775
+  },
+  {
+   "title": "연말이라 그런지 벌써 조용하네요",
+   "url": "https://www.clien.net/service/board/park/19317313",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798601585
   },
   {
    "title": "계엄이 성공하면 이랬다는 거죠???",
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798594140
   },
   {
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1798589609
   },
   {
@@ -201,35 +210,44 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1798589609
   },
   {
-   "title": "제주항공 2주기에 나온 중간보고서 전문입니다.",
-   "url": "https://www.clien.net/service/board/park/19317222",
+   "title": "MBC본사 광주 이전 캠페인 시작",
+   "url": "https://www.clien.net/service/board/park/19317373",
    "murl": null,
-   "comments": 18,
+   "comments": 21,
    "cat": "모공",
-   "rank": 23,
-   "first_seen": 1798584914
+   "rank": 24,
+   "first_seen": 1798601585
+  },
+  {
+   "title": "합격자 70.4%가 ‘여경’… 광주경찰청장 “여성 경찰관들이 더 잘하는 측면 있어 더 나을",
+   "url": "https://www.clien.net/service/board/park/19317355",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798601585
   },
   {
    "title": "한때 유행하던 회귀대비 필수 암기사항",
    "url": "https://www.clien.net/service/board/park/19317343",
    "murl": null,
-   "comments": 9,
+   "comments": 13,
    "cat": "모공",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1798597775
   },
   {
-   "title": "부모님과 본인의 간병보험 들어두세요.",
-   "url": "https://www.clien.net/service/board/park/19317321",
+   "title": "쿠팡으로 공장 소유 대표가 망하는 과정.mp4",
+   "url": "https://www.clien.net/service/board/park/19317331",
    "murl": null,
-   "comments": 20,
+   "comments": 6,
    "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798597775
+   "rank": 27,
+   "first_seen": 1798601585
   },
   {
    "title": "대구.전세가율 90% 육박…깡통전세 우려 ↑",
@@ -237,16 +255,16 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1798597775
   },
   {
    "title": "폭격기를 보내는 나라와 의사를 보내는 나라의 차이.",
    "url": "https://www.clien.net/service/board/park/19317302",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1798594140
   },
   {
@@ -255,36 +273,12 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798594140
-  },
-  {
-   "title": "윤석열의 대왕고래가 생각납니다.",
-   "url": "https://www.clien.net/service/board/park/19317278",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798594140
-  },
-  {
-   "title": "쿠바 침공 > 앱스타인 문건 때문인겅가요?",
-   "url": "https://www.clien.net/service/board/park/19317263",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
    "rank": 30,
    "first_seen": 1798594140
   }
  ],
- "checked": "2026-12-30T02:29:36Z",
+ "checked": "2026-12-30T03:33:06Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19315728": 1798339490,
-  "https://www.clien.net/service/board/park/19315726": 1798339490,
-  "https://www.clien.net/service/board/park/19315724": 1798339490,
-  "https://www.clien.net/service/board/park/19315715": 1798339490,
-  "https://www.clien.net/service/board/park/19315706": 1798339490,
-  "https://www.clien.net/service/board/park/19315705": 1798339490,
   "https://www.clien.net/service/board/park/19315766": 1798343182,
   "https://www.clien.net/service/board/park/19315754": 1798343182,
   "https://www.clien.net/service/board/park/19315757": 1798343182,
@@ -550,6 +544,13 @@
   "https://www.clien.net/service/board/park/19317333": 1798597775,
   "https://www.clien.net/service/board/park/19317343": 1798597775,
   "https://www.clien.net/service/board/park/19317321": 1798597775,
-  "https://www.clien.net/service/board/park/19317319": 1798597775
+  "https://www.clien.net/service/board/park/19317319": 1798597775,
+  "https://www.clien.net/service/board/park/19317368": 1798601585,
+  "https://www.clien.net/service/board/park/19317375": 1798601585,
+  "https://www.clien.net/service/board/park/19317362": 1798601585,
+  "https://www.clien.net/service/board/park/19317313": 1798601585,
+  "https://www.clien.net/service/board/park/19317373": 1798601585,
+  "https://www.clien.net/service/board/park/19317355": 1798601585,
+  "https://www.clien.net/service/board/park/19317331": 1798601585
  }
 }
