@@ -4,24 +4,15 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-30T18:19:05Z",
+ "updated": "2026-12-30T19:21:38Z",
  "items": [
-  {
-   "title": "조희대는 떡잎때부터 정치판사 였네요.",
-   "url": "https://www.clien.net/service/board/park/19317473",
-   "murl": null,
-   "comments": 31,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798616970
-  },
   {
    "title": "이재명 대통령이 왜이리 욕먹는지",
    "url": "https://www.clien.net/service/board/park/19317567",
    "murl": null,
    "comments": 47,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798630774
   },
   {
@@ -30,8 +21,17 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798624027
+  },
+  {
+   "title": "썩은 사법부를 반드시 개혁해야 합니다.",
+   "url": "https://www.clien.net/service/board/park/19317581",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1798630774
   },
   {
    "title": "[속보] 방미통위, '2인 체제에서의 YTN 민영화' 취소",
@@ -43,13 +43,13 @@
    "first_seen": 1798624027
   },
   {
-   "title": "썩은 사법부를 반드시 개혁해야 합니다.",
-   "url": "https://www.clien.net/service/board/park/19317581",
+   "title": "극우가 위험한 이유.",
+   "url": "https://www.clien.net/service/board/park/19317658",
    "murl": null,
-   "comments": 15,
+   "comments": 23,
    "cat": "모공",
    "rank": 5,
-   "first_seen": 1798630774
+   "first_seen": 1798644520
   },
   {
    "title": "조희대, 사법부는 자신에게도 같은 잣대를 적용해야 합니다.",
@@ -73,19 +73,10 @@
    "title": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
    "url": "https://www.clien.net/service/board/park/19317508",
    "murl": null,
-   "comments": 53,
+   "comments": 54,
    "cat": "모공",
    "rank": 8,
    "first_seen": 1798620695
-  },
-  {
-   "title": "민족문제연구소의 손글씨 감사인사장에 감동...ㅜㅜ",
-   "url": "https://www.clien.net/service/board/park/19317457",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798616970
   },
   {
    "title": "강원도교육청 학생사찰 생각보다 심각한데요?",
@@ -93,17 +84,17 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798644520
   },
   {
-   "title": "극우가 위험한 이유.",
-   "url": "https://www.clien.net/service/board/park/19317658",
+   "title": "민주당 지지율 떨어지니, 아주 고소해죽겠네요",
+   "url": "https://www.clien.net/service/board/park/19317668",
    "murl": null,
-   "comments": 23,
+   "comments": 40,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798644520
+   "rank": 10,
+   "first_seen": 1798648070
   },
   {
    "title": "펌) 매달 남편과 소개팅 하는 아내",
@@ -111,17 +102,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798641335
-  },
-  {
-   "title": "민주당 지지율 떨어지니, 아주 고소해죽겠네요",
-   "url": "https://www.clien.net/service/board/park/19317668",
-   "murl": null,
-   "comments": 39,
-   "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798648070
   },
   {
    "title": "최민희 '당원권 정지 2년' 불복, 가처분 신청",
@@ -129,7 +111,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1798624027
   },
   {
@@ -138,8 +120,17 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1798624027
+  },
+  {
+   "title": "한국 반도체 기술이 중국으로 유출되는 정황을 국정원에 제보한 사건 기억하시나요?",
+   "url": "https://www.clien.net/service/board/park/19317607",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798641335
   },
   {
    "title": "한국, 70년 만에 처음으로 해외입양 ‘0명’",
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798638048
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798627449
   },
   {
@@ -165,26 +156,8 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798616970
-  },
-  {
-   "title": "[속보] 김의겸, 탄핵소추단 돌연 사임…'자신없다' 발언 사과 2시간여만",
-   "url": "https://www.clien.net/service/board/park/19317468",
-   "murl": null,
-   "comments": 28,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798616970
-  },
-  {
-   "title": "한국 반도체 기술이 중국으로 유출되는 정황을 국정원에 제보한 사건 기억하시나요?",
-   "url": "https://www.clien.net/service/board/park/19317607",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798641335
   },
   {
    "title": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
@@ -192,17 +165,8 @@
    "murl": null,
    "comments": 51,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1798630774
-  },
-  {
-   "title": "김어준 '대학생들, 美 쿠바 침공엔 조용⋯중고생 집회엔 극우 배후'",
-   "url": "https://www.clien.net/service/board/park/19317479",
-   "murl": null,
-   "comments": 58,
-   "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798620695
   },
   {
    "title": "충격적인 조성현 대령 재판상황",
@@ -210,8 +174,26 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 23,
+   "rank": 19,
    "first_seen": 1798638048
+  },
+  {
+   "title": "충격적인 군인들 내란재판 상황",
+   "url": "https://www.clien.net/service/board/park/19317597",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 20,
+   "first_seen": 1798654744
+  },
+  {
+   "title": "전직 판사의 공개 증언이 하나 나왔네요",
+   "url": "https://www.clien.net/service/board/park/19317589",
+   "murl": null,
+   "comments": 39,
+   "cat": "모공",
+   "rank": 21,
+   "first_seen": 1798633458
   },
   {
    "title": "김민석, 정청래 겨냥 “‘단합용 탄핵’ 발언 문제될 수 있어 적정한 조치 취할 것”",
@@ -219,7 +201,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1798627449
   },
   {
@@ -228,7 +210,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1798627449
   },
   {
@@ -237,7 +219,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1798627449
   },
   {
@@ -246,7 +228,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 27,
+   "rank": 25,
    "first_seen": 1798620695
   },
   {
@@ -255,32 +237,48 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1798651529
   },
   {
    "title": "국민 10명 중 9명 “한국인이라 자랑스럽다”…행복·만족도 역대 최고",
    "url": "https://www.clien.net/service/board/park/19317642",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 29,
+   "rank": 27,
    "first_seen": 1798651529
   },
   {
-   "title": "충격적인 군인들 내란재판 상황",
-   "url": "https://www.clien.net/service/board/park/19317597",
+   "title": "윤석열은 지각을 자주하고 근무태만 했네요.",
+   "url": "https://www.clien.net/service/board/park/19317585",
    "murl": null,
-   "comments": 21,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798638048
+  },
+  {
+   "title": "방콕 생각보다 좋네요",
+   "url": "https://www.clien.net/service/board/park/19317644",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798658497
+  },
+  {
+   "title": "키즈카페 문구가 거슬렸던 한 엄마",
+   "url": "https://www.clien.net/service/board/park/19317641",
+   "murl": null,
+   "comments": 6,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798654744
+   "first_seen": 1798658497
   }
  ],
- "checked": "2026-12-30T18:19:05Z",
+ "checked": "2026-12-30T19:21:38Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316028": 1798396649,
-  "https://www.clien.net/service/board/park/19315943": 1798396649,
   "https://www.clien.net/service/board/park/19316141": 1798399331,
   "https://www.clien.net/service/board/park/19316106": 1798399331,
   "https://www.clien.net/service/board/park/19316002": 1798399331,
@@ -556,6 +554,8 @@
   "https://www.clien.net/service/board/park/19317668": 1798648070,
   "https://www.clien.net/service/board/park/19317650": 1798651529,
   "https://www.clien.net/service/board/park/19317642": 1798651529,
-  "https://www.clien.net/service/board/park/19317597": 1798654744
+  "https://www.clien.net/service/board/park/19317597": 1798654744,
+  "https://www.clien.net/service/board/park/19317644": 1798658497,
+  "https://www.clien.net/service/board/park/19317641": 1798658497
  }
 }
