@@ -4,70 +4,43 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-30T22:05:44Z",
+ "updated": "2026-12-30T22:57:46Z",
  "items": [
-  {
-   "title": "이재명 대통령이 왜이리 욕먹는지",
-   "url": "https://www.clien.net/service/board/park/19317567",
-   "murl": null,
-   "comments": 48,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798630774
-  },
-  {
-   "title": "썩은 사법부를 반드시 개혁해야 합니다.",
-   "url": "https://www.clien.net/service/board/park/19317581",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798630774
-  },
   {
    "title": "조희대, 사법부는 자신에게도 같은 잣대를 적용해야 합니다.",
    "url": "https://www.clien.net/service/board/park/19317647",
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 3,
+   "rank": 1,
    "first_seen": 1798644520
   },
   {
    "title": "극우가 위험한 이유.",
    "url": "https://www.clien.net/service/board/park/19317658",
    "murl": null,
-   "comments": 24,
+   "comments": 27,
    "cat": "모공",
-   "rank": 4,
+   "rank": 2,
    "first_seen": 1798644520
   },
   {
    "title": "민주당 지지율 떨어지니, 아주 고소해죽겠네요",
    "url": "https://www.clien.net/service/board/park/19317668",
    "murl": null,
-   "comments": 48,
+   "comments": 50,
    "cat": "모공",
-   "rank": 5,
+   "rank": 3,
    "first_seen": 1798648070
   },
   {
    "title": "펌) 매달 남편과 소개팅 하는 아내",
    "url": "https://www.clien.net/service/board/park/19317651",
    "murl": null,
-   "comments": 10,
+   "comments": 11,
    "cat": "모공",
-   "rank": 6,
+   "rank": 4,
    "first_seen": 1798641335
-  },
-  {
-   "title": "'건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행'",
-   "url": "https://www.clien.net/service/board/park/19317580",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798630774
   },
   {
    "title": "강원도교육청 학생사찰 생각보다 심각한데요?",
@@ -75,7 +48,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 8,
+   "rank": 5,
    "first_seen": 1798644520
   },
   {
@@ -84,7 +57,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 9,
+   "rank": 6,
    "first_seen": 1798641335
   },
   {
@@ -93,7 +66,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 10,
+   "rank": 7,
    "first_seen": 1798638048
   },
   {
@@ -102,7 +75,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 11,
+   "rank": 8,
    "first_seen": 1798638048
   },
   {
@@ -111,7 +84,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 12,
+   "rank": 9,
    "first_seen": 1798654744
   },
   {
@@ -120,34 +93,43 @@
    "murl": null,
    "comments": 40,
    "cat": "모공",
-   "rank": 13,
+   "rank": 10,
    "first_seen": 1798633458
+  },
+  {
+   "title": "김어준씨 제발 감각을 찾으세요",
+   "url": "https://www.clien.net/service/board/park/19317700",
+   "murl": null,
+   "comments": 18,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798671465
   },
   {
    "title": "토허제 지역 부동산 전세 근황",
    "url": "https://www.clien.net/service/board/park/19317650",
    "murl": null,
-   "comments": 22,
+   "comments": 24,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1798651529
   },
   {
    "title": "국민 10명 중 9명 “한국인이라 자랑스럽다”…행복·만족도 역대 최고",
    "url": "https://www.clien.net/service/board/park/19317642",
    "murl": null,
-   "comments": 17,
+   "comments": 18,
    "cat": "모공",
-   "rank": 15,
+   "rank": 13,
    "first_seen": 1798651529
   },
   {
    "title": "키즈카페 문구가 거슬렸던 한 엄마",
    "url": "https://www.clien.net/service/board/park/19317641",
    "murl": null,
-   "comments": 7,
+   "comments": 8,
    "cat": "모공",
-   "rank": 16,
+   "rank": 14,
    "first_seen": 1798658497
   },
   {
@@ -156,7 +138,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1798662291
   },
   {
@@ -165,16 +147,16 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798638048
   },
   {
    "title": "나무위키 위상 어마무시 하네요 ㅎㄷㄷㄷ",
    "url": "https://www.clien.net/service/board/park/19317653",
    "murl": null,
-   "comments": 15,
+   "comments": 16,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1798668344
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1798658497
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1798662291
   },
   {
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1798662291
   },
   {
@@ -210,35 +192,8 @@
    "murl": null,
    "comments": null,
    "cat": "사용기",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1798668344
-  },
-  {
-   "title": "요즘 선동과 공작이 너무 많네요",
-   "url": "https://www.clien.net/service/board/park/19317553",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798665626
-  },
-  {
-   "title": "'격려금 지급, '대법원장 관여' 감사원 문건 입수'",
-   "url": "https://www.clien.net/service/board/park/19317551",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798665626
-  },
-  {
-   "title": "사법부 보수정부엔 '충성', 민주정부엔 '독립',?? 박선원이 꺼낸 '대외비 문건'에 '발",
-   "url": "https://www.clien.net/service/board/park/19317550",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
-   "rank": 26,
-   "first_seen": 1798665626
   },
   {
    "title": "2026년의 마지막날을 웃으며 마치길 바라면서 한말씀 올립니다.",
@@ -246,16 +201,16 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 27,
+   "rank": 22,
    "first_seen": 1798665626
   },
   {
    "title": "와... 에반게리온 신극장판 엔딩까지 보니깐",
    "url": "https://www.clien.net/service/board/park/19317683",
    "murl": null,
-   "comments": 5,
+   "comments": 7,
    "cat": "모공",
-   "rank": 28,
+   "rank": 23,
    "first_seen": 1798668344
   },
   {
@@ -264,7 +219,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 29,
+   "rank": 24,
    "first_seen": 1798668344
   },
   {
@@ -273,17 +228,57 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 30,
+   "rank": 25,
    "first_seen": 1798668344
+  },
+  {
+   "title": "21세기 전세계 보편화 될 대중 운전 방식",
+   "url": "https://www.clien.net/service/board/cm_car/19317591",
+   "murl": null,
+   "comments": 9,
+   "cat": "굴당",
+   "rank": 26,
+   "first_seen": 1798671465
+  },
+  {
+   "title": "배경훈 '프론티어 AI 첫 성과 내년 말 나올 것…초기 2조~4조 파라미터'",
+   "url": "https://www.clien.net/service/board/park/19317583",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798671465
+  },
+  {
+   "title": "민주당의 패착",
+   "url": "https://www.clien.net/service/board/park/19317708",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798671465
+  },
+  {
+   "title": "강남 유학원 무더기 ai 적발",
+   "url": "https://www.clien.net/service/board/park/19317698",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798671465
+  },
+  {
+   "title": "대구 120가구 52억 전세사기",
+   "url": "https://www.clien.net/service/board/park/19317692",
+   "murl": null,
+   "comments": null,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798671465
   }
  ],
- "checked": "2026-12-30T22:05:44Z",
+ "checked": "2026-12-30T22:57:46Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316008": 1798409589,
-  "https://www.clien.net/service/board/park/19316159": 1798409589,
-  "https://www.clien.net/service/board/park/19316160": 1798412120,
-  "https://www.clien.net/service/board/park/19316096": 1798412120,
-  "https://www.clien.net/service/board/park/19316092": 1798412120,
   "https://www.clien.net/service/board/park/19316174": 1798414165,
   "https://www.clien.net/service/board/park/19316152": 1798414165,
   "https://www.clien.net/service/board/park/19316087": 1798414165,
@@ -549,6 +544,12 @@
   "https://www.clien.net/service/board/use/19317614": 1798668344,
   "https://www.clien.net/service/board/park/19317683": 1798668344,
   "https://www.clien.net/service/board/park/19317678": 1798668344,
-  "https://www.clien.net/service/board/park/19317656": 1798668344
+  "https://www.clien.net/service/board/park/19317656": 1798668344,
+  "https://www.clien.net/service/board/park/19317700": 1798671465,
+  "https://www.clien.net/service/board/cm_car/19317591": 1798671465,
+  "https://www.clien.net/service/board/park/19317583": 1798671465,
+  "https://www.clien.net/service/board/park/19317708": 1798671465,
+  "https://www.clien.net/service/board/park/19317698": 1798671465,
+  "https://www.clien.net/service/board/park/19317692": 1798671465
  }
 }
