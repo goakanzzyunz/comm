@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-30T12:24:18Z",
+ "updated": "2026-12-30T13:40:48Z",
  "items": [
   {
    "title": "조희대는 떡잎때부터 정치판사 였네요.",
@@ -25,37 +25,37 @@
    "first_seen": 1798608892
   },
   {
+   "title": "이재명 대통령이 왜이리 욕먹는지",
+   "url": "https://www.clien.net/service/board/park/19317567",
+   "murl": null,
+   "comments": 42,
+   "cat": "모공",
+   "rank": 3,
+   "first_seen": 1798630774
+  },
+  {
    "title": "뉴재명들은 참 대단하다 싶습니다",
    "url": "https://www.clien.net/service/board/park/19317382",
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 3,
-   "first_seen": 1798605386
-  },
-  {
-   "title": "이재명 정신상태를 의심케 한 어제 국무회의",
-   "url": "https://www.clien.net/service/board/park/19317307",
-   "murl": null,
-   "comments": 42,
-   "cat": "모공",
    "rank": 4,
-   "first_seen": 1798594140
-  },
-  {
-   "title": "이재명 대통령이 왜이리 욕먹는지",
-   "url": "https://www.clien.net/service/board/park/19317567",
-   "murl": null,
-   "comments": 34,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798630774
+   "first_seen": 1798605386
   },
   {
    "title": "[속보] 방미통위, '2인 체제에서의 YTN 민영화' 취소",
    "url": "https://www.clien.net/service/board/park/19317535",
    "murl": null,
    "comments": 8,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798624027
+  },
+  {
+   "title": "또 국민연금 쉴드 치시는분들 있으시네요",
+   "url": "https://www.clien.net/service/board/park/19317520",
+   "murl": null,
+   "comments": 15,
    "cat": "모공",
    "rank": 6,
    "first_seen": 1798624027
@@ -70,49 +70,31 @@
    "first_seen": 1798605386
   },
   {
-   "title": "또 국민연금 쉴드 치시는분들 있으시네요",
-   "url": "https://www.clien.net/service/board/park/19317520",
-   "murl": null,
-   "comments": 15,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798624027
-  },
-  {
    "title": "민족문제연구소의 손글씨 감사인사장에 감동...ㅜㅜ",
    "url": "https://www.clien.net/service/board/park/19317457",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798616970
-  },
-  {
-   "title": "'온 세계가 난린데!! 기름값 잡은 이재명대통령'입니다.",
-   "url": "https://www.clien.net/service/board/park/19317328",
-   "murl": null,
-   "comments": 31,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1798597775
-  },
-  {
-   "title": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
-   "url": "https://www.clien.net/service/board/park/19317508",
-   "murl": null,
-   "comments": 52,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798620695
   },
   {
    "title": "'건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행'",
    "url": "https://www.clien.net/service/board/park/19317580",
    "murl": null,
-   "comments": 10,
+   "comments": 14,
    "cat": "모공",
-   "rank": 12,
+   "rank": 9,
    "first_seen": 1798630774
+  },
+  {
+   "title": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
+   "url": "https://www.clien.net/service/board/park/19317508",
+   "murl": null,
+   "comments": 53,
+   "cat": "모공",
+   "rank": 10,
+   "first_seen": 1798620695
   },
   {
    "title": "최민희 '당원권 정지 2년' 불복, 가처분 신청",
@@ -120,16 +102,25 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1798624027
+  },
+  {
+   "title": "썩은 사법부를 반드시 개혁해야 합니다.",
+   "url": "https://www.clien.net/service/board/park/19317581",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798630774
   },
   {
    "title": "현직판사 - 대법원장은 사법부자체 아니다",
    "url": "https://www.clien.net/service/board/park/19317544",
    "murl": null,
-   "comments": 3,
+   "comments": 4,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798627449
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798616970
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798616970
   },
   {
@@ -156,16 +147,16 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798612301
   },
   {
    "title": "솔직히 MBC 이미지 좋지 않은건 사실입니다",
    "url": "https://www.clien.net/service/board/park/19317402",
    "murl": null,
-   "comments": 77,
+   "comments": 78,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798605386
   },
   {
@@ -174,25 +165,25 @@
    "murl": null,
    "comments": 55,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798605386
   },
   {
    "title": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
    "url": "https://www.clien.net/service/board/park/19317546",
    "murl": null,
-   "comments": 46,
+   "comments": 48,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798630774
   },
   {
    "title": "(20화)유비로 천하통일하려다 공손찬이 되버렸다",
    "url": "https://www.clien.net/service/board/park/19317525",
    "murl": null,
-   "comments": 5,
+   "comments": 6,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798624027
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798608892
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798601585
   },
   {
@@ -219,23 +210,32 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798601585
   },
   {
-   "title": "썩은 사법부를 반드시 개혁해야 합니다.",
-   "url": "https://www.clien.net/service/board/park/19317581",
+   "title": "충격적인 조성현 대령 재판상황",
+   "url": "https://www.clien.net/service/board/park/19317601",
    "murl": null,
-   "comments": 9,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1798638048
+  },
+  {
+   "title": "한국, 70년 만에 처음으로 해외입양 ‘0명’",
+   "url": "https://www.clien.net/service/board/park/19317584",
+   "murl": null,
+   "comments": 15,
    "cat": "모공",
    "rank": 25,
-   "first_seen": 1798630774
+   "first_seen": 1798638048
   },
   {
    "title": "우리나라 사법부의 신뢰도",
    "url": "https://www.clien.net/service/board/park/19317538",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "모공",
    "rank": 26,
    "first_seen": 1798627449
@@ -244,33 +244,32 @@
    "title": "차라리 탄핵하면서 국회의원직을 걸었어야 했습니다",
    "url": "https://www.clien.net/service/board/park/19317483",
    "murl": null,
-   "comments": 10,
+   "comments": 11,
    "cat": "모공",
    "rank": 27,
    "first_seen": 1798620695
   },
   {
-   "title": "'민주 파출소장 왈:대통령 발언을 왜곡·조작한 게시물: '엄중하게 대응할 예정입니다'",
-   "url": "https://www.clien.net/service/board/park/19317318",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798594140
-  },
-  {
    "title": "전직 판사의 공개 증언이 하나 나왔네요",
    "url": "https://www.clien.net/service/board/park/19317589",
    "murl": null,
-   "comments": 17,
+   "comments": 36,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798633458
+  },
+  {
+   "title": "윤석열은 지각을 자주하고 근무태만 했네요.",
+   "url": "https://www.clien.net/service/board/park/19317585",
+   "murl": null,
+   "comments": 16,
    "cat": "모공",
    "rank": 29,
-   "first_seen": 1798633458
+   "first_seen": 1798638048
   }
  ],
- "checked": "2026-12-30T12:24:18Z",
+ "checked": "2026-12-30T13:40:48Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316054": 1798375682,
   "https://www.clien.net/service/board/park/19316059": 1798379013,
   "https://www.clien.net/service/board/park/19316043": 1798379013,
   "https://www.clien.net/service/board/park/19316058": 1798379013,
@@ -546,6 +545,9 @@
   "https://www.clien.net/service/board/park/19317546": 1798630774,
   "https://www.clien.net/service/board/park/19317581": 1798630774,
   "https://www.clien.net/service/board/park/19317580": 1798630774,
-  "https://www.clien.net/service/board/park/19317589": 1798633458
+  "https://www.clien.net/service/board/park/19317589": 1798633458,
+  "https://www.clien.net/service/board/park/19317601": 1798638048,
+  "https://www.clien.net/service/board/park/19317584": 1798638048,
+  "https://www.clien.net/service/board/park/19317585": 1798638048
  }
 }
