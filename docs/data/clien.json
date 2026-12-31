@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T14:51:32Z",
+ "updated": "2026-12-31T15:44:16Z",
  "items": [
   {
    "title": "한강버스 대놓고 여론조작 심하네요",
@@ -55,7 +55,7 @@
    "title": "[조희대] 신입때부터 정치판사가 어둠시절 꿀빨았네요.",
    "url": "https://www.clien.net/service/board/park/19318172",
    "murl": null,
-   "comments": 5,
+   "comments": 6,
    "cat": "모공",
    "rank": 6,
    "first_seen": 1798725389
@@ -79,12 +79,21 @@
    "first_seen": 1798725389
   },
   {
+   "title": "답답해서 씁니다.",
+   "url": "https://www.clien.net/service/board/park/19318207",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798728692
+  },
+  {
    "title": "전·현직 교사들 “우리가 가르친 학생들 ‘탄핵 규탄’ 안타까워…극우의 교실 침투 경계”",
    "url": "https://www.clien.net/service/board/park/19317983",
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 9,
+   "rank": 10,
    "first_seen": 1798703551
   },
   {
@@ -93,8 +102,17 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1798698890
+  },
+  {
+   "title": "클리앙 뉴재명들 새로운 프레임 짯네요",
+   "url": "https://www.clien.net/service/board/park/19318072",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798713989
   },
   {
    "title": "건보공단 인건비 사태, 이대로 묻혀서는 안 된다고 생각합니다.",
@@ -102,7 +120,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 11,
+   "rank": 13,
    "first_seen": 1798710492
   },
   {
@@ -111,7 +129,7 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 12,
+   "rank": 14,
    "first_seen": 1798698890
   },
   {
@@ -120,17 +138,8 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 13,
+   "rank": 15,
    "first_seen": 1798691756
-  },
-  {
-   "title": "클리앙 뉴재명들 새로운 프레임 짯네요",
-   "url": "https://www.clien.net/service/board/park/19318072",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798713989
   },
   {
    "title": "김민석이 국민참여경선 원칙도 안지키려하네요",
@@ -138,17 +147,17 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 15,
+   "rank": 16,
    "first_seen": 1798698890
   },
   {
-   "title": "펌) 건강보험공단 8년 세금 5200억 도둑질 사태 요약",
-   "url": "https://www.clien.net/service/board/park/19317870",
+   "title": "펌) 20대가 진짜 분노해야 할것들 ㄷㄷㄷ",
+   "url": "https://www.clien.net/service/board/park/19318159",
    "murl": null,
-   "comments": 11,
+   "comments": 28,
    "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798691756
+   "rank": 17,
+   "first_seen": 1798728692
   },
   {
    "title": "펌) 20대가 진짜 분노해야 할것들 jpg",
@@ -156,17 +165,17 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 17,
+   "rank": 18,
    "first_seen": 1798698890
   },
   {
-   "title": "펌) 20대가 진짜 분노해야 할것들 ㄷㄷㄷ",
-   "url": "https://www.clien.net/service/board/park/19318159",
+   "title": "나는 왜 이재명을 싫어하게 되었을까요?",
+   "url": "https://www.clien.net/service/board/park/19318218",
    "murl": null,
-   "comments": 26,
+   "comments": 8,
    "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798728692
+   "rank": 19,
+   "first_seen": 1798731856
   },
   {
    "title": "교복행진 공보팀장 국짐 빽박증거 ㅋㅋㅋ",
@@ -174,7 +183,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1798717354
   },
   {
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798721339
   },
   {
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1798707019
   },
   {
@@ -201,26 +210,8 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 22,
-   "first_seen": 1798703551
-  },
-  {
-   "title": "지지율 28%인 와중에도 일베 극우 찾으시는군요 허허",
-   "url": "https://www.clien.net/service/board/park/19317864",
-   "murl": null,
-   "comments": 18,
-   "cat": "모공",
    "rank": 23,
-   "first_seen": 1798691756
-  },
-  {
-   "title": "답답해서 씁니다.",
-   "url": "https://www.clien.net/service/board/park/19318207",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 24,
-   "first_seen": 1798728692
+   "first_seen": 1798703551
   },
   {
    "title": "5억기부한다는걸 간신히 말려 3억기부",
@@ -228,7 +219,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 25,
+   "rank": 24,
    "first_seen": 1798725389
   },
   {
@@ -237,7 +228,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1798721339
   },
   {
@@ -246,7 +237,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 27,
+   "rank": 26,
    "first_seen": 1798721339
   },
   {
@@ -255,7 +246,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 28,
+   "rank": 27,
    "first_seen": 1798703551
   },
   {
@@ -264,7 +255,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 29,
+   "rank": 28,
    "first_seen": 1798728692
   },
   {
@@ -273,16 +264,21 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 30,
+   "rank": 29,
    "first_seen": 1798698890
+  },
+  {
+   "title": "대한민국 국민의 70%가 기득권이네요",
+   "url": "https://www.clien.net/service/board/park/19317898",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798695239
   }
  ],
- "checked": "2026-12-31T14:51:32Z",
+ "checked": "2026-12-31T15:44:16Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316620": 1798469744,
-  "https://www.clien.net/service/board/park/19316640": 1798469744,
-  "https://www.clien.net/service/board/park/19316580": 1798469744,
-  "https://www.clien.net/service/board/park/19316579": 1798469744,
   "https://www.clien.net/service/board/park/19316667": 1798472813,
   "https://www.clien.net/service/board/park/19316657": 1798472813,
   "https://www.clien.net/service/board/park/19316643": 1798476526,
@@ -563,6 +559,7 @@
   "https://www.clien.net/service/board/park/19318143": 1798725389,
   "https://www.clien.net/service/board/park/19318159": 1798728692,
   "https://www.clien.net/service/board/park/19318207": 1798728692,
-  "https://www.clien.net/service/board/park/19317975": 1798728692
+  "https://www.clien.net/service/board/park/19317975": 1798728692,
+  "https://www.clien.net/service/board/park/19318218": 1798731856
  }
 }
