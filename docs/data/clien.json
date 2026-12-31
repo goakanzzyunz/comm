@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T13:56:30Z",
+ "updated": "2026-12-31T14:51:32Z",
  "items": [
   {
    "title": "한강버스 대놓고 여론조작 심하네요",
@@ -19,7 +19,7 @@
    "title": "펌) 20대가 진짜 분노해야 할것들",
    "url": "https://www.clien.net/service/board/park/19317927",
    "murl": null,
-   "comments": 36,
+   "comments": 37,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798695239
@@ -52,13 +52,31 @@
    "first_seen": 1798691756
   },
   {
+   "title": "[조희대] 신입때부터 정치판사가 어둠시절 꿀빨았네요.",
+   "url": "https://www.clien.net/service/board/park/19318172",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1798725389
+  },
+  {
    "title": "이재명 '국가기관 여기저기 찢어 놓으면 안 돼'",
    "url": "https://www.clien.net/service/board/park/19318071",
    "murl": null,
-   "comments": 25,
+   "comments": 26,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1798713989
+  },
+  {
+   "title": "2030에 대해 부정적인 글을 적는분들께",
+   "url": "https://www.clien.net/service/board/park/19318120",
+   "murl": null,
+   "comments": 53,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798725389
   },
   {
    "title": "전·현직 교사들 “우리가 가르친 학생들 ‘탄핵 규탄’ 안타까워…극우의 교실 침투 경계”",
@@ -66,7 +84,7 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 7,
+   "rank": 9,
    "first_seen": 1798703551
   },
   {
@@ -75,17 +93,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 8,
+   "rank": 10,
    "first_seen": 1798698890
-  },
-  {
-   "title": "학생 시위가 극우가 짠거는 이미 증명된사실입니다",
-   "url": "https://www.clien.net/service/board/park/19317829",
-   "murl": null,
-   "comments": 23,
-   "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798687898
   },
   {
    "title": "건보공단 인건비 사태, 이대로 묻혀서는 안 된다고 생각합니다.",
@@ -93,7 +102,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1798710492
   },
   {
@@ -102,7 +111,7 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1798698890
   },
   {
@@ -111,17 +120,17 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1798691756
   },
   {
-   "title": "요즘 민주진영이 심하게 충격받았다는게 눈에 보여요",
-   "url": "https://www.clien.net/service/board/park/19317803",
+   "title": "클리앙 뉴재명들 새로운 프레임 짯네요",
+   "url": "https://www.clien.net/service/board/park/19318072",
    "murl": null,
-   "comments": 21,
+   "comments": 13,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798687898
+   "rank": 14,
+   "first_seen": 1798713989
   },
   {
    "title": "김민석이 국민참여경선 원칙도 안지키려하네요",
@@ -129,7 +138,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1798698890
   },
   {
@@ -138,44 +147,8 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798691756
-  },
-  {
-   "title": "어제 아들과 조희대 탄핵관련 나눈 얘기",
-   "url": "https://www.clien.net/service/board/park/19317805",
-   "murl": null,
-   "comments": 48,
-   "cat": "모공",
    "rank": 16,
-   "first_seen": 1798684097
-  },
-  {
-   "title": "[조희대] 신입때부터 정치판사가 어둠시절 꿀빨았네요.",
-   "url": "https://www.clien.net/service/board/park/19318172",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798725389
-  },
-  {
-   "title": "2030에 대해 부정적인 글을 적는분들께",
-   "url": "https://www.clien.net/service/board/park/19318120",
-   "murl": null,
-   "comments": 50,
-   "cat": "모공",
-   "rank": 18,
-   "first_seen": 1798725389
-  },
-  {
-   "title": "클리앙 뉴재명들 새로운 프레임 짯네요",
-   "url": "https://www.clien.net/service/board/park/19318072",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798713989
+   "first_seen": 1798691756
   },
   {
    "title": "펌) 20대가 진짜 분노해야 할것들 jpg",
@@ -183,8 +156,26 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 20,
+   "rank": 17,
    "first_seen": 1798698890
+  },
+  {
+   "title": "펌) 20대가 진짜 분노해야 할것들 ㄷㄷㄷ",
+   "url": "https://www.clien.net/service/board/park/19318159",
+   "murl": null,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798728692
+  },
+  {
+   "title": "교복행진 공보팀장 국짐 빽박증거 ㅋㅋㅋ",
+   "url": "https://www.clien.net/service/board/park/19318086",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1798717354
   },
   {
    "title": "이 정권이 진짜 한심하다 느껴지는게",
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798721339
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798707019
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798703551
   },
   {
@@ -219,17 +210,26 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798691756
   },
   {
-   "title": "확실한 건 민주당은 지금 폭주에 대해서 대가를 치를 겁니다",
-   "url": "https://www.clien.net/service/board/park/19317823",
+   "title": "답답해서 씁니다.",
+   "url": "https://www.clien.net/service/board/park/19318207",
    "murl": null,
-   "comments": 59,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 24,
+   "first_seen": 1798728692
+  },
+  {
+   "title": "5억기부한다는걸 간신히 말려 3억기부",
+   "url": "https://www.clien.net/service/board/park/19318143",
+   "murl": null,
+   "comments": 3,
    "cat": "모공",
    "rank": 25,
-   "first_seen": 1798687898
+   "first_seen": 1798725389
   },
   {
    "title": "어머니 민주당 입당 성공!!!",
@@ -241,47 +241,44 @@
    "first_seen": 1798721339
   },
   {
-   "title": "한강버스는 근본적인 문제점의 해결이 불가능합니다.",
-   "url": "https://www.clien.net/service/board/park/19317990",
-   "murl": null,
-   "comments": 29,
-   "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798703551
-  },
-  {
-   "title": "조희대 탄핵반대 논리가 너무 빈약하군요",
-   "url": "https://www.clien.net/service/board/park/19317818",
-   "murl": null,
-   "comments": 35,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798687898
-  },
-  {
-   "title": "5억기부한다는걸 간신히 말려 3억기부",
-   "url": "https://www.clien.net/service/board/park/19318143",
-   "murl": null,
-   "comments": 2,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798725389
-  },
-  {
    "title": "“10%가 대학 전체 대변하나”…교수들 학생총회에 쓴소리",
    "url": "https://www.clien.net/service/board/park/19318100",
    "murl": null,
-   "comments": 24,
+   "comments": 26,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798721339
+  },
+  {
+   "title": "한강버스는 근본적인 문제점의 해결이 불가능합니다.",
+   "url": "https://www.clien.net/service/board/park/19317990",
+   "murl": null,
+   "comments": 30,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798703551
+  },
+  {
+   "title": "항공사고 유튜버 다큐9분의 무안공항 제주항공 참사 보고서를 본 생각",
+   "url": "https://www.clien.net/service/board/park/19317975",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798728692
+  },
+  {
+   "title": "대한민국에 대형마트는 이마트, 롯데마트 뿐...",
+   "url": "https://www.clien.net/service/board/park/19317906",
+   "murl": null,
+   "comments": 21,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798721339
+   "first_seen": 1798698890
   }
  ],
- "checked": "2026-12-31T13:56:30Z",
+ "checked": "2026-12-31T14:51:32Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316596": 1798466411,
-  "https://www.clien.net/service/board/park/19316470": 1798466411,
-  "https://www.clien.net/service/board/park/19316639": 1798466411,
   "https://www.clien.net/service/board/park/19316620": 1798469744,
   "https://www.clien.net/service/board/park/19316640": 1798469744,
   "https://www.clien.net/service/board/park/19316580": 1798469744,
@@ -563,6 +560,9 @@
   "https://www.clien.net/service/board/park/19318100": 1798721339,
   "https://www.clien.net/service/board/park/19318172": 1798725389,
   "https://www.clien.net/service/board/park/19318120": 1798725389,
-  "https://www.clien.net/service/board/park/19318143": 1798725389
+  "https://www.clien.net/service/board/park/19318143": 1798725389,
+  "https://www.clien.net/service/board/park/19318159": 1798728692,
+  "https://www.clien.net/service/board/park/19318207": 1798728692,
+  "https://www.clien.net/service/board/park/19317975": 1798728692
  }
 }
