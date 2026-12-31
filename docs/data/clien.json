@@ -4,25 +4,25 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T19:41:11Z",
+ "updated": "2026-12-31T20:36:07Z",
  "items": [
-  {
-   "title": "[조희대] 신입때부터 정치판사가 어둠시절 꿀빨았네요.",
-   "url": "https://www.clien.net/service/board/park/19318172",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798725389
-  },
   {
    "title": "나는 왜 이재명을 싫어하게 되었을까요?",
    "url": "https://www.clien.net/service/board/park/19318218",
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798731856
+  },
+  {
+   "title": "[조희대] 신입때부터 정치판사가 어둠시절 꿀빨았네요.",
+   "url": "https://www.clien.net/service/board/park/19318172",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 2,
+   "first_seen": 1798725389
   },
   {
    "title": "답답해서 씁니다.",
@@ -88,30 +88,12 @@
    "first_seen": 1798717354
   },
   {
-   "title": "이 정권이 진짜 한심하다 느껴지는게",
-   "url": "https://www.clien.net/service/board/park/19318027",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 10,
-   "first_seen": 1798721339
-  },
-  {
-   "title": "한국엔 네이버와 카카오톡 쿠팡이 있고 모두의 AI도 있습니다.",
-   "url": "https://www.clien.net/service/board/park/19318012",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798707019
-  },
-  {
    "title": "5억기부한다는걸 간신히 말려 3억기부",
    "url": "https://www.clien.net/service/board/park/19318143",
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798725389
   },
   {
@@ -120,7 +102,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 13,
+   "rank": 11,
    "first_seen": 1798721339
   },
   {
@@ -129,8 +111,17 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 14,
+   "rank": 12,
    "first_seen": 1798721339
+  },
+  {
+   "title": "탄핵반대 대학생들 조만간 대반전 맞을듯 합니다",
+   "url": "https://www.clien.net/service/board/park/19318204",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 13,
+   "first_seen": 1798735501
   },
   {
    "title": "왠만해서는 서울을 벗어나서 살면 안됩니다.",
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 80,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798735501
   },
   {
@@ -147,16 +138,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798735501
-  },
-  {
-   "title": "탄핵반대 대학생들 조만간 대반전 맞을듯 합니다",
-   "url": "https://www.clien.net/service/board/park/19318204",
-   "murl": null,
-   "comments": 9,
-   "cat": "모공",
-   "rank": 17,
+   "rank": 15,
    "first_seen": 1798735501
   },
   {
@@ -165,7 +147,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 18,
+   "rank": 16,
    "first_seen": 1798735501
   },
   {
@@ -174,7 +156,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 19,
+   "rank": 17,
    "first_seen": 1798738925
   },
   {
@@ -183,7 +165,7 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 20,
+   "rank": 18,
    "first_seen": 1798738925
   },
   {
@@ -192,7 +174,7 @@
    "murl": null,
    "comments": 32,
    "cat": "모공",
-   "rank": 21,
+   "rank": 19,
    "first_seen": 1798742558
   },
   {
@@ -201,7 +183,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 22,
+   "rank": 20,
    "first_seen": 1798738925
   },
   {
@@ -210,7 +192,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 23,
+   "rank": 21,
    "first_seen": 1798742558
   },
   {
@@ -219,7 +201,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 24,
+   "rank": 22,
    "first_seen": 1798742558
   },
   {
@@ -228,16 +210,16 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 25,
+   "rank": 23,
    "first_seen": 1798742558
   },
   {
    "title": "한국은행 세종이전에 찬성하시는 분들은 먼저 국민연금부터 직접 고쳐서 증명해주시면",
    "url": "https://www.clien.net/service/board/park/19318259",
    "murl": null,
-   "comments": 8,
+   "comments": 9,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1798746070
   },
   {
@@ -246,7 +228,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 27,
+   "rank": 25,
    "first_seen": 1798742558
   },
   {
@@ -255,7 +237,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1798746070
   },
   {
@@ -264,7 +246,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 29,
+   "rank": 27,
    "first_seen": 1798746070
   },
   {
@@ -273,13 +255,30 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1798746070
+  },
+  {
+   "title": "이재명 대통렁님을 공격하는 이유",
+   "url": "https://www.clien.net/service/board/park/19318099",
+   "murl": null,
+   "comments": 33,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798749366
+  },
+  {
+   "title": "이재명 - 투표권 17세로 하향하자",
+   "url": "https://www.clien.net/service/board/park/19318082",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798749366
   }
  ],
- "checked": "2026-12-31T19:41:11Z",
+ "checked": "2026-12-31T20:36:07Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316711": 1798487157,
   "https://www.clien.net/service/board/park/19316713": 1798490256,
   "https://www.clien.net/service/board/park/19316720": 1798495184,
   "https://www.clien.net/service/board/park/19316706": 1798495184,
@@ -562,6 +561,8 @@
   "https://www.clien.net/service/board/park/19318259": 1798746070,
   "https://www.clien.net/service/board/park/19318199": 1798746070,
   "https://www.clien.net/service/board/park/19318171": 1798746070,
-  "https://www.clien.net/service/board/park/19318165": 1798746070
+  "https://www.clien.net/service/board/park/19318165": 1798746070,
+  "https://www.clien.net/service/board/park/19318099": 1798749366,
+  "https://www.clien.net/service/board/park/19318082": 1798749366
  }
 }
