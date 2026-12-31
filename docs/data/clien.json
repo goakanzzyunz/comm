@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T23:17:03Z",
+ "updated": "2026-12-31T23:54:03Z",
  "items": [
   {
    "title": "나는 왜 이재명을 싫어하게 되었을까요?",
@@ -28,19 +28,10 @@
    "title": "답답해서 씁니다.",
    "url": "https://www.clien.net/service/board/park/19318207",
    "murl": null,
-   "comments": 18,
+   "comments": 19,
    "cat": "모공",
    "rank": 3,
    "first_seen": 1798728692
-  },
-  {
-   "title": "2030에 대해 부정적인 글을 적는분들께",
-   "url": "https://www.clien.net/service/board/park/19318120",
-   "murl": null,
-   "comments": 56,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798725389
   },
   {
    "title": "펌) 20대가 진짜 분노해야 할것들 ㄷㄷㄷ",
@@ -48,16 +39,16 @@
    "murl": null,
    "comments": 36,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798728692
   },
   {
    "title": "개인적으로 지방 소멸론자 입니다.",
    "url": "https://www.clien.net/service/board/park/19318272",
    "murl": null,
-   "comments": 41,
+   "comments": 65,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798754267
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798735501
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798725389
   },
   {
@@ -84,14 +75,23 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798721339
+  },
+  {
+   "title": "(비판) 클리앙은 달라졌죠",
+   "url": "https://www.clien.net/service/board/park/19318242",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798742558
   },
   {
    "title": "탄핵반대 대학생들 조만간 대반전 맞을듯 합니다",
    "url": "https://www.clien.net/service/board/park/19318204",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "모공",
    "rank": 10,
    "first_seen": 1798735501
@@ -100,10 +100,19 @@
    "title": "왠만해서는 서울을 벗어나서 살면 안됩니다.",
    "url": "https://www.clien.net/service/board/park/19318191",
    "murl": null,
-   "comments": 80,
+   "comments": 84,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1798735501
+  },
+  {
+   "title": "캡티바 중고차 한대 들였습니다",
+   "url": "https://www.clien.net/service/board/cm_car/19318169",
+   "murl": null,
+   "comments": 7,
+   "cat": "굴당",
+   "rank": 12,
+   "first_seen": 1798759023
   },
   {
    "title": "조희대 - 대법원 격려금 일체관여 안해? 두달뒤에 관행 타령",
@@ -111,7 +120,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1798735501
   },
   {
@@ -120,7 +129,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 13,
+   "rank": 14,
    "first_seen": 1798738925
   },
   {
@@ -129,26 +138,17 @@
    "murl": null,
    "comments": 27,
    "cat": "모공",
-   "rank": 14,
+   "rank": 15,
    "first_seen": 1798738925
   },
   {
-   "title": "사실 펨코는 민주당에 우호적인 사이트였습니다.",
-   "url": "https://www.clien.net/service/board/park/19318115",
+   "title": "'AI가 암을 고치지는 못해'라는 말에 4기 암 환자가 남긴 글",
+   "url": "https://www.clien.net/service/board/park/19318261",
    "murl": null,
-   "comments": 32,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798742558
-  },
-  {
-   "title": "(비판) 클리앙은 달라졌죠",
-   "url": "https://www.clien.net/service/board/park/19318242",
-   "murl": null,
-   "comments": 1,
+   "comments": 13,
    "cat": "모공",
    "rank": 16,
-   "first_seen": 1798742558
+   "first_seen": 1798756714
   },
   {
    "title": "곽상도 아들 50억과 이재명 정부",
@@ -160,12 +160,21 @@
    "first_seen": 1798742558
   },
   {
+   "title": "이재명 대통령의 '패싸움 소집'…국민과 제대로 한판?",
+   "url": "https://www.clien.net/service/board/park/19318276",
+   "murl": null,
+   "comments": null,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798761242
+  },
+  {
    "title": "한국은행 세종이전에 찬성하시는 분들은 먼저 국민연금부터 직접 고쳐서 증명해주시면",
    "url": "https://www.clien.net/service/board/park/19318259",
    "murl": null,
-   "comments": 15,
+   "comments": 19,
    "cat": "모공",
-   "rank": 18,
+   "rank": 19,
    "first_seen": 1798746070
   },
   {
@@ -174,7 +183,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 19,
+   "rank": 20,
    "first_seen": 1798751872
   },
   {
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798746070
   },
   {
@@ -192,17 +201,8 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 21,
-   "first_seen": 1798746070
-  },
-  {
-   "title": "캡티바 중고차 한대 들였습니다",
-   "url": "https://www.clien.net/service/board/cm_car/19318169",
-   "murl": null,
-   "comments": 6,
-   "cat": "굴당",
    "rank": 22,
-   "first_seen": 1798759023
+   "first_seen": 1798746070
   },
   {
    "title": "한국은행 이전에 관한 썰 (수사 중)",
@@ -214,13 +214,22 @@
    "first_seen": 1798746070
   },
   {
-   "title": "'AI가 암을 고치지는 못해'라는 말에 4기 암 환자가 남긴 글",
-   "url": "https://www.clien.net/service/board/park/19318261",
+   "title": "2027년 목표는 살아남기입니다",
+   "url": "https://www.clien.net/service/board/park/19318281",
    "murl": null,
-   "comments": 12,
+   "comments": 1,
    "cat": "모공",
    "rank": 24,
-   "first_seen": 1798756714
+   "first_seen": 1798761242
+  },
+  {
+   "title": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
+   "url": "https://www.clien.net/service/board/park/19318266",
+   "murl": null,
+   "comments": 4,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798761242
   },
   {
    "title": "타종보면서 케잌 하나 잘랐네요",
@@ -228,8 +237,17 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 25,
+   "rank": 26,
    "first_seen": 1798756714
+  },
+  {
+   "title": "일본산당 여러분 새해 복 많이 받으세요~",
+   "url": "https://www.clien.net/service/board/cm_japanlive/19318252",
+   "murl": null,
+   "comments": 4,
+   "cat": "일본산당",
+   "rank": 27,
+   "first_seen": 1798761242
   },
   {
    "title": "2027년 붉은 양의 해가 밝았습니다.",
@@ -237,7 +255,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 26,
+   "rank": 28,
    "first_seen": 1798756714
   },
   {
@@ -246,7 +264,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 27,
+   "rank": 29,
    "first_seen": 1798759023
   },
   {
@@ -255,32 +273,12 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798759023
-  },
-  {
-   "title": "공공기관 이전 첫 빠따(?)였던 회사에서 장기 근무 중입니다.",
-   "url": "https://www.clien.net/service/board/park/19318126",
-   "murl": null,
-   "comments": 38,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798759023
-  },
-  {
-   "title": "오랜만에 쓰는글..",
-   "url": "https://www.clien.net/service/board/park/19318125",
-   "murl": null,
-   "comments": 3,
-   "cat": "모공",
    "rank": 30,
    "first_seen": 1798759023
   }
  ],
- "checked": "2026-12-31T23:17:03Z",
+ "checked": "2026-12-31T23:54:03Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316742": 1798501042,
-  "https://www.clien.net/service/board/park/19316678": 1798501042,
   "https://www.clien.net/service/board/park/19316767": 1798504091,
   "https://www.clien.net/service/board/park/19316757": 1798504091,
   "https://www.clien.net/service/board/park/19316630": 1798504091,
@@ -566,6 +564,10 @@
   "https://www.clien.net/service/board/park/19318234": 1798759023,
   "https://www.clien.net/service/board/park/19318173": 1798759023,
   "https://www.clien.net/service/board/park/19318126": 1798759023,
-  "https://www.clien.net/service/board/park/19318125": 1798759023
+  "https://www.clien.net/service/board/park/19318125": 1798759023,
+  "https://www.clien.net/service/board/park/19318276": 1798761242,
+  "https://www.clien.net/service/board/park/19318281": 1798761242,
+  "https://www.clien.net/service/board/park/19318266": 1798761242,
+  "https://www.clien.net/service/board/cm_japanlive/19318252": 1798761242
  }
 }
