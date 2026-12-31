@@ -4,33 +4,15 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T16:45:01Z",
+ "updated": "2026-12-31T17:42:05Z",
  "items": [
-  {
-   "title": "한강버스 대놓고 여론조작 심하네요",
-   "url": "https://www.clien.net/service/board/park/19317938",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 1,
-   "first_seen": 1798695239
-  },
-  {
-   "title": "펌) 20대가 진짜 분노해야 할것들",
-   "url": "https://www.clien.net/service/board/park/19317927",
-   "murl": null,
-   "comments": 37,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798695239
-  },
   {
    "title": "[조희대] 신입때부터 정치판사가 어둠시절 꿀빨았네요.",
    "url": "https://www.clien.net/service/board/park/19318172",
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 3,
+   "rank": 1,
    "first_seen": 1798725389
   },
   {
@@ -39,25 +21,16 @@
    "murl": null,
    "comments": 12,
    "cat": "모공",
-   "rank": 4,
+   "rank": 2,
    "first_seen": 1798703551
-  },
-  {
-   "title": "탄핵 사유 첫번째만 확인해봤는데 생각보다 논리가 탄탄하네요.",
-   "url": "https://www.clien.net/service/board/park/19317912",
-   "murl": null,
-   "comments": 60,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798695239
   },
   {
    "title": "나는 왜 이재명을 싫어하게 되었을까요?",
    "url": "https://www.clien.net/service/board/park/19318218",
    "murl": null,
-   "comments": 11,
+   "comments": 13,
    "cat": "모공",
-   "rank": 6,
+   "rank": 3,
    "first_seen": 1798731856
   },
   {
@@ -66,16 +39,16 @@
    "murl": null,
    "comments": 18,
    "cat": "모공",
-   "rank": 7,
+   "rank": 4,
    "first_seen": 1798728692
   },
   {
    "title": "2030에 대해 부정적인 글을 적는분들께",
    "url": "https://www.clien.net/service/board/park/19318120",
    "murl": null,
-   "comments": 55,
+   "comments": 56,
    "cat": "모공",
-   "rank": 8,
+   "rank": 5,
    "first_seen": 1798725389
   },
   {
@@ -84,7 +57,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 9,
+   "rank": 6,
    "first_seen": 1798713989
   },
   {
@@ -93,7 +66,7 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 10,
+   "rank": 7,
    "first_seen": 1798703551
   },
   {
@@ -102,16 +75,16 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 11,
+   "rank": 8,
    "first_seen": 1798698890
   },
   {
    "title": "펌) 20대가 진짜 분노해야 할것들 ㄷㄷㄷ",
    "url": "https://www.clien.net/service/board/park/19318159",
    "murl": null,
-   "comments": 30,
+   "comments": 35,
    "cat": "모공",
-   "rank": 12,
+   "rank": 9,
    "first_seen": 1798728692
   },
   {
@@ -120,7 +93,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 13,
+   "rank": 10,
    "first_seen": 1798713989
   },
   {
@@ -129,17 +102,8 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 14,
+   "rank": 11,
    "first_seen": 1798710492
-  },
-  {
-   "title": "한강버스가 왜 문제냐면요",
-   "url": "https://www.clien.net/service/board/park/19317931",
-   "murl": null,
-   "comments": 42,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798698890
   },
   {
    "title": "김민석이 국민참여경선 원칙도 안지키려하네요",
@@ -147,7 +111,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 16,
+   "rank": 12,
    "first_seen": 1798698890
   },
   {
@@ -156,7 +120,7 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 17,
+   "rank": 13,
    "first_seen": 1798698890
   },
   {
@@ -165,7 +129,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 18,
+   "rank": 14,
    "first_seen": 1798717354
   },
   {
@@ -174,7 +138,7 @@
    "murl": null,
    "comments": 21,
    "cat": "모공",
-   "rank": 19,
+   "rank": 15,
    "first_seen": 1798721339
   },
   {
@@ -183,7 +147,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 20,
+   "rank": 16,
    "first_seen": 1798707019
   },
   {
@@ -192,7 +156,7 @@
    "murl": null,
    "comments": 44,
    "cat": "모공",
-   "rank": 21,
+   "rank": 17,
    "first_seen": 1798703551
   },
   {
@@ -201,7 +165,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 22,
+   "rank": 18,
    "first_seen": 1798725389
   },
   {
@@ -210,7 +174,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 23,
+   "rank": 19,
    "first_seen": 1798721339
   },
   {
@@ -219,7 +183,7 @@
    "murl": null,
    "comments": 26,
    "cat": "모공",
-   "rank": 24,
+   "rank": 20,
    "first_seen": 1798721339
   },
   {
@@ -228,16 +192,16 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 25,
+   "rank": 21,
    "first_seen": 1798703551
   },
   {
    "title": "왠만해서는 서울을 벗어나서 살면 안됩니다.",
    "url": "https://www.clien.net/service/board/park/19318191",
    "murl": null,
-   "comments": 78,
+   "comments": 80,
    "cat": "모공",
-   "rank": 26,
+   "rank": 22,
    "first_seen": 1798735501
   },
   {
@@ -246,16 +210,16 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 27,
+   "rank": 23,
    "first_seen": 1798735501
   },
   {
    "title": "항공사고 유튜버 다큐9분의 무안공항 제주항공 참사 보고서를 본 생각",
    "url": "https://www.clien.net/service/board/park/19317975",
    "murl": null,
-   "comments": 9,
+   "comments": 10,
    "cat": "모공",
-   "rank": 28,
+   "rank": 24,
    "first_seen": 1798728692
   },
   {
@@ -264,7 +228,7 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 29,
+   "rank": 25,
    "first_seen": 1798735501
   },
   {
@@ -273,18 +237,48 @@
    "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 30,
+   "rank": 26,
    "first_seen": 1798735501
+  },
+  {
+   "title": "그들이 진보에게만 분노하는 이유",
+   "url": "https://www.clien.net/service/board/park/19318182",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 27,
+   "first_seen": 1798738925
+  },
+  {
+   "title": "금융기관 이전에 대한 개인적인 생각",
+   "url": "https://www.clien.net/service/board/park/19318134",
+   "murl": null,
+   "comments": 27,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798738925
+  },
+  {
+   "title": "5.18 유공자 명단을 공개하라는 사람들이 있더라구요.",
+   "url": "https://www.clien.net/service/board/park/19318093",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798738925
+  },
+  {
+   "title": "원래 영웅에게 시련은 있는법입니다",
+   "url": "https://www.clien.net/service/board/park/19317986",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798738925
   }
  ],
- "checked": "2026-12-31T16:45:01Z",
+ "checked": "2026-12-31T17:42:05Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316643": 1798476526,
-  "https://www.clien.net/service/board/park/19316701": 1798476526,
-  "https://www.clien.net/service/board/park/19316683": 1798476526,
-  "https://www.clien.net/service/board/park/19316658": 1798476526,
-  "https://www.clien.net/service/board/park/19316687": 1798476526,
-  "https://www.clien.net/service/board/park/19316614": 1798476526,
   "https://www.clien.net/service/board/park/19316526": 1798479863,
   "https://www.clien.net/service/board/park/19316522": 1798479863,
   "https://www.clien.net/service/board/park/19316709": 1798483508,
@@ -562,6 +556,10 @@
   "https://www.clien.net/service/board/park/19318191": 1798735501,
   "https://www.clien.net/service/board/park/19318155": 1798735501,
   "https://www.clien.net/service/board/park/19318204": 1798735501,
-  "https://www.clien.net/service/board/park/19318186": 1798735501
+  "https://www.clien.net/service/board/park/19318186": 1798735501,
+  "https://www.clien.net/service/board/park/19318182": 1798738925,
+  "https://www.clien.net/service/board/park/19318134": 1798738925,
+  "https://www.clien.net/service/board/park/19318093": 1798738925,
+  "https://www.clien.net/service/board/park/19317986": 1798738925
  }
 }
