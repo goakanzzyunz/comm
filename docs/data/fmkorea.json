@@ -4,69 +4,132 @@
  "source": "https://www.fmkorea.com/best",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T01:09:06Z",
+ "updated": "2026-12-31T01:39:04Z",
  "items": [
-  {
-   "title": "무안공항 참사 중간보고서 읽은 다큐9분의 생각",
-   "url": "https://www.fmkorea.com/10705836618",
-   "murl": "https://m.fmkorea.com/10705836618",
-   "comments": 587,
-   "cat": "유머",
-   "rank": 1,
-   "first_seen": 1798673499
-  },
-  {
-   "title": "이순채 이삭토스트 유료광고의 정체.jpg",
-   "url": "https://www.fmkorea.com/10704650633",
-   "murl": "https://m.fmkorea.com/10704650633",
-   "comments": 799,
-   "cat": "유머",
-   "rank": 2,
-   "first_seen": 1798675744
-  },
   {
    "title": "건보공단 5000억 횡령에 대한 공익근무요원 반응.jpg",
    "url": "https://www.fmkorea.com/10704916186",
    "murl": "https://m.fmkorea.com/10704916186",
-   "comments": 786,
+   "comments": 803,
+   "cat": "유머",
+   "rank": 1,
+   "first_seen": 1798673946
+  },
+  {
+   "title": "무안공항 참사 중간보고서 읽은 다큐9분의 생각",
+   "url": "https://www.fmkorea.com/10705836618",
+   "murl": "https://m.fmkorea.com/10705836618",
+   "comments": 648,
+   "cat": "유머",
+   "rank": 2,
+   "first_seen": 1798673499
+  },
+  {
+   "title": "학생들이 뒷배가 있고 지령을 받고 있다구요???",
+   "url": "https://www.fmkorea.com/10705890327",
+   "murl": "https://m.fmkorea.com/10705890327",
+   "comments": 285,
    "cat": "유머",
    "rank": 3,
-   "first_seen": 1798673946
+   "first_seen": 1798675744
   },
   {
    "title": "[쿠팡] 꼬깔콘 트러플베이컨맛, 67g, 4개 (3,500원) (와우무료)",
    "url": "https://www.fmkorea.com/10705547288",
    "murl": "https://m.fmkorea.com/10705547288",
-   "comments": 32,
+   "comments": 37,
    "cat": null,
    "rank": 4,
    "first_seen": 1798675744
   },
   {
+   "title": "KBS 출신 유재석이 KBS 대상 2개 밖에 없는 이유",
+   "url": "https://www.fmkorea.com/10705583560",
+   "murl": "https://m.fmkorea.com/10705583560",
+   "comments": 33,
+   "cat": "유머",
+   "rank": 5,
+   "first_seen": 1798681144
+  },
+  {
+   "title": "2살 딸한테 불닭소스맥이고 죽인년",
+   "url": "https://www.fmkorea.com/10706074386",
+   "murl": "https://m.fmkorea.com/10706074386",
+   "comments": 84,
+   "cat": "유머",
+   "rank": 6,
+   "first_seen": 1798681144
+  },
+  {
+   "title": "[A.빌라 v 리버풀] 프림퐁 목을 잡았던 잭슨 ㄷㄷ",
+   "url": "https://www.fmkorea.com/10705701067",
+   "murl": "https://m.fmkorea.com/10705701067",
+   "comments": 21,
+   "cat": "유머",
+   "rank": 7,
+   "first_seen": 1798681144
+  },
+  {
+   "title": "[속보] 문체부, 대규모 돔구장 후보지로 부산 북항 선정",
+   "url": "https://www.fmkorea.com/10706063742",
+   "murl": "https://m.fmkorea.com/10706063742",
+   "comments": 172,
+   "cat": "유머",
+   "rank": 8,
+   "first_seen": 1798681144
+  },
+  {
+   "title": "경악스런 NBA 선수들 손 크기",
+   "url": "https://www.fmkorea.com/10705945924",
+   "murl": "https://m.fmkorea.com/10705945924",
+   "comments": 239,
+   "cat": "유머",
+   "rank": 9,
+   "first_seen": 1798681144
+  },
+  {
+   "title": "[A.빌라 v 리버풀] 밍스 위험한 태클 옐로카드",
+   "url": "https://www.fmkorea.com/10705692462",
+   "murl": "https://m.fmkorea.com/10705692462",
+   "comments": 35,
+   "cat": "유머",
+   "rank": 10,
+   "first_seen": 1798681144
+  },
+  {
+   "title": "[공홈] 클뤼프 브뤼헤, 이반 레코 감독 경질",
+   "url": "https://www.fmkorea.com/10704998777",
+   "murl": "https://m.fmkorea.com/10704998777",
+   "comments": 18,
+   "cat": "축구소식",
+   "rank": 11,
+   "first_seen": 1798681144
+  },
+  {
    "title": "부업이 본업이 되버린 어느 조직",
    "url": "https://www.fmkorea.com/10704811526",
    "murl": "https://m.fmkorea.com/10704811526",
-   "comments": 12,
+   "comments": 25,
    "cat": "미스터리",
-   "rank": 5,
+   "rank": 12,
    "first_seen": 1798679346
   },
   {
    "title": "콘서트에 제발 씻고 오라는 태연",
    "url": "https://www.fmkorea.com/10705859727",
    "murl": "https://m.fmkorea.com/10705859727",
-   "comments": 206,
+   "comments": 951,
    "cat": "유머",
-   "rank": 6,
+   "rank": 13,
    "first_seen": 1798679346
   },
   {
    "title": "솔란케가 손흥민 유니폼을 배치한 위치 ㄷㄷㄷㄷㄷ",
    "url": "https://www.fmkorea.com/10705922964",
    "murl": "https://m.fmkorea.com/10705922964",
-   "comments": 38,
+   "comments": 94,
    "cat": "유머",
-   "rank": 7,
+   "rank": 14,
    "first_seen": 1798679346
   },
   {
@@ -75,155 +138,92 @@
    "murl": "https://m.fmkorea.com/10705671510",
    "comments": 7,
    "cat": "FM27자료실",
-   "rank": 8,
+   "rank": 15,
    "first_seen": 1798679346
   },
   {
    "title": "[속보] 대구가톨릭대 학생총회, 대법원장 탄핵소추 규탄 가결",
    "url": "https://www.fmkorea.com/10705014486",
    "murl": "https://m.fmkorea.com/10705014486",
-   "comments": 15,
+   "comments": 20,
    "cat": "유머",
-   "rank": 9,
+   "rank": 16,
    "first_seen": 1798679346
   },
   {
    "title": "(속보)강원도교육청-경찰 정보과, 교복행진 참여 학생들 정보 공유 ㄷㄷㄷ",
    "url": "https://www.fmkorea.com/10705969242",
    "murl": "https://m.fmkorea.com/10705969242",
-   "comments": 108,
+   "comments": 233,
    "cat": "유머",
-   "rank": 10,
+   "rank": 17,
    "first_seen": 1798679346
   },
   {
    "title": "[에픽게임즈] Another Crab's Treasure (무료) (무료)",
    "url": "https://www.fmkorea.com/10705381263",
    "murl": "https://m.fmkorea.com/10705381263",
-   "comments": 56,
+   "comments": 65,
    "cat": "핫딜",
-   "rank": 11,
+   "rank": 18,
    "first_seen": 1798679346
   },
   {
    "title": "20년 목수장인의 내 집 만들기 결과.jpg",
    "url": "https://www.fmkorea.com/10705533826",
    "murl": "https://m.fmkorea.com/10705533826",
-   "comments": 230,
+   "comments": 297,
    "cat": "유머",
-   "rank": 12,
+   "rank": 19,
    "first_seen": 1798679346
   },
   {
    "title": "\"교복행진 갔다고 선도위 열어\"...제보 중학생 \"처벌받게 됐다\"",
    "url": "https://www.fmkorea.com/10705986352",
    "murl": "https://m.fmkorea.com/10705986352",
-   "comments": 342,
+   "comments": 465,
    "cat": "유머",
-   "rank": 13,
+   "rank": 20,
    "first_seen": 1798679346
   },
   {
    "title": "계명대 총회가 감동적인 이유",
    "url": "https://www.fmkorea.com/10705815291",
    "murl": "https://m.fmkorea.com/10705815291",
-   "comments": 43,
+   "comments": 49,
    "cat": "유머",
-   "rank": 14,
+   "rank": 21,
    "first_seen": 1798677545
   },
   {
    "title": "[맨유v선덜랜드] 매과이어 PK 득 헤이닐두 반칙 ㄷㄷㄷㄷㄷ",
    "url": "https://www.fmkorea.com/10705642811",
    "murl": "https://m.fmkorea.com/10705642811",
-   "comments": 89,
+   "comments": 93,
    "cat": "유머",
-   "rank": 15,
+   "rank": 22,
    "first_seen": 1798677545
   },
   {
    "title": "영국 면직물이 중국에서 고전했던 이유...jpg",
    "url": "https://www.fmkorea.com/10705106369",
    "murl": "https://m.fmkorea.com/10705106369",
-   "comments": 107,
+   "comments": 118,
    "cat": "미스터리",
-   "rank": 16,
+   "rank": 23,
    "first_seen": 1798677545
   },
   {
    "title": "지방 소도시에서 학생총회로 5천명이 어캐모이냐고??",
    "url": "https://www.fmkorea.com/10705592055",
    "murl": "https://m.fmkorea.com/10705592055",
-   "comments": 138,
-   "cat": "유머",
-   "rank": 17,
-   "first_seen": 1798675744
-  },
-  {
-   "title": "학생들이 뒷배가 있고 지령을 받고 있다구요???",
-   "url": "https://www.fmkorea.com/10705890327",
-   "murl": "https://m.fmkorea.com/10705890327",
-   "comments": 254,
-   "cat": "유머",
-   "rank": 18,
-   "first_seen": 1798675744
-  },
-  {
-   "title": "무안공항 참사 중간보고서 읽은 다큐9분의 생각",
-   "url": "https://www.fmkorea.com/10705836618",
-   "murl": "https://m.fmkorea.com/10705836618",
-   "comments": 587,
-   "cat": "유머",
-   "rank": 19,
-   "first_seen": 1798673499
-  },
-  {
-   "title": "(반박불가) 현재 맨유 에이스",
-   "url": "https://www.fmkorea.com/10705697063",
-   "murl": "https://m.fmkorea.com/10705697063",
-   "comments": 239,
-   "cat": "유머",
-   "rank": 20,
-   "first_seen": 1798673499
-  },
-  {
-   "title": "찐빠 냈던 계명대 학생총회 근황...",
-   "url": "https://www.fmkorea.com/10705765849",
-   "murl": "https://m.fmkorea.com/10705765849",
-   "comments": 53,
-   "cat": "유머",
-   "rank": 21,
-   "first_seen": 1798673499
-  },
-  {
-   "title": "AI때문에 나락간 7개 기업.jpg",
-   "url": "https://www.fmkorea.com/10705781550",
-   "murl": "https://m.fmkorea.com/10705781550",
-   "comments": 590,
-   "cat": "유머",
-   "rank": 22,
-   "first_seen": 1798673499
-  },
-  {
-   "title": "백종원 \"피자를 슬라이스 한다구유? 그게 말이 되유?\"",
-   "url": "https://www.fmkorea.com/10704885086",
-   "murl": "https://m.fmkorea.com/10704885086",
-   "comments": 220,
-   "cat": "유머",
-   "rank": 23,
-   "first_seen": 1798673499
-  },
-  {
-   "title": "[A.빌라 v 리버풀] 리버풀 아라우호 빠지고 레오니 들어옵ㄴ다",
-   "url": "https://www.fmkorea.com/10705781610",
-   "murl": "https://m.fmkorea.com/10705781610",
-   "comments": 85,
+   "comments": 149,
    "cat": "유머",
    "rank": 24,
-   "first_seen": 1798673499
+   "first_seen": 1798675744
   }
  ],
- "checked": "2026-12-31T01:09:06Z",
+ "checked": "2026-12-31T01:39:04Z",
  "seen": {
   "https://www.fmkorea.com/10705163840": 1798673499,
   "https://www.fmkorea.com/10705308839": 1798673499,
@@ -269,6 +269,13 @@
   "https://www.fmkorea.com/10705969242": 1798679346,
   "https://www.fmkorea.com/10705381263": 1798679346,
   "https://www.fmkorea.com/10705533826": 1798679346,
-  "https://www.fmkorea.com/10705986352": 1798679346
+  "https://www.fmkorea.com/10705986352": 1798679346,
+  "https://www.fmkorea.com/10705583560": 1798681144,
+  "https://www.fmkorea.com/10706074386": 1798681144,
+  "https://www.fmkorea.com/10705701067": 1798681144,
+  "https://www.fmkorea.com/10706063742": 1798681144,
+  "https://www.fmkorea.com/10705945924": 1798681144,
+  "https://www.fmkorea.com/10705692462": 1798681144,
+  "https://www.fmkorea.com/10704998777": 1798681144
  }
 }
