@@ -4,123 +4,159 @@
  "source": "https://www.ppomppu.co.kr/hot.php",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T03:09:09Z",
+ "updated": "2026-12-31T03:39:09Z",
  "items": [
   {
-   "title": "1월 제로페이 할인 역대급 33",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=551133",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=money&no=551133",
-   "comments": 33,
-   "cat": "재테크포럼",
-   "rank": 1,
-   "first_seen": 1798677549
-  },
-  {
-   "title": "매달 배당 받는 미국 ETF 정리 32",
+   "title": "매달 배당 받는 미국 ETF 정리 102",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471393",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=stock&no=471393",
-   "comments": 32,
+   "comments": 102,
    "cat": "증권포럼",
-   "rank": 2,
+   "rank": 1,
    "first_seen": 1798686549
   },
   {
-   "title": "푼돈 챙기려다 에이스 알바생 놓치는 사장..jpg 35",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244880",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244880",
-   "comments": 35,
+   "title": "사우나 남녀 혼성, 2027년부터 금지 48",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244814",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244814",
+   "comments": 48,
    "cat": "자유게시판",
-   "rank": 3,
-   "first_seen": 1798686549
-  },
-  {
-   "title": "속보)부산 돔구장 확정 60",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baseball&no=703056",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=baseball&no=703056",
-   "comments": 60,
-   "cat": "야구포럼",
-   "rank": 4,
-   "first_seen": 1798682948
-  },
-  {
-   "title": "ㅇㅎ)평균 영상길이가 10초인 유튜버 20",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=801673",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=humor&no=801673",
-   "comments": 20,
-   "cat": "유머/감동",
-   "rank": 5,
+   "rank": 2,
    "first_seen": 1798681148
   },
   {
-   "title": "업소 에이스녀와 결혼한 사장.jpg 27",
+   "title": "생각보다 무식한 사람들 많네요 35",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=551129",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=money&no=551129",
+   "comments": 35,
+   "cat": "재테크포럼",
+   "rank": 3,
+   "first_seen": 1798673950
+  },
+  {
+   "title": "아는 동생이 기술고시 패스했는데 질투남 ㅋㅋ 39",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239811",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=problem&no=239811",
+   "comments": 39,
+   "cat": "고민포럼",
+   "rank": 4,
+   "first_seen": 1798688349
+  },
+  {
+   "title": "연말 연예대상 시상식에 분노 중인 펨코.jpg 35",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244903",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244903",
+   "comments": 35,
+   "cat": "자유게시판",
+   "rank": 5,
+   "first_seen": 1798688349
+  },
+  {
+   "title": "1월 제로페이 할인 역대급 36",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=money&no=551133",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=money&no=551133",
+   "comments": 36,
+   "cat": "재테크포럼",
+   "rank": 6,
+   "first_seen": 1798677549
+  },
+  {
+   "title": "푼돈 챙기려다 에이스 알바생 놓치는 사장..jpg 69",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244880",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244880",
+   "comments": 69,
+   "cat": "자유게시판",
+   "rank": 7,
+   "first_seen": 1798686549
+  },
+  {
+   "title": "속보)부산 돔구장 확정 72",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baseball&no=703056",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=baseball&no=703056",
+   "comments": 72,
+   "cat": "야구포럼",
+   "rank": 8,
+   "first_seen": 1798682948
+  },
+  {
+   "title": "ㅇㅎ)평균 영상길이가 10초인 유튜버 22",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=801673",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=humor&no=801673",
+   "comments": 22,
+   "cat": "유머/감동",
+   "rank": 9,
+   "first_seen": 1798681148
+  },
+  {
+   "title": "업소 에이스녀와 결혼한 사장.jpg 37",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244960",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244960",
-   "comments": 27,
+   "comments": 37,
    "cat": "자유게시판",
-   "rank": 6,
+   "rank": 10,
    "first_seen": 1798686549
   },
   {
-   "title": "윤석열이 계엄 안일으키고 계속 집권했다면 FSD 진작에 풀렸을텐데 아쉽네 80",
+   "title": "AD [52만원+@ 당일입금] 요금할인+wifi무료 / SKB 인터넷+btv팝 월13,200원 / LG, SK, KT ,스카이, ....",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket3&no=5199298",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=pmarket3&no=5199298",
+   "comments": null,
+   "cat": "인터넷가입업체",
+   "rank": 11,
+   "first_seen": 1798688349
+  },
+  {
+   "title": "윤석열이 계엄 안일으키고 계속 집권했다면 FSD 진작에 풀렸을텐데 아쉽네 102",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986322",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=car&no=986322",
-   "comments": 80,
+   "comments": 102,
    "cat": "자동차포럼",
-   "rank": 7,
-   "first_seen": 1798684748
-  },
-  {
-   "title": "KBS 35기 개그맨들이 신난 이유..mp4 52",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244846",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244846",
-   "comments": 52,
-   "cat": "자유게시판",
-   "rank": 8,
-   "first_seen": 1798679350
-  },
-  {
-   "title": "fsd열리는날 현기는 나락 86",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986283",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=car&no=986283",
-   "comments": 86,
-   "cat": "자동차포럼",
-   "rank": 9,
-   "first_seen": 1798673503
-  },
-  {
-   "title": "딩크부부인데 애안낳은게 죄인가요 95",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239808",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=problem&no=239808",
-   "comments": 95,
-   "cat": "고민포럼",
-   "rank": 10,
-   "first_seen": 1798684748
-  },
-  {
-   "title": "AD ㅏ하나카드ㅓ 하나카드를 찾아주셔서 감사 드립니다,(제이드클래식 이외 다수) 매월의무사용금이 없어요 4",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=card_market&no=1887674",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=card_market&no=1887674",
-   "comments": 4,
-   "cat": "카드업체",
-   "rank": 11,
-   "first_seen": 1798686549
-  },
-  {
-   "title": "마감임박) 52만원 받고 정수기 바꿨어요 121",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket7&no=431380",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=pmarket7&no=431380",
-   "comments": 121,
-   "cat": "렌탈업체",
    "rank": 12,
    "first_seen": 1798684748
   },
   {
-   "title": "2026년생 막차 타는 중.. 42",
+   "title": "KBS 35기 개그맨들이 신난 이유..mp4 59",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244846",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244846",
+   "comments": 59,
+   "cat": "자유게시판",
+   "rank": 13,
+   "first_seen": 1798679350
+  },
+  {
+   "title": "fsd열리는날 현기는 나락 95",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986283",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=car&no=986283",
+   "comments": 95,
+   "cat": "자동차포럼",
+   "rank": 14,
+   "first_seen": 1798673503
+  },
+  {
+   "title": "딩크부부인데 애안낳은게 죄인가요 112",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239808",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=problem&no=239808",
+   "comments": 112,
+   "cat": "고민포럼",
+   "rank": 15,
+   "first_seen": 1798684748
+  },
+  {
+   "title": "마감임박) 52만원 받고 정수기 바꿨어요 132",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket7&no=431380",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=pmarket7&no=431380",
+   "comments": 132,
+   "cat": "렌탈업체",
+   "rank": 16,
+   "first_seen": 1798684748
+  },
+  {
+   "title": "2026년생 막차 타는 중.. 49",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baby&no=54632",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=baby&no=54632",
-   "comments": 42,
+   "comments": 49,
    "cat": "육아포럼",
-   "rank": 13,
+   "rank": 17,
    "first_seen": 1798682948
   },
   {
@@ -129,83 +165,47 @@
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=money&no=551136",
    "comments": 4,
    "cat": "재테크포럼",
-   "rank": 14,
+   "rank": 18,
    "first_seen": 1798684748
   },
   {
-   "title": "어제 이재명 부동산 발언 118",
+   "title": "어제 이재명 부동산 발언 134",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=house&no=261776",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=house&no=261776",
-   "comments": 118,
+   "comments": 134,
    "cat": "부동산포럼",
-   "rank": 15,
+   "rank": 19,
    "first_seen": 1798681148
   },
   {
-   "title": "삼성병원이 최초로 병실마다 화장실 있는 102",
+   "title": "삼성병원이 최초로 병실마다 화장실 있는 103",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244832",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244832",
-   "comments": 102,
+   "comments": 103,
    "cat": "자유게시판",
-   "rank": 16,
+   "rank": 20,
    "first_seen": 1798677549
   },
   {
-   "title": "잠을 충분히 자야 하는 이유 ㄷ_ㄷ 29",
+   "title": "잠을 충분히 자야 하는 이유 ㄷ_ㄷ 30",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29389",
    "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=youtube_info&no=29389",
-   "comments": 29,
+   "comments": 30,
    "cat": "유튜브/숏폼",
-   "rank": 17,
+   "rank": 21,
    "first_seen": 1798673503
   },
   {
-   "title": "아산 아파트 엘레베이터 근황 ㄷ 30",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=801545",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=humor&no=801545",
-   "comments": 30,
-   "cat": "유머/감동",
-   "rank": 18,
-   "first_seen": 1798679350
-  },
-  {
-   "title": "삼성전자 향후 7년간 최고가 32",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=471360",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=stock&no=471360",
-   "comments": 32,
-   "cat": "증권포럼",
-   "rank": 19,
-   "first_seen": 1798682948
-  },
-  {
-   "title": "신한플레이 쏠야구 퀴즈 12월 31일 정답 7",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244789",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=freeboard&no=10244789",
-   "comments": 7,
-   "cat": "자유게시판",
-   "rank": 20,
-   "first_seen": 1798682948
-  },
-  {
-   "title": "0원으로 타이어 교체 가능한 이유 136",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket7&no=431372",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=pmarket7&no=431372",
-   "comments": 136,
-   "cat": "렌탈업체",
-   "rank": 21,
-   "first_seen": 1798682948
-  },
-  {
-   "title": "AD [공식] 타요폰 12월 31일 / 뽐뿌 공식업체 당일 특가할인 적용 1989",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=sponsor&no=87523",
-   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=sponsor&no=87523",
-   "comments": 1989,
+   "title": "AD [렌트리 인터넷] 다른 데서 받은 견적 보여주면 +2만원 / KT, SK, LG U+ 인터넷+TV 28",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=sponsor&no=87921",
+   "murl": "https://m.ppomppu.co.kr/new/bbs_view.php?id=sponsor&no=87921",
+   "comments": 28,
    "cat": "뽐뿌스폰서",
    "rank": 22,
-   "first_seen": 1798686549
+   "first_seen": 1798688349
   }
  ],
- "checked": "2026-12-31T03:09:09Z",
+ "checked": "2026-12-31T03:39:09Z",
  "seen": {
   "https://www.ppomppu.co.kr/zboard/view.php?id=news_economy&no=492172": 1798673503,
   "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244684": 1798673503,
@@ -292,6 +292,10 @@
   "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244880": 1798686549,
   "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244960": 1798686549,
   "https://www.ppomppu.co.kr/zboard/view.php?id=card_market&no=1887674": 1798686549,
-  "https://www.ppomppu.co.kr/zboard/view.php?id=sponsor&no=87523": 1798686549
+  "https://www.ppomppu.co.kr/zboard/view.php?id=sponsor&no=87523": 1798686549,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239811": 1798688349,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10244903": 1798688349,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket3&no=5199298": 1798688349,
+  "https://www.ppomppu.co.kr/zboard/view.php?id=sponsor&no=87921": 1798688349
  }
 }
