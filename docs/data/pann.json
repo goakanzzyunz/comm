@@ -4,7 +4,7 @@
  "source": "https://pann.nate.com/talk/ranking",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T21:17:58Z",
+ "updated": "2026-12-31T21:57:55Z",
  "items": [
   {
    "title": "진작 관리할걸… 2026년 끝나니까 후회되네",
@@ -73,7 +73,7 @@
    "title": "남자가 여자한테 외치는 화해하자의 의미",
    "url": "https://pann.nate.com/talk/375804405",
    "murl": "https://m.pann.nate.com/talk/375804405",
-   "comments": 18,
+   "comments": 19,
    "cat": null,
    "rank": 8,
    "first_seen": 1798710498
@@ -97,19 +97,19 @@
    "first_seen": 1798728697
   },
   {
-   "title": "그분 박주미 닮았어 ??",
-   "url": "https://pann.nate.com/talk/375804910",
-   "murl": "https://m.pann.nate.com/talk/375804910",
-   "comments": 8,
+   "title": "나를 정말 기다리는 사람은",
+   "url": "https://pann.nate.com/talk/375805033",
+   "murl": "https://m.pann.nate.com/talk/375805033",
+   "comments": 4,
    "cat": null,
    "rank": 11,
    "first_seen": 1798725395
   },
   {
-   "title": "나를 정말 기다리는 사람은",
-   "url": "https://pann.nate.com/talk/375805033",
-   "murl": "https://m.pann.nate.com/talk/375805033",
-   "comments": 3,
+   "title": "그분 박주미 닮았어 ??",
+   "url": "https://pann.nate.com/talk/375804910",
+   "murl": "https://m.pann.nate.com/talk/375804910",
+   "comments": 8,
    "cat": null,
    "rank": 12,
    "first_seen": 1798725395
@@ -172,7 +172,7 @@
    "title": "연예계 5대 자연미인이래",
    "url": "https://pann.nate.com/talk/375804486",
    "murl": "https://m.pann.nate.com/talk/375804486",
-   "comments": 3,
+   "comments": 4,
    "cat": null,
    "rank": 19,
    "first_seen": 1798731861
@@ -187,22 +187,22 @@
    "first_seen": 1798735506
   },
   {
-   "title": "당신은",
-   "url": "https://pann.nate.com/talk/375805062",
-   "murl": "https://m.pann.nate.com/talk/375805062",
-   "comments": 2,
-   "cat": null,
-   "rank": 21,
-   "first_seen": 1798728697
-  },
-  {
    "title": "설현 복고로 뜨니까 또 따라쟁이들 줄줄이",
    "url": "https://pann.nate.com/talk/375805078",
    "murl": "https://m.pann.nate.com/talk/375805078",
    "comments": 4,
    "cat": null,
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798738930
+  },
+  {
+   "title": "당신은",
+   "url": "https://pann.nate.com/talk/375805062",
+   "murl": "https://m.pann.nate.com/talk/375805062",
+   "comments": 2,
+   "cat": null,
+   "rank": 22,
+   "first_seen": 1798728697
   },
   {
    "title": "이제",
@@ -223,21 +223,12 @@
    "first_seen": 1798725395
   },
   {
-   "title": "상견례 한식 vs 일식ㅋㅋ",
-   "url": "https://pann.nate.com/talk/375804917",
-   "murl": "https://m.pann.nate.com/talk/375804917",
-   "comments": 4,
-   "cat": null,
-   "rank": 25,
-   "first_seen": 1798735506
-  },
-  {
    "title": "예나랑은 절대 해외 출장 안 갈 거라는데 이유가...",
    "url": "https://pann.nate.com/talk/375804656",
    "murl": "https://m.pann.nate.com/talk/375804656",
-   "comments": 0,
+   "comments": 1,
    "cat": null,
-   "rank": 26,
+   "rank": 25,
    "first_seen": 1798742563
   },
   {
@@ -246,7 +237,43 @@
    "murl": "https://m.pann.nate.com/talk/375804521",
    "comments": 6,
    "cat": null,
+   "rank": 26,
+   "first_seen": 1798728697
+  },
+  {
+   "title": "상견례 한식 vs 일식ㅋㅋ",
+   "url": "https://pann.nate.com/talk/375804917",
+   "murl": "https://m.pann.nate.com/talk/375804917",
+   "comments": 4,
+   "cat": null,
    "rank": 27,
+   "first_seen": 1798735506
+  },
+  {
+   "title": "도화살때문에 고생하고 있어요",
+   "url": "https://pann.nate.com/talk/375805738",
+   "murl": "https://m.pann.nate.com/talk/375805738",
+   "comments": 12,
+   "cat": null,
+   "rank": 28,
+   "first_seen": 1798746076
+  },
+  {
+   "title": "진짜 연예인 기준 김고은이 예쁨???",
+   "url": "https://pann.nate.com/talk/375805201",
+   "murl": "https://m.pann.nate.com/talk/375805201",
+   "comments": 9,
+   "cat": null,
+   "rank": 29,
+   "first_seen": 1798742563
+  },
+  {
+   "title": "바보같지만",
+   "url": "https://pann.nate.com/talk/375805332",
+   "murl": "https://m.pann.nate.com/talk/375805332",
+   "comments": 5,
+   "cat": null,
+   "rank": 30,
    "first_seen": 1798728697
   },
   {
@@ -255,17 +282,8 @@
    "murl": "https://m.pann.nate.com/talk/375805059",
    "comments": 4,
    "cat": null,
-   "rank": 28,
+   "rank": 31,
    "first_seen": 1798731861
-  },
-  {
-   "title": "바보같지만",
-   "url": "https://pann.nate.com/talk/375805332",
-   "murl": "https://m.pann.nate.com/talk/375805332",
-   "comments": 5,
-   "cat": null,
-   "rank": 29,
-   "first_seen": 1798728697
   },
   {
    "title": "박보검 화보 보자마자 감탄함",
@@ -273,43 +291,16 @@
    "murl": "https://m.pann.nate.com/talk/375804865",
    "comments": 1,
    "cat": null,
-   "rank": 30,
-   "first_seen": 1798738930
-  },
-  {
-   "title": "진짜 연예인 기준 김고은이 예쁨???",
-   "url": "https://pann.nate.com/talk/375805201",
-   "murl": "https://m.pann.nate.com/talk/375805201",
-   "comments": 6,
-   "cat": null,
-   "rank": 31,
-   "first_seen": 1798742563
-  },
-  {
-   "title": "도화살때문에 고생하고 있어요",
-   "url": "https://pann.nate.com/talk/375805738",
-   "murl": "https://m.pann.nate.com/talk/375805738",
-   "comments": 12,
-   "cat": null,
    "rank": 32,
-   "first_seen": 1798746076
-  },
-  {
-   "title": "그래도",
-   "url": "https://pann.nate.com/talk/375804317",
-   "murl": "https://m.pann.nate.com/talk/375804317",
-   "comments": 7,
-   "cat": null,
-   "rank": 33,
-   "first_seen": 1798725395
+   "first_seen": 1798738930
   },
   {
    "title": "나는 비정상이야",
    "url": "https://pann.nate.com/talk/375805528",
    "murl": "https://m.pann.nate.com/talk/375805528",
-   "comments": 11,
+   "comments": 12,
    "cat": null,
-   "rank": 34,
+   "rank": 33,
    "first_seen": 1798738930
   },
   {
@@ -318,8 +309,17 @@
    "murl": "https://m.pann.nate.com/talk/375805344",
    "comments": 2,
    "cat": null,
-   "rank": 35,
+   "rank": 34,
    "first_seen": 1798735506
+  },
+  {
+   "title": "그래도",
+   "url": "https://pann.nate.com/talk/375804317",
+   "murl": "https://m.pann.nate.com/talk/375804317",
+   "comments": 7,
+   "cat": null,
+   "rank": 35,
+   "first_seen": 1798725395
   },
   {
    "title": "5살 연상 남친이 한 말 들어볼래?",
@@ -331,21 +331,12 @@
    "first_seen": 1798742563
   },
   {
-   "title": "보고싶잖아",
-   "url": "https://pann.nate.com/talk/375805118",
-   "murl": "https://m.pann.nate.com/talk/375805118",
-   "comments": 2,
-   "cat": null,
-   "rank": 37,
-   "first_seen": 1798728697
-  },
-  {
    "title": "여전히",
    "url": "https://pann.nate.com/talk/375805214",
    "murl": "https://m.pann.nate.com/talk/375805214",
    "comments": 3,
    "cat": null,
-   "rank": 38,
+   "rank": 37,
    "first_seen": 1798731861
   },
   {
@@ -354,16 +345,16 @@
    "murl": "https://m.pann.nate.com/talk/375805557",
    "comments": 4,
    "cat": null,
-   "rank": 39,
+   "rank": 38,
    "first_seen": 1798746076
   },
   {
-   "title": "남잔",
-   "url": "https://pann.nate.com/talk/375804272",
-   "murl": "https://m.pann.nate.com/talk/375804272",
-   "comments": 3,
+   "title": "보고싶잖아",
+   "url": "https://pann.nate.com/talk/375805118",
+   "murl": "https://m.pann.nate.com/talk/375805118",
+   "comments": 2,
    "cat": null,
-   "rank": 40,
+   "rank": 39,
    "first_seen": 1798728697
   },
   {
@@ -372,35 +363,8 @@
    "murl": "https://m.pann.nate.com/talk/375804420",
    "comments": 3,
    "cat": null,
-   "rank": 41,
+   "rank": 40,
    "first_seen": 1798728697
-  },
-  {
-   "title": "이젠 됐어",
-   "url": "https://pann.nate.com/talk/375805064",
-   "murl": "https://m.pann.nate.com/talk/375805064",
-   "comments": 2,
-   "cat": null,
-   "rank": 42,
-   "first_seen": 1798731861
-  },
-  {
-   "title": "사랑해서 사랑한다.",
-   "url": "https://pann.nate.com/talk/375805292",
-   "murl": "https://m.pann.nate.com/talk/375805292",
-   "comments": 4,
-   "cat": null,
-   "rank": 43,
-   "first_seen": 1798735506
-  },
-  {
-   "title": "설현 진짜 피부까만거빼곤",
-   "url": "https://pann.nate.com/talk/375805152",
-   "murl": "https://m.pann.nate.com/talk/375805152",
-   "comments": 1,
-   "cat": null,
-   "rank": 44,
-   "first_seen": 1798751877
   },
   {
    "title": "같은 마음이 아니어도 상관없어요",
@@ -408,8 +372,17 @@
    "murl": "https://m.pann.nate.com/talk/375805236",
    "comments": 8,
    "cat": null,
-   "rank": 45,
+   "rank": 41,
    "first_seen": 1798742563
+  },
+  {
+   "title": "설현 진짜 피부까만거빼곤",
+   "url": "https://pann.nate.com/talk/375805152",
+   "murl": "https://m.pann.nate.com/talk/375805152",
+   "comments": 1,
+   "cat": null,
+   "rank": 42,
+   "first_seen": 1798751877
   },
   {
    "title": "그사람은",
@@ -417,8 +390,44 @@
    "murl": "https://m.pann.nate.com/talk/375805632",
    "comments": 6,
    "cat": null,
-   "rank": 46,
+   "rank": 43,
    "first_seen": 1798749372
+  },
+  {
+   "title": "사랑해서 사랑한다.",
+   "url": "https://pann.nate.com/talk/375805292",
+   "murl": "https://m.pann.nate.com/talk/375805292",
+   "comments": 4,
+   "cat": null,
+   "rank": 44,
+   "first_seen": 1798735506
+  },
+  {
+   "title": "이젠 됐어",
+   "url": "https://pann.nate.com/talk/375805064",
+   "murl": "https://m.pann.nate.com/talk/375805064",
+   "comments": 2,
+   "cat": null,
+   "rank": 45,
+   "first_seen": 1798731861
+  },
+  {
+   "title": "방학 내내 애들 데리고 친정 가 있겠다는 아내",
+   "url": "https://pann.nate.com/talk/375804570",
+   "murl": "https://m.pann.nate.com/talk/375804570",
+   "comments": 3,
+   "cat": null,
+   "rank": 46,
+   "first_seen": 1798754273
+  },
+  {
+   "title": "이직 반대하는 시가",
+   "url": "https://pann.nate.com/talk/375805484",
+   "murl": "https://m.pann.nate.com/talk/375805484",
+   "comments": 1,
+   "cat": null,
+   "rank": 47,
+   "first_seen": 1798754273
   },
   {
    "title": "사랑하는 사람 가운데 이름",
@@ -426,7 +435,7 @@
    "murl": "https://m.pann.nate.com/talk/375805441",
    "comments": 11,
    "cat": null,
-   "rank": 47,
+   "rank": 48,
    "first_seen": 1798749372
   },
   {
@@ -435,31 +444,21 @@
    "murl": "https://m.pann.nate.com/talk/375805060",
    "comments": 3,
    "cat": null,
-   "rank": 48,
-   "first_seen": 1798731861
-  },
-  {
-   "title": "보고싶어",
-   "url": "https://pann.nate.com/talk/375804437",
-   "murl": "https://m.pann.nate.com/talk/375804437",
-   "comments": 1,
-   "cat": null,
    "rank": 49,
    "first_seen": 1798731861
   },
   {
-   "title": "결혼하고싶다",
-   "url": "https://pann.nate.com/talk/375805524",
-   "murl": "https://m.pann.nate.com/talk/375805524",
-   "comments": 3,
+   "title": "2027년에는",
+   "url": "https://pann.nate.com/talk/375805653",
+   "murl": "https://m.pann.nate.com/talk/375805653",
+   "comments": 7,
    "cat": null,
    "rank": 50,
-   "first_seen": 1798749372
+   "first_seen": 1798754273
   }
  ],
- "checked": "2026-12-31T21:17:58Z",
+ "checked": "2026-12-31T21:57:55Z",
  "seen": {
-  "https://pann.nate.com/talk/375800252": 1798492753,
   "https://pann.nate.com/talk/375799089": 1798495190,
   "https://pann.nate.com/talk/375799686": 1798495190,
   "https://pann.nate.com/talk/375799361": 1798497887,
@@ -823,6 +822,9 @@
   "https://pann.nate.com/talk/375805441": 1798749372,
   "https://pann.nate.com/talk/375805524": 1798749372,
   "https://pann.nate.com/talk/375805632": 1798749372,
-  "https://pann.nate.com/talk/375805152": 1798751877
+  "https://pann.nate.com/talk/375805152": 1798751877,
+  "https://pann.nate.com/talk/375804570": 1798754273,
+  "https://pann.nate.com/talk/375805484": 1798754273,
+  "https://pann.nate.com/talk/375805653": 1798754273
  }
 }

@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T21:17:52Z",
+ "updated": "2026-12-31T21:57:48Z",
  "items": [
   {
    "title": "나는 왜 이재명을 싫어하게 되었을까요?",
@@ -43,21 +43,12 @@
    "first_seen": 1798725389
   },
   {
-   "title": "이재명 '국가기관 여기저기 찢어 놓으면 안 돼'",
-   "url": "https://www.clien.net/service/board/park/19318071",
-   "murl": null,
-   "comments": 26,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798713989
-  },
-  {
    "title": "펌) 20대가 진짜 분노해야 할것들 ㄷㄷㄷ",
    "url": "https://www.clien.net/service/board/park/19318159",
    "murl": null,
    "comments": 35,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798728692
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 13,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798713989
   },
   {
@@ -75,8 +66,17 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798717354
+  },
+  {
+   "title": "(스압) 나주 간 1차 지방이전러가 알려주는, 앞으로의 지방이전 진행 순서",
+   "url": "https://www.clien.net/service/board/park/19318155",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 8,
+   "first_seen": 1798735501
   },
   {
    "title": "5억기부한다는걸 간신히 말려 3억기부",
@@ -124,13 +124,13 @@
    "first_seen": 1798735501
   },
   {
-   "title": "(스압) 나주 간 1차 지방이전러가 알려주는, 앞으로의 지방이전 진행 순서",
-   "url": "https://www.clien.net/service/board/park/19318155",
+   "title": "5.18 유공자 명단을 공개하라는 사람들이 있더라구요.",
+   "url": "https://www.clien.net/service/board/park/19318093",
    "murl": null,
-   "comments": 19,
+   "comments": 6,
    "cat": "모공",
    "rank": 14,
-   "first_seen": 1798735501
+   "first_seen": 1798738925
   },
   {
    "title": "조희대 - 대법원 격려금 일체관여 안해? 두달뒤에 관행 타령",
@@ -169,21 +169,12 @@
    "first_seen": 1798742558
   },
   {
-   "title": "5.18 유공자 명단을 공개하라는 사람들이 있더라구요.",
-   "url": "https://www.clien.net/service/board/park/19318093",
-   "murl": null,
-   "comments": 6,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798738925
-  },
-  {
    "title": "곽상도 아들 50억과 이재명 정부",
    "url": "https://www.clien.net/service/board/park/19318197",
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798742558
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 30,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798742558
   },
   {
@@ -201,8 +192,17 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798742558
+  },
+  {
+   "title": "개인적으로 지방 소멸론자 입니다.",
+   "url": "https://www.clien.net/service/board/park/19318272",
+   "murl": null,
+   "comments": 16,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798754267
   },
   {
    "title": "한국은행 세종이전에 찬성하시는 분들은 먼저 국민연금부터 직접 고쳐서 증명해주시면",
@@ -277,7 +277,7 @@
    "first_seen": 1798749366
   }
  ],
- "checked": "2026-12-31T21:17:52Z",
+ "checked": "2026-12-31T21:57:48Z",
  "seen": {
   "https://www.clien.net/service/board/park/19316720": 1798495184,
   "https://www.clien.net/service/board/park/19316706": 1798495184,
@@ -563,6 +563,7 @@
   "https://www.clien.net/service/board/park/19318165": 1798746070,
   "https://www.clien.net/service/board/park/19318099": 1798749366,
   "https://www.clien.net/service/board/park/19318082": 1798749366,
-  "https://www.clien.net/service/board/park/19318257": 1798751872
+  "https://www.clien.net/service/board/park/19318257": 1798751872,
+  "https://www.clien.net/service/board/park/19318272": 1798754267
  }
 }
