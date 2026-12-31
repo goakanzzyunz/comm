@@ -4,33 +4,24 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2026-12-31T01:26:01Z",
+ "updated": "2026-12-31T02:28:17Z",
  "items": [
   {
    "title": "삼권 분립이라면서요.",
    "url": "https://www.clien.net/service/board/park/19317718",
    "murl": null,
-   "comments": 40,
+   "comments": 53,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1798676075
   },
   {
-   "title": "조희대, 사법부는 자신에게도 같은 잣대를 적용해야 합니다.",
-   "url": "https://www.clien.net/service/board/park/19317647",
-   "murl": null,
-   "comments": 24,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798644520
-  },
-  {
    "title": "민주당 지지율 떨어지니, 아주 고소해죽겠네요",
    "url": "https://www.clien.net/service/board/park/19317668",
    "murl": null,
-   "comments": 56,
+   "comments": 58,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798648070
   },
   {
@@ -39,35 +30,8 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 4,
+   "rank": 3,
    "first_seen": 1798644520
-  },
-  {
-   "title": "펌) 매달 남편과 소개팅 하는 아내",
-   "url": "https://www.clien.net/service/board/park/19317651",
-   "murl": null,
-   "comments": 12,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798641335
-  },
-  {
-   "title": "강원도교육청 학생사찰 생각보다 심각한데요?",
-   "url": "https://www.clien.net/service/board/park/19317637",
-   "murl": null,
-   "comments": 30,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798644520
-  },
-  {
-   "title": "26년 취미생활 결산입니다. ㅇㅁㅇ/",
-   "url": "https://www.clien.net/service/board/park/19317745",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798680360
   },
   {
    "title": "공소취소 시작하면 시민들 광장으로 나올겁니다.",
@@ -75,43 +39,70 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 8,
+   "rank": 4,
    "first_seen": 1798673837
+  },
+  {
+   "title": "26년 취미생활 결산입니다. ㅇㅁㅇ/",
+   "url": "https://www.clien.net/service/board/park/19317745",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798680360
+  },
+  {
+   "title": "12월 4일 아침 조희대 인터뷰",
+   "url": "https://www.clien.net/service/board/park/19317770",
+   "murl": null,
+   "comments": 17,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1798680360
+  },
+  {
+   "title": "올해 마지막 날 이 대통령 지지율 28.9%…총선 ‘정부 견제’ 64.7%",
+   "url": "https://www.clien.net/service/board/park/19317748",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798680360
   },
   {
    "title": "김어준씨 제발 감각을 찾으세요",
    "url": "https://www.clien.net/service/board/park/19317700",
    "murl": null,
-   "comments": 29,
+   "comments": 33,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798671465
   },
   {
-   "title": "토허제 지역 부동산 전세 근황",
-   "url": "https://www.clien.net/service/board/park/19317650",
+   "title": "어제 아들과 조희대 탄핵관련 나눈 얘기",
+   "url": "https://www.clien.net/service/board/park/19317805",
    "murl": null,
-   "comments": 28,
+   "comments": 33,
    "cat": "모공",
-   "rank": 10,
-   "first_seen": 1798651529
+   "rank": 9,
+   "first_seen": 1798684097
   },
   {
-   "title": "키즈카페 문구가 거슬렸던 한 엄마",
-   "url": "https://www.clien.net/service/board/park/19317641",
+   "title": "계엄 당일날 대법원에서 성명 발표 안한 것이 무엇이 문제인가요?",
+   "url": "https://www.clien.net/service/board/park/19317780",
    "murl": null,
-   "comments": 13,
+   "comments": 41,
    "cat": "모공",
-   "rank": 11,
-   "first_seen": 1798658497
+   "rank": 10,
+   "first_seen": 1798684097
   },
   {
    "title": "무안공항 진상규명은 왜 안하는 걸까요",
    "url": "https://www.clien.net/service/board/park/19317736",
    "murl": null,
-   "comments": 56,
+   "comments": 62,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798680360
   },
   {
@@ -120,26 +111,35 @@
    "murl": null,
    "comments": 2,
    "cat": "알구게",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798676075
   },
   {
-   "title": "국민 10명 중 9명 “한국인이라 자랑스럽다”…행복·만족도 역대 최고",
-   "url": "https://www.clien.net/service/board/park/19317642",
+   "title": "사법부 독립 참 좋네요",
+   "url": "https://www.clien.net/service/board/park/19317813",
    "murl": null,
-   "comments": 20,
+   "comments": 6,
    "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798651529
+   "rank": 13,
+   "first_seen": 1798684097
   },
   {
-   "title": "12월 4일 아침 조희대 인터뷰",
-   "url": "https://www.clien.net/service/board/park/19317770",
+   "title": "靑 직장인 감세 이어 與 프리랜서 등 ‘비직장인’ OTT·보험료 지원 검토",
+   "url": "https://www.clien.net/service/board/park/19317786",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 14,
+   "first_seen": 1798684097
+  },
+  {
+   "title": "클리앙 선배님들 새해 복 많이 받으세요!",
+   "url": "https://www.clien.net/service/board/park/19317785",
    "murl": null,
    "comments": 3,
    "cat": "모공",
    "rank": 15,
-   "first_seen": 1798680360
+   "first_seen": 1798684097
   },
   {
    "title": "경부선 지하화....대구만 '무산'된 까닭은",
@@ -151,21 +151,12 @@
    "first_seen": 1798680360
   },
   {
-   "title": "올해 마지막 날 이 대통령 지지율 28.9%…총선 ‘정부 견제’ 64.7%",
-   "url": "https://www.clien.net/service/board/park/19317748",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798680360
-  },
-  {
    "title": "공감은 아무나 할 수 있는 것이 아니었습니다",
    "url": "https://www.clien.net/service/board/park/19317724",
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798676075
   },
   {
@@ -174,16 +165,16 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798676075
   },
   {
    "title": "우리가 극우면 과거에 화염병 던지던 사람들은 얼마나 극단적인 것입니까?",
    "url": "https://www.clien.net/service/board/park/19317719",
    "murl": null,
-   "comments": 35,
+   "comments": 45,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798680360
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 14,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798673837
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798671465
   },
   {
@@ -209,6 +200,15 @@
    "url": "https://www.clien.net/service/board/park/19317698",
    "murl": null,
    "comments": 12,
+   "cat": "모공",
+   "rank": 22,
+   "first_seen": 1798671465
+  },
+  {
+   "title": "대구 120가구 52억 전세사기",
+   "url": "https://www.clien.net/service/board/park/19317692",
+   "murl": null,
+   "comments": 2,
    "cat": "모공",
    "rank": 23,
    "first_seen": 1798671465
@@ -250,47 +250,35 @@
    "first_seen": 1798668344
   },
   {
-   "title": "방콕 생각보다 좋네요",
-   "url": "https://www.clien.net/service/board/park/19317644",
-   "murl": null,
-   "comments": 13,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798658497
-  },
-  {
-   "title": "이순채님 덕분에 뭐랄까 이삭토스트가 뭔가 먹고싶은 마음이 생기더라구요",
-   "url": "https://www.clien.net/service/board/park/19317634",
-   "murl": null,
-   "comments": 5,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798662291
-  },
-  {
    "title": "노자 자유롭게 사용하게 된것도 숨쉬듯 파고 들어온 일베덕분이 맞죠.",
    "url": "https://www.clien.net/service/board/park/19317730",
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1798676075
+  },
+  {
+   "title": "엣날엔 조중동이 '빨갱이 몰이'를 했습니다.",
+   "url": "https://www.clien.net/service/board/park/19317715",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798676075
+  },
+  {
+   "title": "와... 에반게리온 신극장판 엔딩까지 보니깐",
+   "url": "https://www.clien.net/service/board/park/19317683",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798668344
   }
  ],
- "checked": "2026-12-31T01:26:01Z",
+ "checked": "2026-12-31T02:28:17Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19316233": 1798421854,
-  "https://www.clien.net/service/board/park/19316240": 1798421854,
-  "https://www.clien.net/service/board/park/19316202": 1798421854,
-  "https://www.clien.net/service/board/park/19316195": 1798421854,
-  "https://www.clien.net/service/board/park/19316188": 1798421854,
-  "https://www.clien.net/service/board/park/19316212": 1798421854,
-  "https://www.clien.net/service/board/park/19316193": 1798421854,
-  "https://www.clien.net/service/board/park/19316185": 1798421854,
-  "https://www.clien.net/service/board/park/19316153": 1798421854,
-  "https://www.clien.net/service/board/park/19316215": 1798421854,
-  "https://www.clien.net/service/board/park/19316211": 1798421854,
-  "https://www.clien.net/service/board/park/19316169": 1798421854,
   "https://www.clien.net/service/board/park/19316255": 1798425130,
   "https://www.clien.net/service/board/cm_car/19316253": 1798425130,
   "https://www.clien.net/service/board/park/19316265": 1798425130,
@@ -561,6 +549,11 @@
   "https://www.clien.net/service/board/park/19317770": 1798680360,
   "https://www.clien.net/service/board/park/19317754": 1798680360,
   "https://www.clien.net/service/board/park/19317748": 1798680360,
-  "https://www.clien.net/service/board/park/19317719": 1798680360
+  "https://www.clien.net/service/board/park/19317719": 1798680360,
+  "https://www.clien.net/service/board/park/19317805": 1798684097,
+  "https://www.clien.net/service/board/park/19317780": 1798684097,
+  "https://www.clien.net/service/board/park/19317813": 1798684097,
+  "https://www.clien.net/service/board/park/19317786": 1798684097,
+  "https://www.clien.net/service/board/park/19317785": 1798684097
  }
 }
