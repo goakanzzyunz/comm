@@ -4,52 +4,88 @@
  "source": "https://www.teamblind.com/kr/",
  "ok": true,
  "error": null,
- "updated": "2027-01-01T22:36:44Z",
+ "updated": "2027-01-01T23:13:57Z",
  "items": [
   {
-   "title": "나만 35 광수 설렘?",
-   "url": "https://www.teamblind.com/kr/post/%EB%82%98%EB%A7%8C-35-%EA%B4%91%EC%88%98-%EC%84%A4%EB%A0%98-a6skjie5",
+   "title": "요즘 나솔 고령화 심각하다 느낀게",
+   "url": "https://www.teamblind.com/kr/post/%EC%9A%94%EC%A6%98-%EB%82%98%EC%86%94-%EA%B3%A0%EB%A0%B9%ED%99%94-%EC%8B%AC%EA%B0%81%ED%95%98%EB%8B%A4-%EB%8A%90%EB%82%80%EA%B2%8C-snm8ameg",
    "murl": null,
-   "comments": 54,
+   "comments": 63,
    "cat": "I'm솔로",
    "rank": 1,
-   "first_seen": 1798818306
+   "first_seen": 1798782895
   },
   {
-   "title": "건보공단 직원들의 충격적 민낯",
-   "url": "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4%EA%B3%B5%EB%8B%A8-%EC%A7%81%EC%9B%90%EB%93%A4%EC%9D%98-%EC%B6%A9%EA%B2%A9%EC%A0%81-%EB%AF%BC%EB%82%AF-l61cknv5",
+   "title": "현 20대들 집 안살 거다.",
+   "url": "https://www.teamblind.com/kr/post/%ED%98%84-20%EB%8C%80%EB%93%A4-%EC%A7%91-%EC%95%88%EC%82%B4-%EA%B1%B0%EB%8B%A4-khk6slsh",
    "murl": null,
-   "comments": 64,
-   "cat": "블라블라",
-   "rank": 2,
-   "first_seen": 1798824885
-  },
-  {
-   "title": "시간 때우는 느낌의 결혼생활",
-   "url": "https://www.teamblind.com/kr/post/%EC%8B%9C%EA%B0%84-%EB%95%8C%EC%9A%B0%EB%8A%94-%EB%8A%90%EB%82%8C%EC%9D%98-%EA%B2%B0%ED%98%BC%EC%83%9D%ED%99%9C-kbw460ar",
-   "murl": null,
-   "comments": 43,
-   "cat": "결혼생활",
-   "rank": 3,
-   "first_seen": 1798830782
-  },
-  {
-   "title": "사기업 놈들은 지방이전 쉽게 생각하는데",
-   "url": "https://www.teamblind.com/kr/post/%EC%82%AC%EA%B8%B0%EC%97%85-%EB%86%88%EB%93%A4%EC%9D%80-%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84-%EC%89%BD%EA%B2%8C-%EC%83%9D%EA%B0%81%ED%95%98%EB%8A%94%EB%8D%B0-lu1ae3hz",
-   "murl": null,
-   "comments": 70,
+   "comments": 104,
    "cat": "부동산",
-   "rank": 4,
-   "first_seen": 1798802755
+   "rank": 2,
+   "first_seen": 1798810847
   },
   {
-   "title": "비주류 승무원이랑 초등교사 직업은",
-   "url": "https://www.teamblind.com/kr/post/%EB%B9%84%EC%A3%BC%EB%A5%98-%EC%8A%B9%EB%AC%B4%EC%9B%90%EC%9D%B4%EB%9E%91-%EC%B4%88%EB%93%B1%EA%B5%90%EC%82%AC-%EC%A7%81%EC%97%85%EC%9D%80-dygug1ib",
+   "title": "보통 남자들은 이번 기수 영식한테 학을 떼던데",
+   "url": "https://www.teamblind.com/kr/post/%EB%B3%B4%ED%86%B5-%EB%82%A8%EC%9E%90%EB%93%A4%EC%9D%80-%EC%9D%B4%EB%B2%88-%EA%B8%B0%EC%88%98-%EC%98%81%EC%8B%9D%ED%95%9C%ED%85%8C-%ED%95%99%EC%9D%84-%EB%96%BC%EB%8D%98%EB%8D%B0-mdo0tb30",
    "murl": null,
-   "comments": 130,
+   "comments": 37,
    "cat": "I'm솔로",
+   "rank": 3,
+   "first_seen": 1798833585
+  },
+  {
+   "title": "투자자 입장에서 이번정권은",
+   "url": "https://www.teamblind.com/kr/post/%ED%88%AC%EC%9E%90%EC%9E%90-%EC%9E%85%EC%9E%A5%EC%97%90%EC%84%9C-%EC%9D%B4%EB%B2%88%EC%A0%95%EA%B6%8C%EC%9D%80-jzha4rws",
+   "murl": null,
+   "comments": 76,
+   "cat": "주식·투자",
+   "rank": 4,
+   "first_seen": 1798779368
+  },
+  {
+   "title": "하 소개팅남 돈 ㅈㄴ안쓰네",
+   "url": "https://www.teamblind.com/kr/post/%ED%95%98-%EC%86%8C%EA%B0%9C%ED%8C%85%EB%82%A8-%EB%8F%88-%E3%85%88%E3%84%B4%EC%95%88%EC%93%B0%EB%84%A4-ay1yxbjs",
+   "murl": null,
+   "comments": 118,
+   "cat": "블라블라",
    "rank": 5,
-   "first_seen": 1798810847
+   "first_seen": 1798749375
+  },
+  {
+   "title": "AI가 우리 직장 다 뺏는다는걸 마치 남의일처럼 보는게 웃김",
+   "url": "https://www.teamblind.com/kr/post/AI%EA%B0%80-%EC%9A%B0%EB%A6%AC-%EC%A7%81%EC%9E%A5-%EB%8B%A4-%EB%BA%8F%EB%8A%94%EB%8B%A4%EB%8A%94%EA%B1%B8-%EB%A7%88%EC%B9%98-%EB%82%A8%EC%9D%98%EC%9D%BC%EC%B2%98%EB%9F%BC-%EB%B3%B4%EB%8A%94%EA%B2%8C-%EC%9B%83%EA%B9%80-m87h2zfl",
+   "murl": null,
+   "comments": 44,
+   "cat": "부동산",
+   "rank": 6,
+   "first_seen": 1798845236
+  },
+  {
+   "title": "1231&0101 ㅇㅇㅇ",
+   "url": "https://www.teamblind.com/kr/post/12310101-%E3%85%87%E3%85%87%E3%85%87-sk60hq67",
+   "murl": null,
+   "comments": 140,
+   "cat": "헬스·다이어트",
+   "rank": 7,
+   "first_seen": 1798827157
+  },
+  {
+   "title": "담백한 소고기 미역국",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=2204272330&itemId=3749077690&vendorItemId=71734208156&traceid=V0-143-400976f2a5baff61&pt=0&slot=22",
+   "murl": null,
+   "comments": null,
+   "cat": "광고",
+   "rank": 8,
+   "first_seen": 1798845236
+  },
+  {
+   "title": "변리사가 그정도야?",
+   "url": "https://www.teamblind.com/kr/post/%EB%B3%80%EB%A6%AC%EC%82%AC%EA%B0%80-%EA%B7%B8%EC%A0%95%EB%8F%84%EC%95%BC-jajr2ro5",
+   "murl": null,
+   "comments": 61,
+   "cat": "I'm솔로",
+   "rank": 9,
+   "first_seen": 1798799382
   },
   {
    "title": "교사가 약사보다 훨 나은거 같은데",
@@ -57,49 +93,12 @@
    "murl": null,
    "comments": 153,
    "cat": "블라블라",
-   "rank": 6,
-   "first_seen": 1798802755
-  },
-  {
-   "title": "건보 이색기들",
-   "url": "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4-%EC%9D%B4%EC%83%89%EA%B8%B0%EB%93%A4-72ha30rs",
-   "murl": null,
-   "comments": 138,
-   "cat": "주식·투자",
-   "rank": 7,
-   "first_seen": 1798707027
-  },
-  {
-   "title": "공공기관 지방 이전 반대 공감이 안됨",
-   "url": "https://www.teamblind.com/kr/post/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%A7%80%EB%B0%A9-%EC%9D%B4%EC%A0%84-%EB%B0%98%EB%8C%80-%EA%B3%B5%EA%B0%90%EC%9D%B4-%EC%95%88%EB%90%A8-pbv41yva",
-   "murl": null,
-   "comments": 144,
-   "cat": "부동산",
-   "rank": 8,
-   "first_seen": 1798814808
-  },
-  {
-   "title": "요즘 나솔 고령화 심각하다 느낀게",
-   "url": "https://www.teamblind.com/kr/post/%EC%9A%94%EC%A6%98-%EB%82%98%EC%86%94-%EA%B3%A0%EB%A0%B9%ED%99%94-%EC%8B%AC%EA%B0%81%ED%95%98%EB%8B%A4-%EB%8A%90%EB%82%80%EA%B2%8C-snm8ameg",
-   "murl": null,
-   "comments": 63,
-   "cat": "I'm솔로",
-   "rank": 9,
-   "first_seen": 1798782895
-  },
-  {
-   "title": "듀라셀 알카라인 딜리버리팩 AAA 건전지",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7104553961&itemId=24232031738&vendorItemId=92378243224&traceid=V0-143-a288cfa2bb3e4d06&pt=0&slot=11",
-   "murl": null,
-   "comments": null,
-   "cat": "광고",
    "rank": 10,
-   "first_seen": 1798843003
+   "first_seen": 1798802755
   }
  ],
- "checked": "2027-01-01T22:36:44Z",
+ "checked": "2027-01-01T23:13:57Z",
  "seen": {
-  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7239236782&itemId=18522058889&vendorItemId=85861664221&traceid=V0-143-39cf59a79b6ab724&pt=0&slot=10": 1798584923,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=1156685943&itemId=2132529982&vendorItemId=70131050391&traceid=V0-143-3de6c41e0a565db9&pt=0&slot=21": 1798587132,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=9632198428&itemId=28772123898&vendorItemId=95709893836&traceid=V0-143-270ffd5e46a8ae29&pt=0&slot=9": 1798589618,
   "https://www.teamblind.com/kr/post/%EC%8B%A4%EC%88%98%EB%A0%B9-%EB%8B%A4%EB%93%A4-%EC%96%BC%EB%A7%88%EB%B0%9B%EC%95%84-anmaouxe": 1798589618,
@@ -276,6 +275,8 @@
   "https://www.teamblind.com/kr/post/%EC%96%B4%EA%B9%A8%EC%99%84-fken3imh": 1798833585,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=8605190748&itemId=24954511809&vendorItemId=91960353941&traceid=V0-143-271e8eb099455783&pt=0&slot=10": 1798838345,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7660554607&itemId=24566083969&vendorItemId=3000140916&traceid=V0-143-5e26579bbfb2861f&pt=0&slot=1": 1798840596,
-  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7104553961&itemId=24232031738&vendorItemId=92378243224&traceid=V0-143-a288cfa2bb3e4d06&pt=0&slot=11": 1798843003
+  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7104553961&itemId=24232031738&vendorItemId=92378243224&traceid=V0-143-a288cfa2bb3e4d06&pt=0&slot=11": 1798843003,
+  "https://www.teamblind.com/kr/post/AI%EA%B0%80-%EC%9A%B0%EB%A6%AC-%EC%A7%81%EC%9E%A5-%EB%8B%A4-%EB%BA%8F%EB%8A%94%EB%8B%A4%EB%8A%94%EA%B1%B8-%EB%A7%88%EC%B9%98-%EB%82%A8%EC%9D%98%EC%9D%BC%EC%B2%98%EB%9F%BC-%EB%B3%B4%EB%8A%94%EA%B2%8C-%EC%9B%83%EA%B9%80-m87h2zfl": 1798845236,
+  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=2204272330&itemId=3749077690&vendorItemId=71734208156&traceid=V0-143-400976f2a5baff61&pt=0&slot=22": 1798845236
  }
 }
