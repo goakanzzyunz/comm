@@ -2,8 +2,8 @@
  "key": "bobae",
  "name": "보배드림",
  "source": "https://www.bobaedream.co.kr/list?code=best",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "HTTPSConnectionPool(host='www.bobaedream.co.kr', port=443): Max retries exceeded with url: /list?code=best (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bobaedream.co.kr', port=443) at 0x7",
  "updated": "2027-01-01T21:56:26Z",
  "items": [
   {
@@ -277,10 +277,8 @@
    "first_seen": 1798821766
   }
  ],
- "checked": "2027-01-01T21:56:26Z",
+ "checked": "2027-01-01T22:36:33Z",
  "seen": {
-  "https://www.bobaedream.co.kr/view?code=best&No=1059183": 1798582546,
-  "https://www.bobaedream.co.kr/view?code=best&No=1059182": 1798582546,
   "https://www.bobaedream.co.kr/view?code=best&No=1059189": 1798584911,
   "https://www.bobaedream.co.kr/view?code=best&No=1059188": 1798584911,
   "https://www.bobaedream.co.kr/view?code=best&No=1059184": 1798584911,
