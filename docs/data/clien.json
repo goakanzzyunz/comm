@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2027-01-01T21:18:57Z",
+ "updated": "2027-01-01T21:56:28Z",
  "items": [
   {
    "title": "눈와요.",
@@ -19,7 +19,7 @@
    "title": "우리가 법조인을 관리를 해야 하는 이유",
    "url": "https://www.clien.net/service/board/park/19318593",
    "murl": null,
-   "comments": 8,
+   "comments": 9,
    "cat": "모공",
    "rank": 2,
    "first_seen": 1798814799
@@ -37,7 +37,7 @@
    "title": "이화영은 억울하게 구속되어 있는게 아닙니다.",
    "url": "https://www.clien.net/service/board/park/19318624",
    "murl": null,
-   "comments": 42,
+   "comments": 43,
    "cat": "모공",
    "rank": 4,
    "first_seen": 1798821770
@@ -64,7 +64,7 @@
    "title": "대통령 마지막날 보좌관회의.jpg",
    "url": "https://www.clien.net/service/board/park/19318527",
    "murl": null,
-   "comments": 25,
+   "comments": 26,
    "cat": "모공",
    "rank": 7,
    "first_seen": 1798806174
@@ -82,7 +82,7 @@
    "title": "지방 국립대 수시 지원 증가··· 지방 국립대 지원 확대 정책이 영향",
    "url": "https://www.clien.net/service/board/park/19318531",
    "murl": null,
-   "comments": 20,
+   "comments": 21,
    "cat": "모공",
    "rank": 9,
    "first_seen": 1798810838
@@ -106,28 +106,28 @@
    "first_seen": 1798818298
   },
   {
+   "title": "이런 대통령에게 새해 복많이 받으라는 소리가 나오겠습니까?",
+   "url": "https://www.clien.net/service/board/park/19318631",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 12,
+   "first_seen": 1798830774
+  },
+  {
    "title": "개발자가된 공무원....바이브코딩...",
    "url": "https://www.clien.net/service/board/park/19318562",
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 12,
-   "first_seen": 1798810838
-  },
-  {
-   "title": "이런 대통령에게 새해 복많이 받으라는 소리가 나오겠습니까?",
-   "url": "https://www.clien.net/service/board/park/19318631",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
    "rank": 13,
-   "first_seen": 1798830774
+   "first_seen": 1798810838
   },
   {
    "title": "이화영이 옥중 편지를 작성했네요",
    "url": "https://www.clien.net/service/board/park/19318619",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
    "rank": 14,
    "first_seen": 1798824877
@@ -163,7 +163,7 @@
    "title": "2026년 이재명 대통령이 이룬 업적 수출 1조 달러",
    "url": "https://www.clien.net/service/board/park/19318579",
    "murl": null,
-   "comments": 15,
+   "comments": 17,
    "cat": "모공",
    "rank": 18,
    "first_seen": 1798830774
@@ -190,7 +190,7 @@
    "title": "밤새 일해도 나아지지 않는 현실에 분노한 중국인",
    "url": "https://www.clien.net/service/board/park/19318621",
    "murl": null,
-   "comments": 10,
+   "comments": 12,
    "cat": "모공",
    "rank": 21,
    "first_seen": 1798833577
@@ -208,7 +208,7 @@
    "title": "[무료/웹] 1912년 경성 땅 주인 장부를 AI로 읽어 지도로 만들었습니다",
    "url": "https://www.clien.net/service/board/vibe/19318584",
    "murl": null,
-   "comments": null,
+   "comments": 1,
    "cat": "자작공방",
    "rank": 23,
    "first_seen": 1798827149
@@ -226,7 +226,7 @@
    "title": "저는 가끔 AI가 두렵지만, 지금은 정말 유용합니다",
    "url": "https://www.clien.net/service/board/park/19318571",
    "murl": null,
-   "comments": 5,
+   "comments": 6,
    "cat": "모공",
    "rank": 25,
    "first_seen": 1798833577
@@ -250,38 +250,35 @@
    "first_seen": 1798835986
   },
   {
-   "title": "신년맞이 등산",
-   "url": "https://www.clien.net/service/board/park/19318512",
+   "title": "[가난한 서민의 내집마련 고민] 아내 직장이 하필이면 하남입니다...",
+   "url": "https://www.clien.net/service/board/kin/19318630",
+   "murl": null,
+   "comments": 6,
+   "cat": "아질게",
+   "rank": 28,
+   "first_seen": 1798840588
+  },
+  {
+   "title": "중국에 대해서 이야기를 하는걸 볼때면",
+   "url": "https://www.clien.net/service/board/park/19318622",
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798838337
-  },
-  {
-   "title": "지난 120년간 세상을 바꾼 일본의 발명품들 16개",
-   "url": "https://www.clien.net/service/board/park/19318511",
-   "murl": null,
-   "comments": 29,
-   "cat": "모공",
    "rank": 29,
-   "first_seen": 1798838337
+   "first_seen": 1798840588
   },
   {
-   "title": "최강욱 - 반명김어준은 알겠는데 최욱은 왜? 이제 알겠다",
-   "url": "https://www.clien.net/service/board/park/19318508",
+   "title": "AI 자동화 하는데 자괴감이 느껴지네요",
+   "url": "https://www.clien.net/service/board/park/19318605",
    "murl": null,
-   "comments": 5,
+   "comments": 12,
    "cat": "모공",
    "rank": 30,
-   "first_seen": 1798838337
+   "first_seen": 1798840588
   }
  ],
- "checked": "2027-01-01T21:18:57Z",
+ "checked": "2027-01-01T21:56:28Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19317142": 1798579469,
-  "https://www.clien.net/service/board/park/19317141": 1798579469,
-  "https://www.clien.net/service/board/park/19317138": 1798579469,
   "https://www.clien.net/service/board/park/19317236": 1798582550,
   "https://www.clien.net/service/board/park/19317130": 1798582550,
   "https://www.clien.net/service/board/park/19317125": 1798582550,
@@ -574,6 +571,9 @@
   "https://www.clien.net/service/board/cm_car/19318528": 1798835986,
   "https://www.clien.net/service/board/park/19318512": 1798838337,
   "https://www.clien.net/service/board/park/19318511": 1798838337,
-  "https://www.clien.net/service/board/park/19318508": 1798838337
+  "https://www.clien.net/service/board/park/19318508": 1798838337,
+  "https://www.clien.net/service/board/kin/19318630": 1798840588,
+  "https://www.clien.net/service/board/park/19318622": 1798840588,
+  "https://www.clien.net/service/board/park/19318605": 1798840588
  }
 }
