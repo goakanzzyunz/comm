@@ -4,88 +4,79 @@
  "source": "https://www.teamblind.com/kr/",
  "ok": true,
  "error": null,
- "updated": "2027-01-01T16:42:59Z",
+ "updated": "2027-01-01T17:34:46Z",
  "items": [
-  {
-   "title": "올파포 25평 17.2억 실거래 뜸ㅋㅋㅋㅋㅋ",
-   "url": "https://www.teamblind.com/kr/post/%EC%98%AC%ED%8C%8C%ED%8F%AC-25%ED%8F%89-172%EC%96%B5-%EC%8B%A4%EA%B1%B0%EB%9E%98-%EB%9C%B8%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B%E3%85%8B-looeyubo",
-   "murl": null,
-   "comments": 279,
-   "cat": "부동산",
-   "rank": 1,
-   "first_seen": 1798684105
-  },
-  {
-   "title": "교사가 약사보다 훨 나은거 같은데",
-   "url": "https://www.teamblind.com/kr/post/%EA%B5%90%EC%82%AC%EA%B0%80-%EC%95%BD%EC%82%AC%EB%B3%B4%EB%8B%A4-%ED%9B%A8-%EB%82%98%EC%9D%80%EA%B1%B0-%EA%B0%99%EC%9D%80%EB%8D%B0-71dypro4",
-   "murl": null,
-   "comments": 151,
-   "cat": "블라블라",
-   "rank": 2,
-   "first_seen": 1798802755
-  },
-  {
-   "title": "공공기관 지방 이전 반대 공감이 안됨",
-   "url": "https://www.teamblind.com/kr/post/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%A7%80%EB%B0%A9-%EC%9D%B4%EC%A0%84-%EB%B0%98%EB%8C%80-%EA%B3%B5%EA%B0%90%EC%9D%B4-%EC%95%88%EB%90%A8-pbv41yva",
-   "murl": null,
-   "comments": 127,
-   "cat": "부동산",
-   "rank": 3,
-   "first_seen": 1798814808
-  },
-  {
-   "title": "사랑으로 결혼하지마라",
-   "url": "https://www.teamblind.com/kr/post/%EC%82%AC%EB%9E%91%EC%9C%BC%EB%A1%9C-%EA%B2%B0%ED%98%BC%ED%95%98%EC%A7%80%EB%A7%88%EB%9D%BC-4e2idq06",
-   "murl": null,
-   "comments": 55,
-   "cat": "결혼생활",
-   "rank": 4,
-   "first_seen": 1798821778
-  },
-  {
-   "title": "며칠이 지나도 여운이 가시질 않는다",
-   "url": "https://www.teamblind.com/kr/post/%EB%A9%B0%EC%B9%A0%EC%9D%B4-%EC%A7%80%EB%82%98%EB%8F%84-%EC%97%AC%EC%9A%B4%EC%9D%B4-%EA%B0%80%EC%8B%9C%EC%A7%88-%EC%95%8A%EB%8A%94%EB%8B%A4-kmel2erb",
-   "murl": null,
-   "comments": 88,
-   "cat": "I'm솔로",
-   "rank": 5,
-   "first_seen": 1798810847
-  },
   {
    "title": "현 20대들 집 안살 거다.",
    "url": "https://www.teamblind.com/kr/post/%ED%98%84-20%EB%8C%80%EB%93%A4-%EC%A7%91-%EC%95%88%EC%82%B4-%EA%B1%B0%EB%8B%A4-khk6slsh",
    "murl": null,
-   "comments": 97,
+   "comments": 98,
    "cat": "부동산",
-   "rank": 6,
+   "rank": 1,
+   "first_seen": 1798810847
+  },
+  {
+   "title": "근데 대기업 만나는게 힘들어?? 익명을 빌려서 써 봄",
+   "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-%EB%8C%80%EA%B8%B0%EC%97%85-%EB%A7%8C%EB%82%98%EB%8A%94%EA%B2%8C-%ED%9E%98%EB%93%A4%EC%96%B4-%EC%9D%B5%EB%AA%85%EC%9D%84-%EB%B9%8C%EB%A0%A4%EC%84%9C-%EC%8D%A8-%EB%B4%84-bzbqbnqc",
+   "murl": null,
+   "comments": 69,
+   "cat": "I'm솔로",
+   "rank": 2,
+   "first_seen": 1798810847
+  },
+  {
+   "title": "시댁 설거지",
+   "url": "https://www.teamblind.com/kr/post/%EC%8B%9C%EB%8C%81-%EC%84%A4%EA%B1%B0%EC%A7%80-gdbg6do4",
+   "murl": null,
+   "comments": 125,
+   "cat": "결혼생활",
+   "rank": 3,
+   "first_seen": 1798775541
+  },
+  {
+   "title": "나만 35 광수 설렘?",
+   "url": "https://www.teamblind.com/kr/post/%EB%82%98%EB%A7%8C-35-%EA%B4%91%EC%88%98-%EC%84%A4%EB%A0%98-a6skjie5",
+   "murl": null,
+   "comments": 47,
+   "cat": "I'm솔로",
+   "rank": 4,
+   "first_seen": 1798818306
+  },
+  {
+   "title": "비주류 승무원이랑 초등교사 직업은",
+   "url": "https://www.teamblind.com/kr/post/%EB%B9%84%EC%A3%BC%EB%A5%98-%EC%8A%B9%EB%AC%B4%EC%9B%90%EC%9D%B4%EB%9E%91-%EC%B4%88%EB%93%B1%EA%B5%90%EC%82%AC-%EC%A7%81%EC%97%85%EC%9D%80-dygug1ib",
+   "murl": null,
+   "comments": 120,
+   "cat": "I'm솔로",
+   "rank": 5,
    "first_seen": 1798810847
   },
   {
    "title": "건보 인턴출신인데",
    "url": "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4-%EC%9D%B8%ED%84%B4%EC%B6%9C%EC%8B%A0%EC%9D%B8%EB%8D%B0-yziwl7vi",
    "murl": null,
-   "comments": 310,
+   "comments": 313,
    "cat": "블라블라",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798695248
   },
   {
-   "title": "생각보다 더 x신인 한은",
-   "url": "https://www.teamblind.com/kr/post/%EC%83%9D%EA%B0%81%EB%B3%B4%EB%8B%A4-%EB%8D%94-x%EC%8B%A0%EC%9D%B8-%ED%95%9C%EC%9D%80-sps8z4ln",
+   "title": "며칠이 지나도 여운이 가시질 않는다",
+   "url": "https://www.teamblind.com/kr/post/%EB%A9%B0%EC%B9%A0%EC%9D%B4-%EC%A7%80%EB%82%98%EB%8F%84-%EC%97%AC%EC%9A%B4%EC%9D%B4-%EA%B0%80%EC%8B%9C%EC%A7%88-%EC%95%8A%EB%8A%94%EB%8B%A4-kmel2erb",
    "murl": null,
-   "comments": 186,
-   "cat": "부동산",
-   "rank": 8,
-   "first_seen": 1798787006
+   "comments": 90,
+   "cat": "I'm솔로",
+   "rank": 7,
+   "first_seen": 1798810847
   },
   {
-   "title": "건보형들 이거 진짜임?",
-   "url": "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4%ED%98%95%EB%93%A4-%EC%9D%B4%EA%B1%B0-%EC%A7%84%EC%A7%9C%EC%9E%84-s2kxq44p",
+   "title": "건보공단 직원들의 충격적 민낯",
+   "url": "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4%EA%B3%B5%EB%8B%A8-%EC%A7%81%EC%9B%90%EB%93%A4%EC%9D%98-%EC%B6%A9%EA%B2%A9%EC%A0%81-%EB%AF%BC%EB%82%AF-l61cknv5",
    "murl": null,
-   "comments": 32,
+   "comments": 48,
    "cat": "블라블라",
-   "rank": 9,
-   "first_seen": 1798821778
+   "rank": 8,
+   "first_seen": 1798824885
   },
   {
    "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 본품",
@@ -93,17 +84,21 @@
    "murl": null,
    "comments": null,
    "cat": "광고",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798821778
+  },
+  {
+   "title": "사기업 놈들은 지방이전 쉽게 생각하는데",
+   "url": "https://www.teamblind.com/kr/post/%EC%82%AC%EA%B8%B0%EC%97%85-%EB%86%88%EB%93%A4%EC%9D%80-%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84-%EC%89%BD%EA%B2%8C-%EC%83%9D%EA%B0%81%ED%95%98%EB%8A%94%EB%8D%B0-lu1ae3hz",
+   "murl": null,
+   "comments": 67,
+   "cat": "부동산",
+   "rank": 10,
+   "first_seen": 1798802755
   }
  ],
- "checked": "2027-01-01T16:42:59Z",
+ "checked": "2027-01-01T17:34:46Z",
  "seen": {
-  "https://www.teamblind.com/kr/post/35%EA%B8%B0-%EC%98%81%EC%8B%9D%EC%95%84-%E3%85%9C%E3%85%9C%EA%B7%B8%EB%9E%98%EB%8F%84-%EC%9D%BC%EB%B0%98%EC%97%B0%ED%94%84%EB%8A%94-%EA%B0%80%EC%A7%80%EB%A7%90%EC%A7%80%E3%85%9C%E3%85%9C-uzmq3npt": 1798562762,
-  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=7809946399&itemId=24515644731&vendorItemId=91528484327&traceid=V0-143-63300f92dc18b017&pt=0&slot=1": 1798562762,
-  "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4-%EC%A1%B4%EB%82%98-%EC%9B%83%EA%B8%B0%EB%84%A4-tlsbmbb5": 1798562762,
-  "https://www.teamblind.com/kr/post/30%EB%8C%80-%EC%97%AC%EC%9E%90%EB%8A%94-%EC%9D%B4%EC%A0%9C-%EC%82%AC%ED%9A%8C%EC%97%90%EC%84%9C-%EC%9D%B8%EA%B8%B0-%EC%97%86%EA%B2%A0%EC%A7%80-mc37fry1": 1798562762,
-  "https://www.teamblind.com/kr/post/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89-%ED%9A%BD%EB%93%A4%EC%9D%B4-%EB%A7%90%ED%95%98%EA%B3%A0-%EC%8B%B6%EC%9D%80-%EB%B3%B8%EC%8B%AC-vbbxn8mk": 1798562762,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=8710015911&itemId=25295094691&vendorItemId=92290440977&traceid=V0-143-f860e735ae21e489&pt=0&slot=6": 1798566103,
   "https://www.teamblind.com/kr/post/%ED%95%9C%EC%9D%80-%EC%84%B8%EC%A2%85-%EC%9D%B4%EC%A0%84%EC%9D%B4-%EC%9D%B4%EC%83%81%ED%95%98%EB%8B%A4%EA%B3%A0-%EC%83%9D%EA%B0%81%ED%95%98%EB%8A%94-%EB%82%B4%EA%B0%80-%EC%9D%B4%EC%83%81%ED%95%9C%EA%B1%B0%EC%95%BC-7l5w5dpz": 1798566103,
   "https://link.coupang.com/re/AFFTDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=10000011252340&vendorItemId=70000318216822&itemId=20002258135190&traceid=V0-143-0fe273a2e034992b&pt=0&slot=18": 1798570012,
@@ -280,6 +275,7 @@
   "https://www.teamblind.com/kr/post/%EB%82%98%EB%A7%8C-35-%EA%B4%91%EC%88%98-%EC%84%A4%EB%A0%98-a6skjie5": 1798818306,
   "https://www.teamblind.com/kr/post/%EC%82%AC%EB%9E%91%EC%9C%BC%EB%A1%9C-%EA%B2%B0%ED%98%BC%ED%95%98%EC%A7%80%EB%A7%88%EB%9D%BC-4e2idq06": 1798821778,
   "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4%ED%98%95%EB%93%A4-%EC%9D%B4%EA%B1%B0-%EC%A7%84%EC%A7%9C%EC%9E%84-s2kxq44p": 1798821778,
-  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=9412210192&itemId=29495341464&vendorItemId=94925399307&traceid=V0-143-fcb05fee98d07e8e&pt=0&slot=2": 1798821778
+  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=9412210192&itemId=29495341464&vendorItemId=94925399307&traceid=V0-143-fcb05fee98d07e8e&pt=0&slot=2": 1798821778,
+  "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4%EA%B3%B5%EB%8B%A8-%EC%A7%81%EC%9B%90%EB%93%A4%EC%9D%98-%EC%B6%A9%EA%B2%A9%EC%A0%81-%EB%AF%BC%EB%82%AF-l61cknv5": 1798824885
  }
 }
