@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2027-01-01T18:12:29Z",
+ "updated": "2027-01-01T19:12:54Z",
  "items": [
   {
    "title": "상명대 학생이 생각하는 삼권분립.TXT",
@@ -43,12 +43,21 @@
    "first_seen": 1798814799
   },
   {
+   "title": "김어준 강단있네요 20대 죄다 적으로 돌려버림 라고 글 쓰는 이유",
+   "url": "https://www.clien.net/service/board/park/19318499",
+   "murl": null,
+   "comments": 21,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798802746
+  },
+  {
    "title": "(22화)유비로 천하통일하려다 공손찬이 되버렸다.",
    "url": "https://www.clien.net/service/board/park/19318595",
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 5,
+   "rank": 6,
    "first_seen": 1798818298
   },
   {
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1798810838
   },
   {
@@ -66,7 +75,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1798806174
   },
   {
@@ -75,17 +84,8 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798806174
-  },
-  {
-   "title": "김어준 강단있네요 20대 죄다 적으로 돌려버림 라고 글 쓰는 이유",
-   "url": "https://www.clien.net/service/board/park/19318499",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
    "rank": 9,
-   "first_seen": 1798802746
+   "first_seen": 1798806174
   },
   {
    "title": "솔직히 클리앙에서 젊은층이 기성세대 존중 안한다고 하는 건 좀..",
@@ -100,7 +100,7 @@
    "title": "이화영은 억울하게 구속되어 있는게 아닙니다.",
    "url": "https://www.clien.net/service/board/park/19318624",
    "murl": null,
-   "comments": 36,
+   "comments": 39,
    "cat": "모공",
    "rank": 11,
    "first_seen": 1798821770
@@ -133,21 +133,12 @@
    "first_seen": 1798810838
   },
   {
-   "title": "왜 대통령님은 SNS에서 자기 지지층 결집시키는 거예요?",
-   "url": "https://www.clien.net/service/board/park/19318436",
-   "murl": null,
-   "comments": 19,
-   "cat": "모공",
-   "rank": 15,
-   "first_seen": 1798799374
-  },
-  {
    "title": "AI시대의 퇴물 상사가 살아남는법",
    "url": "https://www.clien.net/service/board/park/19318592",
    "murl": null,
-   "comments": 21,
+   "comments": 22,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798821770
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798810838
   },
   {
@@ -165,7 +156,7 @@
    "murl": null,
    "comments": 4,
    "cat": "자작공방",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798814799
   },
   {
@@ -174,7 +165,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798824877
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798821770
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798810838
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798810838
   },
   {
@@ -210,7 +201,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798818298
   },
   {
@@ -219,17 +210,8 @@
    "murl": null,
    "comments": 33,
    "cat": "모공",
-   "rank": 24,
+   "rank": 23,
    "first_seen": 1798814799
-  },
-  {
-   "title": "KBS 신년 여론조사... 한준호 적절했다 16퍼 등",
-   "url": "https://www.clien.net/service/board/park/19318438",
-   "murl": null,
-   "comments": 22,
-   "cat": "모공",
-   "rank": 25,
-   "first_seen": 1798791782
   },
   {
    "title": "홀스형 - 이재명은 청와대, 이화영은 감옥.. 이게 나라냐??",
@@ -237,17 +219,17 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 26,
+   "rank": 24,
    "first_seen": 1798821770
   },
   {
-   "title": "국힘은 텃밭이 민주보다 훨씬 크고 두텁습니다",
-   "url": "https://www.clien.net/service/board/park/19318456",
+   "title": "이런 대통령에게 새해 복많이 받으라는 소리가 나오겠습니까?",
+   "url": "https://www.clien.net/service/board/park/19318631",
    "murl": null,
-   "comments": 13,
+   "comments": 2,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798795894
+   "rank": 25,
+   "first_seen": 1798830774
   },
   {
    "title": "공포스러웠던 접신 경험 (경상남도 밀양)",
@@ -255,7 +237,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 28,
+   "rank": 26,
    "first_seen": 1798824877
   },
   {
@@ -264,7 +246,7 @@
    "murl": null,
    "comments": 4,
    "cat": "굴당",
-   "rank": 29,
+   "rank": 27,
    "first_seen": 1798827149
   },
   {
@@ -273,13 +255,30 @@
    "murl": null,
    "comments": null,
    "cat": "자작공방",
-   "rank": 30,
+   "rank": 28,
    "first_seen": 1798827149
+  },
+  {
+   "title": "2026년 이재명 대통령이 이룬 업적 수출 1조 달러",
+   "url": "https://www.clien.net/service/board/park/19318579",
+   "murl": null,
+   "comments": 15,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798830774
+  },
+  {
+   "title": "백플립에 720도 회전까지...로보티즈 X 휴머노이드 'AI 사피엔스' 영상 공개",
+   "url": "https://www.clien.net/service/board/park/19318574",
+   "murl": null,
+   "comments": 3,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798830774
   }
  ],
- "checked": "2027-01-01T18:12:29Z",
+ "checked": "2027-01-01T19:12:54Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19317018": 1798570003,
   "https://www.clien.net/service/board/park/19317240": 1798573678,
   "https://www.clien.net/service/board/park/19317234": 1798573678,
   "https://www.clien.net/service/board/park/19317223": 1798576823,
@@ -575,6 +574,9 @@
   "https://www.clien.net/service/board/park/19318429": 1798824877,
   "https://www.clien.net/service/board/park/19318626": 1798824877,
   "https://www.clien.net/service/board/cm_car/19318598": 1798827149,
-  "https://www.clien.net/service/board/vibe/19318584": 1798827149
+  "https://www.clien.net/service/board/vibe/19318584": 1798827149,
+  "https://www.clien.net/service/board/park/19318631": 1798830774,
+  "https://www.clien.net/service/board/park/19318579": 1798830774,
+  "https://www.clien.net/service/board/park/19318574": 1798830774
  }
 }
