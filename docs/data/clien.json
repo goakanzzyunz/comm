@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2027-01-01T20:39:46Z",
+ "updated": "2027-01-01T21:18:57Z",
  "items": [
   {
    "title": "눈와요.",
@@ -34,21 +34,12 @@
    "first_seen": 1798806174
   },
   {
-   "title": "김어준 강단있네요 20대 죄다 적으로 돌려버림 라고 글 쓰는 이유",
-   "url": "https://www.clien.net/service/board/park/19318499",
-   "murl": null,
-   "comments": 21,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798802746
-  },
-  {
    "title": "이화영은 억울하게 구속되어 있는게 아닙니다.",
    "url": "https://www.clien.net/service/board/park/19318624",
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 5,
+   "rank": 4,
    "first_seen": 1798821770
   },
   {
@@ -57,7 +48,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 6,
+   "rank": 5,
    "first_seen": 1798818298
   },
   {
@@ -66,7 +57,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 7,
+   "rank": 6,
    "first_seen": 1798810838
   },
   {
@@ -75,7 +66,7 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 8,
+   "rank": 7,
    "first_seen": 1798806174
   },
   {
@@ -84,7 +75,7 @@
    "murl": null,
    "comments": 19,
    "cat": "모공",
-   "rank": 9,
+   "rank": 8,
    "first_seen": 1798806174
   },
   {
@@ -93,7 +84,7 @@
    "murl": null,
    "comments": 20,
    "cat": "모공",
-   "rank": 10,
+   "rank": 9,
    "first_seen": 1798810838
   },
   {
@@ -102,7 +93,7 @@
    "murl": null,
    "comments": 22,
    "cat": "모공",
-   "rank": 11,
+   "rank": 10,
    "first_seen": 1798821770
   },
   {
@@ -111,7 +102,7 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 12,
+   "rank": 11,
    "first_seen": 1798818298
   },
   {
@@ -120,7 +111,7 @@
    "murl": null,
    "comments": 17,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798810838
   },
   {
@@ -129,7 +120,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 14,
+   "rank": 13,
    "first_seen": 1798830774
   },
   {
@@ -138,7 +129,7 @@
    "murl": null,
    "comments": 16,
    "cat": "모공",
-   "rank": 15,
+   "rank": 14,
    "first_seen": 1798824877
   },
   {
@@ -147,7 +138,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 16,
+   "rank": 15,
    "first_seen": 1798821770
   },
   {
@@ -156,7 +147,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 17,
+   "rank": 16,
    "first_seen": 1798810838
   },
   {
@@ -165,26 +156,8 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 18,
+   "rank": 17,
    "first_seen": 1798810838
-  },
-  {
-   "title": "건보공단에 사법경찰???",
-   "url": "https://www.clien.net/service/board/park/19318500",
-   "murl": null,
-   "comments": 17,
-   "cat": "모공",
-   "rank": 19,
-   "first_seen": 1798818298
-  },
-  {
-   "title": "김어준 강단있네요 20대 죄다 적으로 돌려버림",
-   "url": "https://www.clien.net/service/board/park/19318497",
-   "murl": null,
-   "comments": 33,
-   "cat": "모공",
-   "rank": 20,
-   "first_seen": 1798814799
   },
   {
    "title": "2026년 이재명 대통령이 이룬 업적 수출 1조 달러",
@@ -192,7 +165,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 21,
+   "rank": 18,
    "first_seen": 1798830774
   },
   {
@@ -201,7 +174,7 @@
    "murl": null,
    "comments": 8,
    "cat": "모공",
-   "rank": 22,
+   "rank": 19,
    "first_seen": 1798821770
   },
   {
@@ -210,7 +183,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 23,
+   "rank": 20,
    "first_seen": 1798824877
   },
   {
@@ -219,7 +192,7 @@
    "murl": null,
    "comments": 10,
    "cat": "모공",
-   "rank": 24,
+   "rank": 21,
    "first_seen": 1798833577
   },
   {
@@ -228,7 +201,7 @@
    "murl": null,
    "comments": 4,
    "cat": "굴당",
-   "rank": 25,
+   "rank": 22,
    "first_seen": 1798827149
   },
   {
@@ -237,7 +210,7 @@
    "murl": null,
    "comments": null,
    "cat": "자작공방",
-   "rank": 26,
+   "rank": 23,
    "first_seen": 1798827149
   },
   {
@@ -246,7 +219,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 27,
+   "rank": 24,
    "first_seen": 1798830774
   },
   {
@@ -255,7 +228,7 @@
    "murl": null,
    "comments": 5,
    "cat": "모공",
-   "rank": 28,
+   "rank": 25,
    "first_seen": 1798833577
   },
   {
@@ -264,7 +237,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 29,
+   "rank": 26,
    "first_seen": 1798835986
   },
   {
@@ -273,20 +246,39 @@
    "murl": null,
    "comments": 31,
    "cat": "굴당",
-   "rank": 30,
+   "rank": 27,
    "first_seen": 1798835986
+  },
+  {
+   "title": "신년맞이 등산",
+   "url": "https://www.clien.net/service/board/park/19318512",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798838337
+  },
+  {
+   "title": "지난 120년간 세상을 바꾼 일본의 발명품들 16개",
+   "url": "https://www.clien.net/service/board/park/19318511",
+   "murl": null,
+   "comments": 29,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798838337
+  },
+  {
+   "title": "최강욱 - 반명김어준은 알겠는데 최욱은 왜? 이제 알겠다",
+   "url": "https://www.clien.net/service/board/park/19318508",
+   "murl": null,
+   "comments": 5,
+   "cat": "모공",
+   "rank": 30,
+   "first_seen": 1798838337
   }
  ],
- "checked": "2027-01-01T20:39:46Z",
+ "checked": "2027-01-01T21:18:57Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19317223": 1798576823,
-  "https://www.clien.net/service/board/park/19317254": 1798576823,
-  "https://www.clien.net/service/board/park/19317242": 1798576823,
-  "https://www.clien.net/service/board/park/19317237": 1798576823,
-  "https://www.clien.net/service/board/park/19317235": 1798576823,
-  "https://www.clien.net/service/board/park/19317192": 1798576823,
-  "https://www.clien.net/service/board/park/19317180": 1798576823,
-  "https://www.clien.net/service/board/park/19317176": 1798576823,
   "https://www.clien.net/service/board/park/19317142": 1798579469,
   "https://www.clien.net/service/board/park/19317141": 1798579469,
   "https://www.clien.net/service/board/park/19317138": 1798579469,
@@ -579,6 +571,9 @@
   "https://www.clien.net/service/board/park/19318621": 1798833577,
   "https://www.clien.net/service/board/park/19318571": 1798833577,
   "https://www.clien.net/service/board/park/19318530": 1798835986,
-  "https://www.clien.net/service/board/cm_car/19318528": 1798835986
+  "https://www.clien.net/service/board/cm_car/19318528": 1798835986,
+  "https://www.clien.net/service/board/park/19318512": 1798838337,
+  "https://www.clien.net/service/board/park/19318511": 1798838337,
+  "https://www.clien.net/service/board/park/19318508": 1798838337
  }
 }
