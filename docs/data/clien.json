@@ -4,7 +4,7 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2027-01-01T02:00:15Z",
+ "updated": "2027-01-01T02:53:28Z",
  "items": [
   {
    "title": "나는 왜 이재명을 싫어하게 되었을까요?",
@@ -16,75 +16,21 @@
    "first_seen": 1798731856
   },
   {
-   "title": "답답해서 씁니다.",
-   "url": "https://www.clien.net/service/board/park/19318207",
-   "murl": null,
-   "comments": 20,
-   "cat": "모공",
-   "rank": 2,
-   "first_seen": 1798728692
-  },
-  {
    "title": "개인적으로 지방 소멸론자 입니다.",
    "url": "https://www.clien.net/service/board/park/19318272",
    "murl": null,
-   "comments": 67,
+   "comments": 68,
    "cat": "모공",
-   "rank": 3,
+   "rank": 2,
    "first_seen": 1798754267
-  },
-  {
-   "title": "'AI가 암을 고치지는 못해'라는 말에 4기 암 환자가 남긴 글",
-   "url": "https://www.clien.net/service/board/park/19318261",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
-   "rank": 4,
-   "first_seen": 1798756714
-  },
-  {
-   "title": "(비판) 클리앙은 달라졌죠",
-   "url": "https://www.clien.net/service/board/park/19318242",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
-   "rank": 5,
-   "first_seen": 1798742558
-  },
-  {
-   "title": "탄핵반대 대학생들 조만간 대반전 맞을듯 합니다",
-   "url": "https://www.clien.net/service/board/park/19318204",
-   "murl": null,
-   "comments": 10,
-   "cat": "모공",
-   "rank": 6,
-   "first_seen": 1798735501
-  },
-  {
-   "title": "곽상도 아들 50억과 이재명 정부",
-   "url": "https://www.clien.net/service/board/park/19318197",
-   "murl": null,
-   "comments": 11,
-   "cat": "모공",
-   "rank": 7,
-   "first_seen": 1798742558
-  },
-  {
-   "title": "왠만해서는 서울을 벗어나서 살면 안됩니다.",
-   "url": "https://www.clien.net/service/board/park/19318191",
-   "murl": null,
-   "comments": 89,
-   "cat": "모공",
-   "rank": 8,
-   "first_seen": 1798735501
   },
   {
    "title": "지방이전이 싫다면 지방의 혐오시설을 서울로 옮깁시다",
    "url": "https://www.clien.net/service/board/park/19318332",
    "murl": null,
-   "comments": 33,
+   "comments": 43,
    "cat": "모공",
-   "rank": 9,
+   "rank": 3,
    "first_seen": 1798768814
   },
   {
@@ -93,8 +39,35 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 10,
+   "rank": 4,
    "first_seen": 1798761242
+  },
+  {
+   "title": "'AI가 암을 고치지는 못해'라는 말에 4기 암 환자가 남긴 글",
+   "url": "https://www.clien.net/service/board/park/19318261",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 5,
+   "first_seen": 1798756714
+  },
+  {
+   "title": "(비판) 클리앙은 달라졌죠",
+   "url": "https://www.clien.net/service/board/park/19318242",
+   "murl": null,
+   "comments": 1,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1798742558
+  },
+  {
+   "title": "이재명 대통령과 유주얼 서스펙트",
+   "url": "https://www.clien.net/service/board/park/19318350",
+   "murl": null,
+   "comments": 8,
+   "cat": "모공",
+   "rank": 7,
+   "first_seen": 1798772007
   },
   {
    "title": "총학이 왔다.",
@@ -102,8 +75,17 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 11,
+   "rank": 8,
    "first_seen": 1798764786
+  },
+  {
+   "title": "한국은행 세종이전에 찬성하시는 분들은 먼저 국민연금부터 직접 고쳐서 증명해주시면",
+   "url": "https://www.clien.net/service/board/park/19318259",
+   "murl": null,
+   "comments": 28,
+   "cat": "모공",
+   "rank": 9,
+   "first_seen": 1798746070
   },
   {
    "title": "2027년 새해 복 많이 받으시길 기원합니다.",
@@ -111,8 +93,17 @@
    "murl": null,
    "comments": 7,
    "cat": "모공",
-   "rank": 12,
+   "rank": 10,
    "first_seen": 1798751872
+  },
+  {
+   "title": "여성할당제로 사단장도 나왔네요",
+   "url": "https://www.clien.net/service/board/park/19318340",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 11,
+   "first_seen": 1798768814
   },
   {
    "title": "2027년 목표는 살아남기입니다",
@@ -120,53 +111,8 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 13,
+   "rank": 12,
    "first_seen": 1798761242
-  },
-  {
-   "title": "한국은행 세종이전에 찬성하시는 분들은 먼저 국민연금부터 직접 고쳐서 증명해주시면",
-   "url": "https://www.clien.net/service/board/park/19318259",
-   "murl": null,
-   "comments": 27,
-   "cat": "모공",
-   "rank": 14,
-   "first_seen": 1798746070
-  },
-  {
-   "title": "일본산당 여러분 새해 복 많이 받으세요~",
-   "url": "https://www.clien.net/service/board/cm_japanlive/19318252",
-   "murl": null,
-   "comments": 5,
-   "cat": "일본산당",
-   "rank": 15,
-   "first_seen": 1798761242
-  },
-  {
-   "title": "바쁜 한해 였던것 같습니다. 새해복 많이 받으세요",
-   "url": "https://www.clien.net/service/board/park/19318199",
-   "murl": null,
-   "comments": 1,
-   "cat": "모공",
-   "rank": 16,
-   "first_seen": 1798746070
-  },
-  {
-   "title": "여성할당제로 사단장도 나왔네요",
-   "url": "https://www.clien.net/service/board/park/19318340",
-   "murl": null,
-   "comments": 7,
-   "cat": "모공",
-   "rank": 17,
-   "first_seen": 1798768814
-  },
-  {
-   "title": "무선랜카드 슬롯만 있는 미니PC에 NVMe SSD 설치하면 생기는 일",
-   "url": "https://www.clien.net/service/board/image/19318327",
-   "murl": null,
-   "comments": null,
-   "cat": "사게",
-   "rank": 18,
-   "first_seen": 1798768814
   },
   {
    "title": "한국은행 이전 반대에 노란봉투법이 결국 거론되네요",
@@ -174,8 +120,71 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 19,
+   "rank": 13,
    "first_seen": 1798764786
+  },
+  {
+   "title": "일본산당 여러분 새해 복 많이 받으세요~",
+   "url": "https://www.clien.net/service/board/cm_japanlive/19318252",
+   "murl": null,
+   "comments": 5,
+   "cat": "일본산당",
+   "rank": 14,
+   "first_seen": 1798761242
+  },
+  {
+   "title": "남녀갈등은 여자가 가진 걸 회수해야합니다",
+   "url": "https://www.clien.net/service/board/park/19318357",
+   "murl": null,
+   "comments": 12,
+   "cat": "모공",
+   "rank": 15,
+   "first_seen": 1798772007
+  },
+  {
+   "title": "역대 최고의 성과를 내고 있는 우리나라 경제와 그럼에도 지지율 하락하는 이재명 대통",
+   "url": "https://www.clien.net/service/board/park/19318356",
+   "murl": null,
+   "comments": 14,
+   "cat": "모공",
+   "rank": 16,
+   "first_seen": 1798772007
+  },
+  {
+   "title": "가짜뉴스 잡는다는 한준호.행안부엔 서울대 철학과?",
+   "url": "https://www.clien.net/service/board/park/19318355",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 17,
+   "first_seen": 1798772007
+  },
+  {
+   "title": "장인수 “코스피 다시 9천으로 가도..이재명 지지율 안올라",
+   "url": "https://www.clien.net/service/board/park/19318344",
+   "murl": null,
+   "comments": 11,
+   "cat": "모공",
+   "rank": 18,
+   "first_seen": 1798772007
+  },
+  {
+   "title": "기어코 이재명이 윤석열까지 재평가 시켜주네요",
+   "url": "https://www.clien.net/service/board/park/19318338",
+   "murl": null,
+   "comments": 9,
+   "cat": "모공",
+   "rank": 19,
+   "first_seen": 1798772007
+  },
+  {
+   "title": "무선랜카드 슬롯만 있는 미니PC에 NVMe SSD 설치하면 생기는 일",
+   "url": "https://www.clien.net/service/board/image/19318327",
+   "murl": null,
+   "comments": null,
+   "cat": "사게",
+   "rank": 20,
+   "first_seen": 1798768814
   },
   {
    "title": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
@@ -183,7 +192,7 @@
    "murl": null,
    "comments": 6,
    "cat": "모공",
-   "rank": 20,
+   "rank": 21,
    "first_seen": 1798761242
   },
   {
@@ -192,7 +201,7 @@
    "murl": null,
    "comments": 3,
    "cat": "모공",
-   "rank": 21,
+   "rank": 22,
    "first_seen": 1798756714
   },
   {
@@ -201,7 +210,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 22,
+   "rank": 23,
    "first_seen": 1798756714
   },
   {
@@ -210,25 +219,43 @@
    "murl": null,
    "comments": 25,
    "cat": "모공",
-   "rank": 23,
+   "rank": 24,
    "first_seen": 1798759023
+  },
+  {
+   "title": "4050이 20대일 때는.. 민주정권이였죠.",
+   "url": "https://www.clien.net/service/board/park/19318335",
+   "murl": null,
+   "comments": 19,
+   "cat": "모공",
+   "rank": 25,
+   "first_seen": 1798772007
   },
   {
    "title": "순수하게 자본주의적 관점에서 지방개발이 맞다고 봅니다.",
    "url": "https://www.clien.net/service/board/park/19318331",
    "murl": null,
-   "comments": 4,
+   "comments": 5,
    "cat": "모공",
-   "rank": 24,
+   "rank": 26,
    "first_seen": 1798768814
+  },
+  {
+   "title": "[무료/앱] 남는 모니터와 태블릿, 버리지 말고 거실에 켜 두세요. 직접 만든 무료 프로",
+   "url": "https://www.clien.net/service/board/vibe/19318328",
+   "murl": null,
+   "comments": 2,
+   "cat": "자작공방",
+   "rank": 27,
+   "first_seen": 1798772007
   },
   {
    "title": "서울과 지방..은 장손 몰빵 가문의 국가적 의태라 생각합니다.",
    "url": "https://www.clien.net/service/board/park/19318324",
    "murl": null,
-   "comments": 9,
+   "comments": 11,
    "cat": "모공",
-   "rank": 25,
+   "rank": 28,
    "first_seen": 1798768814
   },
   {
@@ -237,7 +264,7 @@
    "murl": null,
    "comments": null,
    "cat": "모공",
-   "rank": 26,
+   "rank": 29,
    "first_seen": 1798764786
   },
   {
@@ -246,38 +273,11 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 27,
-   "first_seen": 1798768814
-  },
-  {
-   "title": "정미년 우리나라 새해 일출",
-   "url": "https://www.clien.net/service/board/park/19318288",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798768814
-  },
-  {
-   "title": "새해 첫 꿈 ai로 영상으로 만들었습니다",
-   "url": "https://www.clien.net/service/board/park/19318277",
-   "murl": null,
-   "comments": null,
-   "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798768814
-  },
-  {
-   "title": "정부 4.6조 출자 '한국판 미토스' 개발 X 본격화 / YTN 사이언스",
-   "url": "https://www.clien.net/service/board/park/19318269",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
    "rank": 30,
    "first_seen": 1798768814
   }
  ],
- "checked": "2027-01-01T02:00:15Z",
+ "checked": "2027-01-01T02:53:28Z",
  "seen": {
   "https://www.clien.net/service/board/park/19316786": 1798513012,
   "https://www.clien.net/service/board/park/19316830": 1798513012,
@@ -577,6 +577,14 @@
   "https://www.clien.net/service/board/park/19318312": 1798768814,
   "https://www.clien.net/service/board/park/19318288": 1798768814,
   "https://www.clien.net/service/board/park/19318277": 1798768814,
-  "https://www.clien.net/service/board/park/19318269": 1798768814
+  "https://www.clien.net/service/board/park/19318269": 1798768814,
+  "https://www.clien.net/service/board/park/19318350": 1798772007,
+  "https://www.clien.net/service/board/park/19318357": 1798772007,
+  "https://www.clien.net/service/board/park/19318356": 1798772007,
+  "https://www.clien.net/service/board/park/19318355": 1798772007,
+  "https://www.clien.net/service/board/park/19318344": 1798772007,
+  "https://www.clien.net/service/board/park/19318338": 1798772007,
+  "https://www.clien.net/service/board/park/19318335": 1798772007,
+  "https://www.clien.net/service/board/vibe/19318328": 1798772007
  }
 }
