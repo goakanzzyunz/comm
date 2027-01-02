@@ -2,8 +2,8 @@
  "key": "instiz",
  "name": "인스티즈",
  "source": "https://www.instiz.net/pt?srt=3",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "403 Client Error: Forbidden for url: https://www.instiz.net/pt?srt=3",
  "updated": "2027-01-02T09:17:48Z",
  "items": [
   {
@@ -322,11 +322,8 @@
    "first_seen": 1798764791
   }
  ],
- "checked": "2027-01-02T09:17:48Z",
+ "checked": "2027-01-02T09:59:27Z",
  "seen": {
-  "https://www.instiz.net/pt/7941680": 1798624031,
-  "https://www.instiz.net/pt/7941660": 1798624031,
-  "https://www.instiz.net/pt/7941649": 1798624031,
   "https://www.instiz.net/pt/7939539": 1798627452,
   "https://www.instiz.net/pt/7939562": 1798630777,
   "https://www.instiz.net/pt/7940600": 1798630777,

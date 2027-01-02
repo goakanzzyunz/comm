@@ -4,13 +4,13 @@
  "source": "https://www.clien.net/service/group/clien_all?od=T33",
  "ok": true,
  "error": null,
- "updated": "2027-01-02T09:17:44Z",
+ "updated": "2027-01-02T09:59:24Z",
  "items": [
   {
    "title": "건보공단 인건비 전직원 소급 해야죠",
    "url": "https://www.clien.net/service/board/park/19318677",
    "murl": null,
-   "comments": 31,
+   "comments": 32,
    "cat": "모공",
    "rank": 1,
    "first_seen": 1798854801
@@ -46,10 +46,19 @@
    "title": "홍익대학생 - 계엄밤 조희대는 비겁했다 그냥 직무유기 공무원",
    "url": "https://www.clien.net/service/board/park/19318801",
    "murl": null,
-   "comments": 65,
+   "comments": 66,
    "cat": "모공",
    "rank": 5,
    "first_seen": 1798870795
+  },
+  {
+   "title": "허겁지겁 TV 자막 자르고 다시 올린 이재명TV",
+   "url": "https://www.clien.net/service/board/park/19318824",
+   "murl": null,
+   "comments": 22,
+   "cat": "모공",
+   "rank": 6,
+   "first_seen": 1798878232
   },
   {
    "title": "‘특수강간’ 고교생 퇴학시켰더니…법원이 ‘퇴학 취소’ 판결",
@@ -57,7 +66,7 @@
    "murl": null,
    "comments": 28,
    "cat": "모공",
-   "rank": 6,
+   "rank": 7,
    "first_seen": 1798865055
   },
   {
@@ -66,26 +75,26 @@
    "murl": null,
    "comments": 24,
    "cat": "모공",
-   "rank": 7,
+   "rank": 8,
    "first_seen": 1798857835
   },
   {
    "title": "블라인드에 올라온 건보공단 사태 가관이네요",
    "url": "https://www.clien.net/service/board/park/19318725",
    "murl": null,
-   "comments": 16,
+   "comments": 17,
    "cat": "모공",
-   "rank": 8,
+   "rank": 9,
    "first_seen": 1798861377
   },
   {
-   "title": "허겁지겁 TV 자막 자르고 다시 올린 이재명TV",
-   "url": "https://www.clien.net/service/board/park/19318824",
+   "title": "건보공단 사태 두장 요약",
+   "url": "https://www.clien.net/service/board/park/19318840",
    "murl": null,
-   "comments": 19,
+   "comments": 16,
    "cat": "모공",
-   "rank": 9,
-   "first_seen": 1798878232
+   "rank": 10,
+   "first_seen": 1798881464
   },
   {
    "title": "하루 아침에 쓸모 없어진 팀",
@@ -93,7 +102,7 @@
    "murl": null,
    "comments": 11,
    "cat": "모공",
-   "rank": 10,
+   "rank": 11,
    "first_seen": 1798865055
   },
   {
@@ -102,7 +111,7 @@
    "murl": null,
    "comments": 42,
    "cat": "모공",
-   "rank": 11,
+   "rank": 12,
    "first_seen": 1798861377
   },
   {
@@ -111,7 +120,7 @@
    "murl": null,
    "comments": 15,
    "cat": "모공",
-   "rank": 12,
+   "rank": 13,
    "first_seen": 1798865055
   },
   {
@@ -120,17 +129,8 @@
    "murl": null,
    "comments": 9,
    "cat": "모공",
-   "rank": 13,
-   "first_seen": 1798854801
-  },
-  {
-   "title": "건보공단 사태 두장 요약",
-   "url": "https://www.clien.net/service/board/park/19318840",
-   "murl": null,
-   "comments": 14,
-   "cat": "모공",
    "rank": 14,
-   "first_seen": 1798881464
+   "first_seen": 1798854801
   },
   {
    "title": "원래 해당 기관 유명했어요..",
@@ -154,27 +154,18 @@
    "title": "자율주행 개발 무용론을 안 믿는 이유",
    "url": "https://www.clien.net/service/board/cm_car/19318789",
    "murl": null,
-   "comments": 15,
+   "comments": 16,
    "cat": "굴당",
    "rank": 17,
    "first_seen": 1798868359
   },
   {
-   "title": "[WearOS] Vortex-Pro Hybrid Watch Face 일시 무료",
-   "url": "https://www.clien.net/service/board/jirum/19318639",
-   "murl": null,
-   "comments": 4,
-   "cat": "알구게",
-   "rank": 18,
-   "first_seen": 1798854801
-  },
-  {
    "title": "야당이 제정신이 아닌거같습니다'李대통령 가상 탄핵소추안'에 '매우 부적절, 엄중 경고",
    "url": "https://www.clien.net/service/board/park/19318815",
    "murl": null,
-   "comments": 16,
+   "comments": 18,
    "cat": "모공",
-   "rank": 19,
+   "rank": 18,
    "first_seen": 1798874920
   },
   {
@@ -183,7 +174,7 @@
    "murl": null,
    "comments": 34,
    "cat": "모공",
-   "rank": 20,
+   "rank": 19,
    "first_seen": 1798870795
   },
   {
@@ -192,7 +183,7 @@
    "murl": null,
    "comments": 4,
    "cat": "모공",
-   "rank": 21,
+   "rank": 20,
    "first_seen": 1798865055
   },
   {
@@ -201,7 +192,7 @@
    "murl": null,
    "comments": 2,
    "cat": "모공",
-   "rank": 22,
+   "rank": 21,
    "first_seen": 1798854801
   },
   {
@@ -210,8 +201,17 @@
    "murl": null,
    "comments": 8,
    "cat": "굴당",
-   "rank": 23,
+   "rank": 22,
    "first_seen": 1798854801
+  },
+  {
+   "title": "이재명 인권변호사 아니었나요?",
+   "url": "https://www.clien.net/service/board/park/19318865",
+   "murl": null,
+   "comments": 13,
+   "cat": "모공",
+   "rank": 23,
+   "first_seen": 1798883963
   },
   {
    "title": "그때와 지금의 차이",
@@ -250,39 +250,35 @@
    "first_seen": 1798857835
   },
   {
+   "title": "테슬라 옵티머스 3세대는 휴머노이드 수준의 격이 다르네요",
+   "url": "https://www.clien.net/service/board/park/19318867",
+   "murl": null,
+   "comments": 6,
+   "cat": "모공",
+   "rank": 28,
+   "first_seen": 1798883963
+  },
+  {
+   "title": "1960년 이래 처음'…고교야구 선수, 의대·치대 3곳 동시 합격",
+   "url": "https://www.clien.net/service/board/park/19318852",
+   "murl": null,
+   "comments": 2,
+   "cat": "모공",
+   "rank": 29,
+   "first_seen": 1798883963
+  },
+  {
    "title": "베이비 룸 가드를 꼭 사야한다했던 남편",
    "url": "https://www.clien.net/service/board/park/19318846",
    "murl": null,
-   "comments": null,
-   "cat": "모공",
-   "rank": 28,
-   "first_seen": 1798881464
-  },
-  {
-   "title": "항암주사 2분이면 끝…키트루다SC, 1월부터 건보 적용",
-   "url": "https://www.clien.net/service/board/park/19318837",
-   "murl": null,
    "comments": 1,
    "cat": "모공",
-   "rank": 29,
-   "first_seen": 1798881464
-  },
-  {
-   "title": "오픈소스 생태계의 저력이 AI에서도 발휘되고 있죠.",
-   "url": "https://www.clien.net/service/board/park/19318812",
-   "murl": null,
-   "comments": 4,
-   "cat": "모공",
    "rank": 30,
-   "first_seen": 1798874920
+   "first_seen": 1798881464
   }
  ],
- "checked": "2027-01-02T09:17:44Z",
+ "checked": "2027-01-02T09:59:24Z",
  "seen": {
-  "https://www.clien.net/service/board/park/19317535": 1798624027,
-  "https://www.clien.net/service/board/park/19317520": 1798624027,
-  "https://www.clien.net/service/board/park/19317525": 1798624027,
-  "https://www.clien.net/service/board/park/19317537": 1798624027,
   "https://www.clien.net/service/board/park/19317544": 1798627449,
   "https://www.clien.net/service/board/park/19317540": 1798627449,
   "https://www.clien.net/service/board/park/19317538": 1798627449,
@@ -575,6 +571,9 @@
   "https://www.clien.net/service/board/park/19318783": 1798878232,
   "https://www.clien.net/service/board/park/19318840": 1798881464,
   "https://www.clien.net/service/board/park/19318846": 1798881464,
-  "https://www.clien.net/service/board/park/19318837": 1798881464
+  "https://www.clien.net/service/board/park/19318837": 1798881464,
+  "https://www.clien.net/service/board/park/19318865": 1798883963,
+  "https://www.clien.net/service/board/park/19318867": 1798883963,
+  "https://www.clien.net/service/board/park/19318852": 1798883963
  }
 }
