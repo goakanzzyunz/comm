@@ -4,103 +4,101 @@
  "source": "https://www.teamblind.com/kr/",
  "ok": true,
  "error": null,
- "updated": "2027-01-02T10:37:02Z",
+ "updated": "2027-01-02T11:13:43Z",
  "items": [
-  {
-   "title": "비싼값에 받아줄 매수자가없는데 무한히오를까",
-   "url": "https://www.teamblind.com/kr/post/%EB%B9%84%EC%8B%BC%EA%B0%92%EC%97%90-%EB%B0%9B%EC%95%84%EC%A4%84-%EB%A7%A4%EC%88%98%EC%9E%90%EA%B0%80%EC%97%86%EB%8A%94%EB%8D%B0-%EB%AC%B4%ED%95%9C%ED%9E%88%EC%98%A4%EB%A5%BC%EA%B9%8C-bvbiau7g",
-   "murl": null,
-   "comments": 141,
-   "cat": "부동산",
-   "rank": 1,
-   "first_seen": 1798861386
-  },
-  {
-   "title": "애 둘 낳고 죽고 싶다는 생각 많이 하게됨",
-   "url": "https://www.teamblind.com/kr/post/%EC%95%A0-%EB%91%98-%EB%82%B3%EA%B3%A0-%EC%A3%BD%EA%B3%A0-%EC%8B%B6%EB%8B%A4%EB%8A%94-%EC%83%9D%EA%B0%81-%EB%A7%8E%EC%9D%B4-%ED%95%98%EA%B2%8C%EB%90%A8-paw5o33f",
-   "murl": null,
-   "comments": 83,
-   "cat": "육아",
-   "rank": 2,
-   "first_seen": 1798870804
-  },
-  {
-   "title": "근데 진짜 영끌이 있음??",
-   "url": "https://www.teamblind.com/kr/post/%EA%B7%BC%EB%8D%B0-%EC%A7%84%EC%A7%9C-%EC%98%81%EB%81%8C%EC%9D%B4-%EC%9E%88%EC%9D%8C-wyjr1qqg",
-   "murl": null,
-   "comments": 50,
-   "cat": "부동산",
-   "rank": 3,
-   "first_seen": 1798861386
-  },
-  {
-   "title": "키가 너무 커도 연애시장에서 수요가없다 ㅜ",
-   "url": "https://www.teamblind.com/kr/post/%ED%82%A4%EA%B0%80-%EB%84%88%EB%AC%B4-%EC%BB%A4%EB%8F%84-%EC%97%B0%EC%95%A0%EC%8B%9C%EC%9E%A5%EC%97%90%EC%84%9C-%EC%88%98%EC%9A%94%EA%B0%80%EC%97%86%EB%8B%A4-%E3%85%9C-ldoe0h7h",
-   "murl": null,
-   "comments": 35,
-   "cat": "썸·연애",
-   "rank": 4,
-   "first_seen": 1798886222
-  },
   {
    "title": "공공기관 지방 이전 반대 공감이 안됨",
    "url": "https://www.teamblind.com/kr/post/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%A7%80%EB%B0%A9-%EC%9D%B4%EC%A0%84-%EB%B0%98%EB%8C%80-%EA%B3%B5%EA%B0%90%EC%9D%B4-%EC%95%88%EB%90%A8-pbv41yva",
    "murl": null,
    "comments": 187,
    "cat": "부동산",
-   "rank": 5,
+   "rank": 1,
    "first_seen": 1798814808
   },
   {
    "title": "남자친구의 거짓말..",
    "url": "https://www.teamblind.com/kr/post/%EB%82%A8%EC%9E%90%EC%B9%9C%EA%B5%AC%EC%9D%98-%EA%B1%B0%EC%A7%93%EB%A7%90-qq5u2f8p",
    "murl": null,
-   "comments": 63,
+   "comments": 67,
    "cat": "썸·연애",
-   "rank": 6,
+   "rank": 2,
    "first_seen": 1798886222
+  },
+  {
+   "title": "며칠이 지나도 여운이 가시질 않는다",
+   "url": "https://www.teamblind.com/kr/post/%EB%A9%B0%EC%B9%A0%EC%9D%B4-%EC%A7%80%EB%82%98%EB%8F%84-%EC%97%AC%EC%9A%B4%EC%9D%B4-%EA%B0%80%EC%8B%9C%EC%A7%88-%EC%95%8A%EB%8A%94%EB%8B%A4-kmel2erb",
+   "murl": null,
+   "comments": 127,
+   "cat": "I'm솔로",
+   "rank": 3,
+   "first_seen": 1798810847
+  },
+  {
+   "title": "비싼값에 받아줄 매수자가없는데 무한히오를까",
+   "url": "https://www.teamblind.com/kr/post/%EB%B9%84%EC%8B%BC%EA%B0%92%EC%97%90-%EB%B0%9B%EC%95%84%EC%A4%84-%EB%A7%A4%EC%88%98%EC%9E%90%EA%B0%80%EC%97%86%EB%8A%94%EB%8D%B0-%EB%AC%B4%ED%95%9C%ED%9E%88%EC%98%A4%EB%A5%BC%EA%B9%8C-bvbiau7g",
+   "murl": null,
+   "comments": 151,
+   "cat": "부동산",
+   "rank": 4,
+   "first_seen": 1798861386
+  },
+  {
+   "title": "결혼후 월급 알려주기 싫대",
+   "url": "https://www.teamblind.com/kr/post/%EA%B2%B0%ED%98%BC%ED%9B%84-%EC%9B%94%EA%B8%89-%EC%95%8C%EB%A0%A4%EC%A3%BC%EA%B8%B0-%EC%8B%AB%EB%8C%80-mddsoru1",
+   "murl": null,
+   "comments": 116,
+   "cat": "결혼생활",
+   "rank": 5,
+   "first_seen": 1798854810
+  },
+  {
+   "title": "보통 남자들은 이번 기수 영식한테 학을 떼던데",
+   "url": "https://www.teamblind.com/kr/post/%EB%B3%B4%ED%86%B5-%EB%82%A8%EC%9E%90%EB%93%A4%EC%9D%80-%EC%9D%B4%EB%B2%88-%EA%B8%B0%EC%88%98-%EC%98%81%EC%8B%9D%ED%95%9C%ED%85%8C-%ED%95%99%EC%9D%84-%EB%96%BC%EB%8D%98%EB%8D%B0-mdo0tb30",
+   "murl": null,
+   "comments": 104,
+   "cat": "I'm솔로",
+   "rank": 6,
+   "first_seen": 1798833585
+  },
+  {
+   "title": "키가 너무 커도 연애시장에서 수요가없다 ㅜ",
+   "url": "https://www.teamblind.com/kr/post/%ED%82%A4%EA%B0%80-%EB%84%88%EB%AC%B4-%EC%BB%A4%EB%8F%84-%EC%97%B0%EC%95%A0%EC%8B%9C%EC%9E%A5%EC%97%90%EC%84%9C-%EC%88%98%EC%9A%94%EA%B0%80%EC%97%86%EB%8B%A4-%E3%85%9C-ldoe0h7h",
+   "murl": null,
+   "comments": 36,
+   "cat": "썸·연애",
+   "rank": 7,
+   "first_seen": 1798886222
+  },
+  {
+   "title": "1231&0101 ㅇㅇㅇ",
+   "url": "https://www.teamblind.com/kr/post/12310101-%E3%85%87%E3%85%87%E3%85%87-sk60hq67",
+   "murl": null,
+   "comments": 158,
+   "cat": "헬스·다이어트",
+   "rank": 8,
+   "first_seen": 1798827157
+  },
+  {
+   "title": "보로탈코 크레마 벨루탄테 바디크림",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=5111828813&itemId=28275291622&vendorItemId=95826662924&traceid=V0-143-f8cac7f8212c9c37&pt=0&slot=12",
+   "murl": null,
+   "comments": null,
+   "cat": "광고",
+   "rank": 9,
+   "first_seen": 1798888421
   },
   {
    "title": "건보형들 이거 진짜임?",
    "url": "https://www.teamblind.com/kr/post/%EA%B1%B4%EB%B3%B4%ED%98%95%EB%93%A4-%EC%9D%B4%EA%B1%B0-%EC%A7%84%EC%A7%9C%EC%9E%84-s2kxq44p",
    "murl": null,
-   "comments": 71,
+   "comments": 74,
    "cat": "블라블라",
-   "rank": 7,
-   "first_seen": 1798821778
-  },
-  {
-   "title": "AI가 우리 직장 다 뺏는다는걸 마치 남의일처럼 보는게 웃김",
-   "url": "https://www.teamblind.com/kr/post/AI%EA%B0%80-%EC%9A%B0%EB%A6%AC-%EC%A7%81%EC%9E%A5-%EB%8B%A4-%EB%BA%8F%EB%8A%94%EB%8B%A4%EB%8A%94%EA%B1%B8-%EB%A7%88%EC%B9%98-%EB%82%A8%EC%9D%98%EC%9D%BC%EC%B2%98%EB%9F%BC-%EB%B3%B4%EB%8A%94%EA%B2%8C-%EC%9B%83%EA%B9%80-m87h2zfl",
-   "murl": null,
-   "comments": 94,
-   "cat": "부동산",
-   "rank": 8,
-   "first_seen": 1798845236
-  },
-  {
-   "title": "피지 모락셀라 냄새제거 세탁세제 코튼향",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=8527004003&itemId=24689455523&vendorItemId=95175775104&traceid=V0-143-8d79f6b2a59883f6&pt=0&slot=1",
-   "murl": null,
-   "comments": null,
-   "cat": "광고",
-   "rank": 9,
-   "first_seen": 1798861386
-  },
-  {
-   "title": "사기업 놈들은 지방이전 쉽게 생각하는데",
-   "url": "https://www.teamblind.com/kr/post/%EC%82%AC%EA%B8%B0%EC%97%85-%EB%86%88%EB%93%A4%EC%9D%80-%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84-%EC%89%BD%EA%B2%8C-%EC%83%9D%EA%B0%81%ED%95%98%EB%8A%94%EB%8D%B0-lu1ae3hz",
-   "murl": null,
-   "comments": 104,
-   "cat": "부동산",
    "rank": 10,
-   "first_seen": 1798802755
+   "first_seen": 1798821778
   }
  ],
- "checked": "2027-01-02T10:37:02Z",
+ "checked": "2027-01-02T11:13:43Z",
  "seen": {
-  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=1156685943&itemId=2132529982&vendorItemId=70131050391&traceid=V0-143-3de6c41e0a565db9&pt=0&slot=3": 1798627457,
-  "https://www.teamblind.com/kr/post/%EB%B0%95%EB%B3%B4%EC%98%81-%EB%8B%AE%EC%9D%80-90%EB%85%84%EC%83%9D%EC%9D%B8%EB%8D%B0-%ED%82%A4%EA%B0%80-152%EC%95%BC-%E3%85%A0%E3%85%A0-t2xwhij0": 1798627457,
   "https://www.teamblind.com/kr/post/%EB%B3%B5%EC%8B%B1-%EC%88%9C%EC%9E%90-mwjhxx6u": 1798630782,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=9294070045&itemId=27528161293&vendorItemId=94492814339&traceid=V0-143-8d9561b4afa4eb29&pt=0&slot=3": 1798630782,
   "https://www.teamblind.com/kr/post/%EC%97%AC%EC%9E%90%EA%B0%80-%EC%99%9C-%EA%B0%80%EC%8A%B4%EC%9A%B4%EB%8F%99-%ED%95%98%EB%83%90%EB%8D%98%EB%8D%B0-5umm0ibq": 1798633466,
@@ -277,6 +275,7 @@
   "https://www.teamblind.com/kr/post/%EA%B2%B0%ED%98%BC%EC%98%88%EC%A0%95-%EB%82%A8%ED%8E%B8-%EC%99%B8%EB%8F%84-rrk775zk": 1798881472,
   "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=9705760307&itemId=29036677063&vendorItemId=95964011052&traceid=V0-143-f35a6888f7b68872&pt=0&slot=19": 1798883972,
   "https://www.teamblind.com/kr/post/%ED%82%A4%EA%B0%80-%EB%84%88%EB%AC%B4-%EC%BB%A4%EB%8F%84-%EC%97%B0%EC%95%A0%EC%8B%9C%EC%9E%A5%EC%97%90%EC%84%9C-%EC%88%98%EC%9A%94%EA%B0%80%EC%97%86%EB%8B%A4-%E3%85%9C-ldoe0h7h": 1798886222,
-  "https://www.teamblind.com/kr/post/%EB%82%A8%EC%9E%90%EC%B9%9C%EA%B5%AC%EC%9D%98-%EA%B1%B0%EC%A7%93%EB%A7%90-qq5u2f8p": 1798886222
+  "https://www.teamblind.com/kr/post/%EB%82%A8%EC%9E%90%EC%B9%9C%EA%B5%AC%EC%9D%98-%EA%B1%B0%EC%A7%93%EB%A7%90-qq5u2f8p": 1798886222,
+  "https://link.coupang.com/re/AFFSDP?lptag=AF0636529&subid=WebHomeTopicBestCard&pageKey=5111828813&itemId=28275291622&vendorItemId=95826662924&traceid=V0-143-f8cac7f8212c9c37&pt=0&slot=12": 1798888421
  }
 }
